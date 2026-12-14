@@ -1,0 +1,618 @@
+{
+ "name": "Claw of the Spiritual Elder",
+ "published": true,
+ "series": "Cabilis Beastlord",
+ "classes": [
+  "BST"
+ ],
+ "reward": [
+  "Claw of the Spiritual Elder"
+ ],
+ "giver": "Prime Patriarch Vuzx",
+ "zone": "Cabilis",
+ "level": "8+ (the EverQuest Legends wiki says 1+); final part level 50",
+ "story": "The Patriarchs of Cabilis train the city's beastlords, ranking them by the claws they wield. Early tasks are trophy runs and errands for the guild; then Zreezas uncovers a plot by Lativ, a patriarch banished for his ambitions. You track Lativ's followers across Kunark, kill him in Trakanon's Teeth, rebuild the Seal of Choatl he shattered and use it to confront him again in the Emerald Jungle. Returning the Sacred Figurine he stole earns the rank of Spiritual Elder and its claw.",
+ "parts": [
+  {
+   "title": "Claw of the Cub",
+   "story": "Prime Patriarch Vuzx asks a new beastlord for four trophies from beyond the city walls.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Optional: if Cabilis will not deal with you, give Bone Chips to Trooper Mozo at the city entrance to raise Iksar faction.",
+     "zone": "The Field of Bone",
+     "npc": "Trooper Mozo",
+     "give": [
+      "Bone Chips x4"
+     ],
+     "note": "The EverQuest Legends wiki names this as the way to earn Beastlord guild faction."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Prime Patriarch Vuzx and say you will [help aid in our cause].",
+     "zone": "Cabilis",
+     "npc": "Prime Patriarch Vuzx",
+     "say": [
+      "help aid in our cause"
+     ],
+     "note": "The EverQuest Legends wiki places him above the shaman guild."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a sarnak crypt raider near the explorer tower for a Sarnak Raider Brain.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak crypt raider",
+     "get": [
+      "Sarnak Raider Brain"
+     ],
+     "kill": [
+      "a sarnak crypt raider"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a froglok bounder on the island near -1000, +2500 for a Froglok Bounder Javelin.",
+     "zone": "The Swamp of No Hope",
+     "npc": "a froglok bounder",
+     "get": [
+      "Froglok Bounder Javelin"
+     ],
+     "kill": [
+      "a froglok bounder"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an iksar bandit in and around the pit for an Iksar Bandit Mask.",
+     "zone": "The Field of Bone",
+     "npc": "an iksar bandit",
+     "get": [
+      "Iksar Bandit Mask"
+     ],
+     "kill": [
+      "an iksar bandit"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "In the evening, kill a rogue shaman northeast of Kurn's Tower for a Mandible.",
+     "npc": "a rogue shaman",
+     "get": [
+      "Mandible"
+     ],
+     "kill": [
+      "a rogue shaman"
+     ],
+     "note": "Reports say the Warsliks Woods rogue shaman does not drop it."
+    },
+    {
+     "kind": "give",
+     "do": "Give the four items to Prime Patriarch Vuzx.",
+     "zone": "Cabilis",
+     "npc": "Prime Patriarch Vuzx",
+     "give": [
+      "Sarnak Raider Brain",
+      "Froglok Bounder Javelin",
+      "Iksar Bandit Mask",
+      "Mandible"
+     ],
+     "get": [
+      "Claw of the Cub"
+     ],
+     "note": "Raises Legion of Cabilis and Scaled Mystics faction."
+    }
+   ]
+  },
+  {
+   "title": "Claw of the Scout",
+   "story": "Elder Patriarch Ixthal takes over your training and wants three components.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Elder Patriarch Ixthal you want to become a Patriarch of Cabilis.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "note": "Classic: second floor of the shaman/shadow knight guild. Level 12+."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill greater scalebones for a Cracked Femur.",
+     "zone": "The Field of Bone",
+     "get": [
+      "Cracked Femur"
+     ],
+     "kill": [
+      "a greater scalebone"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill man eating creepers for a Creeper Cabbage.",
+     "zone": "The Swamp of No Hope",
+     "get": [
+      "Creeper Cabbage"
+     ],
+     "kill": [
+      "a man eating creeper"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage or buy Lichenclover.",
+     "get": [
+      "Lichenclover"
+     ],
+     "note": "Found by foraging in several zones."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Cracked Femur, Creeper Cabbage, Lichenclover and your Claw of the Cub to Elder Patriarch Ixthal.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Cracked Femur",
+      "Creeper Cabbage",
+      "Lichenclover",
+      "Claw of the Cub"
+     ],
+     "get": [
+      "Claw of the Scout"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Claw of the Apprentice",
+   "story": "A patriarch named Welgaz has gone missing in the woods. Find him and bring him a meal.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Elder Patriarch Ixthal [I wish to continue training], then ask about the [missing member].",
+     "npc": "Elder Patriarch Ixthal",
+     "say": [
+      "I wish to continue training",
+      "missing member"
+     ],
+     "note": "Level 14+."
+    },
+    {
+     "kind": "talk",
+     "do": "Find Welgaz, disguised as an injured traveller near -979, -1484, and say [Ixthal sent me], then [help].",
+     "zone": "The Warsliks Woods",
+     "npc": "an injured traveller",
+     "say": [
+      "Ixthal sent me",
+      "help"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill leeches for a Giant Blood Sac.",
+     "zone": "The Swamp of No Hope",
+     "get": [
+      "Giant Blood Sac"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage Deadbone Barley.",
+     "zone": "The Field of Bone",
+     "get": [
+      "Deadbone Barley"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Bottle and a Flask of Bloodwater.",
+     "zone": "Cabilis",
+     "get": [
+      "Bottle",
+      "Flask of Bloodwater"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Brew Legion Lager in a brew barrel.",
+     "give": [
+      "Giant Blood Sac",
+      "Bottle",
+      "Deadbone Barley",
+      "Flask of Bloodwater"
+     ],
+     "get": [
+      "Legion Lager"
+     ],
+     "note": "Trivial 36."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Cup of Flour and a Water Flask, and get an egg.",
+     "get": [
+      "Cup of Flour",
+      "Water Flask",
+      "Snake Egg"
+     ],
+     "note": "Snake eggs are the easiest egg to get."
+    },
+    {
+     "kind": "craft",
+     "do": "Cook Noodles in an oven.",
+     "give": [
+      "Cup of Flour",
+      "Water Flask",
+      "Snake Egg"
+     ],
+     "get": [
+      "Noodles"
+     ],
+     "note": "Trivial 31."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Legion Lager and Noodles to the injured traveller and take his note.",
+     "zone": "The Warsliks Woods",
+     "npc": "an injured traveller",
+     "give": [
+      "Legion Lager",
+      "Noodles"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note and your Claw of the Scout to Elder Patriarch Ixthal.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Claw of the Scout"
+     ],
+     "get": [
+      "Claw of the Apprentice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Claw of the Young Patriarch",
+   "story": "Steal the kly's battle plans from the Crypt of Dalnir.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Elder Patriarch Ixthal you have decided to aid the cause, and take the Spiritual Tome container.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "get": [
+      "Spiritual Tome"
+     ],
+     "note": "Level 25+; the lower floors of Dalnir are risky below about 35."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill kly evokers and kly cohorts until you have all eight different Battle Plans.",
+     "zone": "The Crypt of Dalnir",
+     "get": [
+      "Battle Plans x8"
+     ],
+     "kill": [
+      "a kly evoker",
+      "a kly cohort"
+     ],
+     "note": "Each of the eight is a separate lore item with the same name, so duplicates are common; evokers are the most reliable."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the eight Battle Plans in the Spiritual Tome.",
+     "give": [
+      "Spiritual Tome",
+      "Battle Plans x8"
+     ],
+     "get": [
+      "Spiritual Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Spiritual Tome and your Claw of the Apprentice to Elder Patriarch Ixthal.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Spiritual Tome",
+      "Claw of the Apprentice"
+     ],
+     "get": [
+      "Claw of the Young Patriarch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Claw of the Mature Patriarch",
+   "story": "Zreezas uncovers a plot by Lativ, a banished patriarch. Find his plans and his three closest followers.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Zreezas, the beastlord spell vendor above the guildmaster, about his [secret], the [followers] and the [name].",
+     "zone": "Cabilis",
+     "npc": "Zreezas",
+     "say": [
+      "secret",
+      "followers",
+      "name"
+     ],
+     "note": "Level 35+."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a corrupt spiritualist near Xalgoz for one half of the Hidden Plans.",
+     "zone": "Kaesora",
+     "npc": "a corrupt spiritualist",
+     "get": [
+      "Hidden Plans"
+     ],
+     "kill": [
+      "a corrupt spiritualist"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a corrupt spiritualist at the north end of a small building for the other half of the Hidden Plans.",
+     "zone": "The City of Mist",
+     "npc": "a corrupt spiritualist",
+     "get": [
+      "Hidden Plans"
+     ],
+     "kill": [
+      "a corrupt spiritualist"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give both Hidden Plans to Zreezas.",
+     "zone": "Cabilis",
+     "npc": "Zreezas",
+     "give": [
+      "Hidden Plans x2"
+     ],
+     "get": [
+      "Lativ's Plans"
+     ],
+     "note": "A 2005 report says the plans steps can be skipped by going straight to the symbols."
+    },
+    {
+     "kind": "give",
+     "do": "Give Lativ's Plans to Elder Patriarch Ixthal.",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Lativ's Plans"
+     ],
+     "note": "He explains that Lativ's three closest followers know where he hides."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lativ's iksar follower in the southeast of the hidden valley for a Symbol of Lativ.",
+     "zone": "The Dreadlands",
+     "get": [
+      "Symbol of Lativ"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lativ's sarnak follower on a rock northwest of the giants for a Symbol of Lativ.",
+     "zone": "Frontier Mountains",
+     "get": [
+      "Symbol of Lativ"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lativ's sarnak follower by the east zone wall near -820, -4080 for a Symbol of Lativ.",
+     "zone": "The Burning Wood",
+     "get": [
+      "Symbol of Lativ"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three Symbols of Lativ and your Claw of the Young Patriarch to Elder Patriarch Ixthal.",
+     "zone": "Cabilis",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Symbol of Lativ x3",
+      "Claw of the Young Patriarch"
+     ],
+     "get": [
+      "Claw of the Mature Patriarch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Claw of the Spiritual Elder",
+   "story": "Hunt down Lativ, rebuild the seal he broke, and recover the Sacred Figurine he stole.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Zreezas about [Lativ] and where he is.",
+     "zone": "Cabilis",
+     "npc": "Zreezas",
+     "say": [
+      "Lativ"
+     ],
+     "note": "Level 50."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lativ in a ruined building near +2695, +815 and loot Lativ's Remains.",
+     "zone": "Trakanon's Teeth",
+     "npc": "Lativ",
+     "get": [
+      "Lativ's Remains"
+     ],
+     "kill": [
+      "Lativ"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show Lativ's Remains to Zreezas, who sends you to Prime Patriarch Vuzx.",
+     "zone": "Cabilis",
+     "npc": "Zreezas",
+     "give": [
+      "Lativ's Remains"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Lativ's Remains to Prime Patriarch Vuzx.",
+     "npc": "Prime Patriarch Vuzx",
+     "give": [
+      "Lativ's Remains"
+     ],
+     "get": [
+      "Vuzx's Container"
+     ],
+     "note": "He tells of the Seal of Choatl, which guarded the Sacred Figurine until Lativ broke it."
+    },
+    {
+     "kind": "loot",
+     "do": "Collect the four Broken Seals: a cracked, a damaged, a chipped and a splintered seal.",
+     "zone": "The City of Mist",
+     "get": [
+      "Broken Seal x4"
+     ],
+     "note": "Sources do not name the creatures that drop them."
+    },
+    {
+     "kind": "loot",
+     "do": "Get a Heady Kiola.",
+     "get": [
+      "Heady Kiola"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four Broken Seals, the Heady Kiola and Lativ's Remains in Vuzx's Container.",
+     "give": [
+      "Vuzx's Container",
+      "Broken Seal x4",
+      "Heady Kiola",
+      "Lativ's Remains"
+     ],
+     "get": [
+      "Seal of Choatl"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Find Lativ near -683, +4050 and hail him.",
+     "zone": "The Emerald Jungle",
+     "npc": "Lativ"
+    },
+    {
+     "kind": "give",
+     "do": "Give Lativ the Seal of Choatl, then kill him when he attacks and loot the Sacred Figurine.",
+     "npc": "Lativ",
+     "give": [
+      "Seal of Choatl"
+     ],
+     "get": [
+      "Sacred Figurine"
+     ],
+     "kill": [
+      "Lativ"
+     ],
+     "note": "Level 50; he flees at about 10% health."
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Prime Patriarch Vuzx you have completed your mission.",
+     "zone": "Cabilis",
+     "npc": "Prime Patriarch Vuzx"
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sacred Figurine and your Claw of the Mature Patriarch to Elder Patriarch Ixthal.",
+     "npc": "Elder Patriarch Ixthal",
+     "give": [
+      "Sacred Figurine",
+      "Claw of the Mature Patriarch"
+     ],
+     "get": [
+      "Claw of the Spiritual Elder"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "This line was not part of the original Kunark: beastlords arrived with Luclin and the claw line was added later (Allakhazam lists the final claw under Omens of War). EverQuest Legends ships it with Rulers of Kunark.",
+  "EverQuest Legends ties the line to the Beastlord class, not the Iksar race. The EverQuest Legends wiki says to gain Beastlord guild faction through Trooper Mozo's bone chips quest; this may be the penance step EverQuest Legends mentions.",
+  "Part 1 follows the EverQuest Legends wiki stub; the rest follows classic Allakhazam walkthroughs."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Claw of the Spiritual Elder Quest",
+   "url": "https://eqlwiki.com/Claw_of_the_Spiritual_Elder_Quest",
+   "revision": 202490,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Prime Patriarch Vuzx",
+   "url": "https://eqlwiki.com/Prime_Patriarch_Vuzx",
+   "revision": 202219,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Trooper Mozo",
+   "url": "https://eqlwiki.com/Trooper_Mozo",
+   "revision": 202206,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Cub (#1)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=2859",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Scout (#2)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=2860",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Apprentice (#3)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=2877",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Young Patriarch (#4)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=2867",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Mature Patriarch (#5)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=3085",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Claw of the Spiritual Elder (#6)",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=3086",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "The EverQuest Legends wiki stub covers only part 1 and marks its own heading 'Step 1?'; parts 2 to 6 are classic.",
+  "Which penance quest EverQuest Legends asks for, and whether Trooper Mozo's bone chips (count assumed 4) is enough faction for a non-Iksar.",
+  "Locations of Prime Patriarch Vuzx, Elder Patriarch Ixthal and Zreezas in the rebuilt single-city Cabilis (the EverQuest Legends wiki puts Vuzx above the shaman guild).",
+  "Faction needed for Elder Patriarch Ixthal in part 4; classic commenters disagree (Scaled Mystics or the shaman guild).",
+  "Names of Lativ's three followers in part 5 and of the creatures dropping the Broken Seals in part 6; the source of Heady Kiola.",
+  "Whether Zreezas and Vuzx return Lativ's Remains after you show it to them (it is needed again for the seal).",
+  "The name of Welgaz's note in part 3 and the egg he accepts (Snake Egg assumed).",
+  "Keywords for Zreezas in part 5 and for the Emerald Jungle Lativ are paraphrased by the source and may differ.",
+  "Revamped Kunark zones in EverQuest Legends may move every named spawn listed here."
+ ]
+}

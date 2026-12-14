@@ -1,0 +1,1053 @@
+{
+ "old": "2026-09-25-post-patch",
+ "new": "2026-10-22-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [
+    "CRender::CreateBatchDefinitionSimpleModel() failed.",
+    "list too long",
+    "SPL/SkinMeshLuclinAdd.fxo",
+    "SPL/SkinMeshLuclinT1Add.fxo",
+    "SPL/SkinMeshLuclinT1Blend.fxo",
+    "zE`#tIDirect3D device has not been set."
+   ],
+   "text_removed": [
+    "@CRender::CreateBatchDefinitionSimpleModel() failed."
+   ],
+   "change": "changed",
+   "size_before": 6176888,
+   "size_after": 6193272,
+   "said": [
+    "built Oct 21 2026 23:06:09 (was Sep 22 2026 23:36:43)",
+    "79 strings added, 44 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-10-22 06:14 UTC (was 2026-09-23 06:44 UTC)",
+    "6 strings added, 1 removed"
+   ]
+  },
+  {
+   "path": "RenderEffects/General/InputLayoutsTable.json",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 114221,
+   "size_after": 117414,
+   "said": []
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategoryAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13586,
+   "size_after": 13675,
+   "said": [
+    "1 row added, 4 changed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 168056,
+   "size_after": 168608,
+   "said": [
+    "4 rows added"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 111003,
+   "size_after": 111458,
+   "said": [
+    "4 rows added, 2 changed"
+   ]
+  },
+  {
+   "path": "Resources/GlobalLoad.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4190,
+   "size_after": 4288,
+   "said": []
+  },
+  {
+   "path": "Resources/GlobalLoad_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 899,
+   "size_after": 912,
+   "said": []
+  },
+  {
+   "path": "Resources/OnDemandResources.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 610602,
+   "size_after": 610822,
+   "said": []
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20229,
+   "size_after": 20231,
+   "said": []
+  },
+  {
+   "path": "Resources/loadscreen.jpg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 167987,
+   "size_after": 1711223,
+   "said": []
+  },
+  {
+   "path": "Resources/requirements.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 958265,
+   "size_after": 958607,
+   "said": []
+  },
+  {
+   "path": "Resources/sky/sky.ini",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 37506,
+   "size_after": 37681,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9832114,
+   "size_after": 9841667,
+   "said": [
+    "137 database strings added, 12 changed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "%s %s by %s per tick",
+    "%s %s Regeneration by %s per tick",
+    "%s Attack Speed by %s",
+    "%s attacks may trigger %s.",
+    ".\\defaults.ini",
+    "Armor Class",
+    "Attack Speed",
+    "Change Form",
+    "Change form to %s.",
+    "Complete Heal",
+    "Completely heals your target.",
+    "Create Item",
+    "Curse Counters",
+    "Damage Shield",
+    "Disease Counters",
+    "Grants the following effects to",
+    "Health % Over Time",
+    "I@Resources\\NewArmorTagData.txt",
+    "Increases %s Regeneration by %s per tick",
+    "Inflicts the following effects to",
+    "Max Health",
+    "Max Mana",
+    "Movement Rate",
+    "Please select your current loadout to begin Reincarnation.",
+    "Poison Counters",
+    "Proc On Melee Spell",
+    "Proc On Ranged Spell",
+    "Proc On Skill Spell",
+    "Proc On Successful Skill Spell",
+    "Reincarnate Confirmation",
+    "Reincarnation is currently disabled.",
+    "Required reagent(s):",
+    "Resist Cold",
+    "Resist Disease",
+    "Resist Fire",
+    "Resist Magic",
+    "Resist Poison",
+    "resume this multiplayer raid instance",
+    "resume this raid instance",
+    "resume this solo raid instance",
+    "See Invisibility",
+    "Short duration stun.",
+    "Siphons %s %s per tick",
+    "Stun for %i second(s).",
+    "Summons Item: %s.",
+    "the group",
+    "the target",
+    "the targets area",
+    "Trigger Spell",
+    "You must be at max level to Reincarnate.",
+    "You must have 3 classes selected to Reincarnate.",
+    "your area",
+    "Your attack speed and combat skill recharge rate are more than doubled, and both your chance to hit and your combat skill damage are increased by 25%. Every point of damage dealt consumes half that amount in endurance with a reduction based on your strategy skill. Your evasion and mitigation loses bonuses from agility while active. Bonus damage from critical hits and similar effects do not cost endurance.",
+    "your pet"
+   ],
+   "text_removed": [
+    "Resources\\NewArmorTagData.txt",
+    "Your attack speed and combat skill recharge rate is doubled and your chance to hit and combat skill damage is increased by 25%. Every point of damage dealt consumes half that amount in endurance, with a reduction based on your strategy skill. You also take 8.3% of outgoing damage as damage to yourself. Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "change": "changed",
+   "size_before": 15553656,
+   "size_after": 15655544,
+   "said": [
+    "built Oct 21 2026 23:03:19 (was Sep 22 2026 23:33:29)",
+    "812 strings added, 200 removed"
+   ]
+  },
+  {
+   "path": "eqlsPlayerData.ini",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 374,
+   "size_after": 369,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1678456,
+   "size_after": 1679480,
+   "said": [
+    "signed 2026-10-22 06:15 UTC (was 2026-09-23 06:45 UTC)",
+    "28 strings added, 27 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 456353,
+   "size_after": 457369,
+   "said": [
+    "4 strings added"
+   ]
+  },
+  {
+   "path": "gequip2026.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 54806,
+   "size_after": 3371908,
+   "said": []
+  },
+  {
+   "path": "global4_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1998544,
+   "size_after": 2065102,
+   "said": []
+  },
+  {
+   "path": "global_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 7960272,
+   "size_after": 8022921,
+   "said": []
+  },
+  {
+   "path": "globalfroglok_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1703302,
+   "size_after": 1772181,
+   "said": []
+  },
+  {
+   "path": "globalkef_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2202116,
+   "size_after": 2269130,
+   "said": []
+  },
+  {
+   "path": "globalkem_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2339362,
+   "size_after": 2407673,
+   "said": []
+  },
+  {
+   "path": "gol_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 318276,
+   "size_after": 355882,
+   "said": []
+  },
+  {
+   "path": "house_items00.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13086197,
+   "size_after": 13113691,
+   "said": []
+  },
+  {
+   "path": "house_items01.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 12700930,
+   "size_after": 12719179,
+   "said": []
+  },
+  {
+   "path": "house_items02.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13030732,
+   "size_after": 13067661,
+   "said": []
+  },
+  {
+   "path": "house_items03.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 12680189,
+   "size_after": 12713612,
+   "said": []
+  },
+  {
+   "path": "house_items04.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 12154239,
+   "size_after": 12197615,
+   "said": []
+  },
+  {
+   "path": "house_items05.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13576337,
+   "size_after": 13622024,
+   "said": []
+  },
+  {
+   "path": "house_items06.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13214244,
+   "size_after": 13246312,
+   "said": []
+  },
+  {
+   "path": "house_items07.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13343764,
+   "size_after": 13393274,
+   "said": []
+  },
+  {
+   "path": "house_items08.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13354373,
+   "size_after": 13398580,
+   "said": []
+  },
+  {
+   "path": "house_items09.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 8440935,
+   "size_after": 8469614,
+   "said": []
+  },
+  {
+   "path": "lakenerius.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41857,
+   "size_after": 8220494,
+   "said": []
+  },
+  {
+   "path": "lakenerius.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 7644,
+   "size_after": 323389,
+   "said": []
+  },
+  {
+   "path": "log.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 158,
+   "size_after": 643,
+   "said": []
+  },
+  {
+   "path": "maps/nektulos.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 338002,
+   "size_after": 341066,
+   "said": []
+  },
+  {
+   "path": "maps/nektulos_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 237,
+   "size_after": 306,
+   "said": []
+  },
+  {
+   "path": "nektulos.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1621525,
+   "size_after": 1625177,
+   "said": []
+  },
+  {
+   "path": "ngm_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 239215,
+   "size_after": 259644,
+   "said": []
+  },
+  {
+   "path": "racedata.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 158168,
+   "size_after": 158577,
+   "said": [
+    "2 rows added, 38 changed"
+   ]
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38211219,
+   "size_after": 38380222,
+   "said": [
+    "45 spells added, 7 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5218795,
+   "size_after": 5221368,
+   "said": [
+    "messages written for Familiar: Vampire Bat, Pet Illusion: Vampire Bat, Familiar: Spectre, Pet Illusion: Zombie and 29 more",
+    "messages reworded for Familiar: Zombie, Familiar: Skeleton, Familiar: Scarecrow, Slugs Healing"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_Animations.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 522012,
+   "size_after": 523898,
+   "said": [
+    "6 controls added: Half Dark ElfIcon, Half Dark ElfMaleIcon, RCW_Half Dark ElfFemaleIcon, RCW_Half Dark ElfFemaleIconDisabled, RCW_Half Dark ElfMaleIcon, RCW_Half Dark ElfMaleIconDisabled"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_CharacterCreate.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 117742,
+   "size_after": 120209,
+   "said": [
+    "3 controls added: CC_Race_Half Dark Elf_Button, CC_Race_Half Dark Elf_Button_Male, CC_Race_Half Dark Elf_Overlay_Button",
+    "1 control changed: CC_RaceScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_CharacterCreation.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 116823,
+   "size_after": 119290,
+   "said": [
+    "3 controls added: CC_Race_Half Dark Elf_Button, CC_Race_Half Dark Elf_Button_Male, CC_Race_Half Dark Elf_Overlay_Button",
+    "1 control changed: CC_RaceScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_InventoryWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 244156,
+   "size_after": 247211,
+   "said": [
+    "5 controls added: IWP_ClassLevelsPage, IWP_LevelTabs, IWP_RaceLevelsPage, IWP_RaceList, IWP_Reincarnate",
+    "6 controls changed: IWP_ClassList, IWP_LoadoutInfoStatus, IWP_LoadoutInfoText, IWP_LoadoutRightSide, IWP_LoadoutSwappableIndicator, IW_LoadoutPage"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_InventoryWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 218605,
+   "size_after": 221944,
+   "said": [
+    "5 controls added: IWP_ClassLevelsPage, IWP_LevelTabs, IWP_RaceLevelsPage, IWP_RaceList, IWP_Reincarnate",
+    "4 controls changed: IWP_ClassList, IWP_LoadoutSwapAvailable, IWP_LoadoutSwapAvailableLabel, IW_LoadoutPage"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_ItemDisplayWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 89517,
+   "size_after": 90903,
+   "said": [
+    "3 controls added: IDW_Socket_Slot_11_Description, IDW_Socket_Slot_11_Item, IDW_Socket_Slot_11_Screen",
+    "1 control changed: IDW_ItemDescriptionTab"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_ItemDisplayWindowToolTip.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 79751,
+   "size_after": 81137,
+   "said": [
+    "3 controls added: IDW_Socket_Slot_11_Description, IDW_Socket_Slot_11_Item, IDW_Socket_Slot_11_Screen",
+    "1 control changed: ItemDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_LoadoutWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 94865,
+   "size_after": 97258,
+   "said": [
+    "3 controls added: LOW_Female_Race_Half Dark Elf_Button, LOW_Male_Race_Half Dark Elf_Button, LOW_Race_Half Dark Elf_Overlay_Button",
+    "3 controls changed: LOW_RaceScreen, LOW_Race_Female_Page, LOW_Race_Male_Page"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_RaceChangeWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41993,
+   "size_after": 44386,
+   "said": [
+    "3 controls added: RCW_Female_Race_Half Dark Elf_Button, RCW_Male_Race_Half Dark Elf_Button, RCW_Race_Half Dark Elf_Overlay_Button",
+    "1 control changed: RCW_RaceScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_RaidRequestWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 8013,
+   "size_after": 8746,
+   "said": [
+    "1 control added: RaidRqst_ResumeButton",
+    "4 controls changed: RaidRequestWnd, RaidRqst_CancelButton, RaidRqst_EnterButton, RaidRqst_QuitButton"
+   ]
+  },
+  {
+   "path": "uifiles/default/FemaleRace.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/FemaleRaceDisabled.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 18087,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/MaleRace.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/MaleRaceDisabled.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/dragitem111.dds",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 65664,
+   "size_after": 32896,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/dragitem375.dds",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 87536,
+   "size_after": 32896,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/loadscreens/loadscreen01.jpg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 167987,
+   "size_after": 1711223,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_Animations.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 494819,
+   "size_after": 496701,
+   "said": [
+    "6 controls added: Half Dark ElfIcon, Half Dark ElfMaleIcon, RCW_Half Dark ElfFemaleIcon, RCW_Half Dark ElfFemaleIconDisabled, RCW_Half Dark ElfMaleIcon, RCW_Half Dark ElfMaleIconDisabled"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_CharacterCreation.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 116861,
+   "size_after": 119337,
+   "said": [
+    "3 controls added: CC_Race_Half Dark Elf_Button, CC_Race_Half Dark Elf_Button_Male, CC_Race_Half Dark Elf_Overlay_Button",
+    "1 control changed: CC_RaceScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_FindItemWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20169,
+   "size_after": 20171,
+   "said": [
+    "1 control changed: FindItemWnd"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 237217,
+   "size_after": 259342,
+   "said": [
+    "44 controls added: IWP_BarbarianLabel, IWP_BarbarianLevel, IWP_ClassLevelsPage, IWP_DarkElfLabel, IWP_DarkElfLevel, IWP_DwarfLabel and 38 more",
+    "43 controls changed: IWP_AddLoadout, IWP_BardLabel, IWP_BardLevel, IWP_BeastlordLabel, IWP_BeastlordLevel, IWP_BerserkerLabel and 37 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 237223,
+   "size_after": 259351,
+   "said": [
+    "44 controls added: IWP_BarbarianLabel, IWP_BarbarianLevel, IWP_ClassLevelsPage, IWP_DarkElfLabel, IWP_DarkElfLevel, IWP_DwarfLabel and 38 more",
+    "43 controls changed: IWP_AddLoadout, IWP_BardLabel, IWP_BardLevel, IWP_BeastlordLabel, IWP_BeastlordLevel, IWP_BerserkerLabel and 37 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 240821,
+   "size_after": 260743,
+   "said": [
+    "44 controls added: IWP_BarbarianLabel, IWP_BarbarianLevel, IWP_ClassLevelsPage, IWP_DarkElfLabel, IWP_DarkElfLevel, IWP_DwarfLabel and 38 more",
+    "43 controls changed: IWP_AddLoadout, IWP_BardLabel, IWP_BardLevel, IWP_BeastlordLabel, IWP_BeastlordLevel, IWP_BerserkerLabel and 37 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_ItemDisplayWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 88691,
+   "size_after": 90079,
+   "said": [
+    "3 controls added: IDW_Socket_Slot_11_Description, IDW_Socket_Slot_11_Item, IDW_Socket_Slot_11_Screen",
+    "1 control changed: IDW_ItemDescriptionTab"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_ItemDisplayWindowToolTip.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 79794,
+   "size_after": 81184,
+   "said": [
+    "3 controls added: IDW_Socket_Slot_11_Description, IDW_Socket_Slot_11_Item, IDW_Socket_Slot_11_Screen",
+    "1 control changed: ItemDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_LoadoutWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 95002,
+   "size_after": 97395,
+   "said": [
+    "3 controls added: LOW_Female_Race_Half Dark Elf_Button, LOW_Male_Race_Half Dark Elf_Button, LOW_Race_Half Dark Elf_Overlay_Button",
+    "3 controls changed: LOW_RaceScreen, LOW_Race_Female_Page, LOW_Race_Male_Page"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_RaceChangeWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42003,
+   "size_after": 44396,
+   "said": [
+    "3 controls added: RCW_Female_Race_Half Dark Elf_Button, RCW_Male_Race_Half Dark Elf_Button, RCW_Race_Half Dark Elf_Overlay_Button",
+    "1 control changed: RCW_RaceScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_RaidRequestWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 8013,
+   "size_after": 8746,
+   "said": [
+    "1 control added: RaidRqst_ResumeButton",
+    "4 controls changed: RaidRequestWnd, RaidRqst_CancelButton, RaidRqst_EnterButton, RaidRqst_QuitButton"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/FemaleRace.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/FemaleRaceDisabled.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 18087,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/MaleRace.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/MaleRaceDisabled.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": ".DownloadError.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 236,
+   "said": []
+  },
+  {
+   "path": "RenderEffects/SPL/SkinMeshLuclinAdd.fxo",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1436273,
+   "said": []
+  },
+  {
+   "path": "RenderEffects/SPL/SkinMeshLuclinT1Add.fxo",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1437903,
+   "said": []
+  },
+  {
+   "path": "RenderEffects/SPL/SkinMeshLuclinT1Blend.fxo",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1437447,
+   "said": []
+  },
+  {
+   "path": "cmm_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 218262,
+   "said": []
+  },
+  {
+   "path": "deg_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 497747,
+   "said": []
+  },
+  {
+   "path": "gde_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 502744,
+   "said": []
+  },
+  {
+   "path": "globalhdf_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 585132,
+   "said": []
+  },
+  {
+   "path": "globalhdm_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 729914,
+   "said": []
+  },
+  {
+   "path": "lakenerius_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 197,
+   "said": []
+  },
+  {
+   "path": "maps/lakenerius.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1041630,
+   "said": []
+  },
+  {
+   "path": "maps/lakenerius_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 146,
+   "said": []
+  },
+  {
+   "path": "maps/nektropos.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1430902,
+   "said": []
+  },
+  {
+   "path": "maps/nektropos_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 61,
+   "said": []
+  },
+  {
+   "path": "maps/nektrunder.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 512064,
+   "said": []
+  },
+  {
+   "path": "maps/nektrunder_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 70,
+   "said": []
+  },
+  {
+   "path": "nektropos.emt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2851,
+   "said": []
+  },
+  {
+   "path": "nektropos.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 31203108,
+   "said": []
+  },
+  {
+   "path": "nektropos.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2704043,
+   "said": []
+  },
+  {
+   "path": "nektropos_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 167,
+   "said": []
+  },
+  {
+   "path": "nektrunder.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2474227,
+   "said": []
+  },
+  {
+   "path": "nektrunder.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 357330,
+   "said": []
+  }
+ ]
+}

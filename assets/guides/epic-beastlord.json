@@ -1,0 +1,543 @@
+{
+ "name": "Claws of the Savage Spirit",
+ "published": true,
+ "series": "Beastlord Epic",
+ "classes": [
+  "BST"
+ ],
+ "reward": [
+  "Claws of the Savage Spirit"
+ ],
+ "giver": "Historian Shakrar",
+ "zone": "Cabilis",
+ "level": "46+",
+ "story": "The Khati Sha's elder in The Field of Bone wants proof that you can stand with his war scouts. You bring him a commendation from Karnor's Castle, then travel Norrath beside six scouts who each call up a beast spirit to be defeated for its totem. A scout in Timorous Deep sets you on shards of a demon's image, a librarian in Cabilis and a smith in Butcherblock make two bane claws, and with them you kill the demon in Kaesora for the epic claws.",
+ "parts": [
+  {
+   "title": "Ancient Commendation",
+   "story": "Prove yourself to the Khati Sha's elder before he will trust you with their seal.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Historian Shakrar in Cabilis and agree to carry a tome to Elder Animist Dumu.",
+     "zone": "Cabilis",
+     "npc": "Historian Shakrar",
+     "say": [
+      "Yes"
+     ],
+     "get": [
+      "Collection of Spirit Lore"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the tome to Elder Animist Dumu on the small island in the north of The Field of Bone, and ask him about the Khati Sha.",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Collection of Spirit Lore"
+     ],
+     "say": [
+      "Khati Sha"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a skeletal warlord in Karnor's Castle and loot the Ancient Commendation.",
+     "zone": "Karnor's Castle",
+     "kill": [
+      "skeletal warlord"
+     ],
+     "get": [
+      "Ancient Commendation"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Ancient Commendation to Elder Animist Dumu and say \"beasts\".",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Ancient Commendation"
+     ],
+     "get": [
+      "Official Seal of the Khati Sha",
+      "Carved Wooden Chest"
+     ],
+     "say": [
+      "beasts"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The six totems",
+   "story": "Six Khati Sha scouts each call up a beast spirit; each spirit's totem, returned to its scout, comes back wrapped.",
+   "steps": [
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Vyrak on the west side of the zone to call up Spirit of Rage.",
+     "zone": "The Emerald Jungle",
+     "npc": "Scout Vyrak",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears to the north."
+    },
+    {
+     "kind": "kill",
+     "do": "If a Totem Fiendling appears during the fight, kill it so the encounter can go on.",
+     "kill": [
+      "Totem Fiendling"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Spirit of Rage and loot the Totem of the Gorilla.",
+     "kill": [
+      "Spirit of Rage"
+     ],
+     "get": [
+      "Totem of the Gorilla"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Gorilla to Scout Vyrak.",
+     "npc": "Scout Vyrak",
+     "give": [
+      "Totem of the Gorilla"
+     ],
+     "get": [
+      "Wrapped Gorilla Totem"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Janomin at the zone entrance to call up Icebound Spirit.",
+     "zone": "The Permafrost Caverns",
+     "npc": "Scout Janomin",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears near the voidling."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Icebound Spirit and loot the Totem of the Ice Bear.",
+     "kill": [
+      "Icebound Spirit"
+     ],
+     "get": [
+      "Totem of the Ice Bear"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Ice Bear to Scout Janomin.",
+     "npc": "Scout Janomin",
+     "give": [
+      "Totem of the Ice Bear"
+     ],
+     "get": [
+      "Wrapped Ice Bear Totem"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Ahlikal on the east side of the zone to call up Spirit of Decay.",
+     "zone": "The Feerrott",
+     "npc": "Scout Ahlikal",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears to the north."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Spirit of Decay and loot the Totem of the Spider.",
+     "kill": [
+      "Spirit of Decay"
+     ],
+     "get": [
+      "Totem of the Spider"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Spider to Scout Ahlikal.",
+     "npc": "Scout Ahlikal",
+     "give": [
+      "Totem of the Spider"
+     ],
+     "get": [
+      "Wrapped Spider Totem"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Rahjiq on the east side of the zone to call up Spirit of Malevolence.",
+     "zone": "The Lesser Faydark",
+     "npc": "Scout Rahjiq",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears to the south."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Spirit of Malevolence and loot the Totem of the Wolf.",
+     "kill": [
+      "Spirit of Malevolence"
+     ],
+     "get": [
+      "Totem of the Wolf"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Wolf to Scout Rahjiq.",
+     "npc": "Scout Rahjiq",
+     "give": [
+      "Totem of the Wolf"
+     ],
+     "get": [
+      "Wrapped Wolf Totem"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Malom on the northeast side of the zone to call up Spirit of Torment.",
+     "zone": "The Stonebrunt Mountains",
+     "npc": "Scout Malom",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears at the top of the waterfall."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Spirit of Torment and loot the Totem of the Watcher.",
+     "kill": [
+      "Spirit of Torment"
+     ],
+     "get": [
+      "Totem of the Watcher"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Watcher to Scout Malom.",
+     "npc": "Scout Malom",
+     "give": [
+      "Totem of the Watcher"
+     ],
+     "get": [
+      "Wrapped Watcher Totem"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Official Seal of the Khati Sha to Scout Odyer near the Tomar's Terrorfields zone line to call up Spirit of Sorrow.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Scout Odyer",
+     "give": [
+      "Official Seal of the Khati Sha"
+     ],
+     "note": "The spirit appears to the northeast."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Spirit of Sorrow and loot the Totem of the Alligator.",
+     "kill": [
+      "Spirit of Sorrow"
+     ],
+     "get": [
+      "Totem of the Alligator"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Alligator to Scout Odyer.",
+     "npc": "Scout Odyer",
+     "give": [
+      "Totem of the Alligator"
+     ],
+     "get": [
+      "Wrapped Alligator Totem"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the six wrapped totems in the Carved Wooden Chest.",
+     "give": [
+      "Wrapped Gorilla Totem",
+      "Wrapped Ice Bear Totem",
+      "Wrapped Spider Totem",
+      "Wrapped Wolf Totem",
+      "Wrapped Watcher Totem",
+      "Wrapped Alligator Totem"
+     ],
+     "get": [
+      "Sealed Box of Totems"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sealed Box of Totems to Elder Animist Dumu.",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Sealed Box of Totems"
+     ],
+     "get": [
+      "Seal of Elder Dumu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shards of Broken Glass",
+   "story": "A scout in Timorous Deep sets you on six images of the demon behind the troubles.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Seal of Elder Dumu to Scout Shmoj on the two small islands in the southwest of Timorous Deep.",
+     "zone": "Timorous Deep",
+     "npc": "Scout Shmoj",
+     "give": [
+      "Seal of Elder Dumu"
+     ],
+     "get": [
+      "Black Silk Sack"
+     ],
+     "note": "He gives a six-slot sack, and six images spawn on the nearby islands."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill all six images of Draz Nurakk and loot six Shards of Broken Glass.",
+     "kill": [
+      "Draz Nurakk's Image"
+     ],
+     "get": [
+      "Shards of Broken Glass x6"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the six shards in the Black Silk Sack.",
+     "give": [
+      "Shards of Broken Glass x6"
+     ],
+     "get": [
+      "Sack of Broken Glass"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show the Sack of Broken Glass to Scout Shmoj, who hands it back.",
+     "npc": "Scout Shmoj",
+     "give": [
+      "Sack of Broken Glass"
+     ],
+     "get": [
+      "Sack of Broken Glass"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sack of Broken Glass to Elder Animist Dumu.",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Sack of Broken Glass"
+     ],
+     "get": [
+      "Note for Librarian Zimor"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jagged Claws of Rending",
+   "story": "A librarian in Cabilis and a weapons master in Butcherblock make two bane claws from what you gather.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the note to Librarian Zimor in Cabilis, next to the shadow knight guild.",
+     "zone": "Cabilis",
+     "npc": "Librarian Zimor",
+     "give": [
+      "Note for Librarian Zimor"
+     ],
+     "get": [
+      "Zimor's Receipt"
+     ],
+     "note": "He can turn on you."
+    },
+    {
+     "kind": "give",
+     "do": "Give the receipt to Weapons Master Paqas in Butcherblock Mountains, next to the Greater Faydark zone line, and take the four-slot box he gives you.",
+     "zone": "Butcherblock Mountains",
+     "npc": "Weapons Master Paqas",
+     "give": [
+      "Zimor's Receipt"
+     ],
+     "get": [
+      "Collection Box"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill iksar spirits near Emperor Ganak in Trakanon's Teeth until two Gem of the Void drop.",
+     "zone": "Trakanon's Teeth",
+     "get": [
+      "Gem of the Void x2"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill myconids in The Ruins of Sebilis for a Chunk of Dense Fungal Padding.",
+     "zone": "The Ruins of Sebilis",
+     "kill": [
+      "myconid warrior"
+     ],
+     "get": [
+      "Chunk of Dense Fungal Padding"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Mighty Golem in The City of Mist and loot the Skyiron Shard.",
+     "zone": "The City of Mist",
+     "kill": [
+      "Mighty Golem"
+     ],
+     "get": [
+      "Skyiron Shard"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the two gems, the padding and the Skyiron Shard in the box.",
+     "give": [
+      "Gem of the Void x2",
+      "Chunk of Dense Fungal Padding",
+      "Skyiron Shard"
+     ],
+     "get": [
+      "Sealed Collection Box"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the sealed box to Weapons Master Paqas. Hand him only the box: loose items given to him are eaten.",
+     "zone": "Butcherblock Mountains",
+     "npc": "Weapons Master Paqas",
+     "give": [
+      "Sealed Collection Box"
+     ],
+     "get": [
+      "Jagged Claw of Rending x2"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give both claws to Elder Animist Dumu; he returns them with a new seal and a box.",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Jagged Claw of Rending x2"
+     ],
+     "get": [
+      "Jagged Claw of Rending x2",
+      "Khati Sha Seal of War",
+      "Acrylia Gilded Box"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Draz Nurakk",
+   "story": "Call out the demon and kill it with the bane claws.",
+   "steps": [
+    {
+     "kind": "spawn",
+     "do": "Give the Khati Sha Seal of War to Scout Zydox at the bottom of Kaesora, in its far east end, to call up the final enemy.",
+     "zone": "Kaesora",
+     "npc": "Scout Zydox",
+     "give": [
+      "Khati Sha Seal of War"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Draz Nurakk with the Jagged Claws of Rending equipped and loot his head.",
+     "kill": [
+      "Draz Nurakk"
+     ],
+     "get": [
+      "Draz Nurakk's Head"
+     ],
+     "note": "He is immune to ordinary melee; the claws are bane against him."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine both claws, the seal and the head in the Acrylia Gilded Box.",
+     "give": [
+      "Jagged Claw of Rending x2",
+      "Khati Sha Seal of War",
+      "Draz Nurakk's Head"
+     ],
+     "get": [
+      "Sealed Gilded Wooden Chest"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Turn the sealed chest in to Elder Animist Dumu.",
+     "zone": "The Field of Bone",
+     "npc": "Elder Animist Dumu",
+     "give": [
+      "Sealed Gilded Wooden Chest"
+     ],
+     "get": [
+      "Claws of the Savage Spirit"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The Legends route is from hammackj's notes and a player's posted walkthrough, both of 10 Dec 2026.",
+  "Elder Animist Dumu stands on the small island in the north of The Field of Bone.",
+  "In classic EverQuest the reward is two items, Claw of the Savage Spirit for primary and secondary.",
+  "The Official Seal of the Khati Sha is shown at each of the six scouts in turn."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EQProgression: Beastlord 1.0 Epic Quest",
+   "url": "https://www.eqprogression.com/beastlord-1-0-epic-quest/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Beastlord Epic: Claw of the Savage Spirit",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=1611",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Item names not yet seen in a log: Ancient Commendation (heard as \"ancient commodation\"), Zimor's note and receipt, and the box from Weapons Master Paqas. The box, claw, seal, sack and chest names are the classic ones.",
+  "Norrlog has seen a skeletal warlord in Sebilis; the Karnor's Castle one is from hammackj's notes.",
+  "The Kaesora scout: Norrlog's records have Scout Zydox there; the posted walkthrough calls him Scout Halmia, the classic name.",
+  "The Swamp of No Hope scout is Scout Odyer in the posted walkthrough; classic had Scout Eyru.",
+  "The final enemy's name: classic calls it Draz Nurakk; the walkthrough only says an enemy immune to melee."
+ ]
+}

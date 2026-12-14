@@ -1,0 +1,260 @@
+label,achievement_id,name,kind,seq,field,was,now
+2026-09-01-post-patch,100000053,Northwest Antonica Explorer,changed,0,became optional,Jaggedpine Forest Traveler,Jaggedpine Forest Traveler
+2026-09-01-post-patch,100000053,Northwest Antonica Explorer,changed,1,became optional,Nedaria's Landing Traveler,Nedaria's Landing Traveler
+2026-09-01-post-patch,100000054,Northeast Antonica Explorer,changed,0,became optional,Freeport Sewers Traveler,Freeport Sewers Traveler
+2026-09-01-post-patch,100000054,Northeast Antonica Explorer,changed,1,became optional,The Caverns of Exile Traveler,The Caverns of Exile Traveler
+2026-09-01-post-patch,100018200,Nedaria's Landing Traveler,removed,0,,10,
+2026-09-01-post-patch,100060,Conqueror of Norrath,changed,0,became optional,Conqueror of The Caverns of Exile,Conqueror of The Caverns of Exile
+2026-09-01-post-patch,100095,Hunter of Odus,changed,0,became optional,Hunter of Toxxulia Forest,Hunter of Toxxulia Forest
+2026-09-01-post-patch,100101,Hunter of Northwest Antonica,changed,0,became optional,Hunter of Jaggedpine Forest,Hunter of Jaggedpine Forest
+2026-09-01-post-patch,100101,Hunter of Northwest Antonica,changed,1,became optional,Hunter of Nedaria's Landing,Hunter of Nedaria's Landing
+2026-09-01-post-patch,100105,Hunter of Northeast Antonica,changed,0,became optional,Hunter of Freeport Sewers,Hunter of Freeport Sewers
+2026-09-01-post-patch,100105,Hunter of Northeast Antonica,changed,1,became optional,Hunter of The Caverns of Exile,Hunter of The Caverns of Exile
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,0,became optional,Brognot,Brognot
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,1,became optional,Burnt Overlord,Burnt Overlord
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,10,became optional,Shadowsoul,Shadowsoul
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,11,became optional,Solusek Goblin Assassin,Solusek Goblin Assassin
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,12,became optional,Solusek Goblin Commander,Solusek Goblin Commander
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,13,became optional,Solusek Goblin Lookout,Solusek Goblin Lookout
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,14,became optional,Swirlstone,Swirlstone
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,2,became optional,Cinder Goblin Overseer,Cinder Goblin Overseer
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,3,became optional,Flamebite,Flamebite
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,4,became optional,Flameclaw,Flameclaw
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,5,became optional,Lavaspinner Protector,Lavaspinner Protector
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,6,became optional,Molgo,Molgo
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,7,became optional,Scorchfist,Scorchfist
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,8,became optional,Scorchwing,Scorchwing
+2026-09-01-post-patch,102780,Hunter of The Lavastorm Mountains,changed,9,became optional,Shadowhand,Shadowhand
+2026-09-01-post-patch,11000001,A Force of Nature,changed,0,became optional,"Complete the achievement ""Foreign Affair""","Complete the achievement ""Foreign Affair"""
+2026-09-01-post-patch,11000001,A Force of Nature,changed,1,became optional,"Complete the achievement ""Invaders in a Strange Land""","Complete the achievement ""Invaders in a Strange Land"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,0,requirement removed,"Complete the achievement ""Navies of Luclin""",
+2026-09-01-post-patch,11000002,Highly Decorated,changed,1,requirement added,,"(Optional) Complete the achievement ""Natives of Luclin"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,2,became optional,"Complete the achievement ""It's Plane to See""","Complete the achievement ""It's Plane to See"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,3,became optional,"Complete the achievement ""Natives of Alaris""","Complete the achievement ""Natives of Alaris"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,4,became optional,"Complete the achievement ""Natives of Kuua""","Complete the achievement ""Natives of Kuua"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,5,became optional,"Complete the achievement ""Natives of Taelosia""","Complete the achievement ""Natives of Taelosia"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,6,became optional,"Complete the achievement ""Natives of Velious""","Complete the achievement ""Natives of Velious"""
+2026-09-01-post-patch,11000002,Highly Decorated,changed,7,became optional,"Complete the achievement ""Such Anguish""","Complete the achievement ""Such Anguish"""
+2026-09-01-post-patch,11000003,Progressive,changed,0,became optional,"Complete the achievement ""50 Shades Repaid""","Complete the achievement ""50 Shades Repaid"""
+2026-09-01-post-patch,11000003,Progressive,changed,1,became optional,"Complete the achievement ""A Fallen Empire""","Complete the achievement ""A Fallen Empire"""
+2026-09-01-post-patch,11000003,Progressive,changed,10,became optional,"Complete the achievement ""Discord Sounds Out of Tune""","Complete the achievement ""Discord Sounds Out of Tune"""
+2026-09-01-post-patch,11000003,Progressive,changed,11,became optional,"Complete the achievement ""Don't be Shellfish!""","Complete the achievement ""Don't be Shellfish!"""
+2026-09-01-post-patch,11000003,Progressive,changed,12,became optional,"Complete the achievement ""Drackity Drak""","Complete the achievement ""Drackity Drak"""
+2026-09-01-post-patch,11000003,Progressive,changed,13,became optional,"Complete the achievement ""Fury of Soriz""","Complete the achievement ""Fury of Soriz"""
+2026-09-01-post-patch,11000003,Progressive,changed,14,became optional,"Complete the achievement ""Goo-dness Gracious!""","Complete the achievement ""Goo-dness Gracious!"""
+2026-09-01-post-patch,11000003,Progressive,changed,15,became optional,"Complete the achievement ""Good Luck, Bad Guk""","Complete the achievement ""Good Luck, Bad Guk"""
+2026-09-01-post-patch,11000003,Progressive,changed,16,became optional,"Complete the achievement ""Guess you didn't like turtles.""","Complete the achievement ""Guess you didn't like turtles."""
+2026-09-01-post-patch,11000003,Progressive,changed,17,became optional,"Complete the achievement ""Half Man, Half Scorpion, Half Lion.""","Complete the achievement ""Half Man, Half Scorpion, Half Lion."""
+2026-09-01-post-patch,11000003,Progressive,changed,18,became optional,"Complete the achievement ""Have you seen my bucket?""","Complete the achievement ""Have you seen my bucket?"""
+2026-09-01-post-patch,11000003,Progressive,changed,19,became optional,"Complete the achievement ""Icky!""","Complete the achievement ""Icky!"""
+2026-09-01-post-patch,11000003,Progressive,changed,2,became optional,"Complete the achievement ""A Horse of Course""","Complete the achievement ""A Horse of Course"""
+2026-09-01-post-patch,11000003,Progressive,changed,20,became optional,"Complete the achievement ""Innoruuk's Gift""","Complete the achievement ""Innoruuk's Gift"""
+2026-09-01-post-patch,11000003,Progressive,changed,21,became optional,"Complete the achievement ""Insatiable""","Complete the achievement ""Insatiable"""
+2026-09-01-post-patch,11000003,Progressive,changed,22,became optional,"Complete the achievement ""It was called Tunaria""","Complete the achievement ""It was called Tunaria"""
+2026-09-01-post-patch,11000003,Progressive,changed,23,became optional,"Complete the achievement ""Moonkitty""","Complete the achievement ""Moonkitty"""
+2026-09-01-post-patch,11000003,Progressive,changed,24,became optional,"Complete the achievement ""Of Micelike Men""","Complete the achievement ""Of Micelike Men"""
+2026-09-01-post-patch,11000003,Progressive,changed,25,became optional,"Complete the achievement ""Overthere in the Wastes""","Complete the achievement ""Overthere in the Wastes"""
+2026-09-01-post-patch,11000003,Progressive,changed,26,became optional,"Complete the achievement ""Quit dragon your heels!""","Complete the achievement ""Quit dragon your heels!"""
+2026-09-01-post-patch,11000003,Progressive,changed,27,became optional,"Complete the achievement ""Rrrribit!""","Complete the achievement ""Rrrribit!"""
+2026-09-01-post-patch,11000003,Progressive,changed,28,became optional,"Complete the achievement ""Sarnak Slayer""","Complete the achievement ""Sarnak Slayer"""
+2026-09-01-post-patch,11000003,Progressive,changed,29,became optional,"Complete the achievement ""Seacow!""","Complete the achievement ""Seacow!"""
+2026-09-01-post-patch,11000003,Progressive,changed,3,became optional,"Complete the achievement ""A Web of Lies""","Complete the achievement ""A Web of Lies"""
+2026-09-01-post-patch,11000003,Progressive,changed,30,became optional,"Complete the achievement ""Sealephant""","Complete the achievement ""Sealephant"""
+2026-09-01-post-patch,11000003,Progressive,changed,31,became optional,"Complete the achievement ""Suit up!""","Complete the achievement ""Suit up!"""
+2026-09-01-post-patch,11000003,Progressive,changed,32,became optional,"Complete the achievement ""They Call Me The Riftseeker""","Complete the achievement ""They Call Me The Riftseeker"""
+2026-09-01-post-patch,11000003,Progressive,changed,33,became optional,"Complete the achievement ""What has science done!?""","Complete the achievement ""What has science done!?"""
+2026-09-01-post-patch,11000003,Progressive,changed,34,became optional,"Complete the achievement ""Why so crabby?""","Complete the achievement ""Why so crabby?"""
+2026-09-01-post-patch,11000003,Progressive,changed,35,became optional,"Complete the achievement ""Why the Kylong faces?""","Complete the achievement ""Why the Kylong faces?"""
+2026-09-01-post-patch,11000003,Progressive,changed,36,became optional,"Complete the achievement ""You can call me Alaran""","Complete the achievement ""You can call me Alaran"""
+2026-09-01-post-patch,11000003,Progressive,changed,37,became optional,"Complete the achievement ""You look lovely""","Complete the achievement ""You look lovely"""
+2026-09-01-post-patch,11000003,Progressive,changed,38,became optional,"Complete the achievement ""You're Faunny""","Complete the achievement ""You're Faunny"""
+2026-09-01-post-patch,11000003,Progressive,changed,4,became optional,"Complete the achievement ""A molkor?""","Complete the achievement ""A molkor?"""
+2026-09-01-post-patch,11000003,Progressive,changed,5,became optional,"Complete the achievement ""Army Ants""","Complete the achievement ""Army Ants"""
+2026-09-01-post-patch,11000003,Progressive,changed,6,became optional,"Complete the achievement ""Badger, Badger, Badger...""","Complete the achievement ""Badger, Badger, Badger..."""
+2026-09-01-post-patch,11000003,Progressive,changed,7,became optional,"Complete the achievement ""Bunnyslayer""","Complete the achievement ""Bunnyslayer"""
+2026-09-01-post-patch,11000003,Progressive,changed,8,became optional,"Complete the achievement ""Corathus!""","Complete the achievement ""Corathus!"""
+2026-09-01-post-patch,11000003,Progressive,changed,9,became optional,"Complete the achievement ""Dainy it's cold outside.""","Complete the achievement ""Dainy it's cold outside."""
+2026-09-01-post-patch,11000057,It's Plane to See,removed,0,,10,
+2026-09-01-post-patch,118280,Hunter of Nedaria's Landing,removed,0,,30,
+2026-09-01-post-patch,141480,Hunter of Toxxulia Forest,removed,0,,30,
+2026-09-01-post-patch,60850,"Bard's Utility Proficiency, Level 50",changed,0,became optional,Reach the maximum skill in Sense Traps at level 50.,Reach the maximum skill in Sense Traps at level 50.
+2026-09-01-post-patch,60950,"Rogue's Utility Proficiency, Level 50",changed,0,became optional,Reach the maximum skill in Sense Traps at level 50.,Reach the maximum skill in Sense Traps at level 50.
+2026-09-09-post-patch,105880,Hunter of Crushbone,changed,0,requirement removed,orc taskmaster,
+2026-09-09-post-patch,105880,Hunter of Crushbone,changed,1,requirement added,,orc trainer
+2026-09-15-post-patch,100000050,Norrathian Explorer,changed,0,became optional,Guild Locals Explorer,Guild Locals Explorer
+2026-09-15-post-patch,100000050,Norrathian Explorer,changed,1,became optional,Housing Explorer,Housing Explorer
+2026-09-15-post-patch,100000050,Norrathian Explorer,changed,2,became optional,Special Events Explorer,Special Events Explorer
+2026-09-15-post-patch,100000058,Guild Locals Explorer,removed,0,,10,
+2026-09-15-post-patch,100000059,Housing Explorer,removed,0,,10,
+2026-09-15-post-patch,100000060,Special Events Explorer,removed,0,,10,
+2026-09-15-post-patch,100018700,Shadowrest Traveler,removed,0,,10,
+2026-09-15-post-patch,100085,Norrathian Slayer,changed,0,became optional,Hunter of The Planes,Hunter of The Planes
+2026-09-15-post-patch,100105,Hunter of Northeast Antonica,changed,0,requirement removed,Hunter of The Liberated Citadel of Runnyeye,
+2026-09-15-post-patch,100105,Hunter of Northeast Antonica,changed,1,requirement added,,(Optional) Hunter of Runnyeye
+2026-09-15-post-patch,11000002,Highly Decorated,changed,0,became optional,"Complete the achievement ""Herbicide""","Complete the achievement ""Herbicide"""
+2026-09-15-post-patch,11000002,Highly Decorated,changed,1,became optional,"Complete the achievement ""I'm Boared!""","Complete the achievement ""I'm Boared!"""
+2026-09-15-post-patch,11000002,Highly Decorated,changed,2,became optional,"Complete the achievement ""Living Stone I presume?""","Complete the achievement ""Living Stone I presume?"""
+2026-09-22-post-patch,11000002,Highly Decorated,changed,0,became optional,"Complete the achievement ""Drawing Life From a Stone""","Complete the achievement ""Drawing Life From a Stone"""
+2026-10-22-post-patch,20000117,Race Unlock - Half Dark Elves,added,0,,,5
+2026-10-22-post-patch,20000318,Deity Unlock - Luclin,added,0,,,5
+2026-10-22-post-patch,90058,Be Our Guest,added,0,,,10
+2026-10-22-post-patch,90059,The Tragic Tale of House Everling,added,0,,,10
+2026-11-17-post-patch,20000401,Kunark Premium Edition,added,0,,,0
+2026-11-17-post-patch,20000402,Kunark Deluxe Edition,added,0,,,0
+2026-12-01-post-patch,20001001,Collections: The Planes of Hate and Fear,added,0,,,10
+2026-12-01-post-patch,20001002,Collections: The Plane of Sky,added,0,,,10
+2026-12-01-post-patch,20001003,Collections: The Planes of Hate and Fear: Iksar,added,0,,,10
+2026-12-01-post-patch,20001004,Collections: Kunark Class Armor,added,0,,,10
+2026-12-01-post-patch,20001005,Collections: Class Epic Weapons,added,0,,,10
+2026-12-01-post-patch,200084,Conqueror of The Rulers of Kunark,changed,0,name,Conqueror of The Ruins of Kunark,Conqueror of The Rulers of Kunark
+2026-12-01-post-patch,200090,Rulers of Kunark Explorer,changed,0,name,Ruins of Kunark Explorer,Rulers of Kunark Explorer
+2026-12-01-post-patch,200090,Rulers of Kunark Explorer,changed,1,requirement removed,East Cabilis Traveler,
+2026-12-01-post-patch,200090,Rulers of Kunark Explorer,changed,2,requirement removed,Firiona Vie Traveler,
+2026-12-01-post-patch,200090,Rulers of Kunark Explorer,changed,3,requirement added,,Cabilis Traveler
+2026-12-01-post-patch,200090,Rulers of Kunark Explorer,changed,4,requirement added,,Tomar's Terrorfields Traveler
+2026-12-01-post-patch,208200,West Cabilis Traveler,removed,0,,10,
+2026-12-01-post-patch,208400,Tomar's Terrorfields Traveler,changed,0,name,Firiona Vie Traveler,Tomar's Terrorfields Traveler
+2026-12-01-post-patch,208400,Tomar's Terrorfields Traveler,changed,1,requirement removed,Visit Firiona Vie,
+2026-12-01-post-patch,208400,Tomar's Terrorfields Traveler,changed,2,requirement added,,Visit Tomar's Terrorfields
+2026-12-01-post-patch,210600,Cabilis Traveler,changed,0,name,East Cabilis Traveler,Cabilis Traveler
+2026-12-01-post-patch,210600,Cabilis Traveler,changed,1,requirement removed,Visit East Cabilis,
+2026-12-01-post-patch,210600,Cabilis Traveler,changed,2,requirement added,,Visit Cabilis
+2026-12-08-post-patch,1001,Warrior Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1002,Cleric Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1003,Paladin Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1004,Ranger Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1005,Shadowknight Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1006,Druid Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1007,Monk Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1008,Bard Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1009,Rogue Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1010,Shaman Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1011,Necromancer Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1012,Wizard Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1013,Magician Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1014,Enchanter Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1015,Beastlord Epic 1.0,added,0,,,10
+2026-12-08-post-patch,1016,Berserker Epic 1.0,added,0,,,10
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,0,requirement removed,Complete The Planes of Hate and Fear,
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,1,requirement added,,Complete Anthemion Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,10,requirement added,,Complete Midnight Clad Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,11,requirement added,,Complete Rune Etched Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,12,requirement added,,Complete Shadow Rage Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,13,requirement added,,Complete Shiverback-hide Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,14,requirement added,,Complete Thorny Vine Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,15,requirement added,,Complete Umbral Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,16,requirement added,,Complete Valorium Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,17,requirement added,,Complete Vermiculated Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,18,requirement added,,Complete Woven Shadow Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,2,requirement added,,Complete Apothic Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,3,requirement added,,Complete Blighted Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,4,requirement added,,Complete Carmine Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,5,requirement added,,Complete Ethereal Mist Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,6,requirement added,,Complete Imbrued Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,7,requirement added,,Complete Indicolite Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,8,requirement added,,Complete Insidious Armor
+2026-12-08-post-patch,20001001,Collections: The Planes of Hate and Fear,changed,9,requirement added,,Complete Lustrous Russet Armor
+2026-12-08-post-patch,20001003,Collections: The Planes of Hate and Fear: Iksar,changed,0,requirement removed,Complete The Planes of Hate and Fear: Iksar,
+2026-12-08-post-patch,20001003,Collections: The Planes of Hate and Fear: Iksar,changed,1,requirement added,,Complete Greenmist Armor
+2026-12-08-post-patch,20001003,Collections: The Planes of Hate and Fear: Iksar,changed,2,requirement added,,Complete Legionnaire Scale Armor
+2026-12-08-post-patch,20001003,Collections: The Planes of Hate and Fear: Iksar,changed,3,requirement added,,Complete Scaled Hierophant Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,0,requirement removed,Complete Kunark Class Armor,
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,1,requirement added,,Complete Blood Ember Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,10,requirement added,,Complete Wild Lord's Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,11,requirement added,,Complete Wrath Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,2,requirement added,,Complete Cobalt Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,3,requirement added,,Complete Deepwater Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,4,requirement added,,Complete Donal's Mourning Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,5,requirement added,,Complete Elder Spiritist's Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,6,requirement added,,Complete Jaundiced Bone Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,7,requirement added,,Complete Mrylokar's Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,8,requirement added,,Complete Singing Steel Armor
+2026-12-08-post-patch,20001004,Collections: Kunark Class Armor,changed,9,requirement added,,Complete Tolan's Darkwood Armor
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,0,requirement removed,Complete Class Epic Weapons,
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,1,requirement added,,Complete Bard Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,10,requirement added,,Complete Paladin Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,11,requirement added,,Complete Ranger Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,12,requirement added,,Complete Rogue Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,13,requirement added,,Complete Shadow Knight Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,14,requirement added,,Complete Shaman Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,15,requirement added,,Complete Warrior Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,16,requirement added,,Complete Wizard Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,2,requirement added,,Complete Beastlord Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,3,requirement added,,Complete Berserker Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,4,requirement added,,Complete Cleric Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,5,requirement added,,Complete Druid Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,6,requirement added,,Complete Enchanter Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,7,requirement added,,Complete Magician Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,8,requirement added,,Complete Monk Epic
+2026-12-08-post-patch,20001005,Collections: Class Epic Weapons,changed,9,requirement added,,Complete Necromancer Epic
+2026-12-08-post-patch,20001006,Collections: EverQuest,added,0,,,25
+2026-12-08-post-patch,20001007,Collections: Rulers of Kunark,added,0,,,25
+2026-12-08-post-patch,20001101,Collections: Anthemion Armor,added,0,,,5
+2026-12-08-post-patch,20001102,Collections: Apothic Armor,added,0,,,5
+2026-12-08-post-patch,20001103,Collections: Blighted Armor,added,0,,,5
+2026-12-08-post-patch,20001104,Collections: Carmine Armor,added,0,,,5
+2026-12-08-post-patch,20001105,Collections: Ethereal Mist Armor,added,0,,,5
+2026-12-08-post-patch,20001106,Collections: Imbrued Armor,added,0,,,5
+2026-12-08-post-patch,20001107,Collections: Indicolite Armor,added,0,,,5
+2026-12-08-post-patch,20001108,Collections: Insidious Armor,added,0,,,5
+2026-12-08-post-patch,20001109,Collections: Lustrous Russet Armor,added,0,,,5
+2026-12-08-post-patch,20001110,Collections: Midnight Clad Armor,added,0,,,5
+2026-12-08-post-patch,20001111,Collections: Rune Etched Armor,added,0,,,5
+2026-12-08-post-patch,20001112,Collections: Shadow Rage Armor,added,0,,,5
+2026-12-08-post-patch,20001113,Collections: Shiverback-hide Armor,added,0,,,5
+2026-12-08-post-patch,20001114,Collections: Thorny Vine Armor,added,0,,,5
+2026-12-08-post-patch,20001115,Collections: Umbral Armor,added,0,,,5
+2026-12-08-post-patch,20001116,Collections: Valorium Armor,added,0,,,5
+2026-12-08-post-patch,20001117,Collections: Vermiculated Armor,added,0,,,5
+2026-12-08-post-patch,20001118,Collections: Woven Shadow Armor,added,0,,,5
+2026-12-08-post-patch,20001135,Collections: Greenmist Armor,added,0,,,5
+2026-12-08-post-patch,20001136,Collections: Legionnaire Scale Armor,added,0,,,5
+2026-12-08-post-patch,20001137,Collections: Scaled Hierophant Armor,added,0,,,5
+2026-12-08-post-patch,20001138,Collections: Cobalt Armor,added,0,,,5
+2026-12-08-post-patch,20001139,Collections: Donal's Mourning Armor,added,0,,,5
+2026-12-08-post-patch,20001140,Collections: Deepwater Armor,added,0,,,5
+2026-12-08-post-patch,20001141,Collections: Tolan's Darkwood Armor,added,0,,,5
+2026-12-08-post-patch,20001142,Collections: Blood Ember Armor,added,0,,,5
+2026-12-08-post-patch,20001143,Collections: Elder Spiritist's Armor,added,0,,,5
+2026-12-08-post-patch,20001144,Collections: Singing Steel Armor,added,0,,,5
+2026-12-08-post-patch,20001145,Collections: Mrylokar's Armor,added,0,,,5
+2026-12-08-post-patch,20001146,Collections: Jaundiced Bone Armor,added,0,,,5
+2026-12-08-post-patch,20001147,Collections: Wild Lord's Armor,added,0,,,5
+2026-12-08-post-patch,20001148,Collections: Wrath Armor,added,0,,,5
+2026-12-08-post-patch,20001149,Collections: Bard Epic,added,0,,,5
+2026-12-08-post-patch,20001150,Collections: Berserker Epic,added,0,,,5
+2026-12-08-post-patch,20001151,Collections: Cleric Epic,added,0,,,5
+2026-12-08-post-patch,20001152,Collections: Druid Epic,added,0,,,5
+2026-12-08-post-patch,20001153,Collections: Enchanter Epic,added,0,,,5
+2026-12-08-post-patch,20001154,Collections: Magician Epic,added,0,,,5
+2026-12-08-post-patch,20001155,Collections: Monk Epic,added,0,,,5
+2026-12-08-post-patch,20001156,Collections: Necromancer Epic,added,0,,,5
+2026-12-08-post-patch,20001157,Collections: Paladin Epic,added,0,,,5
+2026-12-08-post-patch,20001158,Collections: Ranger Epic,added,0,,,5
+2026-12-08-post-patch,20001159,Collections: Rogue Epic,added,0,,,5
+2026-12-08-post-patch,20001160,Collections: Shadow Knight Epic,added,0,,,5
+2026-12-08-post-patch,20001161,Collections: Shaman Epic,added,0,,,5
+2026-12-08-post-patch,20001162,Collections: Warrior Epic,added,0,,,5
+2026-12-08-post-patch,20001163,Collections: Wizard Epic,added,0,,,5
+2026-12-08-post-patch,20001164,Collections: Beastlord Epic,added,0,,,5
+2026-12-08-post-patch,200084,Conqueror of The Rulers of Kunark,changed,0,requirement removed,Conqueror of Chardok: The Halls of Betrayal,
+2026-12-08-post-patch,200084,Conqueror of The Rulers of Kunark,changed,1,requirement removed,Conqueror of The Dreadlands,
+2026-12-08-post-patch,200084,Conqueror of The Rulers of Kunark,changed,2,requirement removed,Conqueror of The Emerald Jungle,
+2026-12-08-post-patch,200084,Conqueror of The Rulers of Kunark,changed,3,requirement removed,Conqueror of The Howling Stones,
+2026-12-08-post-patch,200084,Conqueror of The Rulers of Kunark,changed,4,requirement removed,Conqueror of Veksar,
+2026-12-08-post-patch,208640,Conqueror of The Dreadlands,removed,0,,10,
+2026-12-08-post-patch,209140,Conqueror of The Skyfire Mountains,changed,0,requirement added,,Gorenaire
+2026-12-08-post-patch,209140,Conqueror of The Skyfire Mountains,changed,1,requirement added,,Severilous
+2026-12-08-post-patch,209440,Conqueror of The Emerald Jungle,removed,0,,10,
+2026-12-08-post-patch,210240,Conqueror of Karnor's Castle,changed,0,requirement removed,Venril Sathir,
+2026-12-08-post-patch,210240,Conqueror of Karnor's Castle,changed,1,requirement added,,Drusella Sathir
+2026-12-08-post-patch,210540,Conqueror of The Howling Stones,removed,0,,10,
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,0,requirement removed,Druushk,
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,1,requirement removed,Silverwing,
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,2,requirement removed,Xygoz,
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,3,requirement added,,Commander Grimsnarl
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,4,requirement added,,Drolvarg Looters
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,5,requirement added,,Venril Sathir
+2026-12-08-post-patch,210840,Conqueror of Veeshan's Peak,changed,6,requirement added,,Venril's Left Hand
+2026-12-08-post-patch,210940,Conqueror of Veksar,removed,0,,10,
+2026-12-08-post-patch,227740,Conqueror of Chardok: The Halls of Betrayal,removed,0,,10,

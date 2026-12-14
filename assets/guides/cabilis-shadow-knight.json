@@ -1,0 +1,937 @@
+{
+ "name": "Greenmist",
+ "published": true,
+ "series": "Cabilis Shadow Knight",
+ "classes": [
+  "SHD"
+ ],
+ "reward": [
+  "Greenmist"
+ ],
+ "giver": "Arch Duke Xog",
+ "zone": "Cabilis",
+ "level": "1+ to start; Test of Pain from about 9, Visceral Dagger about 30, Greenmist is endgame Kunark",
+ "story": "The Crusaders of Greenmist, the shadow knights of the Temple of Terror, raise a knight through eight tests of pain and loyalty, each rewarded with a better khukri. You hunt sarnak whelps and froglok raiders, recover relics from Kurn's Tower and the Crypt of Dalnir, rescue a spy from the giants and unmask a traitor in Firiona Vie. The last test, the Crusaders of Greenmist, has you rebuild Rile's lost blade from a Chardok tome, a sarnak hammer and Drusella Sathir's mirror, and forge it in the Grand Forge of Dalnir.",
+ "parts": [
+  {
+   "title": "The Penance",
+   "story": "Only needed if you have no Guild Summons, which non-Iksar never start with. The rite earns you the starter khukri instead.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Squire Gristle and tell him you do not have your [pawn's khukri].",
+     "zone": "Cabilis",
+     "npc": "Squire Gristle",
+     "say": [
+      "I do not have my pawn's khukri"
+     ],
+     "get": [
+      "Ragged Book"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Ragged Book to the Toilmaster.",
+     "npc": "the Toilmaster",
+     "give": [
+      "Ragged Book"
+     ],
+     "get": [
+      "Rites of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the hammer.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the Hammer of Exoneration"
+     ],
+     "get": [
+      "Hammer of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the bag.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the bag"
+     ],
+     "get": [
+      "Penance Bag"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the skeletal mortician near the necromancer guild for a mortar and pestle.",
+     "npc": "a mortician",
+     "say": [
+      "I desire a mortar and pestle"
+     ],
+     "get": [
+      "Grotesque Mortar and Pestle"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Fight with the Hammer of Exoneration equipped until its Bone Shatter effect has fired 56 times, collecting a Bone Fragment each time.",
+     "zone": "Lake of Ill Omen",
+     "get": [
+      "Bone Fragment x56"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine 8 Bone Fragments at a time in the mortar and pestle, seven times.",
+     "give": [
+      "Bone Fragment x56"
+     ],
+     "get": [
+      "Powdered Bone x7"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Obtain a Flask of Bloodwater.",
+     "get": [
+      "Flask of Bloodwater"
+     ],
+     "note": "Sources do not say where the flask comes from."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the seven Powdered Bone and the Flask of Bloodwater in the Penance Bag.",
+     "give": [
+      "Powdered Bone x7",
+      "Flask of Bloodwater"
+     ],
+     "get": [
+      "Filled Penance Bag"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hand the filled bag and the book to Squire Gristle.",
+     "zone": "Cabilis",
+     "npc": "Squire Gristle",
+     "give": [
+      "Filled Penance Bag",
+      "Rites of Exoneration"
+     ],
+     "get": [
+      "Pawn's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of the Newbie (#0)",
+   "story": "An Iksar shadow knight reports to the Temple of Terror with the summons every new knight carries.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give your Guild Summons to Arch Duke Xog.",
+     "zone": "Cabilis",
+     "npc": "Arch Duke Xog",
+     "give": [
+      "Guild Summons"
+     ],
+     "get": [
+      "Pawn's Khukri"
+     ],
+     "note": "Skip this if you did The Penance."
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of the Pawn (#1)",
+   "story": "Prove you can behead the Iksar's oldest enemy, starting with their whelps.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Lord Gikzic you are a knight in training and wish to perform the test of a pawn.",
+     "npc": "Lord Gikzic",
+     "say": [
+      "knight in training",
+      "wish to perform the test of a pawn"
+     ],
+     "get": [
+      "Sarnak Head Pack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak hatchlings for four hatchling heads.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a Sarnak hatchling"
+     ],
+     "get": [
+      "Sarnak Hatchling Head x4"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four heads in the Sarnak Head Pack.",
+     "give": [
+      "Sarnak Hatchling Head x4"
+     ],
+     "get": [
+      "Full Pack of Sarnak Heads"
+     ],
+     "note": "Combine before handing in; loose heads are not accepted."
+    },
+    {
+     "kind": "give",
+     "do": "Give the full pack and your pawn's khukri to Lord Gikzic.",
+     "zone": "Cabilis",
+     "npc": "Lord Gikzic",
+     "give": [
+      "Full Pack of Sarnak Heads",
+      "Pawn's Khukri"
+     ],
+     "get": [
+      "Knave's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of Pain (#2)",
+   "story": "Froglok raiders stole the temple's tome 'The Origins of Pain'. Recover its ten pages and binder.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Lord Gikzic about the greater concern and agree to retrieve the tome.",
+     "zone": "Cabilis",
+     "npc": "Lord Gikzic",
+     "say": [
+      "greater concern",
+      "retrieve the tome"
+     ],
+     "get": [
+      "Page of a Tome"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill froglok raiders around the bandit camp east of the city until you have the binder and the other nine pages.",
+     "zone": "The Swamp of No Hope",
+     "kill": [
+      "a froglok raider"
+     ],
+     "get": [
+      "Tome Binder",
+      "Page of a Tome x9"
+     ],
+     "note": "Raiders appear from about 8pm game time and leave during the day; spawns near 2275, -193 and 2390, 293. You need eight lore pages and one non-lore page. Deep red roamers patrol the area, so pull raiders toward the Field of Bone zone line."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine all ten pages in the Tome Binder.",
+     "give": [
+      "Page of a Tome x10"
+     ],
+     "get": [
+      "Magically Locked Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the tome and your knave's khukri to Lord Gikzic.",
+     "zone": "Cabilis",
+     "npc": "Lord Gikzic",
+     "give": [
+      "Magically Locked Tome",
+      "Knave's Khukri"
+     ],
+     "get": [
+      "Squire's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of Suffering (#3)",
+   "story": "Cazic-Thule wants the glowing Skull of Torture from the tower of the ancient Lord of Pain, Kurn.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Lord Korzin you seek eternal suffering, were sent to him, and accept the calling.",
+     "npc": "Lord Korzin",
+     "say": [
+      "I seek eternal suffering",
+      "I was sent to you",
+      "I accept the calling"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill skeletons in Kurn's Tower until one drops the Skull of Torture.",
+     "zone": "Kurn's Tower",
+     "kill": [
+      "a greater scalebone",
+      "a lesser charbone skeleton",
+      "a lesser icebone skeleton"
+     ],
+     "get": [
+      "Skull of Torture"
+     ],
+     "note": "The skull is temporary and vanishes if you log out; hand it in the same session."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Skull of Torture and your squire's khukri to Lord Korzin.",
+     "zone": "Cabilis",
+     "npc": "Lord Korzin",
+     "give": [
+      "Skull of Torture",
+      "Squire's Khukri"
+     ],
+     "get": [
+      "Knight's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of the Zealot (#4)",
+   "story": "A knight named Grizzle, sent to map the giant fortress of Chalp, never came back. Rescue him and bring back his diagram.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Answer Lord Qyzar's challenge with the year of the Iksar's birth and their father, then ask for the zealot khukri, the Chalp diagram, and offer to rescue Grizzle.",
+     "npc": "Lord Qyzar",
+     "say": [
+      "The year is 371 AG and our father is Rile",
+      "I want a way to earn my zealot khukri",
+      "Chalp diagram",
+      "I will rescue Grizzle"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "If Grizzle is not resting near the Cabilis entrance, kill the giant in the round building in the middle of the giant fort (about -960, 1090) when it is plain 'a forest giant'; he springs from its corpse and runs toward Cabilis.",
+     "zone": "The Warsliks Woods",
+     "kill": [
+      "a forest giant"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail the Iksar knight near Cabilis and ask about the diagram, the spells and the flarefire seeds.",
+     "npc": "an iksar knight",
+     "say": [
+      "Do you have the Chalp diagram?",
+      "How can I retrieve some spells?",
+      "You really like those flarefire seeds, don't you?"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill forest giant saplings until you have both misscribed spells.",
+     "kill": [
+      "a forest giant sapling"
+     ],
+     "get": [
+      "Misscribed Gate",
+      "Misscribed Lifetap"
+     ]
+    },
+    {
+     "kind": "ground",
+     "do": "Swim to the northwest corner of the zone (about 4235, 4220) and pick up the bottle.",
+     "get": [
+      "Scroll in a Bottle"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Shovel.",
+     "get": [
+      "Shovel"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three scrolls and the shovel to the Iksar knight.",
+     "npc": "an iksar knight",
+     "give": [
+      "Misscribed Gate",
+      "Misscribed Lifetap",
+      "Scroll in a Bottle",
+      "Shovel"
+     ],
+     "get": [
+      "Chalp Diagram"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the diagram and your knight's khukri to Lord Qyzar.",
+     "zone": "Cabilis",
+     "npc": "Lord Qyzar",
+     "give": [
+      "Chalp Diagram",
+      "Knight's Khukri"
+     ],
+     "get": [
+      "Zealot's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of Betrayal (#5)",
+   "story": "The temple's book 'Charasis' was stolen for an unknown foe in the Outlands. Follow the agent Goxnok and see whose side he is really on.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Lord Qyzar about the matter of betrayal.",
+     "zone": "Cabilis",
+     "npc": "Lord Qyzar",
+     "say": [
+      "What matter of betrayal?"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Find the Iksar crusader at the bottom of the western tower and work through his questions until you say you are ready to depart.",
+     "npc": "an Iksar crusader",
+     "say": [
+      "Charasis tome",
+      "Who is the traitor?",
+      "Who are the recipients?",
+      "What are spider riders?",
+      "I am ready to depart"
+     ],
+     "get": [
+      "Coin"
+     ],
+     "note": "Saying you will apprehend the traitor loops the conversation back to the start."
+    },
+    {
+     "kind": "wait",
+     "do": "Around 9pm game time, watch Tracker Azeal leave the outpost and follow him to the boulder at about -2560, -1520 where he kneels.",
+     "zone": "Firiona Vie",
+     "npc": "Tracker Azeal"
+    },
+    {
+     "kind": "give",
+     "do": "Give the coin to Tracker Azeal once he kneels.",
+     "npc": "Tracker Azeal",
+     "give": [
+      "Coin"
+     ],
+     "note": "He respawns as Hero Goxnok."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Hero Goxnok for news of the tome and follow him northeast to the drolvarg tunnel.",
+     "npc": "Hero Goxnok",
+     "say": [
+      "What news of the Charasis tome?"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Hail the drachnid spy at the tunnel (about 667, -1769) and kill it.",
+     "kill": [
+      "a drachnid spy"
+     ],
+     "get": [
+      "Charasis Tome"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Hail Hero Goxnok again, then kill him.",
+     "kill": [
+      "Hero Goxnok"
+     ],
+     "get": [
+      "Charasis Tome Copy"
+     ],
+     "note": "He opens with Harm Touch; a pet can absorb it."
+    },
+    {
+     "kind": "give",
+     "do": "Give both tomes and your zealot's khukri to Lord Qyzar.",
+     "zone": "Cabilis",
+     "npc": "Lord Qyzar",
+     "give": [
+      "Charasis Tome",
+      "Charasis Tome Copy",
+      "Zealot's Khukri"
+     ],
+     "get": [
+      "Crusader's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of the Hero (#6)",
+   "story": "Two crusaders vanished hunting the Visceral Dagger, an old torture blade now in pieces in the Crypt of Dalnir.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Lord Qyzar, on the parapet one floor up, about the visceral dagger.",
+     "zone": "Cabilis",
+     "npc": "Lord Qyzar",
+     "say": [
+      "visceral dagger"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the kly imprecator in the second-floor alcove (about 260, -885) for the hilt.",
+     "zone": "The Crypt of Dalnir",
+     "kill": [
+      "a kly imprecator"
+     ],
+     "get": [
+      "Dagger Hilt"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the undead blacksmith in the third-floor room of headless statues (placeholder at about -45, -685).",
+     "kill": [
+      "an undead blacksmith"
+     ],
+     "get": [
+      "Forge Hammer of Dalnir"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the kly imprecator at the church altar (about 205, -610).",
+     "kill": [
+      "a kly imprecator"
+     ],
+     "get": [
+      "Sharp Metal Shard"
+     ],
+     "note": "The placeholder despawns after 8 minutes and respawns 12 minutes later."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the kly imprecator in the last room on the left before the dining room (about 10, -155).",
+     "kill": [
+      "a kly imprecator"
+     ],
+     "get": [
+      "Jagged Metal Shard"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In the Grand Forge (about -230, 30, down a passage before the Kly's room) combine the three pieces and the hammer.",
+     "give": [
+      "Dagger Hilt",
+      "Sharp Metal Shard",
+      "Jagged Metal Shard",
+      "Forge Hammer of Dalnir"
+     ],
+     "get": [
+      "The Visceral Dagger"
+     ],
+     "note": "Remember the forge; Greenmist is made here too."
+    },
+    {
+     "kind": "give",
+     "do": "Give the dagger and your crusader's khukri to Lord Qyzar.",
+     "zone": "Cabilis",
+     "npc": "Lord Qyzar",
+     "give": [
+      "The Visceral Dagger",
+      "Crusader's Khukri"
+     ],
+     "get": [
+      "Hero's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusader's Test of the Lord (#7)",
+   "story": "The explorer Argest is imprisoned by goblins. Gather the six scrolls of Vok Na Zov and make them legible on the goblins' own contraption.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Arch Duke Xog about the Crusaders of Greenmist, Argest, the ancient libraries and where Argest is.",
+     "zone": "Cabilis",
+     "npc": "Arch Duke Xog",
+     "say": [
+      "Crusaders of Greenmist",
+      "Argest",
+      "ancient libraries",
+      "Where is Argest?"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the failed crypt raider for the first scroll.",
+     "zone": "Kaesora",
+     "kill": [
+      "a failed crypt raider"
+     ],
+     "get": [
+      "Illegible Scroll"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Spectral Courier for scrolls two to four.",
+     "zone": "The City of Mist",
+     "kill": [
+      "Spectral Courier"
+     ],
+     "get": [
+      "Illegible Scroll x3"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the dark librarian (room 19 on the standard map) for the fifth scroll.",
+     "zone": "The Castle of Mistmoore",
+     "kill": [
+      "a dark librarian"
+     ],
+     "get": [
+      "Illegible Scroll"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the dark assistant librarian (room 23) for the sixth scroll.",
+     "kill": [
+      "a dark ass`t librarian"
+     ],
+     "get": [
+      "Illegible Scroll"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin penkeepers and penmasters in the jail until you have both keys and the necklace.",
+     "zone": "The Temple of Droga",
+     "kill": [
+      "a goblin penkeeper",
+      "a goblin penmaster"
+     ],
+     "get": [
+      "A Bone Key",
+      "A Bone Necklace",
+      "A Stone Key"
+     ],
+     "note": "They also appear in the goblin caves of Frontier Mountains."
+    },
+    {
+     "kind": "talk",
+     "do": "Find the enslaved Iksar in chain armour and ask about the scrolls, the contraption, the needle and the pen keys.",
+     "npc": "an enslaved iksar",
+     "say": [
+      "Where are the scrolls of Vok Na Zov?",
+      "What is this Stupendous Contraption?",
+      "I need the contraption needle",
+      "Which pen keys?"
+     ],
+     "note": "Since the revamp he stands in the goblin caves at about -2165, 1635; his placeholder is an iksar slave."
+    },
+    {
+     "kind": "give",
+     "do": "Give him the three keys.",
+     "npc": "an enslaved iksar",
+     "give": [
+      "A Bone Key",
+      "A Bone Necklace",
+      "A Stone Key"
+     ],
+     "get": [
+      "Coarse Iron Needle"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In the pottery wheel called Tinmizer's Stupendous Contraption (about -197, 1114) combine the needle and the six scrolls.",
+     "zone": "The Temple of Droga",
+     "give": [
+      "Coarse Iron Needle",
+      "Illegible Scroll x6"
+     ],
+     "get": [
+      "Stupendous Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the tome and your hero's khukri to Arch Duke Xog.",
+     "zone": "Cabilis",
+     "npc": "Arch Duke Xog",
+     "give": [
+      "Stupendous Tome",
+      "Hero's Khukri"
+     ],
+     "get": [
+      "Lord of Pain's Khukri"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crusaders of Greenmist (#8)",
+   "story": "A Chardok tome holds the history of Rile's blade. Smelt its metal, wake the tormented smith who made it, and reforge Greenmist in Dalnir.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Librarian Zimor on the top floor of the guild.",
+     "zone": "Cabilis",
+     "npc": "Librarian Zimor"
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a loremaster in the Chardok library for the history.",
+     "zone": "Chardok",
+     "kill": [
+      "Loremaster Piza`tak",
+      "Grand Lorekeeper Kino Shai`din"
+     ],
+     "get": [
+      "The History of the Greenmist"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the history to Librarian Zimor.",
+     "zone": "Cabilis",
+     "npc": "Librarian Zimor",
+     "give": [
+      "The History of the Greenmist"
+     ],
+     "get": [
+      "Note to Oxyn"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Hierophant Oxyn downstairs.",
+     "npc": "Hierophant Oxyn",
+     "give": [
+      "Note to Oxyn"
+     ],
+     "get": [
+      "Bottle of Liquid Deklium"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the bottle to Alchemist Granika outside the east wall of the outpost.",
+     "zone": "The Overthere",
+     "npc": "Alchemist Granika",
+     "give": [
+      "Bottle of Liquid Deklium"
+     ],
+     "note": "A glowing cliff golem spawns inside the east exit with five skeletal guards and soon wanders away from them."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the glowing cliff golem once it separates from its guards.",
+     "kill": [
+      "A Glowing Cliff Golem"
+     ],
+     "get": [
+      "Chunk of Tynnonium"
+     ],
+     "note": "Costs Venril Sathir faction."
+    },
+    {
+     "kind": "give",
+     "do": "Give the ore to Hierophant Oxyn; he reads it and hands it back.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Oxyn",
+     "give": [
+      "Chunk of Tynnonium"
+     ],
+     "get": [
+      "Chunk of Tynnonium",
+      "Note to Librarian Zimor"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Librarian Zimor and read the notes he returns.",
+     "npc": "Librarian Zimor",
+     "give": [
+      "Note to Librarian Zimor"
+     ],
+     "get": [
+      "Notes from the Greenmist Tome"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Weaponsmith Ko`zirr, down the hall from the chancellor's room with three imperial escorts.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "Weaponsmith Ko`zirr"
+     ],
+     "get": [
+      "Hammer of 1406"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the herbalist in the lower caves for the shard.",
+     "zone": "Chardok",
+     "kill": [
+      "an Apprentice Herbalist"
+     ],
+     "get": [
+      "Greenish Metal Shard"
+     ],
+     "note": "The wiki's checklist names an alchemist's acolyte instead; try both."
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the shattered blade from the large wooden box beside the jail where the drolvarg warlord spawns.",
+     "zone": "Karnor's Castle",
+     "get": [
+      "Rile's Shattered Blade"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Drusella Sathir for her mirror.",
+     "zone": "The Howling Stones",
+     "kill": [
+      "Drusella Sathir"
+     ],
+     "get": [
+      "Mirror of Self-loathing"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a parchment and a quill from Visar Glolith in the necromancer guild.",
+     "zone": "Cabilis",
+     "npc": "Visar Glolith",
+     "get": [
+      "Piece of Parchment",
+      "Quill"
+     ]
+    },
+    {
+     "kind": "camp",
+     "do": "Clear the Dalnir forge room and keep it clear until the tormented tradesman appears.",
+     "zone": "The Crypt of Dalnir",
+     "npc": "a tormented tradesman"
+    },
+    {
+     "kind": "give",
+     "do": "Give the mirror to the tormented tradesman; he becomes Haggle Baron Dalnir.",
+     "npc": "a tormented tradesman",
+     "give": [
+      "Mirror of Self-loathing"
+     ],
+     "get": [
+      "Cracked Mirror of Self-Loathing"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the parchment, the quill and the shattered blade to Haggle Baron Dalnir.",
+     "npc": "Haggle Baron Dalnir",
+     "give": [
+      "Piece of Parchment",
+      "Quill",
+      "Rile's Shattered Blade"
+     ],
+     "get": [
+      "Greenmist Design Pattern"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In the Grand Forge, combine the pattern, the tynnonium, the hammer and the notes.",
+     "give": [
+      "Greenmist Design Pattern",
+      "Chunk of Tynnonium",
+      "Hammer of 1406",
+      "Notes from the Greenmist Tome"
+     ],
+     "get": [
+      "Greenmist Khukri Blade",
+      "Hammer of 1406",
+      "Notes from the Greenmist Tome"
+     ],
+     "note": "Appears to be no-fail; the hammer and notes come back."
+    },
+    {
+     "kind": "craft",
+     "do": "In the Grand Forge, combine your lord of pain's khukri, the shard, the blade, the notes and the hammer.",
+     "give": [
+      "Lord of Pain's Khukri",
+      "Greenish Metal Shard",
+      "Greenmist Khukri Blade",
+      "Notes from the Greenmist Tome",
+      "Hammer of 1406"
+     ],
+     "get": [
+      "Greenmist"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "EQL ties the line to the Shadow Knight class, not the Iksar race; non-Iksar need Crusaders of Greenmist faction (around amiable in classic) before the guild deals with them. Bone Chips turn-ins raise it.",
+  "Each test takes the previous khukri, so never sell or destroy one.",
+  "Greenmist (#8) was added in classic with the Chardok revamp; the EQL wiki item page carries the Chardok Revamp Era tag.",
+  "The Crypt of Dalnir is visited twice: the Visceral Dagger and the Greenmist forging both use its Grand Forge.",
+  "Lord Gikzic's and Lord Korzin's own lines in a Cabilis log of 8 Dec name the heads as sarnak hatchling heads and the skull as the Skull of Torture; the wiki's Sarnak Whelp Head and Glowing Skull were changed to match."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Crusader's Tests",
+   "url": "https://eqlwiki.com/Crusader%27s_Tests",
+   "revision": 124218,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Visceral Dagger",
+   "url": "https://eqlwiki.com/Visceral_Dagger",
+   "revision": 31389,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: The Penance",
+   "url": "https://eqlwiki.com/The_Penance",
+   "revision": 31217,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Greenmist",
+   "url": "https://eqlwiki.com/Greenmist",
+   "revision": 167030,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Whether EQL's penance quest is The Penance described here, and where the Flask of Bloodwater comes from.",
+  "NPC locations in rebuilt Cabilis: the Temple of Terror lords, Librarian Zimor, Hierophant Oxyn, the Toilmaster, the mortician and Visar Glolith were split between East and West Cabilis in classic.",
+  "Faction needed by non-Iksar shadow knights, and how much.",
+  "The shard dropper in #8: the wiki's checklist says an alchemist's acolyte, its walkthrough an apprentice herbalist.",
+  "Whether the Chardok library loremasters are named the same in EQL (the wiki gives Grand Lorekeeper Kino Shai`din and Grand LoreMaster Di`Korr in different places).",
+  "Kunark zones were revamped for EQL; coordinates for Grizzle's giant, Tracker Azeal's boulder, the Droga slave and the Dalnir imprecators may be stale.",
+  "The wiki pages are mostly classic text carried over; none of the steps are confirmed as changed or unchanged in EQL."
+ ]
+}

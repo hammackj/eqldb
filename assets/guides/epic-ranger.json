@@ -1,0 +1,718 @@
+{
+ "name": "Swiftwind and Earthcaller",
+ "published": true,
+ "series": "Ranger Epic",
+ "classes": [
+  "RNG"
+ ],
+ "reward": [
+  "Swiftwind",
+  "Earthcaller"
+ ],
+ "giver": "Telin Darkforest",
+ "zone": "The Burning Wood",
+ "level": "46+",
+ "story": "Telin Darkforest suspects Innoruuk is poisoning the forests and sends you through a secret circle of druids and rangers to find out. You restore a broken gem called Nature's Balance, free a dwarven smith's soul from a cursed hammer so he can rework an ancient blade, and come away with two swords. Swiftwind is enchanted by Faelin Bloodbriar; Earthcaller is finished by the treant Xanuusus once you bring him a gem taken from Innoruuk's plane.",
+ "parts": [
+  {
+   "title": "The Worn Note",
+   "story": "Carry word of Innoruuk's meddling from Telin through his allies until the druid circle points you to Ella Foodcrafter.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Telin Darkforest near the Skyfire Mountains zone line and work through his dialogue until he asks you to act.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "say": [
+      "what action"
+     ],
+     "get": [
+      "Worn Note"
+     ],
+     "note": "He only answers with enough faction; halflings in particular may need to raise it first (the Freeport muffin turn-in is the usual way)."
+    },
+    {
+     "kind": "spawn",
+     "do": "Find Faelin Bloodbriar, who replaces a roaming orc pawn near loc +1500, +500.",
+     "zone": "The Greater Faydark",
+     "npc": "Faelin Bloodbriar",
+     "note": "The placeholder respawns about every 7 minutes; roam and watch for her."
+    },
+    {
+     "kind": "give",
+     "do": "Give Faelin Bloodbriar the Worn Note.",
+     "npc": "Faelin Bloodbriar",
+     "give": [
+      "Worn Note"
+     ],
+     "get": [
+      "Faelin`s Ring"
+     ],
+     "note": "She despawns after the hand-in."
+    },
+    {
+     "kind": "give",
+     "do": "Find Giz X`Tin roaming the road between West Commonlands and Highpass Hold and give him the ring.",
+     "zone": "Kithicor Forest",
+     "npc": "Giz X`Tin",
+     "give": [
+      "Faelin`s Ring"
+     ],
+     "get": [
+      "Dark Metal Coin"
+     ],
+     "note": "A level 50 Teir`Dal Reaver spawns and attacks; you do not need to kill it, so have a run speed buff ready."
+    },
+    {
+     "kind": "give",
+     "do": "Return to Telin Darkforest and give him the coin.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "give": [
+      "Dark Metal Coin"
+     ],
+     "get": [
+      "Worn Dark Metal Coin"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the coin to the arch druid Althele, north of the barbarian fishing village.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Althele",
+     "give": [
+      "Worn Dark Metal Coin"
+     ],
+     "get": [
+      "Braided Grass Amulet"
+     ],
+     "note": "Amiable faction or better with her is needed."
+    },
+    {
+     "kind": "give",
+     "do": "Give the amulet to Sionae, who appears after Althele's hand-in near the farm at about -2300, -930.",
+     "npc": "Sionae",
+     "give": [
+      "Braided Grass Amulet"
+     ],
+     "get": [
+      "Frayed Braided Grass Amulet"
+     ],
+     "note": "She may stand on either the east or west side of the farm; use Track."
+    },
+    {
+     "kind": "give",
+     "do": "Give the frayed amulet to Nuien (about -3650, -300).",
+     "npc": "Nuien",
+     "give": [
+      "Frayed Braided Grass Amulet"
+     ],
+     "get": [
+      "Frayed Braided Grass Amulet"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the frayed amulet to Teloa (about -3800, -2860), then follow her back to Althele's gathering.",
+     "npc": "Teloa",
+     "give": [
+      "Frayed Braided Grass Amulet"
+     ],
+     "note": "She keeps the amulet. A minute or two later a Dark Elf Corruptor and two Dark Elf Reavers spawn with a zone message."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Dark Elf Corruptor and loot its tome.",
+     "get": [
+      "Fleshbound Tome"
+     ],
+     "kill": [
+      "Dark Elf Corruptor"
+     ],
+     "note": "All three are around level 50 and move very fast. They wait near the hill east of the river (about -1500, -1000) until engaged. Only the Corruptor is needed; pull it away from the reavers, which can be snared and kited, but if they reach the druids they will kill them and stall the hand-in."
+    },
+    {
+     "kind": "give",
+     "do": "Give the tome to Althele.",
+     "npc": "Althele",
+     "give": [
+      "Fleshbound Tome"
+     ],
+     "get": [
+      "Earth Stained Note"
+     ],
+     "note": "The druid circle despawns afterwards."
+    },
+    {
+     "kind": "give",
+     "do": "Find Ella Foodcrafter wandering the path near Rivervale and give her the note.",
+     "zone": "The Misty Thicket",
+     "npc": "Ella Foodcrafter",
+     "give": [
+      "Earth Stained Note"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Ella about her two tasks to receive her bowl: she wants a special mixture and an ancient elven bowl.",
+     "npc": "Ella Foodcrafter",
+     "say": [
+      "What two tasks?",
+      "What is the second task?"
+     ],
+     "get": [
+      "Shiny Tin Bowl"
+     ],
+     "note": "The bowl is a container (it identifies as Ellas Reflective Tin Bowl), so keep an inventory slot free. Never destroy it: you need it again for Jaeil."
+    }
+   ]
+  },
+  {
+   "title": "The Hardened Mixture",
+   "story": "Forage four ingredients across Norrath and mix them in Ella's bowl.",
+   "steps": [
+    {
+     "kind": "forage",
+     "do": "Forage a Chilled Tundra Root.",
+     "zone": "Everfrost Peaks",
+     "get": [
+      "Chilled Tundra Root"
+     ],
+     "note": "Forage can take hours per item; hotkey it and find a quiet spot. If you already hold a Rose of Firiona, Surefall Glade is close by for the Merdan step in the bowl part."
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Ripened Heartfruit.",
+     "zone": "The Greater Faydark",
+     "get": [
+      "Ripened Heartfruit"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Speckled Molded Mushroom.",
+     "zone": "The Innothule Swamp",
+     "get": [
+      "Speckled Molded Mushroom"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Sweetened Mudroot.",
+     "zone": "The Misty Thicket",
+     "get": [
+      "Sweetened Mudroot"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four foraged items in the Shiny Tin Bowl.",
+     "give": [
+      "Chilled Tundra Root",
+      "Ripened Heartfruit",
+      "Speckled Molded Mushroom",
+      "Sweetened Mudroot"
+     ],
+     "get": [
+      "Hardened Mixture"
+     ],
+     "note": "The bowl is kept."
+    }
+   ]
+  },
+  {
+   "title": "The Runecrested Bowl",
+   "story": "Gather a pattern, a powder and a clay and throw the ancient bowl Ella asked for. This part can be done before or alongside the mixture.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Find Alrik Farsight south of the Chess Island chessboard (about -6500, 2000) and ask him about an ancient bowl, then offer to carry his artifact.",
+     "zone": "Timorous Deep",
+     "npc": "Alrik Farsight",
+     "say": [
+      "I will take the artifact"
+     ],
+     "get": [
+      "Crushed Pot"
+     ],
+     "note": "He is on Keepers of the Art faction and needs amiable. Reach the island by hopping off the Overthere boat just before it zones; Succor (Druid) and Evacuate (Wizard) also land near him. A dangerous Iksar wanders the island, so camouflage helps, but drop it before hailing."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Crushed Pot to Farios Elianos in the merchant building near the caster guild.",
+     "zone": "Southern Felwithe",
+     "npc": "Farios Elianos",
+     "give": [
+      "Crushed Pot"
+     ],
+     "get": [
+      "Grocery List"
+     ],
+     "note": "Needs amiable Keepers of the Art faction; at indifferent do not hand in. Bat wing turn-ins to Niola Impholder in the Felwithe mage guild raise it."
+    },
+    {
+     "kind": "give",
+     "do": "Take the Grocery List to Merchant Nora in the Shop of All Halos near the cleric guild.",
+     "zone": "Northern Felwithe",
+     "npc": "Merchant Nora",
+     "give": [
+      "Grocery List"
+     ],
+     "get": [
+      "Bag of Provisions"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Bring the Bag of Provisions back to Farios Elianos.",
+     "zone": "Southern Felwithe",
+     "npc": "Farios Elianos",
+     "give": [
+      "Bag of Provisions"
+     ],
+     "get": [
+      "Receipt"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Receipt to Alrik Farsight.",
+     "zone": "Timorous Deep",
+     "npc": "Alrik Farsight",
+     "give": [
+      "Receipt"
+     ],
+     "get": [
+      "Ancient Pattern"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Rose of Firiona.",
+     "zone": "Firiona Vie",
+     "get": [
+      "Rose of Firiona"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Merdan Fleetfoot near the water at the back of the zone and ask who Niera is.",
+     "zone": "The Surefall Glade",
+     "npc": "Merdan Fleetfoot",
+     "say": [
+      "Who is Niera?"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Merdan Fleetfoot the rose.",
+     "npc": "Merdan Fleetfoot",
+     "give": [
+      "Rose of Firiona"
+     ],
+     "get": [
+      "Wood Painting"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Track down a human skeleton (level 40) behind the giant fort against the mountain wall, near -261, -574, and give it the painting.",
+     "zone": "Frontier Mountains",
+     "npc": "a human skeleton",
+     "give": [
+      "Wood Painting"
+     ],
+     "get": [
+      "Silver Chained Locket"
+     ],
+     "note": "It crumbles and leaves the locket in your inventory. Invisibility avoids the wandering giants."
+    },
+    {
+     "kind": "give",
+     "do": "Give the locket to Niera Farbreeze near the water by the druid guild.",
+     "zone": "The Surefall Glade",
+     "npc": "Niera Farbreeze",
+     "give": [
+      "Silver Chained Locket"
+     ],
+     "get": [
+      "Platinum Speckled Powder"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Kill black reavers and loot a Jade Reaver.",
+     "zone": "The City of Mist",
+     "get": [
+      "Jade Reaver"
+     ],
+     "kill": [
+      "a black reaver"
+     ],
+     "note": "A rare drop from roughly level 52 reavers; plan on a full group or two and a rogue with high Pick Lock. Buying one is the alternative."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Kinlo Strongarm at the Everhot Forge about the mud and ask him to do it for you.",
+     "zone": "North Kaladim",
+     "npc": "Kinlo Strongarm",
+     "say": [
+      "what mud",
+      "do it for me"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Kinlo Strongarm the Jade Reaver.",
+     "npc": "Kinlo Strongarm",
+     "give": [
+      "Jade Reaver"
+     ],
+     "get": [
+      "Enchanted Clay"
+     ],
+     "note": "If your Kaladim faction is poor, go invisible; he will still take the hand-in."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the pattern, powder and clay in any pottery wheel.",
+     "give": [
+      "Ancient Pattern",
+      "Platinum Speckled Powder",
+      "Enchanted Clay"
+     ],
+     "get": [
+      "Runecrested Bowl"
+     ],
+     "note": "No pottery skill is required. The bowl identifies as A meticulously decorated bowl."
+    }
+   ]
+  },
+  {
+   "title": "Nature's Balance",
+   "story": "Ella turns your mixture and bowl into half of a gem; the other half comes from a resurrected Venril Sathir. Telin then trusts you with an ancient blade.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Ella Foodcrafter the Hardened Mixture and the Runecrested Bowl.",
+     "zone": "The Misty Thicket",
+     "npc": "Ella Foodcrafter",
+     "give": [
+      "Hardened Mixture",
+      "Runecrested Bowl"
+     ],
+     "get": [
+      "Softly Glowing Stone"
+     ],
+     "note": "The stone identifies as Left Half of Natures Balance."
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Foloal Stormforest whether he is one such as yourself to hear him name Venril Sathir.",
+     "zone": "Firiona Vie",
+     "npc": "Foloal Stormforest",
+     "say": [
+      "Are you one such as myself?",
+      "What answers?",
+      "What about Venril Sathir?"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Obtain a Summoned: Firefly Globe from the druid spell Dance of the Fireflies.",
+     "get": [
+      "Summoned: Firefly Globe"
+     ],
+     "note": "The spell can only be cast at night (7pm to 4am game time) and the globe is no-rent, so summon it just before the next steps."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Spell: Resurrection scroll.",
+     "get": [
+      "Spell: Resurrection"
+     ],
+     "note": "A level 49 cleric spell."
+    },
+    {
+     "kind": "wait",
+     "do": "Wait for Venril Sathir's Remains to be up.",
+     "zone": "Karnor's Castle",
+     "npc": "Venril Sathir's Remains",
+     "note": "The remains appear about 20 hours (give or take an hour) after any Venril Sathir is killed, real or spawned."
+    },
+    {
+     "kind": "give",
+     "do": "Give the remains the firefly globe.",
+     "npc": "Venril Sathir's Remains",
+     "give": [
+      "Summoned: Firefly Globe"
+     ],
+     "note": "Spirit of Venril Sathir appears."
+    },
+    {
+     "kind": "give",
+     "do": "Give Spirit of Venril Sathir the resurrection scroll.",
+     "npc": "Spirit of Venril Sathir",
+     "give": [
+      "Spell: Resurrection"
+     ],
+     "note": "A quest version of Venril Sathir spawns and attacks."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the spawned Venril Sathir and loot a Pulsing Green Stone.",
+     "get": [
+      "Pulsing Green Stone"
+     ],
+     "kill": [
+      "Venril Sathir"
+     ],
+     "note": "This version is said not to lifetap and drops two stones and nothing else, so one kill can serve two players. A multi-quested stone can also be bought."
+    },
+    {
+     "kind": "give",
+     "do": "Give Foloal Stormforest both stones.",
+     "zone": "Firiona Vie",
+     "npc": "Foloal Stormforest",
+     "give": [
+      "Pulsing Green Stone",
+      "Softly Glowing Stone"
+     ],
+     "get": [
+      "Warmly Glowing Stone"
+     ],
+     "note": "Identifies as Natures Balance Completed."
+    },
+    {
+     "kind": "give",
+     "do": "Give Telin Darkforest the Warmly Glowing Stone.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "give": [
+      "Warmly Glowing Stone"
+     ],
+     "get": [
+      "Ancient Longsword"
+     ],
+     "note": "Identifies as Finely Crafted Longsword. Keep it: Usbak the Old needs it, and he only stays briefly."
+    }
+   ]
+  },
+  {
+   "title": "The Ancient Hammer",
+   "story": "A dwarven smith's soul is trapped in a hammer held by Jaeil the Wretched. Take the hammer, have it stabilised in Erudin, and bring it back to Kinlo.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: ask Kinlo Strongarm about the ancient smiths and their hammers to learn the story.",
+     "zone": "North Kaladim",
+     "npc": "Kinlo Strongarm",
+     "say": [
+      "What ancient?",
+      "What few tales?",
+      "What hammers?"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Sneak behind Jaeil the Wretched (level 50) with a raid in the room and give him Ella's bowl.",
+     "zone": "The Ruins of Old Paineel",
+     "npc": "Jaeil the Wretched",
+     "give": [
+      "Shiny Tin Bowl"
+     ],
+     "note": "He must be indifferent to you; standing behind him with Sneak achieves that. Seeing his reflection spawns Jaeil the Insane."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Jaeil the Insane and loot the hammer.",
+     "get": [
+      "Soulbound Hammer"
+     ],
+     "kill": [
+      "Jaeil the Insane"
+     ],
+     "note": "Identifies as Hammer of an ancient dwarf. Jaeil the Wretched despawns when he takes the bowl, so the encounter cannot be chained."
+    },
+    {
+     "kind": "give",
+     "do": "Give Mairee Silentone in the palace jewelry shop by the bank the Soulbound Hammer.",
+     "zone": "The Erudin Palace",
+     "npc": "Mairee Silentone",
+     "say": [
+      "What ancient hammer?"
+     ],
+     "give": [
+      "Soulbound Hammer"
+     ],
+     "get": [
+      "Dwarven Smiths Hammer"
+     ],
+     "note": "The long walkthrough shows Kinlo taking the hammer and handing it back first; that hand-in is flavour and not required."
+    },
+    {
+     "kind": "loot",
+     "do": "Kill essence tamers on the fourth island and loot a Swirling Sphere of Color.",
+     "zone": "The Plane of Sky",
+     "get": [
+      "Swirling Sphere of Color"
+     ],
+     "kill": [
+      "an essence tamer"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Mairee Silentone the hammer and the sphere.",
+     "zone": "The Erudin Palace",
+     "npc": "Mairee Silentone",
+     "give": [
+      "Dwarven Smiths Hammer",
+      "Swirling Sphere of Color"
+     ],
+     "get": [
+      "Hammer of the Ancients"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Usbak the Old",
+   "story": "Breaking the hammer frees the smith Usbak. He refines your longsword and leaves ore for a second blade: here the two weapons part ways.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "With the Ancient Longsword in your inventory, give Kinlo Strongarm the Hammer of the Ancients.",
+     "zone": "North Kaladim",
+     "npc": "Kinlo Strongarm",
+     "give": [
+      "Hammer of the Ancients"
+     ],
+     "get": [
+      "Small bit of Mithril Ore"
+     ],
+     "note": "Usbak the Old appears and hands you the ore."
+    },
+    {
+     "kind": "give",
+     "do": "Hail Usbak the Old right away and give him the Ancient Longsword.",
+     "npc": "Usbak the Old",
+     "give": [
+      "Ancient Longsword"
+     ],
+     "get": [
+      "Refined Ancient Sword"
+     ],
+     "note": "Usbak despawns soon after; without the longsword on hand you lose this hand-in. The sword identifies as Sword to show Telin and becomes Swiftwind."
+    },
+    {
+     "kind": "give",
+     "do": "Give Kinlo Strongarm the ore.",
+     "npc": "Kinlo Strongarm",
+     "give": [
+      "Small bit of Mithril Ore"
+     ],
+     "get": [
+      "Refined Mithril Blade"
+     ],
+     "note": "This blade becomes Earthcaller; keep it for the last part."
+    }
+   ]
+  },
+  {
+   "title": "Swiftwind",
+   "story": "Telin and Faelin set the completed gem into the refined sword.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Telin Darkforest the Refined Ancient Sword.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "give": [
+      "Refined Ancient Sword"
+     ],
+     "get": [
+      "Refined Ancient Sword"
+     ],
+     "note": "He hands it back and Faelin Bloodbriar appears."
+    },
+    {
+     "kind": "give",
+     "do": "Give Faelin Bloodbriar the Refined Ancient Sword.",
+     "npc": "Faelin Bloodbriar",
+     "give": [
+      "Refined Ancient Sword"
+     ],
+     "get": [
+      "Swiftwind"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Earthcaller",
+   "story": "Break Innoruuk's hold on the spirit of the earth with a gem from his plane, set into the mithril blade by Xanuusus.",
+   "steps": [
+    {
+     "kind": "loot",
+     "do": "Kill Innoruuk or one of the Plane of Hate mini-bosses and loot a Shattered Emerald of Corruption.",
+     "zone": "The Plane of Hate",
+     "get": [
+      "Shattered Emerald of Corruption"
+     ],
+     "kill": [
+      "Innoruuk, the Prince of Hate",
+      "Grandmaster R`tal",
+      "Coercer T`vala",
+      "Mistress of Scorn",
+      "Master of Spite"
+     ],
+     "note": "A random drop from the mini-bosses (72 hour respawn) and a frequent one from Innoruuk (about weekly, loc -65, -196, a raid target)."
+    },
+    {
+     "kind": "give",
+     "do": "Give Xanuusus the treant the emerald and the Refined Mithril Blade.",
+     "zone": "The Northern Plains of Karana",
+     "npc": "Xanuusus",
+     "give": [
+      "Shattered Emerald of Corruption",
+      "Refined Mithril Blade"
+     ],
+     "get": [
+      "Earthcaller"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Both weapons share every step up to Usbak the Old: Swiftwind is finished by Faelin in the Burning Wood, Earthcaller by Xanuusus in North Karana. The Plane of Hate emerald is the only Earthcaller-only requirement.",
+  "Faction gates: Telin Darkforest, Althele (amiable) and Keepers of the Art (amiable, for Alrik Farsight and Farios Elianos).",
+  "The Hole appears in eqldb as The Ruins of Old Paineel. The source notes that since that revamp Jaeil the Wretched despawns once he takes the bowl, so each attempt needs a fresh spawn.",
+  "The source page is the eqlwiki copy of the classic walkthrough; it records no Legends-specific changes to this quest."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Ranger Epic Quest",
+   "url": "https://eqlwiki.com/Ranger_Epic_Quest",
+   "revision": 162927,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Whether Jaeil the Wretched despawning on hand-in applies in EQL: the source credits it to the Old Paineel revamp, a live-EverQuest change.",
+  "Mairee Silentone step: the checklist goes straight to her with the Soulbound Hammer, while the long walkthrough first shows Kinlo examining and returning it.",
+  "Alrik Farsight's trigger phrase: one walkthrough uses 'How do you make an ancient bowl?', the dialogue section 'I seek an ancient type of bowl made by the elves of old.'",
+  "Essence tamer location: the short walkthrough says the fourth island of the 'Plane of Air', the long one Island Four of the Plane of Sky.",
+  "Kinlo Strongarm's zone: the checklist says North Kaladim, the walkthrough just Kaladim's Everhot Forge.",
+  "Whether a ranger can cast Dance of the Fireflies or needs a druid; the source only calls it a level 1 druid spell.",
+  "Which Plane of Hate mini-bosses drop the emerald in EQL; four are listed as confirmed in the source, from classic."
+ ]
+}

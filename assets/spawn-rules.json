@@ -1,0 +1,101 @@
+{
+ "note": "How creatures come back in EverQuest Legends. Transcribed, never parsed: nothing in a log states a respawn timer or a lockout, so every row here is somebody's assertion and carries evidence for it. eqlwiki is NOT a source — its respawn_time holds classic EverQuest values, which are a different game (Efreeti Lord Djarn is listed there at 22 minutes against an actual 6), and some of its pages staple a timer into free text where nothing watches for it. A row without evidence is a claim nobody can check.",
+
+ "default_seconds": 360,
+ "default_note": "Ordinary Legends respawns are about six minutes, near enough across the board. Stated once here rather than stamped onto every creature: it is a fact about the game, and writing it onto eleven hundred rows would manufacture eleven hundred observations out of one rule. A creature says only how it differs.",
+
+ "kinds": {
+  "timed": "On a timer. Takes default_seconds unless the row gives its own.",
+  "instanced": "In an instance, on a lockout. Seconds are meaningless and are dropped on ingest.",
+  "static": "Does not respawn because it does not die — a quest giver, a merchant. Distinct from a timer nobody has measured.",
+  "unknown": "Nobody has established which applies. Written down rather than defaulted, so 'we have not looked' and 'it is the ordinary timer' stay different answers."
+ },
+
+ "creatures": [
+  {
+   "creature": "Lord Nagafen",
+   "kind": "instanced",
+   "lockout": { "resets_weekday": 2, "daily_kills": 1 },
+   "evidence": "Raid target: instanced, weekly lockout resetting Tuesday, one daily kill on top. EQLDB-46.",
+   "note": "No respawn duration exists for this creature. The wiki's multi-day timer with variance describes classic EverQuest and is wrong here."
+  },
+  {
+   "creature": "Lady Vox",
+   "kind": "instanced",
+   "lockout": { "resets_weekday": 2, "daily_kills": 1 },
+   "evidence": "Raid target: instanced, weekly lockout resetting Tuesday, one daily kill on top. EQLDB-46.",
+   "note": "No respawn duration exists for this creature. The wiki's multi-day timer with variance describes classic EverQuest and is wrong here."
+  },
+  {
+   "creature": "Master Yael",
+   "kind": "instanced",
+   "lockout": { "resets_weekday": 2, "daily_kills": 1 },
+   "evidence": "Raid target: instanced, weekly lockout resetting Tuesday, one daily kill on top. EQLDB-46.",
+   "note": "No respawn duration exists for this creature. The wiki's multi-day timer with variance describes classic EverQuest and is wrong here."
+  },
+
+  {
+   "creature": "Efreeti Lord Djarn",
+   "kind": "timed",
+   "seconds": 360,
+   "evidence": "Observed at about six minutes. EQLDB-46 records this explicitly as the counter-example to the wiki, which lists 22 minutes.",
+   "note": "Carried with its own number rather than left to the default precisely because the wiki disagrees: a row that states 6 is a rebuttal, where an absent row would just be silence."
+  },
+
+  {
+   "creature": "Crusader Iktra",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Lady Shae",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Lokar To`Biath",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Pandos Flintside",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Pincia Brownloe",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Swin Blackeye",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+  {
+   "creature": "Trantor Everhot",
+   "kind": "static",
+   "evidence": "Quest NPC, friendly, never killed. EQLDB-46.",
+   "note": "On the coverage list because hammackj.com resolves it against eqlwiki, not because it is a mob."
+  },
+
+  {
+   "creature": "Drelzna",
+   "kind": "unknown",
+   "evidence": "",
+   "note": "Deliberately unknown rather than defaulted. The wiki delivered `Respawn: 18.5 minutes` stapled to the end of a Harmtouch entry in its free-text special list, which is a classic EverQuest number arriving through a field nothing was watching. Nobody here has timed it, and saying so is the honest record until somebody does."
+  },
+  {
+   "creature": "Skeleton L`rodd",
+   "kind": "unknown",
+   "evidence": "",
+   "note": "Same as Drelzna: the wiki carried `Spawn time approx. 4 minutes 30 seconds` in free text. Not adopted. Notably this one is close to the ordinary six minutes, which is exactly why a plausible-looking wiki number is the dangerous kind."
+  }
+ ]
+}

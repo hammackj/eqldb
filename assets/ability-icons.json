@@ -1,0 +1,471 @@
+{
+ "note": "Ability icon numbers read off the Actions window's own tooltips, one crop per ability, matched against the client's dragitem sheets by the same comparison match-item-icons.py uses. `score` is the correlation with the winning sheet icon and `gap` how far clear of the runner-up it finished.",
+ "source": "tools/match-ability-icons.py",
+ "sheets": "assets/spells-modern/spells",
+ "abilities": {
+  "bind_wound": {
+   "icon": 0,
+   "score": 0.9849,
+   "gap": 0.4149,
+   "crop": "eql_ability_bind_wound.png",
+   "box": [
+    50,
+    318,
+    40
+   ]
+  },
+  "channeler_stance": {
+   "icon": 2252,
+   "score": 0.9428,
+   "gap": 0.1667,
+   "crop": "eql_ability_channeler_stance.png",
+   "box": [
+    50,
+    189,
+    40
+   ]
+  },
+  "disband": {
+   "icon": 90,
+   "score": 0.852,
+   "gap": 0.284,
+   "crop": "eql_ability_disband.png",
+   "box": [
+    46,
+    362,
+    42
+   ]
+  },
+  "divine": {
+   "icon": 2254,
+   "score": 0.9758,
+   "gap": 0.0929,
+   "crop": "eql_ability_divine.png",
+   "box": [
+    46,
+    221,
+    40
+   ]
+  },
+  "fishing": {
+   "icon": 1402,
+   "score": 0.8753,
+   "gap": 0.2319,
+   "crop": "eql_ability_fishing.png",
+   "box": [
+    52,
+    255,
+    44
+   ]
+  },
+  "forage": {
+   "icon": 649,
+   "score": 0.9874,
+   "gap": 0.2936,
+   "crop": "eql_ability_forage.png",
+   "box": [
+    47,
+    298,
+    40
+   ]
+  },
+  "frenzy": {
+   "icon": 202,
+   "score": 0.9831,
+   "gap": 0.3879,
+   "crop": "eql_ability_frenzy.png",
+   "box": [
+    54,
+    270,
+    40
+   ]
+  },
+  "gather_party": {
+   "icon": 121,
+   "score": 0.9184,
+   "gap": 0.1422,
+   "crop": "eql_ability_gather_party.png",
+   "box": [
+    45,
+    343,
+    42
+   ]
+  },
+  "heroic_leap": {
+   "icon": 153,
+   "score": 0.9391,
+   "gap": 0.1206,
+   "crop": "eql_ability_heroic_leap.png",
+   "box": [
+    59,
+    162,
+    43
+   ]
+  },
+  "kick": {
+   "icon": 1010,
+   "score": 0.9555,
+   "gap": 0.431,
+   "crop": "eql_ability_kick.png",
+   "box": [
+    51,
+    300,
+    40
+   ]
+  },
+  "mage_hunter": {
+   "icon": 2246,
+   "score": 0.9721,
+   "gap": 0.2685,
+   "crop": "eql_ability_mage_hunter.png",
+   "box": [
+    49,
+    212,
+    40
+   ]
+  },
+  "melee": {
+   "icon": 50,
+   "score": 0.9686,
+   "gap": 0.3357,
+   "crop": "eql_ability_melee.png",
+   "box": [
+    48,
+    347,
+    40
+   ]
+  },
+  "mend": {
+   "icon": 103,
+   "score": 0.9826,
+   "gap": 0.168,
+   "crop": "eql_ability_mend.png",
+   "box": [
+    58,
+    289,
+    40
+   ]
+  },
+  "origin": {
+   "icon": 31,
+   "score": 0.9768,
+   "gap": 0.3384,
+   "crop": "eql_ability_origin.png",
+   "box": [
+    46,
+    256,
+    40
+   ]
+  },
+  "range": {
+   "icon": 184,
+   "score": 0.9797,
+   "gap": 0.2033,
+   "crop": "eql_ability_range.png",
+   "box": [
+    53,
+    431,
+    40
+   ]
+  },
+  "sense_heading": {
+   "icon": 79,
+   "score": 0.847,
+   "gap": 0.0939,
+   "crop": "eql_ability_sense_heading.png",
+   "box": [
+    48,
+    389,
+    43
+   ]
+  },
+  "bash": {
+   "icon": 98,
+   "picked": "hand",
+   "crop": "eql_ability_bash.png",
+   "matcher_said": {
+    "icon": 98,
+    "score": 0.8695,
+    "gap": 0.0191
+   }
+  },
+  "begging": {
+   "icon": 728,
+   "picked": "hand",
+   "crop": "eql_ability_begging.png",
+   "matcher_said": {
+    "icon": 509,
+    "score": 0.7692,
+    "gap": 0.0543
+   }
+  },
+  "empower": {
+   "icon": 2253,
+   "picked": "hand",
+   "crop": "eql_ability_empower.png",
+   "matcher_said": {
+    "icon": 2253,
+    "score": 0.977,
+    "gap": 0.0036
+   }
+  },
+  "inversion": {
+   "icon": 2257,
+   "picked": "hand",
+   "crop": "eql_ability_inversion.png",
+   "matcher_said": {
+    "icon": 2257,
+    "score": 0.9727,
+    "gap": 0.016
+   }
+  },
+  "slam": {
+   "icon": 101,
+   "picked": "hand",
+   "crop": "eql_ability_slam.png",
+   "matcher_said": {
+    "icon": 101,
+    "score": 0.7649,
+    "gap": 0.038
+   }
+  },
+  "walk": {
+   "icon": 142,
+   "picked": "hand",
+   "crop": "eql_ability_walk.png",
+   "matcher_said": {
+    "icon": 142,
+    "score": 0.7908,
+    "gap": 0.0412
+   }
+  },
+  "who": {
+   "icon": 93,
+   "picked": "hand",
+   "crop": "eql_ability_who.png",
+   "matcher_said": {
+    "icon": 93,
+    "score": 0.9439,
+    "gap": 0.0181
+   }
+  },
+  "arcane_mastery": {
+   "icon": 2260,
+   "picked": "hand",
+   "crop": "eql_ability_arcane_mastery.png",
+   "matcher_said": {
+    "icon": 553,
+    "score": 0.6824,
+    "gap": 0.1331
+   }
+  },
+  "balanced_stance": {
+   "icon": 2244,
+   "picked": "hand",
+   "crop": "eql_ability_balanced_stance.png",
+   "matcher_said": {
+    "icon": 1355,
+    "score": 0.7432,
+    "gap": 0.0225
+   }
+  },
+  "berserker_stance": {
+   "icon": 2248,
+   "picked": "hand",
+   "crop": "eql_ability_berserker_stance.png",
+   "matcher_said": {
+    "icon": 2248,
+    "score": 0.7998,
+    "gap": 0.0353
+   }
+  },
+  "camp": {
+   "icon": 100,
+   "picked": "hand",
+   "crop": "eql_ability_camp.png",
+   "matcher_said": {
+    "icon": 1371,
+    "score": 0.7725,
+    "gap": 0.118
+   }
+  },
+  "defense_stance": {
+   "icon": 2251,
+   "picked": "hand",
+   "crop": "eql_ability_defense_stance.png",
+   "matcher_said": {
+    "icon": 482,
+    "score": 0.6501,
+    "gap": 0.0713
+   }
+  },
+  "evasive_stance": {
+   "icon": 2245,
+   "picked": "hand",
+   "crop": "eql_ability_evasive_stance.png",
+   "matcher_said": {
+    "icon": 482,
+    "score": 0.7666,
+    "gap": 0.1094
+   }
+  },
+  "find": {
+   "icon": 106,
+   "picked": "hand",
+   "crop": "eql_ability_find.png",
+   "matcher_said": {
+    "icon": 1509,
+    "score": 0.6692,
+    "gap": 0.0321
+   }
+  },
+  "intimidation": {
+   "icon": 28,
+   "picked": "hand",
+   "crop": "eql_ability_intimidation.png",
+   "matcher_said": {
+    "icon": 547,
+    "score": 0.7996,
+    "gap": 0.129
+   }
+  },
+  "invite": {
+   "icon": 96,
+   "picked": "hand",
+   "crop": "eql_ability_invite.png",
+   "matcher_said": {
+    "icon": 1443,
+    "score": 0.7589,
+    "gap": 0.0165
+   }
+  },
+  "offense_stance": {
+   "icon": 2250,
+   "picked": "hand",
+   "crop": "eql_ability_offense_stance.png",
+   "crops_agreed": 2,
+   "matcher_said": {
+    "icon": 482,
+    "score": 0.7564,
+    "gap": 0.0087
+   }
+  },
+  "over_channel": {
+   "icon": 2255,
+   "picked": "hand",
+   "crop": "eql_ability_over_channel.png",
+   "matcher_said": {
+    "icon": 1322,
+    "score": 0.7137,
+    "gap": 0.0577
+   }
+  },
+  "quick_buff": {
+   "icon": 220,
+   "picked": "hand",
+   "crop": "eql_ability_quick_buff.png",
+   "matcher_said": {
+    "icon": 1347,
+    "score": 0.6522,
+    "gap": 0.0385
+   }
+  },
+  "ranged_stance": {
+   "icon": 2247,
+   "picked": "hand",
+   "crop": "eql_ability_ranged_stance.png",
+   "matcher_said": {
+    "icon": 1350,
+    "score": 0.7973,
+    "gap": 0.0121
+   }
+  },
+  "recover": {
+   "icon": 2258,
+   "picked": "hand",
+   "crop": "eql_ability_recover.png",
+   "matcher_said": {
+    "icon": 1347,
+    "score": 0.6324,
+    "gap": 0.0981
+   }
+  },
+  "striker_stance": {
+   "icon": 2249,
+   "picked": "hand",
+   "crop": "eql_ability_striker_stance.png",
+   "matcher_said": {
+    "icon": 1347,
+    "score": 0.7953,
+    "gap": 0.0707
+   }
+  },
+  "unyielding": {
+   "icon": 2261,
+   "picked": "hand",
+   "crop": "eql_ability_unyielding.png",
+   "matcher_said": {
+    "icon": 597,
+    "score": 0.5223,
+    "gap": 0.0246
+   }
+  },
+  "spell_blade": {
+   "icon": 2256,
+   "picked": "hand",
+   "crop": "eql_ability_spell_blade.png",
+   "matcher_said": {
+    "icon": 1766,
+    "score": 0.5702,
+    "gap": 0.0455
+   }
+  },
+  "inviolable": {
+   "icon": 2259,
+   "picked": "hand",
+   "crop": "eql_ability_inviolable.png",
+   "matcher_said": {
+    "icon": 555,
+    "score": 0.6346,
+    "gap": 0.0964
+   }
+  }
+ },
+ "refused": {
+  "disarm": {
+   "icon": 215,
+   "score": 0.7298,
+   "gap": 0.0136,
+   "crop": "eql_ability_disarm.png",
+   "box": [
+    34,
+    310,
+    31
+   ]
+  },
+  "cleave": {
+   "icon": 547,
+   "score": 0.8138,
+   "gap": 0.1081,
+   "crop": "eql_ability_cleave.png",
+   "box": [
+    53,
+    218,
+    38
+   ],
+   "refused": "Refused by eye, 12 Nov 2026 (EQLDB-108): the crop is a blade on red, icon 547 a pillar of light."
+  },
+  "yell": {
+   "icon": 1347,
+   "score": 0.8478,
+   "gap": 0.0462,
+   "crop": "eql_ability_yell.png",
+   "box": [
+    41,
+    452,
+    40
+   ],
+   "refused": "Refused by eye, 12 Nov 2026 (EQLDB-108): the crop is a pair of lips, icon 1347 a sheet of parchment."
+  }
+ }
+}

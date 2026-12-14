@@ -1,0 +1,50 @@
+
+# A copy of eqldb.json with the database pointed at a staging file, so a
+# A snapshot of the client's own expansion column, taken before
+assets/items/
+assets/maps/
+assets/spells/
+build/
+*.bundle.json
+deploy/deploy.env
+# and any other deployment's settings: they name hosts.
+deploy/deploy.*.env
+!deploy/deploy.env.example
+dev-uploads/
+eqldb-bundle.json
+# `eqldb-ingest --wiki-spells` overwrote it. Local, and large.
+eqldb.json
+eqldb.staging.json
+# images, extracted per installation, not redistributed here.
+# Item icon sheets, re-containered from a local client installation by
+# Names a host.
+# Names local client and log paths, and differs per machine.
+__pycache__/
+# rebuild can be diffed against the live one before it replaces it.
+spell-expansions.pre-wiki.sql
+*.sqlite
+*.sqlite.backup-*
+*.sqlite-shm
+*.sqlite-wal
+/target
+# tools/extract-item-icons.py. Same rule as the spell sheets: Daybreak's
+# tools/refresh.sh reads it; eqldb.example.json is the committed template.
+#
+# Anchored: unanchored, it also matched crates/eqldb-core/src/uploads/, and
+# uploads/state.rs was never committed. Every commit from 9c476e8 to
+# 71b4d5e failed to build from a clean checkout; found 23 Sep by building
+# one in a worktree.
+/uploads/
+
+# Per-contributor parser state, rebuilt from the uploads on every run.
+/work/
+
+# A local [patch] pointing the parser at ../eqlparser (see Cargo.toml). Never
+# committed: it rewrites Cargo.lock and the deploy refuses to build with it.
+.cargo/config.toml
+
+# tools/import-books.py draft output, edited by hand before `build`.
+books.draft.json
+
+# Real names to pseudonyms for tools/archive-dump.py; the map names the players.
+deploy/archive-names.json

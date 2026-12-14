@@ -1,0 +1,730 @@
+{
+ "name": "Staff of the Serpent",
+ "published": true,
+ "series": "Enchanter Epic",
+ "classes": [
+  "ENC"
+ ],
+ "reward": [
+  "Staff of the Serpent"
+ ],
+ "giver": "Stofo Olan",
+ "zone": "Erudin",
+ "level": "50+",
+ "story": "Stofo Olan in Erudin has a discovery to send to his teacher, Jeb Lumsed, but needs pen, ink and paper to copy it. Delivering the copy earns Jeb's Seal, which opens the four tests of the master enchanters: Modani (illusion), Mizzle (enlightenment), Nadia (charm) and Polzin (phantasm). Each test fills a sack with four components and returns one piece of a staff, and Jeb binds the four pieces into the Staff of the Serpent.",
+ "parts": [
+  {
+   "title": "Jeb's Seal",
+   "story": "Gather a pen, ink and paper for Stofo Olan's notes and carry them to Jeb Lumsed in Kunark.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Stofo Olan on the second floor of the Vasty Deep Inn and ask what he needs and who his teacher is.",
+     "zone": "Erudin",
+     "npc": "Stofo Olan",
+     "say": [
+      "What materials",
+      "Who is your teacher"
+     ],
+     "note": "You must be level 50 for him to respond."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Reania Jukle about the ink for an Empty Ink Vial.",
+     "zone": "The Qeynos Aqueduct System",
+     "npc": "Reania Jukle",
+     "say": [
+      "What ink of the dark?",
+      "Where can I find the Ink of the Dark?"
+     ],
+     "get": [
+      "Empty Ink Vial"
+     ],
+     "note": "Found in the temple area around 2030, -580; a Dark Elf illusion keeps the locals from attacking."
+    },
+    {
+     "kind": "give",
+     "do": "Charm a ghoul scribe and hand it the Empty Ink Vial.",
+     "zone": "The Ruins of Old Guk",
+     "npc": "a ghoul scribe",
+     "give": [
+      "Empty Ink Vial"
+     ],
+     "get": [
+      "Ink of the Dark"
+     ],
+     "note": "A rare spawn in the ghoul sage room near the executioner, on the dead side."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the ghoul arch magus.",
+     "kill": [
+      "the ghoul arch magus"
+     ],
+     "note": "Rare spawn on the dead side."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Shining Metallic Robes from the ghoul arch magus.",
+     "get": [
+      "Shining Metallic Robes"
+     ],
+     "note": "Rare drop."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Rilgor Plegnog in the Mines of Malfunction about the mechanical pen.",
+     "zone": "Ak'Anon",
+     "npc": "Rilgor Plegnog",
+     "say": [
+      "What Mechanical Pen"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Rilgor Plegnog the Shining Metallic Robes.",
+     "npc": "Rilgor Plegnog",
+     "give": [
+      "Shining Metallic Robes"
+     ],
+     "get": [
+      "Mechanical Pen"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Quill from an enchanter guild supply vendor.",
+     "get": [
+      "Quill"
+     ],
+     "note": "Most enchanter guild vendors carry it."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Piece of Parchment from the same kind of vendor.",
+     "get": [
+      "Piece of Parchment"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hail Chrislin Baker, then give her the quill and parchment; Thrackin Griften spawns.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Chrislin Baker",
+     "give": [
+      "Quill",
+      "Piece of Parchment"
+     ],
+     "get": [
+      "Bandit Sash"
+     ],
+     "note": "She stands near 1050, -1990."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Thrackin Griften.",
+     "kill": [
+      "Thrackin Griften"
+     ],
+     "note": "Appears near 880, -11570. Almost immune to magic; bring tanks and a healer."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the White Paper from Thrackin Griften.",
+     "get": [
+      "White Paper"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Stofo Olan the ink, pen and paper.",
+     "zone": "Erudin",
+     "npc": "Stofo Olan",
+     "give": [
+      "Ink of the Dark",
+      "Mechanical Pen",
+      "White Paper"
+     ],
+     "get": [
+      "Copy of Notes"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Copy of Notes to Jeb Lumsed, who wears the form of a sarnak imitator.",
+     "zone": "The Burning Wood",
+     "npc": "a sarnak imitator",
+     "give": [
+      "Copy of Notes"
+     ],
+     "get": [
+      "Jeb's Seal"
+     ],
+     "note": "Around -1200, -4000."
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Jeb about the four masters for hints to where each one hides.",
+     "npc": "a sarnak imitator",
+     "say": [
+      "Who are the four other masters",
+      "Who is Modani",
+      "Who is Mizzle",
+      "Who is Nadia",
+      "Who is Polzin"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test of Illusion",
+   "story": "Modani Qu`Loni wants four components for the 1st Piece of Staff.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Find Modani Qu`Loni in scorpikis form and show him Jeb's Seal; he hands it back.",
+     "zone": "The Overthere",
+     "npc": "Modani Qu`Loni",
+     "give": [
+      "Jeb's Seal"
+     ],
+     "get": [
+      "Jeb's Seal"
+     ],
+     "note": "Near +540, -940. Kill or have someone lead away the scorpikis around him first."
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Modani you are ready and ask him for a sack.",
+     "npc": "Modani Qu`Loni",
+     "say": [
+      "I am ready to collect them",
+      "I need a sack"
+     ],
+     "get": [
+      "Enchanters Sack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Vessel Drozlin in the shaman guild.",
+     "zone": "Cabilis",
+     "kill": [
+      "Vessel Drozlin"
+     ],
+     "note": "East Cabilis, near 591, -826, reached by swimming through the large pool and its tunnels. Mostly magic immune, has guards, and runs through a one-way door during the fight. Long respawn."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Xolion Rod from Vessel Drozlin.",
+     "get": [
+      "Xolion Rod"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Verina Tomb in the cleric guild.",
+     "zone": "Neriak - Third Gate",
+     "kill": [
+      "Verina Tomb"
+     ],
+     "note": "Level 60 cleric on no faction, so the guards will not help her. Respawn is 2 to 7 days and she is a known bottleneck."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot Innoruuk's Word from Verina Tomb.",
+     "get": [
+      "Innoruuk's Word"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Prince Selrach Di'zok deep in Chardok.",
+     "zone": "Chardok",
+     "kill": [
+      "Prince Selrach Di'zok"
+     ],
+     "note": "Level 61 warrior near -560, +1360; clearing the way needs a strong force."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Head of a Prince.",
+     "get": [
+      "Head of a Prince"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Head of a Prince to Joren Nobleheart in the magician guild.",
+     "zone": "Southern Felwithe",
+     "npc": "Joren Nobleheart",
+     "give": [
+      "Head of a Prince"
+     ],
+     "get": [
+      "Chalice of Kings"
+     ]
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the Large Muddy Sandals beside Brokk Boxtripper's hut.",
+     "zone": "Oggok",
+     "get": [
+      "Large Muddy Sandals"
+     ],
+     "note": "Brokk's hut is near 230, 380."
+    },
+    {
+     "kind": "give",
+     "do": "Give the sandals to Bozlum Blossom.",
+     "npc": "Bozlum Blossom",
+     "give": [
+      "Large Muddy Sandals"
+     ],
+     "get": [
+      "Scribbled Parchment"
+     ],
+     "note": "Near 540, 1150. Her dialogue is reported broken; the hand-in still works."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Scribbled Parchment to Brokk Boxtripper.",
+     "npc": "Brokk Boxtripper",
+     "give": [
+      "Scribbled Parchment"
+     ],
+     "get": [
+      "Gift to Bozlum"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Gift to Bozlum to Bozlum Blossom.",
+     "npc": "Bozlum Blossom",
+     "give": [
+      "Gift to Bozlum"
+     ],
+     "get": [
+      "Snow Blossoms"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four components in Modani's sack.",
+     "give": [
+      "Chalice of Kings",
+      "Xolion Rod",
+      "Snow Blossoms",
+      "Innoruuk's Word"
+     ],
+     "get": [
+      "Sack for Modani"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sack for Modani to Modani Qu`Loni.",
+     "zone": "The Overthere",
+     "npc": "Modani Qu`Loni",
+     "give": [
+      "Sack for Modani"
+     ],
+     "get": [
+      "1st Piece of Staff"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test of Enlightenment",
+   "story": "Mizzle Gepple asks for four objects, mostly timed ground spawns.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Show Jeb's Seal to Mizzle Gepple, disguised as Clockwork VIIX, and ask for a sack.",
+     "zone": "Ak'Anon",
+     "npc": "Clockwork VIIX",
+     "say": [
+      "I need a sack"
+     ],
+     "give": [
+      "Jeb's Seal"
+     ],
+     "get": [
+      "Jeb's Seal",
+      "Enchanters Sack"
+     ],
+     "note": "Near 2020, -520. Ask whether he is Mizzle to confirm."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Cazel, a named sand giant.",
+     "zone": "The Oasis of Marr",
+     "kill": [
+      "Cazel"
+     ],
+     "note": "Level 50 but regenerates fast and hits hard; two groups or one strong one."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Spoon from Cazel.",
+     "get": [
+      "Spoon"
+     ]
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up The One Key from the top of a small ledge.",
+     "zone": "The Overthere",
+     "get": [
+      "The One Key"
+     ],
+     "note": "Near -190, -380; spawns once a day. The boat from the Oasis dock comes here."
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the Lost Scroll from between the bed and the wall at the bottom of the crypt.",
+     "zone": "The Crypt of Dalnir",
+     "get": [
+      "Lost Scroll"
+     ],
+     "note": "Near -20, 50; spawns once a day. Only the goos see through invisibility."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Veeshan's Key from the Key Master on the first island.",
+     "zone": "The Plane of Sky",
+     "get": [
+      "Veeshan's Key"
+     ],
+     "note": "Needed to reach the quest room; skip if you already have one."
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the book Charm and Sacrifice from the table in the quest room.",
+     "get": [
+      "Charm and Sacrifice"
+     ],
+     "note": "Near 1300, 560; spawns once a day."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four objects in Mizzle's sack.",
+     "give": [
+      "Spoon",
+      "The One Key",
+      "Lost Scroll",
+      "Charm and Sacrifice"
+     ],
+     "get": [
+      "Sack for Mizzle"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sack for Mizzle to Clockwork VIIX.",
+     "zone": "Ak'Anon",
+     "npc": "Clockwork VIIX",
+     "give": [
+      "Sack for Mizzle"
+     ],
+     "get": [
+      "2nd Piece of Staff"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test of Charm",
+   "story": "Nadia Starfeast gives four dull gems, each to be handed to a particular charmed creature.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Show Jeb's Seal to Nadia Starfeast and ask for a sack.",
+     "zone": "Firiona Vie",
+     "npc": "Nadia Starfeast",
+     "say": [
+      "I need a sack"
+     ],
+     "give": [
+      "Jeb's Seal"
+     ],
+     "get": [
+      "Jeb's Seal",
+      "Enchanters Sack"
+     ],
+     "note": "Near -3870, 2525. If the outpost is hostile, raise faction by killing goblins in The Warsliks Woods."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Nadia about the gems and each stone in turn to receive all four.",
+     "npc": "Nadia Starfeast",
+     "say": [
+      "What gems?",
+      "What diamond?",
+      "What sapphire?",
+      "What ruby?",
+      "What emerald?"
+     ],
+     "get": [
+      "Dull Diamond",
+      "Dull Sapphire",
+      "Dull Ruby",
+      "Dull Emerald"
+     ],
+     "note": "She replaces a gem if a hand-in fails."
+    },
+    {
+     "kind": "give",
+     "do": "Charm the Spectral librarian and hand it the Dull Diamond.",
+     "zone": "Kaesora",
+     "npc": "Spectral librarian",
+     "give": [
+      "Dull Diamond"
+     ],
+     "get": [
+      "Enchanted Diamond"
+     ],
+     "note": "Rare spawn in the small library near 85, -415; clear placeholders until it appears. a frenzied gnawer there sees through invisibility versus undead. It then becomes an Enraged spectral librarian: mez or stun and leave, because killing it releases A Freed Soul mobs with heavy area damage."
+    },
+    {
+     "kind": "give",
+     "do": "Charm Felia Goldenwing and hand her the Dull Sapphire.",
+     "zone": "The Skyfire Mountains",
+     "npc": "Felia Goldenwing",
+     "give": [
+      "Dull Sapphire"
+     ],
+     "get": [
+      "Enchanted Sapphire"
+     ],
+     "note": "A tiny chromodac and rare spawn near the Burning Woods zone line. Keep her away from other mobs, which kill her."
+    },
+    {
+     "kind": "give",
+     "do": "Charm the Wraith of Jaxion and hand it the Dull Ruby.",
+     "zone": "The City of Mist",
+     "npc": "Wraith of Jaxion",
+     "give": [
+      "Dull Ruby"
+     ],
+     "get": [
+      "Enchanted Ruby"
+     ],
+     "note": "Rare spawn at the back of Neh'Ashiir's building near the reaver."
+    },
+    {
+     "kind": "give",
+     "do": "Charm Impaler Tzilug and hand him the Dull Emerald.",
+     "zone": "The Overthere",
+     "npc": "Impaler Tzilug",
+     "give": [
+      "Dull Emerald"
+     ],
+     "get": [
+      "Enchanted Emerald"
+     ],
+     "note": "In the temple toward Charasis: go left and down to a room near -27, 1359 with four defenders and a roamer on the ramp."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four enchanted gems in Nadia's sack.",
+     "give": [
+      "Enchanted Diamond",
+      "Enchanted Sapphire",
+      "Enchanted Ruby",
+      "Enchanted Emerald"
+     ],
+     "get": [
+      "Sack for Nadia"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sack for Nadia to Nadia Starfeast.",
+     "zone": "Firiona Vie",
+     "npc": "Nadia Starfeast",
+     "give": [
+      "Sack for Nadia"
+     ],
+     "get": [
+      "3rd Piece of Staff"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test of the Phantasm",
+   "story": "Polzin Mrid wants the remains of four powerful spirits and creatures.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Show Jeb's Seal to Polzin Mrid, say you are ready, and ask for a sack.",
+     "zone": "The Ruins of Old Paineel",
+     "npc": "Polzin Mrid",
+     "say": [
+      "I am ready for the test of the phantasm",
+      "I need a sack"
+     ],
+     "give": [
+      "Jeb's Seal"
+     ],
+     "get": [
+      "Jeb's Seal",
+      "Enchanters Sack"
+     ],
+     "note": "Near 210, -50. An elemental illusion plus Collaboration makes most non-rat, non-undead locals dubious."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Ghost of Kindle between the city and Master Yael's lair.",
+     "kill": [
+      "The Ghost of Kindle"
+     ],
+     "note": "Bring a couple of groups."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Essence of a Ghost.",
+     "get": [
+      "Essence of a Ghost"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Wraith of a Shissir in the Amygdalan temple.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Wraith of a Shissir"
+     ],
+     "note": "Easy itself; the hard part is breaking into Fear. Spawns every 5 to 7 days."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Head of the Serpent.",
+     "get": [
+      "Head of the Serpent"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill forsaken revenants, mainly in the north-east corner.",
+     "zone": "The Plane of Hate",
+     "kill": [
+      "a forsaken revenant"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Essence of a Vampire.",
+     "get": [
+      "Essence of a Vampire"
+     ],
+     "note": "Rare drop."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill The Tangrin, a rare gorilla warrior.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "The Tangrin"
+     ],
+     "note": "Near 3300, 2530; a couple of high-level groups."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Sands of the Mystics.",
+     "get": [
+      "Sands of the Mystics"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four remains in Polzin's sack.",
+     "give": [
+      "Head of the Serpent",
+      "Essence of a Ghost",
+      "Essence of a Vampire",
+      "Sands of the Mystics"
+     ],
+     "get": [
+      "Sack for Polzin"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sack for Polzin to Polzin Mrid.",
+     "zone": "The Ruins of Old Paineel",
+     "npc": "Polzin Mrid",
+     "give": [
+      "Sack for Polzin"
+     ],
+     "get": [
+      "4th Piece of Staff"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Staff of the Serpent",
+   "story": "Bind the four pieces and return to Jeb.",
+   "steps": [
+    {
+     "kind": "craft",
+     "do": "Combine the four pieces of staff in an empty sack.",
+     "give": [
+      "1st Piece of Staff",
+      "2nd Piece of Staff",
+      "3rd Piece of Staff",
+      "4th Piece of Staff"
+     ],
+     "get": [
+      "Bundle of Staves"
+     ],
+     "note": "If you have no spare sack, hand Jeb's Seal to any master again and ask for one."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Bundle of Staves to Jeb Lumsed.",
+     "zone": "The Burning Wood",
+     "npc": "a sarnak imitator",
+     "give": [
+      "Bundle of Staves"
+     ],
+     "get": [
+      "Staff of the Serpent"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Any master's sack combines any test's components: hand a master Jeb's Seal, take it back, and say 'I need a sack'. Jeb gives one too.",
+  "The four tests can be done in any order, though Jeb suggests Modani, Mizzle, Nadia, then Polzin.",
+  "Verina Tomb and Vessel Drozlin share long respawn windows and are the usual bottlenecks.",
+  "The source page shows no EverQuest Legends-specific change to this quest."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Enchanter Epic Quest",
+   "url": "https://eqlwiki.com/Enchanter_Epic_Quest",
+   "revision": 202463,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Level: the page header says 46+, but its checklist says Stofo Olan needs level 50.",
+  "The sack's item name: the checklist links Enchanters Sack, the walkthrough calls it an Enchanter's Bag.",
+  "Head of the Serpent's source: the checklists say Wraith of a Shissir, the walkthrough says a Spirit of Shissar on a 5 to 7 day timer.",
+  "Joren Nobleheart's zone: the source says the Felwithe magician guild; Southern Felwithe is assumed.",
+  "Whether Chrislin Baker needs a hail before the hand-in, and whether the Bandit Sash she returns is always given.",
+  "Bozlum Blossom's dialogue is reported broken; only the hand-ins are confirmed."
+ ]
+}

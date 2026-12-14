@@ -1,0 +1,196 @@
+label,string_id,kind,was,now
+2026-09-01-post-patch,15132,added,,Normal
+2026-09-01-post-patch,15133,added,,Dungeon Crawl
+2026-09-01-post-patch,15134,added,,Just like the open world version of this zone.
+2026-09-01-post-patch,15135,added,,Clear out the zone and you'll be rewarded for it.
+2026-09-01-post-patch,15136,added,,- Creatures respawn as usual.<BR>- Rare creatures appear at their normal rate.
+2026-09-01-post-patch,15137,added,,"- Nothing you kill will respawn naturally.<BR>- To finish, slay every rare creature and enough of the zone's original population.<BR>- You'll earn motes and experience, and anything you killed may add its loot and coin to the reward pool.<BR>- The easier the zone is for you, the smaller the payout.<BR>- Finish it and you get your instance charge back.<BR>- Rare creatures show up more often, and you'll see them on your map."
+2026-09-01-post-patch,15138,added,,Non-Respawning
+2026-09-01-post-patch,15139,added,,Creatures within this zone will not respawn when killed.
+2026-09-01-post-patch,15140,added,,- Creatures do not respawn when they are killed.<BR>- Rare creatures appear at a higher rate.
+2026-09-01-post-patch,419,added,,You cannot leave this instance while in combat.
+2026-09-09-post-patch,5532,added,,You %1 %B2(1).
+2026-09-22-post-patch,16111,added,,DTM
+2026-09-22-post-patch,16112,added,,DTM
+2026-09-25-post-patch,16111,changed,DTM,HDE
+2026-10-22-post-patch,15534,added,,", further upgrades require a beyond potential mote."
+2026-10-22-post-patch,15535,added,,", the item needs to be further upgraded before it can be combined with this powerful mote."
+2026-10-22-post-patch,16013,added,,Luclin
+2026-10-22-post-patch,16113,added,,"<c ""#FF0000"">Reincarnation</c> allows you to reset one race and three classes to level 1.<br><br>Reincarnating for the first time removes the hard caps on all seven primary stats (Strength, Stamina, Agility, Dexterity, Intelligence, Wisdom, and Charisma). These stats will instead be subject to a soft cap (diminishing returns), which increases with each additional reincarnation.<br><br>You will also gain one rank in the Reincarnation AA line tied to the race and classes you have chosen.<br><br>Your <c ""#FF0000"">%1</c> race will be set to level 1.<br>Your <c ""#FF0000"">%2</c> classes will be set to level 1.<br><br>Reminder: Any loadouts that share this race or these classes will be set to the lowest level of all four.<br><br>This action is <c ""#FF0000"">irreversible</c>. Click and hold the Confirm button for 5 seconds to proceed."
+2026-11-04-post-patch,15638,added,,You cease the arte.
+2026-11-04-post-patch,15639,added,,You cannot switch artes while casting!
+2026-11-04-post-patch,15640,added,,You begin to change your arte.
+2026-11-04-post-patch,15641,added,,You cannot change artes yet.
+2026-11-04-post-patch,15642,added,,You enact the triumvirate arte.
+2026-11-04-post-patch,15643,added,,Triumvirate
+2026-11-04-post-patch,15644,added,,You enact the summoner arte.
+2026-11-04-post-patch,15645,added,,Summoner
+2026-11-04-post-patch,15646,added,,You enact the unyielding defensive arte.
+2026-11-04-post-patch,15647,added,,Unyielding
+2026-11-04-post-patch,15648,added,,You assume a weapon affinity stance.
+2026-11-04-post-patch,15649,added,,Weapon Affinity
+2026-11-04-post-patch,15650,added,,You begin reciting the anchored invocation.
+2026-11-04-post-patch,15651,added,,Anchored
+2026-11-10-post-patch,16114,added,,"<c ""#FF0000"">Reincarnation</c> allows you to reset one race and three classes to level 1.<br><br>Reincarnating for the first time removes the hard caps on all seven primary stats (Strength, Stamina, Agility, Dexterity, Intelligence, Wisdom, and Charisma). These stats will instead be subject to a soft cap (diminishing returns), which increases with each additional reincarnation.<br><br>You will also gain one rank in the Reincarnation AA line tied to the race and classes you have chosen.<br><br>To proceed, you will need a <c ""#0000FF"">Token of Reincarnation</c>. You can acquire a token from an Adventure Merchant by handing them 3 Void-Touched Potentials, or you can purchase one off the Marketplace."
+2026-11-17-post-patch,16114,changed,"<c ""#FF0000"">Reincarnation</c> allows you to reset one race and three classes to level 1.<br><br>Reincarnating for the first time removes the hard caps on all seven primary stats (Strength, Stamina, Agility, Dexterity, Intelligence, Wisdom, and Charisma). These stats will instead be subject to a soft cap (diminishing returns), which increases with each additional reincarnation.<br><br>You will also gain one rank in the Reincarnation AA line tied to the race and classes you have chosen.<br><br>To proceed, you will need a <c ""#0000FF"">Token of Reincarnation</c>. You can acquire a token from an Adventure Merchant by handing them 3 Void-Touched Potentials, or you can purchase one off the Marketplace.","<c ""#FF0000"">Reincarnation</c> allows you to reset one race and three classes to level 1.<br><br>Reincarnating for the first time removes the hard caps on all seven primary stats (Strength, Stamina, Agility, Dexterity, Intelligence, Wisdom, and Charisma). These stats will instead be subject to a soft cap (diminishing returns), which increases with each additional reincarnation.<br><br>You will also gain one rank in the Reincarnation AA line tied to the race and classes you have chosen.<br><br>To proceed, you will need a <c ""#0000FF"">Token of Reincarnation</c>. You can acquire a token from any voidling by handing them 3 Void-Touched Potentials, or you can purchase one off the Marketplace."
+2026-12-01-post-patch,15141,added,,Forever
+2026-12-01-post-patch,15142,added,,%1 days
+2026-12-01-post-patch,15143,added,,Listings: %1 of %2 slots used
+2026-12-01-post-patch,15144,added,,"You receive %1 platinum for each one sold, after the %2 percent commission."
+2026-12-01-post-patch,15145,added,,The price times the quantity can't be more than %1 platinum.
+2026-12-01-post-patch,15146,added,,%1d %2h
+2026-12-01-post-patch,15147,added,,%1h %2m
+2026-12-01-post-patch,15148,added,,Pending
+2026-12-01-post-patch,15149,added,,Your item is now listed at the Auction House.
+2026-12-01-post-patch,15150,added,,Your listing has been taken down. The item is on its way to your parcels.
+2026-12-01-post-patch,15151,added,,Your listing's price has been changed.
+2026-12-01-post-patch,15152,added,,The Auction House is closed.
+2026-12-01-post-patch,15153,added,,The Auction House is unavailable right now. Please try again later.
+2026-12-01-post-patch,15154,added,,Please wait for your last Auction House request to finish.
+2026-12-01-post-patch,15155,added,,You must be at an Auction House merchant to do that.
+2026-12-01-post-patch,15156,added,,That item is no longer there.
+2026-12-01-post-patch,15157,added,,"That item can't be listed: it must be tradeable, not temporary, and allowed in storage."
+2026-12-01-post-patch,15158,added,,Containers must be empty before they can be listed.
+2026-12-01-post-patch,15159,added,,"The price must be at least 1 platinum, and the price times the quantity no more than %1 platinum."
+2026-12-01-post-patch,15160,added,,Choose how long to list the item for.
+2026-12-01-post-patch,15161,added,,You have reached your Auction House slot limit. You can purchase more slots to list additional items.
+2026-12-01-post-patch,15162,added,,That listing no longer exists.
+2026-12-01-post-patch,15163,added,,That listing isn't yours.
+2026-12-01-post-patch,15164,added,,That listing is waiting on a sale or a return. Please try again in a moment.
+2026-12-01-post-patch,15165,added,,The item couldn't be sent back to you. Please try again.
+2026-12-01-post-patch,15166,added,,Enter a price in platinum first.
+2026-12-01-post-patch,15167,added,,Select one of your listings first.
+2026-12-01-post-patch,15168,added,,Select an item from your inventory to list.
+2026-12-01-post-patch,15169,added,,There are currently %1 sellers with %2 items listed at the Auction House.
+2026-12-01-post-patch,15170,added,,Your search matched more listings than could be checked. Please narrow your search down by selecting more options.
+2026-12-01-post-patch,15171,added,,"To search, enter at least 3 letters of an item or seller name, or select a slot, stat, race, class or type."
+2026-12-01-post-patch,15172,added,,Search Results (cheapest first)
+2026-12-01-post-patch,15173,added,,Search Results (highest %1 first)
+2026-12-01-post-patch,15174,added,,You can't buy a listing made by a character on your own account.
+2026-12-01-post-patch,15175,added,,"That purchase costs %1 platinum, which you must be carrying in platinum coins. Gold, silver, copper and banked money can't be used."
+2026-12-01-post-patch,15176,added,,"Your Auction House listing of %1 x%2 sold for %3 platinum. After commission, %4 platinum has been sent to your parcels."
+2026-12-01-post-patch,15177,added,,"%1 told you, 'You can't carry that much coin. Spend or bank some, then come back for it.'"
+2026-12-01-post-patch,15178,added,,You can't carry that much more coin. Spend or bank some first.
+2026-12-01-post-patch,15179,added,,"Your coin couldn't be put back in your purse without going over the limit, so it is waiting in your parcels."
+2026-12-01-post-patch,15180,added,,"Players can no longer sell as traders. To sell an item, list it with an Auction House merchant."
+2026-12-01-post-patch,15181,added,,You have too many parcels waiting. Retrieve at least %1 of them before listing another item.
+2026-12-01-post-patch,15182,added,,Your listing has been taken down. The item is on its way to %1's parcels.
+2026-12-01-post-patch,15183,added,,"Your Auction House listing of %1 x%2 sold for %3 platinum. After commission, %4 platinum has been sent to %5's parcels."
+2026-12-01-post-patch,15700,added,,Consider Red
+2026-12-01-post-patch,15701,added,,Consider Yellow
+2026-12-01-post-patch,15702,added,,Consider White
+2026-12-01-post-patch,15703,added,,Consider Blue
+2026-12-01-post-patch,15704,added,,Consider Light Blue
+2026-12-01-post-patch,15705,added,,Consider Green
+2026-12-01-post-patch,15706,added,,Consider Gray
+2026-12-01-post-patch,15785,added,,You already have an active pet from that spell.
+2026-12-01-post-patch,15786,added,,You cannot summon a pet while in combat.
+2026-12-01-post-patch,15787,added,,You cannot charm while Bifurcation is active.
+2026-12-01-post-patch,15788,added,,You begin reciting the bifurcation invocation.
+2026-12-01-post-patch,15789,added,,Bifurcation
+2026-12-01-post-patch,15790,added,,"You cannot have more pets: you have %1, and the Summoner Arte allows %2."
+2026-12-01-post-patch,15791,added,,"You cannot have more pets: you have %1, and Bifurcation allows %2."
+2026-12-01-post-patch,15792,added,,"You cannot have more pets: you have %1, and your spells and abilities allow %2."
+2026-12-01-post-patch,15793,added,,"You cannot have more pets: you have %1, and you can have %2 (%3 from the Summoner Arte, %4 from your spells and abilities)."
+2026-12-01-post-patch,15794,added,,"You cannot have more pets: you have %1, and you can have %2 (%3 from Bifurcation, %4 from your spells and abilities)."
+2026-12-01-post-patch,15795,added,,You cannot have more than one charmed pet at a time.
+2026-12-01-post-patch,1582,changed,You will not be able to create an Iksar unless you get the Ruins of Kunark upgrade.,You will not be able to create an Iksar unless you get the Rulers of Kunark upgrade.
+2026-12-01-post-patch,15860,added,,You do not have enough health to convert. That would kill you.
+2026-12-01-post-patch,15861,added,,You do not have enough mana to convert.
+2026-12-01-post-patch,15862,added,,You do not have enough endurance to convert.
+2026-12-01-post-patch,15863,added,,You do not have enough mana or endurance to convert.
+2026-12-01-post-patch,15870,added,,You have completed the collection page %1.
+2026-12-01-post-patch,15871,added,,You have completed the collection chapter %1.
+2026-12-01-post-patch,15872,added,,You have completed the collection book %1.
+2026-12-08-post-patch,15873,added,,Your %1 has been returned to %2.
+2026-12-08-post-patch,15874,added,,Right click to return the Ornamentation to an Ornamentation Token.
+2026-12-08-post-patch,15877,added,,"The Ornamentation must rest free in your inventory, not affixed to your gear, before it can return to an Ornamentation Token."
+2026-12-08-post-patch,15878,added,,This chat window is now named %1. Its tabs keep their own names: use Rename Tab to rename one.
+2026-12-08-post-patch,15879,added,,Collections
+2026-12-08-post-patch,15880,added,,Items can only be taken out of collection books you own.
+2026-12-08-post-patch,15930,added,,By you
+2026-12-08-post-patch,15931,added,,To you
+2026-12-08-post-patch,15932,added,,By others
+2026-12-08-post-patch,15933,added,,By your pet
+2026-12-08-post-patch,15934,added,,all
+2026-12-08-post-patch,15935,added,,nothing
+2026-12-08-post-patch,15936,added,,%1 of %2
+2026-12-08-post-patch,15937,added,,Not shown
+2026-12-08-post-patch,15938,added,,Scroll Speed
+2026-12-08-post-patch,15939,added,,Hidden
+2026-12-08-post-patch,15940,added,,(hidden)
+2026-12-08-post-patch,15941,added,,Hide All
+2026-12-08-post-patch,15942,added,,Right-click for options
+2026-12-08-post-patch,15943,added,,(no anchors)
+2026-12-08-post-patch,15944,added,,Show All
+2026-12-08-post-patch,15945,added,,Over heads
+2026-12-08-post-patch,15946,added,,Floating text that none of your anchors shows will appear over heads.
+2026-12-08-post-patch,15947,added,,Floating text that none of your anchors shows will not be displayed.
+2026-12-08-post-patch,15948,added,,Floating text anchors are on.
+2026-12-08-post-patch,15949,added,,Floating text anchors are off. All floating text shows over heads; your anchors are kept.
+2026-12-08-post-patch,15950,added,,Rename...
+2026-12-08-post-patch,15951,added,,Show Here
+2026-12-08-post-patch,15952,added,,Text Starts At
+2026-12-08-post-patch,15953,added,,Text Movement
+2026-12-08-post-patch,15954,added,,Text Size
+2026-12-08-post-patch,15955,added,,Preview
+2026-12-08-post-patch,15956,added,,New Anchor
+2026-12-08-post-patch,15957,added,,Delete Anchor
+2026-12-08-post-patch,15958,added,,All Here
+2026-12-08-post-patch,15959,added,,None Here
+2026-12-08-post-patch,15960,added,,Center
+2026-12-08-post-patch,15961,added,,Top
+2026-12-08-post-patch,15962,added,,Bottom
+2026-12-08-post-patch,15963,added,,Left
+2026-12-08-post-patch,15964,added,,Right
+2026-12-08-post-patch,15965,added,,Burst
+2026-12-08-post-patch,15966,added,,Scroll Up
+2026-12-08-post-patch,15967,added,,Scroll Down
+2026-12-08-post-patch,15968,added,,Melee
+2026-12-08-post-patch,15969,added,,Melee Crits
+2026-12-08-post-patch,15970,added,,Spells
+2026-12-08-post-patch,15971,added,,Spell Crits
+2026-12-08-post-patch,15972,added,,DoTs
+2026-12-08-post-patch,15973,added,,DoT Crits
+2026-12-08-post-patch,15974,added,,Heals
+2026-12-08-post-patch,15975,added,,Heal Crits
+2026-12-08-post-patch,15976,added,,"Blocks, Parries, Misses"
+2026-12-08-post-patch,15977,added,,Resists
+2026-12-08-post-patch,15978,added,,"Fizzles, Interrupts, Out of Range"
+2026-12-08-post-patch,15979,added,,Skill-ups
+2026-12-08-post-patch,15980,added,,Level-ups
+2026-12-08-post-patch,15981,added,,Loot
+2026-12-08-post-patch,15982,added,,Sales
+2026-12-08-post-patch,15983,added,,Other Messages
+2026-12-08-post-patch,15984,added,,Done by You
+2026-12-08-post-patch,15985,added,,Done to You
+2026-12-08-post-patch,15986,added,,Done by Others
+2026-12-08-post-patch,15987,added,,Done by Your Pet
+2026-12-08-post-patch,15988,added,,General
+2026-12-08-post-patch,15989,added,,Anchor %1
+2026-12-08-post-patch,15991,added,,Anchor name:
+2026-12-08-post-patch,15992,added,,You already have the maximum number of floating text anchors.
+2026-12-08-post-patch,15993,added,,This UI skin has no floating text anchor window (FloatingTextAnchorWnd).
+2026-12-08-post-patch,15994,added,,"You have no floating text anchors. Use /fctanchors new or Options, Combat Text to add one."
+2026-12-08-post-patch,15995,added,,Removed all floating text anchors.
+2026-12-08-post-patch,15996,added,,All floating text shows over heads again.
+2026-12-08-post-patch,15997,added,,Floating text (%1) now shows in %2.
+2026-12-08-post-patch,15998,added,,"Usage: /fctanchors [on, off, fallback (on, off), edit, new, removeall, preview (count), assign (anchor number) (all, byyou, onyou, others, pet, general), overhead]"
+2026-12-08-post-patch,15999,added,,Toggle Floating Text Anchors
+2026-12-08-post-patch,16115,added,,You do not have an alias slot available.
+2026-12-08-post-patch,16116,added,,This character already has as many aliases as it can hold.
+2026-12-08-post-patch,16117,added,,The alias could not be created for this character. Please try again later.
+2026-12-08-post-patch,16118,added,,Your request could not be processed. Please try again.
+2026-12-08-post-patch,16119,added,,The server did not respond. Please try again.
+2026-12-08-post-patch,16120,added,,Create Alias
+2026-12-08-post-patch,16121,added,,Enter a name for your new alias.
+2026-12-08-post-patch,16122,added,,Submitting the name for approval. Please wait...
+2026-12-08-post-patch,16180,added,,Not owned
+2026-12-08-post-patch,16181,added,,Not usable by your current classes
+2026-12-08-post-patch,16182,added,,Requires level %1
+2026-12-08-post-patch,16183,added,,Not available on your current profile
+2026-12-08-post-patch,9266,changed,Increases by %1 per point of %2 up to %3,Increases by 1 per %1 points of %2 up to %3
+2026-12-08-post-patch,9268,changed,Increases by 1% per point of %1 up to %2,Increases by 1% per %1 points of %2 up to %3
+2026-12-09-post-patch,17046,added,,Collections window toggle
+2026-12-10-post-patch,15534,changed,", further upgrades require a beyond potential mote.",", further upgrades require a Void Fragment of the Beyond."
+2026-12-10-post-patch,15535,removed,", the item needs to be further upgraded before it can be combined with this powerful mote.",

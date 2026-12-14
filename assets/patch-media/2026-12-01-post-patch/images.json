@@ -1,0 +1,329 @@
+{
+ "loose": [
+  {
+   "what": "changed",
+   "icons": {
+    "family": "spell",
+    "cells": [
+     {
+      "icon": 2263,
+      "sheet": 63,
+      "row": 5,
+      "column": 1,
+      "what": "changed",
+      "before": "spell-icon-2263-before-679662b2.png",
+      "after": "spell-icon-2263-after-369aa2c2.png"
+     },
+     {
+      "icon": 2267,
+      "sheet": 63,
+      "row": 5,
+      "column": 5,
+      "what": "added",
+      "after": "spell-icon-2267-679662b2.png"
+     }
+    ]
+   },
+   "paths": [
+    "Textures/Alternate 1/Spells63.tga",
+    "Textures/Alternate 3/Spells63.tga",
+    "uifiles/default/Spells63.tga",
+    "uifiles/default_light/Spells63.tga"
+   ]
+  },
+  {
+   "what": "changed",
+   "before": "uifiles-default-eq-expansion-logos-tga-before.png",
+   "before_size": [
+    512,
+    512
+   ],
+   "after": "uifiles-default-eq-expansion-logos-tga-after.png",
+   "after_size": [
+    512,
+    512
+   ],
+   "paths": [
+    "uifiles/default/EQ_expansion_logos.tga",
+    "uifiles/default_light/EQ_expansion_logos.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-black-tga.png",
+   "after_size": [
+    4,
+    4
+   ],
+   "paths": [
+    "uifiles/default/black.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0001-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0001.tga",
+    "uifiles/default/collections/art/collection_art_0003.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0002-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0002.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0004-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0004.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0005-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0005.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0006-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0006.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0007-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0007.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0008-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0008.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0009-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0009.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0010-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0010.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0011-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0011.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0012-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0012.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0013-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0013.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0014-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0014.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0015-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0015.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0016-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0016.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0017-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0017.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0018-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0018.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0019-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0019.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-collections-art-collection-art-0020-tga.png",
+   "after_size": [
+    1024,
+    768
+   ],
+   "paths": [
+    "uifiles/default/collections/art/collection_art_0020.tga"
+   ]
+  },
+  {
+   "what": "added",
+   "after": "uifiles-default-pet-target-arrow-tga.png",
+   "after_size": [
+    14,
+    14
+   ],
+   "paths": [
+    "uifiles/default/pet_target_arrow.tga"
+   ]
+  },
+  {
+   "what": "changed",
+   "before": "uifiles-default-stoneui-pieces01-tga-before.png",
+   "before_size": [
+    256,
+    256
+   ],
+   "after": "uifiles-default-stoneui-pieces01-tga-after.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "paths": [
+    "uifiles/default/stoneui_pieces01.tga"
+   ]
+  },
+  {
+   "what": "changed",
+   "icons": {
+    "family": "spell",
+    "cells": [
+     {
+      "icon": 2263,
+      "sheet": 63,
+      "row": 5,
+      "column": 1,
+      "what": "changed",
+      "before": "spell-icon-2263-before-3767f709.png",
+      "after": "spell-icon-2263-after-abd46601.png"
+     },
+     {
+      "icon": 2267,
+      "sheet": 63,
+      "row": 5,
+      "column": 5,
+      "what": "added",
+      "after": "spell-icon-2267-05b2b2c9.png"
+     }
+    ]
+   },
+   "paths": [
+    "uifiles/default_modern/Spells63.tga"
+   ]
+  }
+ ],
+ "textures": []
+}

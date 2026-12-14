@@ -1,0 +1,886 @@
+{
+ "name": "Demi-Lich Skullcap",
+ "published": true,
+ "series": "Cabilis Necromancer",
+ "classes": [
+  "NEC"
+ ],
+ "reward": [
+  "Demi-Lich Skullcap"
+ ],
+ "giver": "Master Xydoz",
+ "zone": "Cabilis",
+ "level": "4+; the last ranks are level 45-50 content",
+ "story": "The Tower of Death ranks its necromancers by skullcap. Starting as an apprentice running errands with sarnak brains and tapestries, you climb through Dark Binder, Occultist, Revenant and Sorcerer by serving the masters of the tower and, through them, Emperor Vekin. A hermit then names you a full Necromancer, and the mysterious Ixpacan offers one last trial: a tome of reagents that calls up the Child of Charasis. Its remains earn the Demi-Lich Skullcap.",
+ "parts": [
+  {
+   "title": "Apprentice Skullcap - 1st Rank",
+   "story": "A first test for a new apprentice of the Tower of Death: sarnak hatchling brains.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: if you are not an Iksar, raise Brood of Kotiz faction to at least Amiable first.",
+     "zone": "The Warsliks Woods",
+     "note": "Classic advice: iksar bandits in Warsliks Woods give a little Brood of Kotiz faction each; an Iksar illusion also helps. High Amiable is the most the line ever asks for."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak hatchlings outside the Cabilis gate until you have four Sarnak Hatchling Brains.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak hatchling",
+     "get": [
+      "Sarnak Hatchling Brain x4"
+     ],
+     "kill": [
+      "a sarnak hatchling"
+     ],
+     "note": "Keep any Torn Tapestry and Ripped Tapestry they drop for rank 2, and any Forsaken Pariah Mask from iksar pariahs for rank 5."
+    },
+    {
+     "kind": "give",
+     "do": "Give the four brains to Master Xydoz in the necromancer guild.",
+     "zone": "Cabilis",
+     "npc": "Master Xydoz",
+     "give": [
+      "Sarnak Hatchling Brain x4"
+     ],
+     "get": [
+      "Apprentice Skullcap - 1st Rank"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Apprentice Skullcap - 2nd Rank",
+   "story": "Mend a destroyed tapestry for Master Xydoz.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Xydoz about the second rank skullcap.",
+     "npc": "Master Xydoz"
+    },
+    {
+     "kind": "loot",
+     "do": "Collect a Torn Tapestry and a Ripped Tapestry from sarnak hatchlings.",
+     "zone": "Lake of Ill Omen",
+     "get": [
+      "Torn Tapestry",
+      "Ripped Tapestry"
+     ],
+     "kill": [
+      "a sarnak hatchling"
+     ],
+     "note": "Classic: Klok Sargin in Lake of Ill Omen often sells both."
+    },
+    {
+     "kind": "craft",
+     "do": "Sew the two pieces together with tailoring to make a Mended Tapestry.",
+     "give": [
+      "Torn Tapestry",
+      "Ripped Tapestry"
+     ],
+     "get": [
+      "Mended Tapestry"
+     ],
+     "note": "Trivial reported at 23."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Mended Tapestry and your 1st Rank skullcap to Master Xydoz.",
+     "zone": "Cabilis",
+     "npc": "Master Xydoz",
+     "give": [
+      "Mended Tapestry",
+      "Apprentice Skullcap - 1st Rank"
+     ],
+     "get": [
+      "Apprentice Skullcap - 2nd Rank"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Apprentice Skullcap - 3rd Rank",
+   "story": "Preserve the brain of a sarnak crypt raider for Master Rixiz.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Rixiz about the third rank skullcap and take the glass canopic he gives you.",
+     "zone": "Cabilis",
+     "npc": "Master Rixiz"
+    },
+    {
+     "kind": "craft",
+     "do": "Smith Bone Granite Powder from two Bone Chips and a Pile of Granite Pebbles with a Forging Hammer at a forge.",
+     "give": [
+      "Bone Chips x2",
+      "Pile of Granite Pebbles",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Bone Granite Powder"
+     ],
+     "note": "The pebbles come from the Granite Pebbles quest in Cabilis. Trivial 21; the powder is temporary."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy Rubbing Alcohol from the mortician.",
+     "get": [
+      "Rubbing Alcohol"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Brew Embalming Fluid from two Bog Juice, the Bone Granite Powder and the Rubbing Alcohol.",
+     "give": [
+      "Bog Juice x2",
+      "Bone Granite Powder",
+      "Rubbing Alcohol"
+     ],
+     "get": [
+      "Embalming Fluid"
+     ],
+     "note": "Bog Juice is itself crafted. Trivial 21 or under."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill around the explorer tower until a sarnak crypt raider spawns, and loot its Sarnak Raider Brain.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak crypt raider",
+     "get": [
+      "Sarnak Raider Brain"
+     ],
+     "kill": [
+      "a sarnak crypt raider"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Put the Sarnak Raider Brain and Embalming Fluid in the glass canopic and combine.",
+     "give": [
+      "Sarnak Raider Brain",
+      "Embalming Fluid"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the sealed canopic and your 2nd Rank skullcap to Master Rixiz.",
+     "zone": "Cabilis",
+     "npc": "Master Rixiz",
+     "give": [
+      "Apprentice Skullcap - 2nd Rank"
+     ],
+     "get": [
+      "Apprentice Skullcap - 3rd Rank"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dark Binder Skullcap",
+   "story": "Fill Master Kyvix's brood sack with four components from across the outlands.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Talk to Master Kyvix and take the Brood Sack.",
+     "zone": "Cabilis",
+     "npc": "Master Kyvix",
+     "get": [
+      "Brood Sack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill man eating creepers for a Creeper Cabbage.",
+     "zone": "The Swamp of No Hope",
+     "get": [
+      "Creeper Cabbage"
+     ],
+     "kill": [
+      "a man eating creeper"
+     ],
+     "note": "It is food; do not let your character eat it."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill heartsting scorpions for a Scorpion Telson, the one carrying the Poison Bolt charge.",
+     "zone": "The Field of Bone",
+     "get": [
+      "Scorpion Telson"
+     ],
+     "kill": [
+      "a heartsting scorpion"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill skulking brutlings for Intact Brutling Choppers.",
+     "zone": "The Warsliks Woods",
+     "get": [
+      "Intact Brutling Choppers"
+     ],
+     "kill": [
+      "a skulking brutling"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill greater scalebones for a Cracked Femur.",
+     "zone": "Kurn's Tower",
+     "get": [
+      "Cracked Femur"
+     ],
+     "kill": [
+      "a greater scalebone"
+     ],
+     "note": "Also found in Lake of Ill Omen and The Field of Bone."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four components in the Brood Sack.",
+     "give": [
+      "Brood Sack",
+      "Creeper Cabbage",
+      "Scorpion Telson",
+      "Intact Brutling Choppers",
+      "Cracked Femur"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the filled sack and your 3rd Rank skullcap to Master Kyvix.",
+     "zone": "Cabilis",
+     "npc": "Master Kyvix",
+     "give": [
+      "Apprentice Skullcap - 3rd Rank"
+     ],
+     "get": [
+      "Dark Binder Skullcap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Occultist Skullcap",
+   "story": "Kyvix's true mission: a disguised agent named Ryx at the dark elf outpost, and a journal held at its bank.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Kyvix about the [true mission].",
+     "npc": "Master Kyvix",
+     "say": [
+      "true mission"
+     ],
+     "get": [
+      "Spectacle"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy Green Death Rum.",
+     "zone": "Cabilis",
+     "get": [
+      "Green Death Rum"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an iksar pariah for a Forsaken Pariah Mask.",
+     "zone": "Lake of Ill Omen",
+     "get": [
+      "Forsaken Pariah Mask"
+     ],
+     "kill": [
+      "an iksar pariah"
+     ],
+     "note": "Also in The Warsliks Woods and The Swamp of No Hope; it always drops."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill forest giant evergreens for an Evergreen Ivy Ringband.",
+     "zone": "The Warsliks Woods",
+     "get": [
+      "Evergreen Ivy Ringband"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Spectacle to Ryx, disguised as a skeleton worker on the westernmost boat at the outpost.",
+     "zone": "The Overthere",
+     "npc": "Ryx",
+     "give": [
+      "Spectacle"
+     ],
+     "note": "He does not answer hails and cons indifferent. Levitate down into the boat."
+    },
+    {
+     "kind": "give",
+     "do": "Give Ryx the Green Death Rum, Forsaken Pariah Mask and Evergreen Ivy Ringband.",
+     "npc": "Ryx",
+     "give": [
+      "Green Death Rum",
+      "Forsaken Pariah Mask",
+      "Evergreen Ivy Ringband"
+     ],
+     "get": [
+      "Metal Key"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "In the evening, after the general leaves the outpost bank, give the Metal Key to the Tin Banker Assistant.",
+     "npc": "Tin Banker Assistant",
+     "give": [
+      "Metal Key"
+     ],
+     "get": [
+      "A Journal"
+     ],
+     "note": "Classic: level 20 or higher."
+    },
+    {
+     "kind": "give",
+     "do": "Give A Journal and your Dark Binder Skullcap to Master Kyvix.",
+     "zone": "Cabilis",
+     "npc": "Master Kyvix",
+     "give": [
+      "A Journal",
+      "Dark Binder Skullcap"
+     ],
+     "get": [
+      "Occultist Skullcap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Revenant Skullcap",
+   "story": "Rebuild the two halves of the Kor Sha candlestick.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Keeper Rott [I am the chosen occultist].",
+     "zone": "Cabilis",
+     "npc": "Keeper Rott",
+     "say": [
+      "I am the chosen occultist"
+     ],
+     "note": "Needs high Amiable with Brood of Kotiz."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak revenants in the sarnak fort for the Stem of Candlestick.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak revenant",
+     "get": [
+      "Stem of Candlestick"
+     ],
+     "kill": [
+      "a sarnak revenant"
+     ],
+     "note": "Only the stem drops here; the revenants' note points to the foot."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a halfling swashbuckler in the northeast fields for a Stein.",
+     "zone": "Firiona Vie",
+     "npc": "a halfling swashbuckler",
+     "get": [
+      "Stein"
+     ],
+     "kill": [
+      "a halfling swashbuckler"
+     ],
+     "note": "Classic: around +2200, -1700."
+    },
+    {
+     "kind": "give",
+     "do": "At night, ask Grype [what candlestick], then give him the Stein.",
+     "zone": "Cabilis",
+     "npc": "Grype",
+     "say": [
+      "what candlestick"
+     ],
+     "give": [
+      "Stein"
+     ],
+     "get": [
+      "Foot of Candlestick"
+     ],
+     "note": "Classic: top floor of a building south-west of the shaman guild."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Stem of Candlestick, Foot of Candlestick and your Occultist Skullcap to Master Kyvix.",
+     "npc": "Master Kyvix",
+     "give": [
+      "Stem of Candlestick",
+      "Foot of Candlestick",
+      "Occultist Skullcap"
+     ],
+     "get": [
+      "Revenant Skullcap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sorcerer Skullcap",
+   "story": "Finish a scepter for the Emperor at the forge of Dalnir.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Harbinger Glosk [I am the new revenant] and take the Unfinished Scepter.",
+     "zone": "Cabilis",
+     "npc": "Harbinger Glosk",
+     "say": [
+      "I am the new revenant"
+     ],
+     "get": [
+      "Unfinished Scepter"
+     ],
+     "note": "Needs Kindly with Brood of Kotiz."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill burynai slaves for the Eye of RokGus.",
+     "zone": "The Mines of Nurga",
+     "get": [
+      "Eye of RokGus"
+     ],
+     "kill": [
+      "a burynai slave"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak gem oracles for the Gem of Yet to Come.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak gem oracle",
+     "get": [
+      "Gem of Yet to Come"
+     ],
+     "kill": [
+      "a sarnak gem oracle"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Red Eye Jack for the Jewel of Ganak.",
+     "zone": "Firiona Vie",
+     "npc": "Red Eye Jack",
+     "get": [
+      "Jewel of Ganak"
+     ],
+     "kill": [
+      "Red Eye Jack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a greater charbone for a Shiny Emerald.",
+     "zone": "The Emerald Jungle",
+     "get": [
+      "Shiny Emerald"
+     ],
+     "kill": [
+      "a greater charbone"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an undead blacksmith on the third level for the Forge Hammer of Dalnir.",
+     "zone": "The Crypt of Dalnir",
+     "npc": "an undead blacksmith",
+     "get": [
+      "Forge Hammer of Dalnir"
+     ],
+     "kill": [
+      "an undead blacksmith"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the scepter, the four gems and the hammer in the always-works forge on the third level.",
+     "give": [
+      "Unfinished Scepter",
+      "Eye of RokGus",
+      "Gem of Yet to Come",
+      "Jewel of Ganak",
+      "Shiny Emerald",
+      "Forge Hammer of Dalnir"
+     ],
+     "get": [
+      "Scepter of Emperor Vekin"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Scepter of Emperor Vekin to Harbinger Glosk.",
+     "zone": "Cabilis",
+     "npc": "Harbinger Glosk",
+     "give": [
+      "Scepter of Emperor Vekin"
+     ],
+     "get": [
+      "Sorcerer Skullcap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Necromancer Skullcap",
+   "story": "Assemble a barbed whip for the hermit who serves as a necromancer guildmaster.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Chief RokGus for a Flaxen Lock of Hair.",
+     "zone": "The Temple of Droga",
+     "npc": "Chief RokGus",
+     "get": [
+      "Flaxen Lock of Hair"
+     ],
+     "kill": [
+      "Chief RokGus"
+     ],
+     "note": "Rare drop. On later classic servers he moved to a goblin cave in Frontier Mountains; keep a Green Goblin Skin and Mt. Death Mineral Salts from there for the last part."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a wulfware lonewolf in the east of the zone for a Yellow Whip.",
+     "zone": "The Dreadlands",
+     "npc": "a wulfware lonewolf",
+     "get": [
+      "Yellow Whip"
+     ],
+     "kill": [
+      "a wulfware lonewolf"
+     ],
+     "note": "Rare, with no fixed spawn; a tracker helps."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill iksar tomb raiders in the northwest for Venril the Chief.",
+     "zone": "The Emerald Jungle",
+     "get": [
+      "Venril the Chief"
+     ],
+     "kill": [
+      "an iksar tomb raider"
+     ],
+     "note": "Temporary item. Severilous spawns in this area."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy an Emerald from a jewelcrafting merchant.",
+     "get": [
+      "Emerald"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Emerald to Dom K'Perl in the outpost.",
+     "zone": "The Overthere",
+     "npc": "Dom K'Perl",
+     "give": [
+      "Emerald"
+     ],
+     "get": [
+      "Before Green"
+     ],
+     "note": "Tradeable, so a friend can make the hand-in if you are kill-on-sight there."
+    },
+    {
+     "kind": "give",
+     "do": "Kill in the library until a tortured librarian appears, then give it Venril the Chief and Before Green.",
+     "zone": "Kaesora",
+     "npc": "a tortured librarian",
+     "give": [
+      "Venril the Chief",
+      "Before Green"
+     ],
+     "get": [
+      "Large Tassel Bookmark"
+     ],
+     "note": "Works at dubious Brood of Kotiz."
+    },
+    {
+     "kind": "talk",
+     "do": "Say [great sorcerer] to an Iksar Hermit.",
+     "zone": "Cabilis",
+     "npc": "an Iksar Hermit",
+     "say": [
+      "great sorcerer"
+     ],
+     "get": [
+      "Flaxen Hilt"
+     ],
+     "note": "Needs high Amiable with Brood of Kotiz."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Large Tassel Bookmark, Flaxen Lock of Hair and Yellow Whip in the Flaxen Hilt.",
+     "give": [
+      "Flaxen Hilt",
+      "Large Tassel Bookmark",
+      "Flaxen Lock of Hair",
+      "Yellow Whip"
+     ],
+     "get": [
+      "Barb Scaled Whip"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Barb Scaled Whip and your Sorcerer Skullcap to an Iksar Hermit.",
+     "npc": "an Iksar Hermit",
+     "give": [
+      "Barb Scaled Whip",
+      "Sorcerer Skullcap"
+     ],
+     "get": [
+      "Necromancer Skullcap"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Demi-Lich Skullcap",
+   "story": "Prove your art to Ixpacan, fill his tome, and destroy the Child of Charasis.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill sepulcher skeletons for a Brittle Bone.",
+     "zone": "The Howling Stones",
+     "get": [
+      "Brittle Bone"
+     ],
+     "kill": [
+      "a sepulcher skeleton"
+     ],
+     "note": "Charasis needs its own key quest."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an angered spirit for a Poisoned Soul.",
+     "zone": "The Emerald Jungle",
+     "get": [
+      "Poisoned Soul"
+     ],
+     "kill": [
+      "an angered spirit"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a lava walker in the lava near the druid ring for a Fiery Orb.",
+     "zone": "The Skyfire Mountains",
+     "get": [
+      "Fiery Orb"
+     ],
+     "kill": [
+      "a lava walker"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Get a Blue Slumber Fungus from myconids.",
+     "zone": "The Ruins of Sebilis",
+     "get": [
+      "Blue Slumber Fungus"
+     ],
+     "note": "Rare drop; also a ground spawn at the faerie camp in The Lesser Faydark. Tradeable."
+    },
+    {
+     "kind": "loot",
+     "do": "Get an Essence of Rathe.",
+     "get": [
+      "Essence of Rathe"
+     ],
+     "note": "Random world drop; tradeable."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblins for a Green Goblin Skin and Mt. Death Mineral Salts.",
+     "zone": "Frontier Mountains",
+     "get": [
+      "Green Goblin Skin",
+      "Mt. Death Mineral Salts"
+     ],
+     "note": "Also The Temple of Droga and The Mines of Nurga."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill spirocs for Spiroc Bone Dust.",
+     "zone": "Timorous Deep",
+     "get": [
+      "Spiroc Bone Dust"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Marinda Flockwings for Pure Essence.",
+     "zone": "Firiona Vie",
+     "npc": "Marinda Flockwings",
+     "get": [
+      "Pure Essence"
+     ],
+     "kill": [
+      "Marinda Flockwings"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a rogue marauder for a Rogue Marauder's Head.",
+     "zone": "Trakanon's Teeth",
+     "npc": "a rogue marauder",
+     "get": [
+      "Rogue Marauder's Head"
+     ],
+     "kill": [
+      "a rogue marauder"
+     ],
+     "note": "Roughly a 2-hour respawn."
+    },
+    {
+     "kind": "give",
+     "do": "Give your Necromancer Skullcap to Ixpacan as proof; he returns it.",
+     "zone": "The Overthere",
+     "npc": "Ixpacan",
+     "give": [
+      "Necromancer Skullcap"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Ixpacan you will [collect these items].",
+     "npc": "Ixpacan",
+     "say": [
+      "collect these items"
+     ],
+     "get": [
+      "Ixpacan's Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Rogue Marauder's Head to Harbinger Glosk.",
+     "zone": "Cabilis",
+     "npc": "Harbinger Glosk",
+     "give": [
+      "Rogue Marauder's Head"
+     ],
+     "get": [
+      "Glosk's Sack"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the six reagents in Glosk's Sack.",
+     "give": [
+      "Glosk's Sack",
+      "Blue Slumber Fungus",
+      "Essence of Rathe",
+      "Green Goblin Skin",
+      "Mt. Death Mineral Salts",
+      "Spiroc Bone Dust",
+      "Pure Essence"
+     ],
+     "get": [
+      "Gem of Reflection"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Brittle Bone, Poisoned Soul, Fiery Orb and Gem of Reflection in Ixpacan's Tome.",
+     "give": [
+      "Brittle Bone",
+      "Poisoned Soul",
+      "Fiery Orb",
+      "Gem of Reflection"
+     ],
+     "get": [
+      "Ixpacan's Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the finished Ixpacan's Tome to Ixpacan; the Child of Charasis appears.",
+     "zone": "The Overthere",
+     "npc": "Ixpacan",
+     "give": [
+      "Ixpacan's Tome"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Child of Charasis and loot its remains.",
+     "get": [
+      "Child of Charasis Remains"
+     ],
+     "kill": [
+      "Child of Charasis"
+     ],
+     "note": "Level 50, hits for 150+, about 10,500 hit points."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Child of Charasis Remains to Ixpacan.",
+     "npc": "Ixpacan",
+     "give": [
+      "Child of Charasis Remains"
+     ],
+     "get": [
+      "Demi-Lich Skullcap"
+     ],
+     "note": "You keep the Necromancer Skullcap."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "EverQuest Legends ties this line to the Necromancer class rather than the Iksar race. The governing faction is Brood of Kotiz: Amiable for rank 1, high Amiable for rank 6 and the hermit, and Kindly for Harbinger Glosk in rank 7.",
+  "EverQuest Legends says most players do a penance quest at their guild hall first.",
+  "Cabilis is one city in EverQuest Legends; classic sources place the necromancers in the Tower of Death in West Cabilis and Grype in East Cabilis.",
+  "Ranks 1 to 7 follow the EverQuest Legends wiki page (a classic-era text, which has no rank 8 or 9 walkthrough); ranks 8 and 9 follow EQProgression."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Necromancer Skullcap Quests",
+   "url": "https://eqlwiki.com/Necromancer_Skullcap_Quests",
+   "revision": 124899,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EQProgression: Demi Lich Skullcap Quest #1",
+   "url": "https://www.eqprogression.com/demi-lich-skullcap-quest-1/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EQProgression: Demi Lich Skullcap Quest #8",
+   "url": "https://www.eqprogression.com/demi-lich-skullcap-quest-8/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EQProgression: Demi Lich Skullcap Quest #9",
+   "url": "https://www.eqprogression.com/demi-lich-skullcap-quest-9/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Which penance quest EverQuest Legends asks for, and how much Brood of Kotiz faction a non-Iksar needs in practice.",
+  "Locations of Master Xydoz, Master Rixiz, Master Kyvix, Keeper Rott, Harbinger Glosk, Grype and an Iksar Hermit in the rebuilt single-city Cabilis.",
+  "Item names the sources do not give: the glass canopic and its sealed result (rank 3), the filled brood sack (rank 4).",
+  "Whether Harbinger Glosk also takes the Revenant Skullcap in rank 7; the wiki mentions only the scepter.",
+  "Chief RokGus's spawn: Temple of Droga in classic, a Frontier Mountains cave on later servers; eqldb lists him in The Temple of Droga.",
+  "Rank 8 and 9 drop rates and respawns (Yellow Whip, Pure Essence, Rogue Marauder's Head) are single-author reports.",
+  "Revamped Kunark zones in EverQuest Legends may move every named spawn listed here.",
+  "The final item is spelled Demi-Lich Skullcap by EverQuest Legends and Demi Lich Skullcap by EQProgression."
+ ]
+}

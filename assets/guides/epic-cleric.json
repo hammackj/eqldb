@@ -1,0 +1,333 @@
+{
+ "name": "Water Sprinkler of Nem Ankh",
+ "published": true,
+ "series": "Cleric Epic",
+ "classes": [
+  "CLR"
+ ],
+ "reward": [
+  "Water Sprinkler of Nem Ankh"
+ ],
+ "giver": "Shmendrik Lavawalker",
+ "zone": "Lake Rathetear",
+ "level": "46+",
+ "story": "The Triumvirate of Water's missionaries are fighting the Plasmatic Priesthood, fanatics of Fennin Ro who are stirring up goblin wars and summoning fire lords. Working with Natasha Whitewater and the high priest Omat Vastsea in Timorous Deep, you unmask the priesthood's agents one by one and earn three orbs: Frozen Water, Clear Water and Vapor. The trail ends with Zordak Ragefire, who is really an exiled dragon. Jhassad Oceanson merges the orbs and the Avatar of Water grants the sprinkler.",
+ "parts": [
+  {
+   "title": "Orb of Frozen Water",
+   "story": "Expose Shmendrik Lavawalker as a servant of the Tyrant of Fire, then destroy the plasmatic priest who is turning the Fire Peak goblins on the Riptides.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Lord Bergurgle and loot his crown.",
+     "zone": "Lake Rathetear",
+     "kill": [
+      "Lord Bergurgle"
+     ],
+     "get": [
+      "Lord Bergurgle's Crown"
+     ],
+     "note": "Rare spawn (about 29 minutes, with a placeholder) in the tower of the underwater goblin cave, around 2800, 150. About level 40 and casts Complete Heal; bring Enduring Breath and friends for the adds."
+    },
+    {
+     "kind": "camp",
+     "do": "Wait at Shmendrik Lavawalker's spawn point and hail him.",
+     "npc": "Shmendrik Lavawalker",
+     "note": "Around 3600, 0. He spawns about every 3 hours and is only level 30, so others may kill him if you are not there."
+    },
+    {
+     "kind": "give",
+     "do": "Give Lord Bergurgle's Crown to Shmendrik Lavawalker; Natasha Whitewater spawns nearby and turns on him.",
+     "npc": "Shmendrik Lavawalker",
+     "give": [
+      "Lord Bergurgle's Crown"
+     ],
+     "get": [
+      "Oil of Fennin Ro"
+     ],
+     "note": "The Oil of Fennin Ro is not used later. Natasha leaves about 5 minutes after appearing unless she is in combat, so be ready for the next three steps."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Shmendrik Lavawalker (Natasha joins in); a spirit of flame rises from his corpse.",
+     "kill": [
+      "Shmendrik Lavawalker"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a spirit of flame and loot the Damaged Goblin Crown.",
+     "kill": [
+      "a spirit of flame"
+     ],
+     "get": [
+      "Damaged Goblin Crown"
+     ],
+     "note": "Level 40, about 3,300 hit points. Keep Natasha out of the fight with root, mesmerize or similar without killing her: if she lands the killing blow the corpse can vanish. Alternative: kill Shmendrik once without the crown to farm the Damaged Goblin Crown first, then hand him Lord Bergurgle's Crown on a later spawn."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Damaged Goblin Crown to Natasha Whitewater.",
+     "npc": "Natasha Whitewater",
+     "give": [
+      "Damaged Goblin Crown"
+     ],
+     "get": [
+      "Ornate Sea Shell"
+     ],
+     "note": "Clear any aggro you built on her first, or she will not trade."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Ornate Sea Shell to Omat Vastsea.",
+     "zone": "Timorous Deep",
+     "npc": "Omat Vastsea",
+     "give": [
+      "Ornate Sea Shell"
+     ],
+     "get": [
+      "Coral Statue of Tarew"
+     ],
+     "note": "In the inn of the hidden paradise area, around -11567, -2227: enter the cave at -11530, -3728, then the inner entrance at -11336, -1307. Asking who the Triumvirate are gives the background."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Coral Statue of Tarew to a seeker; he transforms into a plasmatic priest and attacks.",
+     "zone": "The Temple of Solusek Ro",
+     "npc": "a seeker",
+     "give": [
+      "Coral Statue of Tarew"
+     ],
+     "note": "Upper level around 326, 38, 29. Present from 9 AM to 9 PM game time."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a plasmatic priest and loot the Blood Soaked Plasmatic Priest Robe.",
+     "kill": [
+      "a plasmatic priest"
+     ],
+     "get": [
+      "Blood Soaked Plasmatic Priest Robe"
+     ],
+     "note": "Level 55, roughly 12,000-13,000 hit points; casts Complete Heal, Tremor, Annul Magic and Reckoning. Pull him to the zone line first: his area Tremor makes the temple keepers attack him, and if they take the kill the corpse is lost."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lord Gimblox and loot his signet ring before going back to Omat.",
+     "zone": "Solusek's Eye",
+     "kill": [
+      "Lord Gimblox"
+     ],
+     "get": [
+      "Lord Gimblox's Signet Ring"
+     ],
+     "note": "Level 30 rare spawn on a placeholder (18-19 minutes), around -796, -366. Have the ring in hand before the next turn-in, because Natasha appears right after it and soon leaves."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Blood Soaked Plasmatic Priest Robe to Omat Vastsea.",
+     "zone": "Timorous Deep",
+     "npc": "Omat Vastsea",
+     "give": [
+      "Blood Soaked Plasmatic Priest Robe"
+     ],
+     "get": [
+      "Orb of Frozen Water"
+     ],
+     "note": "Natasha Whitewater spawns inside the inn."
+    }
+   ]
+  },
+  {
+   "title": "Orb of Clear Water",
+   "story": "Stop the sarnak-assisted summoning of the fire lord Ixiblat Fer and bring proof of who arranged it.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Lord Gimblox's Signet Ring to Natasha Whitewater in the inn.",
+     "npc": "Natasha Whitewater",
+     "give": [
+      "Lord Gimblox's Signet Ring"
+     ],
+     "get": [
+      "Ornate Sea Shell"
+     ],
+     "note": "This is a second, different Ornate Sea Shell. Natasha despawns after this trade."
+    },
+    {
+     "kind": "give",
+     "do": "Give the second Ornate Sea Shell to Naxot Deepwater; Ixiblat Fer spawns.",
+     "zone": "The Burning Wood",
+     "npc": "Naxot Deepwater",
+     "give": [
+      "Ornate Sea Shell"
+     ],
+     "get": [
+      "Message to Natasha"
+     ],
+     "note": "Around 3400, -2150, present from 6 PM to 6 AM game time. Keep the Message to Natasha for the Orb of Vapor."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Ixiblat Fer and loot the Sceptre of Ixiblat Fer.",
+     "kill": [
+      "Ixiblat Fer"
+     ],
+     "get": [
+      "Sceptre of Ixiblat Fer"
+     ],
+     "note": "Level 62 fire elemental at about -2000, 1500, over 32,000 hit points, hits up to 575 and casts a 300-point fire area spell. Use cold and magic; he counts as summoned. He runs and regenerates quickly at low health. The sceptre always drops."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Overking Bathezid and loot the Singed Scroll.",
+     "zone": "Chardok",
+     "kill": [
+      "Overking Bathezid"
+     ],
+     "get": [
+      "Singed Scroll"
+     ],
+     "note": "Level 63 sarnak in the royal area; needs a raid. Casts a 500-point area spell, Complete Heal, Gravity Flux and Gate. At his spawn avoid pulling the Queen; Gravity Flux can bring the upstairs mobs. The scroll always drops."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sceptre of Ixiblat Fer and the Singed Scroll to Omat Vastsea.",
+     "zone": "Timorous Deep",
+     "npc": "Omat Vastsea",
+     "give": [
+      "Sceptre of Ixiblat Fer",
+      "Singed Scroll"
+     ],
+     "get": [
+      "Orb of Clear Water"
+     ],
+     "note": "Natasha Whitewater spawns in the inn again."
+    }
+   ]
+  },
+  {
+   "title": "Orb of Vapor",
+   "story": "The scroll was signed by Zordak Ragefire. Natasha's enchanted pearl reveals him as the exiled dragon Zordakalicus.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Message to Natasha to Natasha Whitewater.",
+     "npc": "Natasha Whitewater",
+     "give": [
+      "Message to Natasha"
+     ],
+     "get": [
+      "Shimmering Pearl"
+     ],
+     "note": "She does not despawn after this trade."
+    },
+    {
+     "kind": "talk",
+     "do": "Find Zordak Ragefire at the back of the dragon's lair and speak with him.",
+     "zone": "Nagafen's Lair",
+     "npc": "Zordak Ragefire",
+     "note": "Natasha's instructions are to speak with him before presenting the pearl. Waiting for him to spawn is the slowest part of the quest."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Shimmering Pearl to Zordak Ragefire; he attacks.",
+     "npc": "Zordak Ragefire",
+     "give": [
+      "Shimmering Pearl"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Zordak Ragefire, then kill Zordakalicus Ragefire, his dragon form, and loot the heart.",
+     "kill": [
+      "Zordak Ragefire",
+      "Zordakalicus Ragefire"
+     ],
+     "get": [
+      "Heart of Zordak Ragefire"
+     ],
+     "note": "Zordakalicus is a Lord Nagafen clone that does not banish players above level 52; use Nagafen tactics."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Heart of Zordak Ragefire to Omat Vastsea, but only when you are ready for the final turn-in.",
+     "zone": "Timorous Deep",
+     "npc": "Omat Vastsea",
+     "give": [
+      "Heart of Zordak Ragefire"
+     ],
+     "get": [
+      "Orb of Vapor"
+     ],
+     "note": "This spawns Jhassad Oceanson on the shore below."
+    }
+   ]
+  },
+  {
+   "title": "Orb of the Triumvirate",
+   "story": "Jhassad merges the three orbs and the Avatar of Water decides your fate.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the three orbs to Jhassad Oceanson on the shore; the Avatar of Water spawns.",
+     "npc": "Jhassad Oceanson",
+     "give": [
+      "Orb of Frozen Water",
+      "Orb of Clear Water",
+      "Orb of Vapor"
+     ],
+     "get": [
+      "Orb of the Triumvirate"
+     ]
+    },
+    {
+     "kind": "wait",
+     "do": "Wait for the Avatar of Water to finish its walk along the shore and stop beside Jhassad.",
+     "npc": "Avatar of Water",
+     "note": "Turning in while it is still roaming reportedly gives no experience. It does not answer hails."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Orb of the Triumvirate to the Avatar of Water.",
+     "npc": "Avatar of Water",
+     "give": [
+      "Orb of the Triumvirate"
+     ],
+     "get": [
+      "Water Sprinkler of Nem Ankh"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The eqlwiki page records no EQL-specific changes; its walkthrough is classic EverQuest material, and the Natasha despawn on the signet-ring turn-in cites a December 2014 live-EQ patch.",
+  "The eqlwiki page carries an empty EQL raid-rules block for Ragefire in Nagafen's Lair (translocate, run speed, engagement location all blank), so the Zordakalicus fight may fall under EQL raid rules.",
+  "Natasha Whitewater appears three times (Lake Rathetear, then twice in the Timorous Deep inn) and leaves after about 5 minutes when not fighting; have the next item ready before each turn-in that spawns her.",
+  "The sprinkler can be equipped at 46, but its click (a corpse summon that restores 96% of lost experience) needs level 50."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Cleric Epic Quest",
+   "url": "https://eqlwiki.com/Cleric_Epic_Quest",
+   "revision": 202131,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Who kills Shmendrik: the checklist says the player kills him; the walkthrough says Natasha does.",
+  "Statue name: the checklist says Coral Statue of Tarew, the dialogue section Coral Statue of Tarew Marr.",
+  "The pearl: the wiki links a page named 'Shimmering Pearl*'; eqldb has only a plain Shimmering Pearl, which may be the ordinary gem rather than the quest item.",
+  "Order at Zordak: the checklist says the pearl makes him repop as Zordakalicus; the walkthrough says Zordak attacks and Zordakalicus spawns when he dies.",
+  "Lord Gimblox timer is given as both 18 and 19 minutes; a plasmatic priest's hit points as both 12,000 and 13,000.",
+  "Keywords for Zordak Ragefire, if any, are not recorded."
+ ]
+}

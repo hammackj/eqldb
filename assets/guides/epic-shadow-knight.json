@@ -1,0 +1,579 @@
+{
+ "name": "Innoruuk's Curse",
+ "published": true,
+ "series": "Shadow Knight Epic",
+ "classes": [
+  "SHD"
+ ],
+ "reward": [
+  "Innoruuk's Curse"
+ ],
+ "giver": "Kurron Ni",
+ "zone": "The Overthere",
+ "level": "46+",
+ "story": "The dying grave lord Duriek Bloodpool wants to corrupt the holy blade Ghoulbane into a weapon of Innoruuk, and needs you to gather three other swords and a sheath to do it. His research points you to Lhranc, a cursed lich in the City of Mist who will forge Innoruuk's Curse if you bring him a heart, a head and a will taken through a dark ritual. The ritual has you free a prisoner in the Hole, kill the priestess Kyrenna and the risen mummy of her beloved Glohnor, and finally betray and kill Lhranc himself. Nearly every hand-in requires an indifferent con, so carry a way to hide or go invisible.",
+ "parts": [
+  {
+   "title": "The Letter to Duriek",
+   "story": "An optional opening: a rogue swindles you out of armor and coin, and his corpse carries a letter that introduces you to Duriek.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: Hail Kurron Ni at the Overthere outpost and agree to prove yourself.",
+     "zone": "The Overthere",
+     "npc": "Kurron Ni",
+     "say": [
+      "What do you seek",
+      "I am worthy",
+      "Agreed"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Complete the Darkforge armor quest for the breastplate.",
+     "get": [
+      "Darkforge Breastplate"
+     ],
+     "note": "See the eqlwiki Darkforge Armor Quests page."
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Complete the Darkforge armor quest for the greaves.",
+     "get": [
+      "Darkforge Greaves"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Complete the Darkforge armor quest for the helm.",
+     "get": [
+      "Darkforge Helm"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Hand Kurron Ni the three Darkforge pieces and 900 platinum.",
+     "zone": "The Overthere",
+     "npc": "Kurron Ni",
+     "give": [
+      "Darkforge Breastplate",
+      "Darkforge Greaves",
+      "Darkforge Helm"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: Ask Kurron Ni about his mission, then kill him when he turns on you.",
+     "npc": "Kurron Ni",
+     "say": [
+      "What mission"
+     ],
+     "kill": [
+      "Kurron Ni"
+     ],
+     "note": "Level 55 rogue, resists nearly everything except disease and poison DoTs and the lure line; one 50+ group."
+    },
+    {
+     "kind": "loot",
+     "do": "Optional: Loot the letter from Kurron Ni's corpse.",
+     "get": [
+      "Letter to Duriek"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Dusty Tome",
+   "story": "Also optional: become Duriek's new apprentice and recover the sealed tome that tells him how to corrupt the Ghoulbane.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Optional: Give the letter to Duriek Bloodpool in Paineel, then offer to replace his apprentice.",
+     "zone": "Paineel",
+     "npc": "Duriek Bloodpool",
+     "give": [
+      "Letter to Duriek"
+     ],
+     "say": [
+      "What apprentice",
+      "I will replace him"
+     ],
+     "note": "He gives nothing back for the letter."
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Ask Smaka for a bottle of cough elixir and pay him 1000 platinum.",
+     "zone": "Neriak - Foreign Quarter",
+     "npc": "Smaka",
+     "say": [
+      "I need a bottle of cough elixir"
+     ],
+     "get": [
+      "Cough Elixir"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Give the Cough Elixir to Duriek and ask where his apprentice was searching.",
+     "zone": "Paineel",
+     "npc": "Duriek Bloodpool",
+     "give": [
+      "Cough Elixir"
+     ],
+     "say": [
+      "Where was he searching"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: Kill a ratman guard in the jail area of the Hole.",
+     "zone": "The Ruins of Old Paineel",
+     "kill": [
+      "a ratman guard"
+     ],
+     "note": "They patrol with ratman warriors; level 55 warriors, about two 50+ groups."
+    },
+    {
+     "kind": "loot",
+     "do": "Optional: Loot the Dusty Tome from the ratman guard.",
+     "get": [
+      "Dusty Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Give the Dusty Tome to Duriek and ask what items he needs.",
+     "zone": "Paineel",
+     "npc": "Duriek Bloodpool",
+     "give": [
+      "Dusty Tome"
+     ],
+     "say": [
+      "What items"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Corrupted Ghoulbane",
+   "story": "Gather the Ghoulbane, two dark blades and a specially made sheath, and have Duriek fuse them into the Corrupted Ghoulbane.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill the froglok shin lord in Upper Guk.",
+     "zone": "The City of Guk",
+     "kill": [
+      "the froglok shin lord"
+     ],
+     "note": "The Ghoulbane can also be earned through the Sword of Nobility (Ghoulbane) quest."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Ghoulbane.",
+     "get": [
+      "Ghoulbane"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Fear golems Fright, Dread or Terror in the Plane of Fear.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Fright",
+      "Dread",
+      "Terror"
+     ],
+     "note": "Before the Fear revamp this dropped from Cazic-Thule instead; it is a rare drop."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot Soul Leech, Dark Sword of Blood.",
+     "get": [
+      "Soul Leech, Dark Sword of Blood"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Hunt monsters in the Plane of Sky until one drops the Blade of Abrogation.",
+     "zone": "The Plane of Sky"
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Blade of Abrogation.",
+     "get": [
+      "Blade of Abrogation"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Teydar in the evil guild area of the Qeynos Aqueducts and ask whether he can make a decrepit sheath.",
+     "zone": "The Qeynos Aqueduct System",
+     "npc": "Teydar",
+     "say": [
+      "Can you fashion a decrepit sheath"
+     ],
+     "note": "He stands just north-east of point 8b on the common aqueduct map."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Rharzar, a named drake in the Rathe Mountains.",
+     "zone": "The Rathe Mountains",
+     "kill": [
+      "Rharzar"
+     ],
+     "note": "Level 55 cleric that heals itself and resists most spells; plan on two 50+ groups (a level 60 shaman has soloed it with root and slow)."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Drake Spine from Rharzar.",
+     "get": [
+      "Drake Spine"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill ashenbone drakes in the Plane of Hate.",
+     "zone": "The Plane of Hate",
+     "kill": [
+      "an ashenbone drake"
+     ],
+     "note": "Level 51-53 and highly magic resistant."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot a Decrepit Hide from an ashenbone drake.",
+     "get": [
+      "Decrepit Hide"
+     ],
+     "note": "Not every drake carries one."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Platinum Bar.",
+     "get": [
+      "Platinum Bar"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Have an enchanter enchant the Platinum Bar.",
+     "give": [
+      "Platinum Bar"
+     ],
+     "get": [
+      "Enchanted Platinum Bar"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Teydar the Drake Spine, Decrepit Hide and Enchanted Platinum Bar.",
+     "zone": "The Qeynos Aqueduct System",
+     "npc": "Teydar",
+     "give": [
+      "Drake Spine",
+      "Decrepit Hide",
+      "Enchanted Platinum Bar"
+     ],
+     "get": [
+      "Decrepit Sheath"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost. Feign Death does not work here; use Hide."
+    },
+    {
+     "kind": "give",
+     "do": "Give Duriek the Ghoulbane, Soul Leech, Blade of Abrogation and Decrepit Sheath.",
+     "zone": "Paineel",
+     "npc": "Duriek Bloodpool",
+     "give": [
+      "Ghoulbane",
+      "Soul Leech, Dark Sword of Blood",
+      "Blade of Abrogation",
+      "Decrepit Sheath"
+     ],
+     "get": [
+      "Corrupted Ghoulbane"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost. Duriek dies after the hand-in and sends you to Lhranc."
+    }
+   ]
+  },
+  {
+   "title": "The Dark Shroud",
+   "story": "Lhranc asks for the heart of an innocent, the head of the valiant and the will of Innoruuk. Start the ritual: get a Soulcase, free Caradon and kill Kyrenna, and trade her blood for the Dark Shroud.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: Hail Lhranc in the City of Mist and ask about his curse and its cure.",
+     "zone": "The City of Mist",
+     "npc": "Lhranc",
+     "say": [
+      "What curse",
+      "What is the cure"
+     ],
+     "note": "He is a ghost in the centre room beyond the wall around the castle moat."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Knarthenne Skurl near the docks and ask about the heart of an innocent.",
+     "zone": "Toxxulia Forest",
+     "npc": "Knarthenne Skurl",
+     "say": [
+      "What heart of an innocent"
+     ],
+     "get": [
+      "Soulcase"
+     ],
+     "note": "Around -5, +1145."
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: Hail Marl Kastane, claim the will of Innoruuk and ask about the prophecy.",
+     "zone": "Kerra Isle",
+     "npc": "Marl Kastane",
+     "say": [
+      "I have the will of Innoruuk",
+      "What prophecy"
+     ],
+     "get": [
+      "Seal of Kastane"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Give the Seal of Kastane to Gerot Kastane, past the elevator in Paineel.",
+     "zone": "Paineel",
+     "npc": "Gerot Kastane",
+     "give": [
+      "Seal of Kastane"
+     ],
+     "get": [
+      "Note to Marl"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: Give the Note to Marl back to Marl Kastane and hear out the story of Lhranc and Kyrenna.",
+     "zone": "Kerra Isle",
+     "npc": "Marl Kastane",
+     "give": [
+      "Note to Marl"
+     ],
+     "say": [
+      "What prophecy",
+      "What became of Lhranc",
+      "Who is the one",
+      "What curse",
+      "What prediction",
+      "What secret plan",
+      "I will complete the ritual"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Caradon in a jail cell in the Hole and ask about Kyrenna.",
+     "zone": "The Ruins of Old Paineel",
+     "npc": "Caradon",
+     "say": [
+      "Who is Kyrenna",
+      "Where is Kyrenna"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill mimics, which look like chests, in the city bank area of the Hole.",
+     "kill": [
+      "a mimic"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot a Cell Key from a mimic.",
+     "get": [
+      "Cell Key"
+     ],
+     "note": "A fairly common drop."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Cell Key to Caradon.",
+     "npc": "Caradon",
+     "give": [
+      "Cell Key"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost. Caradon and Kyrenna both attack once the key is handed over."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Kyrenna, avoiding killing Caradon if you can.",
+     "kill": [
+      "Kyrenna"
+     ],
+     "note": "Both are level 55 (Caradon a paladin, Kyrenna a cleric); the source suggests one to two 50+ groups."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the blood and heart from Kyrenna.",
+     "get": [
+      "Blood of Kyrenna",
+      "Heart of Kyrenna"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Blood of Kyrenna to Marl Kastane.",
+     "zone": "Kerra Isle",
+     "npc": "Marl Kastane",
+     "give": [
+      "Blood of Kyrenna"
+     ],
+     "get": [
+      "Dark Shroud"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost. Be hidden, not feigned."
+    }
+   ]
+  },
+  {
+   "title": "Lhranc's Coin",
+   "story": "Use the shroud to raise and destroy Glohnor's mummy, turn its remains into the head and the will, complete the heart, and give everything to Lhranc, who must then be killed.",
+   "steps": [
+    {
+     "kind": "camp",
+     "do": "Find the Ghost of Glohnor in the ghost area of the Hole.",
+     "zone": "The Ruins of Old Paineel",
+     "npc": "Ghost of Glohnor",
+     "note": "A rare spawn; expect to wait."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Dark Shroud to the Ghost of Glohnor.",
+     "npc": "Ghost of Glohnor",
+     "give": [
+      "Dark Shroud"
+     ],
+     "note": "Con indifferent first; Invisibility versus Undead works here. The ghost despawns and the mummy comes up from the basement."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Mummy of Glohnor.",
+     "kill": [
+      "Mummy of Glohnor"
+     ],
+     "note": "Level 55-56 warrior, resists everything but lure spells; a balanced 54+ group can manage it."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the head and wrappings from the mummy.",
+     "get": [
+      "Head of Glohnor",
+      "Glohnor Wrappings"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Head of Glohnor to Gerot Kastane.",
+     "zone": "Paineel",
+     "npc": "Gerot Kastane",
+     "give": [
+      "Head of Glohnor"
+     ],
+     "get": [
+      "Head of the Valiant"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Glohnor Wrappings to Marl Kastane.",
+     "zone": "Kerra Isle",
+     "npc": "Marl Kastane",
+     "give": [
+      "Glohnor Wrappings"
+     ],
+     "get": [
+      "Will of Innoruuk"
+     ],
+     "note": "Make sure the NPC cons indifferent (open the trade window, then Hide, Invisibility or Invisibility versus Undead) before you press Trade, or the items are lost."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Heart of Kyrenna in the Soulcase.",
+     "give": [
+      "Heart of Kyrenna"
+     ],
+     "get": [
+      "Heart of the Innocent"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Lhranc the Corrupted Ghoulbane, Heart of the Innocent, Head of the Valiant and Will of Innoruuk.",
+     "zone": "The City of Mist",
+     "npc": "Lhranc",
+     "give": [
+      "Corrupted Ghoulbane",
+      "Heart of the Innocent",
+      "Head of the Valiant",
+      "Will of Innoruuk"
+     ],
+     "get": [
+      "Lhranc's Coin"
+     ],
+     "note": "Con indifferent first; have someone cast Invisibility versus Undead on you before pressing Trade. Lhranc then returns in living form and attacks."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lhranc.",
+     "kill": [
+      "Lhranc"
+     ],
+     "note": "A level 60-63 shadow knight with a large health pool, repeated Harm Touch and a damage proc; cannot be mezzed or slowed. Sources ask for three to six groups. If you wipe, he does not despawn."
+    },
+    {
+     "kind": "give",
+     "do": "Give Lhranc's Coin to the Marl Kastane who appears just outside Lhranc's building.",
+     "npc": "Marl Kastane",
+     "give": [
+      "Lhranc's Coin"
+     ],
+     "get": [
+      "Innoruuk's Curse"
+     ],
+     "note": "This Marl spawns only when Lhranc dies; do not miss him."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Before every hand-in, open the trade window and make sure the NPC cons indifferent (Hide, Invisibility, or Invisibility versus Undead for Glohnor and Lhranc). An NPC that does not con indifferent keeps the items and gives nothing.",
+  "The first two parts (Kurron Ni's letter and Duriek's tome) are not required; you can start by collecting the four blades for Duriek.",
+  "Soul Leech, Dark Sword of Blood now drops from the Plane of Fear golems Fright, Dread and Terror; before the Fear revamp it came from Cazic-Thule.",
+  "Corrupted Ghoulbane, Head of the Valiant and Will of Innoruuk are also listed as rewards on the wiki; all three are consumed by the final hand-in to Lhranc."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Shadow Knight Epic Quest",
+   "url": "https://eqlwiki.com/Shadow_Knight_Epic_Quest",
+   "revision": 202547,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "The token from Lhranc is called Lhranc's Token in the wiki checklist and Lhranc's Coin in its walkthrough; neither name is in eqldb.",
+  "The wiki disagrees on how Innoruuk's Curse is obtained: the short walkthrough says it drops from Lhranc, the checklist and long walkthrough say the Marl Kastane who appears after Lhranc dies gives it for the coin.",
+  "Whether Cazic-Thule still drops Soul Leech in EQL, or only Fright, Dread and Terror.",
+  "Blade of Abrogation zone: the checklist says Plane of Sky, one walkthrough paragraph says Plane of Air; which mobs drop it is not stated.",
+  "Marl Kastane's location: the checklist says Kerra Isle, the long walkthrough gives Toxxulia Forest at +115, +2135.",
+  "Whether the optional Seal of Kastane and Note to Marl exchange is needed before Marl will take the Blood of Kyrenna.",
+  "Lhranc's level (60 or 63) and the force needed (three to six groups) differ between walkthroughs.",
+  "The froglok shin lord is placed in Upper Guk; eqldb records it in The City of Guk, which is assumed to be the same zone.",
+  "The Hole is mapped to eqldb's The Ruins of Old Paineel (where eqldb has ratman warriors)."
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "old": "2026-09-15-post-patch",
+ "new": "2026-09-22-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6176888,
+   "size_after": 6176888,
+   "said": [
+    "built Sep 21 2026 19:38:02 (was Sep 14 2026 14:11:22)",
+    "14 strings added, 15 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-09-22 02:44 UTC (was 2026-09-14 21:17 UTC)",
+    "2 strings added, 3 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 168045,
+   "size_after": 168056,
+   "said": []
+  },
+  {
+   "path": "Resources/Faction/FactionBaseData.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4302,
+   "size_after": 4325,
+   "said": [
+    "1 faction added: Faction723 (723)"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionWindowCategoryAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1513,
+   "size_after": 1521,
+   "said": [
+    "1 faction filed in the faction window: Faction723 (723)"
+   ]
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20198,
+   "size_after": 20229,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9831885,
+   "size_after": 9832114,
+   "said": [
+    "2 database strings added, 6 changed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "Outgoing ranged damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill. When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance. Bonus damage from critical hits and similar effects do not cost endurance.",
+    "Your Loadout Swap could not be completed because some equipment could not be removed. Please make space in your inventory and try again."
+   ],
+   "text_removed": [
+    ".\\defaults.ini",
+    "Attack Timer",
+    "Mana Tick Timer",
+    "Your range attack has no minimum distance, gains a 25% accuracy bonus, and can double and triple attack. Every point of damage consumes endurance, with a reduction based on your strategy skill."
+   ],
+   "change": "changed",
+   "size_before": 15535224,
+   "size_after": 15553656,
+   "said": [
+    "built Sep 21 2026 19:35:29 (was Sep 14 2026 14:08:49)",
+    "169 strings added, 202 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1675896,
+   "size_after": 1678456,
+   "said": [
+    "signed 2026-09-22 02:45 UTC (was 2026-09-14 21:18 UTC)",
+    "48 strings added, 36 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 456331,
+   "size_after": 456353,
+   "said": [
+    "2 strings added"
+   ]
+  },
+  {
+   "path": "racedata.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 158168,
+   "size_after": 158168,
+   "said": [
+    "1 row changed"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41387,
+   "size_after": 42482,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41628,
+   "size_after": 42717,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41569,
+   "size_after": 42656,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41484,
+   "size_after": 42571,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41641,
+   "size_after": 42730,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41580,
+   "size_after": 42669,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41497,
+   "size_after": 42586,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/SIDL.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 25510,
+   "size_after": 26367,
+   "said": [
+    "12 lines added"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41387,
+   "size_after": 42482,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41628,
+   "size_after": 42717,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41569,
+   "size_after": 42656,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41484,
+   "size_after": 42571,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41641,
+   "size_after": 42730,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41580,
+   "size_after": 42669,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41497,
+   "size_after": 42586,
+   "said": [
+    "1 control changed: PlayerWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40464,
+   "size_after": 41377,
+   "said": [
+    "7 controls changed: Mainhand_Timer, Offhand_Timer, PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer and 1 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41940,
+   "size_after": 42852,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41936,
+   "size_after": 42848,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41906,
+   "size_after": 42818,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41926,
+   "size_after": 42839,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42014,
+   "size_after": 42927,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42037,
+   "size_after": 42948,
+   "said": [
+    "4 controls changed: PW_Rune_Overlay, PW_Rune_Underlay, PlayerWindow, Player_CombatTimer"
+   ]
+  },
+  {
+   "path": "Resources/OnDemandResources.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 610602,
+   "said": []
+  },
+  {
+   "path": "house_items00.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13086197,
+   "said": []
+  },
+  {
+   "path": "house_items01.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 12700930,
+   "said": []
+  },
+  {
+   "path": "house_items02.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13030732,
+   "said": []
+  },
+  {
+   "path": "house_items03.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 12680189,
+   "said": []
+  },
+  {
+   "path": "house_items04.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 12154239,
+   "said": []
+  },
+  {
+   "path": "house_items05.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13576337,
+   "said": []
+  },
+  {
+   "path": "house_items06.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13214244,
+   "said": []
+  },
+  {
+   "path": "house_items07.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13343764,
+   "said": []
+  },
+  {
+   "path": "house_items08.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13354373,
+   "said": []
+  },
+  {
+   "path": "house_items09.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 8440935,
+   "said": []
+  },
+  {
+   "path": "zone_houseitems00.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 159538,
+   "said": []
+  }
+ ]
+}

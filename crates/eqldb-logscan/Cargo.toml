@@ -1,0 +1,17 @@
+[package]
+name = "eqldb-logscan"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "eqldb-logscan"
+path = "src/main.rs"
+
+[dependencies]
+eqldb-core = { path = "../eqldb-core" }
+eqlparser-core = { workspace = true }
+anyhow = { workspace = true }
+serde_json = { workspace = true }
+rusqlite = { workspace = true }

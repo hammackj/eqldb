@@ -1,0 +1,929 @@
+id,name,name_key,description,points,category,path,root
+10,Level 10,level 10,This achievement is completed by reaching level 10.,10,Level,"[""General"",""Level""]",General
+100000050,Norrathian Explorer,norrathian explorer,This achievement is gained upon visiting all the following places:,10,General,"[""EverQuest"",""General""]",EverQuest
+100000051,Faydwer Explorer,faydwer explorer,This achievement is gained upon visiting all the zones in Faydwer.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000052,Odus Explorer,odus explorer,This achievement is gained upon visiting all the zones in Odus.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000053,Northwest Antonica Explorer,northwest antonica explorer,This achievement is gained upon visiting all the zones in Northwest Antonica.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000054,Northeast Antonica Explorer,northeast antonica explorer,This achievement is gained upon visiting all the zones in Northeast Antonica.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000055,Southwest Antonica Explorer,southwest antonica explorer,This achievement is gained upon visiting all the zones in Southwest Antonica.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000056,Southeast Antonica Explorer,southeast antonica explorer,This achievement is gained upon visiting all the zones in Southeast Antonica.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000057,The Planes Explorer,the planes explorer,This achievement is gained upon visiting the following Planes.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000100,South Qeynos Traveler,south qeynos traveler,This achievement is gained upon visiting South Qeynos.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000200,North Qeynos Traveler,north qeynos traveler,This achievement is gained upon visiting North Qeynos.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000300,The Surefall Glade Traveler,the surefall glade traveler,This achievement is gained upon visiting The Surefall Glade.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000400,The Qeynos Hills Traveler,the qeynos hills traveler,This achievement is gained upon visiting The Qeynos Hills.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000500,Highpass Hold Traveler,highpass hold traveler,This achievement is gained upon visiting Highpass Hold.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000600,High Keep Traveler,high keep traveler,This achievement is gained upon visiting High Keep.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000800,North Freeport Traveler,north freeport traveler,This achievement is gained upon visiting North Freeport,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100000900,West Freeport Traveler,west freeport traveler,This achievement is gained upon visiting West Freeport.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001000,East Freeport Traveler,east freeport traveler,This achievement is gained upon visiting East Freeport.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001100,The Liberated Citadel of Runnyeye Traveler,the liberated citadel of runnyeye traveler,This achievement is gained upon visiting The Liberated Citadel of Runnyeye.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001200,The Western Plains of Karana Traveler,the western plains of karana traveler,This achievement is gained upon visiting The Western Plains of Karana.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001300,The Northern Plains of Karana Traveler,the northern plains of karana traveler,This achievement is gained upon visiting The Northern Plains of Karana.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001400,The Southern Plains of Karana Traveler,the southern plains of karana traveler,This achievement is gained upon visiting The Southern Plains of Karana.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001500,Eastern Plains of Karana Traveler,eastern plains of karana traveler,This achievement is gained upon visiting Eastern Plains of Karana.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001600,The Gorge of King Xorbb Traveler,the gorge of king xorbb traveler,This achievement is gained upon visiting The Gorge of King Xorbb.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001700,Blackburrow Traveler,blackburrow traveler,This achievement is gained upon visiting Blackburrow.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001800,The Lair of the Splitpaw Traveler,the lair of the splitpaw traveler,This achievement is gained upon visiting The Lair of the Splitpaw.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100001900,Rivervale Traveler,rivervale traveler,This achievement is gained upon visiting Rivervale.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002000,Kithicor Forest Traveler,kithicor forest traveler,This achievement is gained upon visiting Kithicor Forest.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002300,The Erudin Palace Traveler,the erudin palace traveler,This achievement is gained upon visiting The Erudin Palace.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002400,Erudin Traveler,erudin traveler,This achievement is gained upon visiting Erudin.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002500,The Nektulos Forest Traveler,the nektulos forest traveler,This achievement is gained upon visiting The Nektulos Forest.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002700,The Lavastorm Mountains Traveler,the lavastorm mountains traveler,This achievement is gained upon visiting The Lavastorm Mountains.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100002900,Halas Traveler,halas traveler,This achievement is gained upon visiting Halas.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003000,Everfrost Peaks Traveler,everfrost peaks traveler,This achievement is gained upon visiting Everfrost Peaks.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003100,Solusek's Eye Traveler,solusek's eye traveler,This achievement is gained upon visiting Solusek's Eye.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003200,Nagafen's Lair Traveler,nagafen's lair traveler,This achievement is gained upon visiting Nagafen's Lair.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003300,The Misty Thicket Traveler,the misty thicket traveler,This achievement is gained upon visiting The Misty Thicket.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003400,The Northern Desert of Ro Traveler,the northern desert of ro traveler,This achievement is gained upon visiting The Northern Desert of Ro.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003450,The Oasis of Marr Traveler,the oasis of marr traveler,This achievement is gained upon visiting The Oasis of Marr.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003500,The Southern Desert of Ro Traveler,the southern desert of ro traveler,This achievement is gained upon visiting The Southern Desert of Ro.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003600,Befallen Traveler,befallen traveler,This achievement is gained upon visiting Befallen.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003800,Toxxulia Forest Traveler,toxxulia forest traveler,This achievement is gained upon visiting Toxxulia Forest.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100003900,The Ruins of Old Paineel Traveler,the ruins of old paineel traveler,This achievement is gained upon visiting The Ruins of Old Paineel.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004000,Neriak - Foreign Quarter Traveler,neriak - foreign quarter traveler,This achievement is gained upon visiting Neriak - Foreign Quarter.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004100,Neriak - Commons Traveler,neriak - commons traveler,This achievement is gained upon visiting Neriak - Commons.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004200,Neriak - Third Gate Traveler,neriak - third gate traveler,This achievement is gained upon visiting Neriak - Third Gate.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004400,Najena Traveler,najena traveler,This achievement is gained upon visiting Najena.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004500,The Qeynos Aqueduct System Traveler,the qeynos aqueduct system traveler,This achievement is gained upon visiting The Qeynos Aqueduct System.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004600,The Innothule Swamp Traveler,the innothule swamp traveler,This achievement is gained upon visiting The Innothule Swamp.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004700,The Feerrott Traveler,the feerrott traveler,This achievement is gained upon visiting The Feerrott.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004800,Temple of Cazic-Thule Traveler,temple of cazic-thule traveler,This achievement is gained upon visiting Temple of Cazic-Thule.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100004900,Oggok Traveler,oggok traveler,This achievement is gained upon visiting Oggok.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005,5 Alternate Advancement Points,5 alternate advancement points,This achievement is completed by spending 5 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100005000,The Rathe Mountains Traveler,the rathe mountains traveler,This achievement is gained upon visiting The Rathe Mountains.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005100,Lake Rathetear Traveler,lake rathetear traveler,This achievement is gained upon visiting Lake Rathetear.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005200,Grobb Traveler,grobb traveler,This achievement is gained upon visiting Grobb.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005400,The Greater Faydark Traveler,the greater faydark traveler,This achievement is gained upon visiting The Greater Faydark.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005500,Ak'Anon Traveler,ak'anon traveler,This achievement is gained upon visiting Ak'Anon.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005600,The Steamfont Mountains Traveler,the steamfont mountains traveler,This achievement is gained upon visiting The Steamfont Mountains.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005700,The Lesser Faydark Traveler,the lesser faydark traveler,This achievement is gained upon visiting The Lesser Faydark.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005800,Crushbone Traveler,crushbone traveler,This achievement is gained upon visiting Crushbone.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100005900,The Castle of Mistmoore Traveler,the castle of mistmoore traveler,This achievement is gained upon visiting The Castle of Mistmoore.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006000,South Kaladim Traveler,south kaladim traveler,This achievement is gained upon visiting South Kaladim.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006100,Northern Felwithe Traveler,northern felwithe traveler,This achievement is gained upon visiting Northern Felwithe.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006200,Southern Felwithe Traveler,southern felwithe traveler,This achievement is gained upon visiting Southern Felwithe.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006300,The Estate of Unrest Traveler,the estate of unrest traveler,This achievement is gained upon visiting The Estate of Unrest.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006400,Kedge Keep Traveler,kedge keep traveler,This achievement is gained upon visiting Kedge Keep.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006500,The City of Guk Traveler,the city of guk traveler,This achievement is gained upon visiting The City of Guk.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006600,The Ruins of Old Guk Traveler,the ruins of old guk traveler,This achievement is gained upon visiting The Ruins of Old Guk.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006700,North Kaladim Traveler,north kaladim traveler,This achievement is gained upon visiting North Kaladim.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006800,Butcherblock Mountains Traveler,butcherblock mountains traveler,This achievement is gained upon visiting Butcherblock Mountains.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100006900,The Ocean of Tears Traveler,the ocean of tears traveler,This achievement is gained upon visiting The Ocean of Tears.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007000,Dagnor's Cauldron Traveler,dagnor's cauldron traveler,This achievement is gained upon visiting Dagnor's Cauldron.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007100,The Plane of Sky Traveler,the plane of sky traveler,This achievement is gained upon visiting The Plane of Sky.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007200,The Plane of Fear Traveler,the plane of fear traveler,This achievement is gained upon visiting The Plane of Fear.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007300,The Permafrost Caverns Traveler,the permafrost caverns traveler,This achievement is gained upon visiting The Permafrost Caverns.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007500,Paineel Traveler,paineel traveler,This achievement is gained upon visiting Paineel.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100007700,The Arena Traveler,the arena traveler,This achievement is gained upon visiting The Arena.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100008000,The Temple of Solusek Ro Traveler,the temple of solusek ro traveler,This achievement is gained upon visiting The Temple of Solusek Ro.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100009800,Erud's Crossing Traveler,erud's crossing traveler,This achievement is gained upon visiting Erud's Crossing.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100010,10 Alternate Advancement Points,10 alternate advancement points,This achievement is completed by spending 10 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100010000,The Stonebrunt Mountains Traveler,the stonebrunt mountains traveler,This achievement is gained upon visiting The Stonebrunt Mountains.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100010100,The Warrens Traveler,the warrens traveler,This achievement is gained upon visiting The Warrens.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100018600,The Plane of Hate Traveler,the plane of hate traveler,This achievement is gained upon visiting The Plane of Hate.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100020,20 Alternate Advancement Points,20 alternate advancement points,This achievement is completed by spending 20 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100030,30 Alternate Advancement Points,30 alternate advancement points,This achievement is completed by spending 30 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100034400,Guild Lobby Traveler,guild lobby traveler,This achievement is gained upon visiting the Guild Lobby.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100034500,Guild Hall Traveler,guild hall traveler,This achievement is gained upon visiting your Guild Hall.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100040,40 Alternate Advancement Points,40 alternate advancement points,This achievement is completed by spending 40 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100040800,The Commonlands Traveler,the commonlands traveler,This achievement is gained upon visiting The Commonlands.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100049300,Wedding Chapel (Light) Traveler,wedding chapel (light) traveler,This achievement is gained upon visiting the Light Wedding Chapel.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100049400,Wedding Chapel (Dark) Traveler,wedding chapel (dark) traveler,This achievement is gained upon visiting the Dark Wedding Chapel.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100049500,Dragoncrypt Traveler,dragoncrypt traveler,This achievement is gained upon visiting Dragoncrypt.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100050,50 Alternate Advancement Points,50 alternate advancement points,This achievement is completed by spending 50 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100060,Conqueror of Norrath,conqueror of norrath,This achievement is gained upon completing all the raids in The Original Three Continents.,10,General,"[""EverQuest"",""General""]",EverQuest
+100071400,House (Three Room Stucco Interior) Traveler,house (three room stucco interior) traveler,This achievement is gained upon visiting a Three Room House with Stucco Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100071500,House (One Room Stucco Interior) Traveler,house (one room stucco interior) traveler,This achievement is gained upon visiting a One Room House with Stucco Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100071600,House (Three Room Wood Interior) Traveler,house (three room wood interior) traveler,This achievement is gained upon visiting a Three Room House with Wood Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100071700,House (Three Room Stone Interior) Traveler,house (three room stone interior) traveler,This achievement is gained upon visiting a Three Room House with Stone Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100071800,House (One Room Wood Interior) Traveler,house (one room wood interior) traveler,This achievement is gained upon visiting a One Room House with Wood Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100071900,House (One Room Stone Interior) Traveler,house (one room stone interior) traveler,This achievement is gained upon visiting a One Room House with Stone Interior.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100072300,House (Hermit's Hideaway) Traveler,house (hermit's hideaway) traveler,This achievement is gained upon visiting a Hermit's Hideaway House.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100073700,Guild Hall (Palatial) Traveler,guild hall (palatial) traveler,This achievement is gained upon visiting a Palatial Guild Hall.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100073800,Guild Hall (Grand) Traveler,guild hall (grand) traveler,This achievement is gained upon visiting a Grand Guild Hall.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100075,75 Alternate Advancement Points,75 alternate advancement points,This achievement is completed by spending 75 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100075100,Guild Hall (Modest) Traveler,guild hall (modest) traveler,This achievement is gained upon visiting a Modest Guild Hall.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100076600,House (Evantil's Abode) Traveler,house (evantil's abode) traveler,This achievement is gained upon visiting an Evantil's Abode House.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100077400,House (Bixie Hive) Traveler,house (bixie hive) traveler,This achievement is gained upon visiting a Bixie Hive House.,10,Exploration,"[""EverQuest"",""Exploration""]",EverQuest
+100085,Norrathian Slayer,norrathian slayer,This achievement is gained upon completing the following achievements:,30,General,"[""EverQuest"",""General""]",EverQuest
+100090,Hunter of Faydwer,hunter of faydwer,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100095,Hunter of Odus,hunter of odus,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1001,Warrior Epic 1.0,warrior epic 1.0,This achievement is completed by obtaining the Warrior Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100100,100 Alternate Advancement Points,100 alternate advancement points,This achievement is completed by spending 100 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100101,Hunter of Northwest Antonica,hunter of northwest antonica,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100105,Hunter of Northeast Antonica,hunter of northeast antonica,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100110,Hunter of Southwest Antonica,hunter of southwest antonica,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100115,Hunter of Southeast Antonica,hunter of southeast antonica,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100120,Hunter of The Planes,hunter of the planes,This achievement is gained upon completing the following achievements:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+100125,125 Alternate Advancement Points,125 alternate advancement points,This achievement is completed by spending 125 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100150,150 Alternate Advancement Points,150 alternate advancement points,This achievement is completed by spending 150 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100175,175 Alternate Advancement Points,175 alternate advancement points,This achievement is completed by spending 175 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1002,Cleric Epic 1.0,cleric epic 1.0,This achievement is completed by obtaining the Cleric Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100200,200 Alternate Advancement Points,200 alternate advancement points,This achievement is completed by spending 200 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100201,"Bard's Casting Proficiency, Level 50","bard's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+100250,250 Alternate Advancement Points,250 alternate advancement points,This achievement is completed by spending 250 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1003,Paladin Epic 1.0,paladin epic 1.0,This achievement is completed by obtaining the Paladin Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100300,300 Alternate Advancement Points,300 alternate advancement points,This achievement is completed by spending 300 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100350,350 Alternate Advancement Points,350 alternate advancement points,This achievement is completed by spending 350 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1004,Ranger Epic 1.0,ranger epic 1.0,This achievement is completed by obtaining the Ranger Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100400,400 Alternate Advancement Points,400 alternate advancement points,This achievement is completed by spending 400 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100450,450 Alternate Advancement Points,450 alternate advancement points,This achievement is completed by spending 450 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+100480,Hunter of The Qeynos Hills,hunter of the qeynos hills,This achievement is gained upon defeating the following rare monsters in The Qeynos Hills:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1005,Shadowknight Epic 1.0,shadowknight epic 1.0,This achievement is completed by obtaining the Shadowknight Epic 1.0.,10,Class,"[""General"",""Class""]",General
+10050,Reach Level 60,reach level 60,Reach Level 60,10,Progression,"[""General"",""Progression""]",General
+100500,500 Alternate Advancement Points,500 alternate advancement points,This achievement is completed by spending 500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+10051,Reach Level 65,reach level 65,Reach Level 65,10,Progression,"[""General"",""Progression""]",General
+10052,Reach Level 70,reach level 70,Reach Level 70,10,Progression,"[""General"",""Progression""]",General
+10053,Reach Level 75,reach level 75,Reach Level 75,10,Progression,"[""General"",""Progression""]",General
+10054,Reach Level 80,reach level 80,Reach Level 80,10,Progression,"[""General"",""Progression""]",General
+10055,Reach Level 85,reach level 85,Reach Level 85,10,Progression,"[""General"",""Progression""]",General
+10056,Reach Level 90,reach level 90,Reach Level 90,10,Progression,"[""General"",""Progression""]",General
+10057,Reach Level 95,reach level 95,Reach Level 95,10,Progression,"[""General"",""Progression""]",General
+10058,Reach Level 100,reach level 100,Reach Level 100,10,Progression,"[""General"",""Progression""]",General
+10059,Reach Level 105,reach level 105,Reach Level 105,10,Progression,"[""General"",""Progression""]",General
+1006,Druid Epic 1.0,druid epic 1.0,This achievement is completed by obtaining the Druid Epic 1.0.,10,Class,"[""General"",""Class""]",General
+10060,Reach Level 110,reach level 110,Reach Level 110,10,Progression,"[""General"",""Progression""]",General
+100600,600 Alternate Advancement Points,600 alternate advancement points,This achievement is completed by spending 600 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+10061,Reach Level 115,reach level 115,Reach Level 115,10,Progression,"[""General"",""Progression""]",General
+10062,Reach Level 120,reach level 120,Reach Level 120,10,Progression,"[""General"",""Progression""]",General
+10063,Reach Level 125,reach level 125,Reach Level 125,10,Progression,"[""General"",""Progression""]",General
+1007,Monk Epic 1.0,monk epic 1.0,This achievement is completed by obtaining the Monk Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100700,700 Alternate Advancement Points,700 alternate advancement points,This achievement is completed by spending 700 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1008,Bard Epic 1.0,bard epic 1.0,This achievement is completed by obtaining the Bard Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100800,800 Alternate Advancement Points,800 alternate advancement points,This achievement is completed by spending 800 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1009,Rogue Epic 1.0,rogue epic 1.0,This achievement is completed by obtaining the Rogue Epic 1.0.,10,Class,"[""General"",""Class""]",General
+100900,900 Alternate Advancement Points,900 alternate advancement points,This achievement is completed by spending 900 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1010,Shaman Epic 1.0,shaman epic 1.0,This achievement is completed by obtaining the Shaman Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101000,1000 Alternate Advancement Points,1000 alternate advancement points,This achievement is completed by spending 1000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1011,Necromancer Epic 1.0,necromancer epic 1.0,This achievement is completed by obtaining the Necromancer Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101180,Hunter of The Liberated Citadel of Runnyeye,hunter of the liberated citadel of runnyeye,This achievement is gained upon defeating the following rare monsters in The Liberated Citadel of Runnyeye:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1012,Wizard Epic 1.0,wizard epic 1.0,This achievement is completed by obtaining the Wizard Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101250,1250 Alternate Advancement Points,1250 alternate advancement points,This achievement is completed by spending 1250 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+101280,Hunter of The Western Plains of Karana,hunter of the western plains of karana,This achievement is gained upon defeating the following rare monsters in The Western Plains of Karana:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1013,Magician Epic 1.0,magician epic 1.0,This achievement is completed by obtaining the Magician Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101380,Hunter of The Northern Plains of Karana,hunter of the northern plains of karana,This achievement is gained upon defeating the following rare monsters in The Northern Plains of Karana:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1014,Enchanter Epic 1.0,enchanter epic 1.0,This achievement is completed by obtaining the Enchanter Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101480,Hunter of The Southern Plains of Karana,hunter of the southern plains of karana,This achievement is gained upon defeating the following rare monsters in The Southern Plains of Karana:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+1015,Beastlord Epic 1.0,beastlord epic 1.0,This achievement is completed by obtaining the Beastlord Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101500,1500 Alternate Advancement Points,1500 alternate advancement points,This achievement is completed by spending 1500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+1016,Berserker Epic 1.0,berserker epic 1.0,This achievement is completed by obtaining the Berserker Epic 1.0.,10,Class,"[""General"",""Class""]",General
+101680,Hunter of The Gorge of King Xorbb,hunter of the gorge of king xorbb,This achievement is gained upon defeating the following rare monsters in The Gorge of King Xorbb:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+101750,1750 Alternate Advancement Points,1750 alternate advancement points,This achievement is completed by spending 1750 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+101880,Hunter of The Lair of the Splitpaw,hunter of the lair of the splitpaw,This achievement is gained upon defeating the following rare monsters in The Lair of the Splitpaw:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+102000,2000 Alternate Advancement Points,2000 alternate advancement points,This achievement is completed by spending 2000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+102250,2250 Alternate Advancement Points,2250 alternate advancement points,This achievement is completed by spending 2250 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+10250,"Cleric's Casting Proficiency, Level 50","cleric's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+102500,2500 Alternate Advancement Points,2500 alternate advancement points,This achievement is completed by spending 2500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+102750,2750 Alternate Advancement Points,2750 alternate advancement points,This achievement is completed by spending 2750 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+102780,Hunter of The Lavastorm Mountains,hunter of the lavastorm mountains,This achievement is gained upon defeating the following rare monsters in The Lavastorm Mountains:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+103000,3000 Alternate Advancement Points,3000 alternate advancement points,This achievement is completed by spending 3000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+103080,Hunter of Everfrost Peaks,hunter of everfrost peaks,This achievement is gained upon defeating the following rare monsters in Everfrost Peaks:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+103180,Hunter of Solusek's Eye,hunter of solusek's eye,This achievement is gained upon defeating the following rare monsters in Solusek's Eye:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+103240,Conqueror of Nagafen's Lair,conqueror of nagafen's lair,This achievement is gained upon completing the following raid in Nagafen's Lair:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+103250,3250 Alternate Advancement Points,3250 alternate advancement points,This achievement is completed by spending 3250 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+103280,Hunter of Nagafen's Lair,hunter of nagafen's lair,This achievement is gained upon defeating the following rare monsters in Nagafen's Lair:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+10350,"Paladin's Casting Proficiency, Level 50","paladin's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+103500,3500 Alternate Advancement Points,3500 alternate advancement points,This achievement is completed by spending 3500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+103680,Hunter of Befallen,hunter of befallen,This achievement is gained upon defeating the following rare monsters in Befallen:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+103750,3750 Alternate Advancement Points,3750 alternate advancement points,This achievement is completed by spending 3750 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+103940,Conqueror of The Ruins of Old Paineel,conqueror of the ruins of old paineel,This achievement is gained upon completing the following raid in The Ruins of Old Paineel:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+103980,Hunter of The Ruins of Old Paineel,hunter of the ruins of old paineel,This achievement is gained upon defeating the following rare monsters in The Ruins of Old Paineel:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+104000,4000 Alternate Advancement Points,4000 alternate advancement points,This achievement is completed by spending 4000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+104250,4250 Alternate Advancement Points,4250 alternate advancement points,This achievement is completed by spending 4250 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+104480,Hunter of Najena,hunter of najena,This achievement is gained upon defeating the following rare monsters in Najena:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+10450,"Ranger's Casting Proficiency, Level 50","ranger's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+104500,4500 Alternate Advancement Points,4500 alternate advancement points,This achievement is completed by spending 4500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+104580,Hunter of The Qeynos Aqueduct System,hunter of the qeynos aqueduct system,This achievement is gained upon defeating the following rare monsters in The Qeynos Aqueduct System:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+104750,4750 Alternate Advancement Points,4750 alternate advancement points,This achievement is completed by spending 4750 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+104780,Hunter of The Feerrott,hunter of the feerrott,This achievement is gained upon defeating the following rare monsters in The Feerrott:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+104880,Hunter of Temple of Cazic-Thule,hunter of temple of cazic-thule,This achievement is gained upon defeating the following rare monsters in Temple of Cazic-Thule:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+105000,5000 Alternate Advancement Points,5000 alternate advancement points,This achievement is completed by spending 5000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+105080,Hunter of The Rathe Mountains,hunter of the rathe mountains,This achievement is gained upon defeating the following rare monsters in The Rathe Mountains:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+105180,Hunter of Lake Rathetear,hunter of lake rathetear,This achievement is gained upon defeating the following rare monsters in Lake Rathetear:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+10550,"Shadow Knight's Casting Proficiency, Level 50","shadow knight's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+105500,5500 Alternate Advancement Points,5500 alternate advancement points,This achievement is completed by spending 5500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+105780,Hunter of The Lesser Faydark,hunter of the lesser faydark,This achievement is gained upon defeating the following rare monsters in The Lesser Faydark:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+105880,Hunter of Crushbone,hunter of crushbone,This achievement is gained upon defeating the following rare monsters in Crushbone:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+105980,Hunter of The Castle of Mistmoore,hunter of the castle of mistmoore,This achievement is gained upon defeating the following rare monsters in The Castle of Mistmoore:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+106000,6000 Alternate Advancement Points,6000 alternate advancement points,This achievement is completed by spending 6000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+106380,Hunter of The Estate of Unrest,hunter of the estate of unrest,This achievement is gained upon defeating the following rare monsters in The Estate of Unrest:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+106440,Conqueror of Kedge Keep,conqueror of kedge keep,This achievement is gained upon completing the following raid in Kedge Keep:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+106480,Hunter of Kedge Keep,hunter of kedge keep,This achievement is gained upon defeating the following rare monsters in Kedge Keep:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+10650,"Druid's Casting Proficiency, Level 50","druid's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+106500,6500 Alternate Advancement Points,6500 alternate advancement points,This achievement is completed by spending 6500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+106580,Hunter of The City of Guk,hunter of the city of guk,This achievement is gained upon defeating the following rare monsters in The City of Guk:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+106680,Hunter of The Ruins of Old Guk,hunter of the ruins of old guk,This achievement is gained upon defeating the following rare monsters in The Ruins of Old Guk:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+106880,Hunter of Butcherblock Mountains,hunter of butcherblock mountains,This achievement is gained upon defeating the following rare monsters in Butcherblock Mountains:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+107000,7000 Alternate Advancement Points,7000 alternate advancement points,This achievement is completed by spending 7000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+107080,Hunter of Dagnor's Cauldron,hunter of dagnor's cauldron,This achievement is gained upon defeating the following rare monsters in Dagnor's Cauldron:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+107140,Conqueror of The Plane of Sky,conqueror of the plane of sky,This achievement is gained upon completing the following raids in The Plane of Sky:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+107240,Conqueror of The Plane of Fear,conqueror of the plane of fear,This achievement is gained upon completing the following raids in The Plane of Fear:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+107340,Conqueror of The Permafrost Caverns,conqueror of the permafrost caverns,This achievement is gained upon completing the following raid in The Permafrost Caverns:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+107380,Hunter of The Permafrost Caverns,hunter of the permafrost caverns,This achievement is gained upon defeating the following rare monsters in The Permafrost Caverns:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+107500,7500 Alternate Advancement Points,7500 alternate advancement points,This achievement is completed by spending 7500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+108000,8000 Alternate Advancement Points,8000 alternate advancement points,This achievement is completed by spending 8000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+108500,8500 Alternate Advancement Points,8500 alternate advancement points,This achievement is completed by spending 8500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+109000,9000 Alternate Advancement Points,9000 alternate advancement points,This achievement is completed by spending 9000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+109500,9500 Alternate Advancement Points,9500 alternate advancement points,This achievement is completed by spending 9500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+110000,10000 Alternate Advancement Points,10000 alternate advancement points,This achievement is completed by spending 10000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11000000,Megadeath,megadeath,"What's left to say, you've killed it all. Congratulations?",100,General,"[""Slayer"",""General""]",Slayer
+11000001,A Force of Nature,a force of nature,Complete all of the high-tier slayer achievements.,100,General,"[""Slayer"",""General""]",Slayer
+11000002,Highly Decorated,highly decorated,Complete all of the mid-tier slayer achievements.,100,General,"[""Slayer"",""General""]",Slayer
+11000003,Progressive,progressive,Complete all of the low-tier slayer achievements.,100,General,"[""Slayer"",""General""]",Slayer
+11000004,Doesn't Play Well With Others,doesn't play well with others,Some people fear you. Others admire you. Most avoid you.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000005,Don't Bug Me,don't bug me,"You really, really... really, hate bugs.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000006,I Hate Snakes!,i hate snakes!,"Well, technically not just snakes but, 'I hate reptiles', just doesn't have the same impact.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000007,Pesticide,pesticide,From your first day as an adventurer to the day you pass the torch onto the next generation there has been a bat and a rat to be slain. A hearty congratulations is in order.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000008,We Are the Dead!,we are the dead!,We weren't really sure how you were going to go about killing something that had no life but once again you impressed us with your ability to find a way.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000009,Strange Weather,strange weather,It must be raining cats and dogs with the absurd number of canines and felines you have disposed of! I'm unsure if I should congratulate you or encourage you to give up your house pets.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000010,The Zookeeper,the zookeeper,"You have surpassed our expectations and proven that if nothing else, you are truly capable of ruining your own lands.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000011,Swordfishmermaid,swordfishmermaid,For your own safety I would avoid talking about this accomplishment around any devout worshipers of Prexus. Your distain for creatures of the sea is unfathomable!,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000012,Orc Stomp!,orc stomp!,Your name has become a curse in the orcish tongue.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000013,Ugly Creature Near My Feet...,ugly creature near my feet...,"You should have easily gained the favor of the people of Kaladim, Chardok, Rivervale, and the Gorge of King Xorbb by now.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000014,BBBBBAAAARRRKKKK!!!!!,bbbbbaaaarrrkkkk!!!!!,Here's something fun to try: Have you ever allowed Fippy Darkpaw to make it through the Qeynos gates and into the city? You may just be surprised with what happens.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000015,Puttin' On The Dog,puttin' on the dog,"The people of Erudin, Paineel and the Solusek Mining Company would like to officially thank you for your role in aggravating the never ending legions of kobolds throughout Norrath.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000016,It's Alive!,it's alive!,"Just think if all of the effort you had put into deconstructing constructs was spent building them, you'd have an army big enough to take out all of the constructs!",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000017,Plants Concrete and Stone,plants concrete and stone,Nature thrives on breathing life into new beasts. You thrive on taking that life away. Creatures of plant and stone wilt and crumble in your presence.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000018,Here Be Dragons!,here be dragons!,Although the Ring of Scale and the Claws of Veeshan are bitterly divided there is at least one thing they can agree upon - You are their enemy!,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000019,Might They Be Giants?,might they be giants?,"You were apparently put on this planet to finish what the Rathe started - the destruction of Rallos' army! You're most of the way there, Giantslayer.",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000020,Legendary Creatures,legendary creatures,There's magic in the air... or at least there was until you killed it all. The mystical beasts of Norrath weren't considered 'endangered' until you entered the scene.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000021,"Planes, Trains and Element-iles","planes, trains and element-iles",The planes may think twice before manifesting their power in your presence. It's generally not worth the trouble for them anymore.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000022,A Sight for Sore Eyes,a sight for sore eyes,"If only you looked more beautiful for each of the horrible looking things you've destroyed. Though seriously, they say beauty is in the eye of the beholder but even these evil eyes know they're ugly!",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000023,Domo Arigato,domo arigato,"Clockworks, gnomeworks and steamworks are now preprogrammed to avoid you at all costs. I hope you've been saving all the gears, bolts and springs they've dropped, your local tinkerer will thank you!",20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000026,Your God Has Found You Lacking,your god has found you lacking,Not many people choose deicide as a pastime.,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000027,Table Flipper,table flipper,You have ensured that no inanimate object goes unsmashed!,20,Conquest,"[""Slayer"",""Conquest""]",Slayer
+11000028,I'm a People Person!,i'm a people person!,There's a word for people with your kind of social skills...,10,Special,"[""Slayer"",""Special""]",Slayer
+11000029,What Keeps Mankind Alive?,what keeps mankind alive?,"Certainly not you. You've proven yourself as the bane to all things man by slaying all the humans, barbarians, erudites and drakkin that have crossed your path.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000030,Three Letter Word for Dead...,three letter word for dead...,"If you guessed ""elf"" you would be correct. Dark elves, half elves, high elves, wood elves and even the ancient Elddar elves all tremble in fear as you pass by.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000031,Short People,short people,I wouldn't necessarily say they have no reason to live but the way you've killed them on sight it seems you would! I guess they won't be standing so tall now!,10,Special,"[""Slayer"",""Special""]",Slayer
+11000032,Simple Folk of the Ykesha,simple folk of the ykesha,"Barsh 'em, smash 'em and pickle their bones! No troll is safe from your wrath. It's a shame they can't really grasp the concept of irony - trolls being scared of little ol' you.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000033,Bounced!,bounced!,If you plan on travelling through the Feerrott any time soon I'd suggest you watch out for Bouncer Flurb. Something tells me he won't look on you too kindly.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000034,Mostly Kunzar,mostly kunzar,History tells us there were six prominent Iksar tribes. The ones you encounter in your adventures will most likely be descendants of the Kunzar tribe.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000035,Catnipped In the Bud,catnipped in the bud,The Vah Shir of Luclin are decedents of the noble Kerrans of Odus. You've made it your business to see that both species are driven into extinction.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000036,Amphibicide,amphibicide,If it bounces and froaks then you've made it your business to ensure it croaks! Have you considered baking the legs of your victims into a meal? Some people consider them a delicacy.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000037,Rats!,rats!,You're liable to put other exterminators out of business with the haste and brutality in which you've spent your time slaying rodents.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000038,Eight Legs Are Better Than One!,eight legs are better than one!,"""If it spins a web it better be dead!"" Quite a catchy motto you've adopted in your hunting habits. Arachnophobe barely describes the depth of your contempt for things that crawl and weave.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000039,The Hounds,the hounds,From dire wolves to naeya you've made a mission out of dispersing every pack of dogs you've come across. A howl in the night is like a call to arms for you!,10,Special,"[""Slayer"",""Special""]",Slayer
+11000040,The Cat's Pajamas,the cat's pajamas,If you've been collecting the pelts of your victims then pajamas are just the start. Happen to have any High Quality Lion Skins?,10,Special,"[""Slayer"",""Special""]",Slayer
+11000041,Bird Flew,bird flew,"""Birds of a feather are slain together."" From the aviary of South Karana to the plains of the Overthere no aviak, cockatrice or raven has escaped your vengeful eagle eye.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000042,Monkey Business,monkey business,The holgresh are an interesting species. Rarely seen roaming outside of their natural habitat they tend to avoid contact with adventurers and you are the reason why.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000044,Orc Kill!,orc kill!,Your passion for orc-slaying is boundless. You must have quite the collection of Crushbone Belts at this point; Canloe Nusback of South Kaladim pays handsomely for them.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000045,Me Thinks That You'll Be Good to Eat!,me thinks that you'll be good to eat!,"Friendlier than your average orc and slightly smarter than your common kobold, goblins are found on just about every continent of Norrath.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000046,Gnolling is Half the Battle,gnolling is half the battle,"""You gnoll they're not all bad..."" just most of them. You may consider keeping your weapons sheathed while visiting the Snowfang clan of Iceclad Ocean. They're friendlier than the average gnoll.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000047,Kobolded Killer,kobolded killer,"Your dedication to exterminating kobolds is nothing if not persistent. If your adventures began on the continent of Odus, then you'll know of these beasts quite well.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000048,Gooooooooooooooolem!,gooooooooooooooolem!,"What sets golems apart from other creatures of stone is the lack of sentience. Some golems are constructed out of body parts and others are made of dough, such as the dreaded gingerbread golem.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000052,Dragonbane,dragonbane,You're becoming a thorn in the side of the Wyrmqueen's children. Watch yourself when travelling through lands claimed by the dragons.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000053,You Call That a Dragon?,you call that a dragon?,"Although dragonlike, not all things are worthy of the title ""dragon"". Drakes, raptors, scalewrought, witheran, wurms, wyverns, and wyrms have not fared well under your watch.",10,Special,"[""Slayer"",""Special""]",Slayer
+11000054,A Giant Problem,a giant problem,"These children of Zek have made their homes in just about every part of Norrath, but no matter where you've travelled you've made it a point to tell them they are not welcome!",10,Special,"[""Slayer"",""Special""]",Slayer
+11000055,Shorter People,shorter people,"The stature of these brutes has not diminished your determination to ensure their extermination. The world needs dust, chocolate and honey and you're here to harvest it!",10,Special,"[""Slayer"",""Special""]",Slayer
+11000056,Slayer of Mystical Horses,slayer of mystical horses,"Sure, you've killed kirins, pummeled the odd pegasus or two, and undone unicorns, but how many times have you seen Quillmane?",10,Special,"[""Slayer"",""Special""]",Slayer
+11000058,Breakdown Dead Ahead,breakdown dead ahead,The expression 'running like clockwork' is not meant to denote any degree of certainty.,10,Special,"[""Slayer"",""Special""]",Slayer
+11000065,Oh the Humanity!,oh the humanity!,You don't seem to particularly care for the company of humans.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000066,Barbarous,barbarous,Boundless barbaric brutality becomes you!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000067,Hardly Erudite of You,hardly erudite of you,Haven't I seen you at a book burning outside the Library of Erudin?,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000069,Wood You Could You?,wood you could you?,Wood you could you kill an elf? Wood you could you by yourself?,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000070,Highly Uncivilized,highly uncivilized,I would suggest against trying to rent a room at the Travelers Home Inn of Felwithe.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000071,Love Will Teir Them Apart,love will teir them apart,The Teir`Dal of Neriak tolerate very little... but you they tolerate even less.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000072,Now .49999%,now .49999%,For a miracle of nature they are fairly unremarkable...,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000074,Axe Me No Questions,axe me no questions,The residents of Kaladim frown upon your dwarf-killing ways.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000076,Fuzzyfeet,fuzzyfeet,Over eighty percent of halfling deaths are attributed to the music of Rivervale driving adventurers into a murderous rage.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000077,A Clockwork Gnome,a clockwork gnome,The industrious citizens of Ak`Anon are known throughout Norrath for being at the forefront of technological advances. They're also known for falling in battle under the weight of their own armor.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000078,Here's Yer Grozmok,here's yer grozmok,It is said that the City of Guk was once a trollish city that was later taken over by invading frogloks.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000079,Get Stupid,get stupid,"Many people confuse the strong loyalty and sense of duty that ogres display as stupidity. That said, they still build chairs out of boulders.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000080,Icky!,icky!,The bad news is: It is recommended that you bring several hundred bone chips with you if you're seeking entry into Cabilis. The good news is: You don't have to deliver them four at a time anymore.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000083,It's a Frog Eat Frog World,it's a frog eat frog world,Frogloks inhabit swamplands and dungeons in many parts of Norrath including the lost city of Guk in Antonica and Sebilis in Kunark. Have you ever noticed the backflip they do when casting?,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000086,Not a Kerran the World!,not a kerran the world!,The primary concerns of the kerran people are avoiding the heretics of Paineel and catching enough fish to feed their village.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000087,Bat Country!,bat country!,I would encourage you to avoid stopping in areas containing hostile bats.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000088,Rat Killer,rat killer,Bring forth your rusty swords and swing away. Maybe you too will be rewarded with rat whiskers!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000089,Armadilloed and Dangerous,armadilloed and dangerous,The impressive feat is finding the armadillos to hunt.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000090,It Stinks!,it stinks!,You have my distant congratulations for finding and slaying the elusive Norrathian skunk. Please see to it that you bathe soon.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000092,You Dirty Ratman!,you dirty ratman!,The Chetari and Paebala are the two most notable ratmen clans.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000095,Beetlemania,beetlemania,There are a lot of insects in the world. I suggest you start smashing!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000096,Leechy Keen,leechy keen,"Larvae, worms and leeches will grow into bigger problems if you don't deal with them early.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000099,Shoo fly!,shoo fly!,"You are a scourge to butterflies, flies, malarians, mosquitoes, tsetsian, and wasps.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000100,Get the Broom!,get the broom!,Throughout Norrath are many varieties of spiders and scorpions. It is recommended that you bring a supply of anti-venom in your travels should you get bitten or stung by one of these dreadful beasts.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000103,Snake in the Grass,snake in the grass,The world is full of things that slither and hiss. Do your part in thinning out the ecological diversity of your planet!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000104,A Bone to Pick With You,a bone to pick with you,"""I can still hear their maniacal cackling. The gut-wrenching crunch of solid bone against iron. What animates these skeletal foes!?"" - a Nameless Adventurer",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000105,Stake Dinner,stake dinner,Many clans and sects of vampires exist throughout Norrath. I suggest you carry more than a torch and stake should you go seeking their company. Most will not flinch at the sight of such cliches.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000106,Hide Your Brains!,hide your brains!,I trust you have developed a zombie survival plan by now?,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000107,Mummy Dearest,mummy dearest,Undeath comes in many forms. Sometimes it's wrapped like an unwanted Frostfell gift.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000108,Ghoul On the Hill,ghoul on the hill,When the dead are laid to rest they don't always know when to stay down.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000109,Round of Applause,round of applause,"I've really got to hand it to you, you lent a hand before the situation got out of hand and now I know I am in good hands.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000110,Ghosts of Frostfell Past,ghosts of frostfell past,"Spirits, ghosts and spectres haunt areas of particular interest. Though in the Oasis of Marr it seems the spectres would rather patrol the docks than guard the ancient tower.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000113,New Tricks,new tricks,Who says you can't teach an old dog new tricks? You've taught every dog you've come across how to play dead!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000114,Got Your Tongue?,got your tongue?,It would be silly to ask if the cat got your tongue given that you probably have its.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000115,Featherbrained Plan,featherbrained plan,If it sings and has wings then it's your on your list of things to slay!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000116,Better Get a Barrel,better get a barrel,What with all this fun we're having monkey-hunting!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000117,Bear With Me,bear with me,"""That's a bearable pun!"" Whether your homelands contain bears or owlbears you'll barely be able to contain your laughter as you work your way through this slayer task.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000118,The Elephant in the Room,the elephant in the room,Unless you began your adventure in the frigid plains of Everfrost you may be unfamiliar with Norrath's mighty mammoths. You may also be interested in seeing the great elephants of the Karanas.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000120,These Boots Were Made For...,these boots were made for...,"Just remember your reptilian A-B-Cs: Alligators, Basilisks, and Crocodiles!",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000128,Plenty of Fish In the Sea,plenty of fish in the sea,"""You spill your beer while bringing in your line."" There may be plenty of fish in the sea but that hasn't stopped you from trying to catch and kill them all.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000130,"Orc Weapons, Your Blood Will Spill!","orc weapons, your blood will spill!","Well, well, well you're certainly on your way to becoming a big strong adventurer now. Just a few dozen more and you'll have slain enough orcs to impress the town guards.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000131,New Frontiers,new frontiers,"You will encounter goblins on nearly every continent you visit. It is best you learn their fighting styles early and keep them close to heart, lest they overcome you with their deviousness.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000132,The More You Gnoll!,the more you gnoll!,Although the road to becoming a true gnollslayer is long you are well equipped for the journey.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000133,World Warrens Three,world warrens three,You may find the Warrens near Paineel to be a place worth visiting if you wish kobold killing to become your forte.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000134,Alliz Tae Ew,alliz tae ew,The devout worshipers of Cazic Thule have constructed a great temple in his honor in The Feerrott. You may be interested in exploring this area if slaying lizardmen is your goal.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000140,Re-Extinction,re-extinction,"For many years it was thought that Prexus' creation, the Kedge, had died out, save for Phinigel Autropos. Look to the Buried Sea to find more of these noble creatures.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000141,Aquatic Allure,aquatic allure,Mermaids and sirens pose little threat if you avoid their waters.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000142,I Said Argyle!,i said argyle!,"""Ghastly beasts of granite with the wings of a bat and the face of a goblin! It descended from the sky and plucked up wolves as if they were mere toys."" - a Nameless Villager's account of a gargoyle",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000143,You're Not Scaring Anyone,you're not scaring anyone,"Although some consider scarecrows to be nothing more than ""hay golems"", there is something distinctly more interesting about these creatures. Perhaps it's their laugh?",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000144,Lumberer,lumberer,The mighty treants that reside in the Plains of Karana hold ageless wisdom and offer insight to the ancient ways of the Unkempt Druids. At odds with this philosophy are the humans who need lumber!,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000145,Mushroom Hunting,mushroom hunting,It is said that the first sporali of Darkhollow began as a mere spore in Clan Runneyeye. From these humble beginnings came all the fungusmen you see today.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000146,Stop Dragon This Out,stop dragon this out,"There are many kinds of dragons in the world. Dracoliches, witherans and sea dragons would be a good place to start your hunt.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000148,You Keep Dragon Me Into This,you keep dragon me into this,"Drakes, fay drakes and drixies account for a large percentage of dragonkind. Though less striking than their greater dragon relatives they are quite dangerous in combat.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000149,A Small Giant Problem,a small giant problem,It was presumed that most of the giants of Zek were subject to the curse of the Rathe as punishment for attacking the Plane of Earth.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000150,Fairicide,fairicide,Though not particularly impressive in combat the magical wiles of fairies and pixies can prove quite dangerous if you are unprepared.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000151,For the Hive!,for the hive!,The twisted and nefarious bixies of Stone Hive a far cry from the menacing but ultimately harmless bixies that can be found in the Commonlands.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000152,Jumjummery,jumjummery,"Ol' Nilipus hailed from Misty Thicket. Where'er he smelled Jumjum he'd pick it. The halflings grew cross when their profits were lost, screamin, 'Where is that brownie? I'll kick it!' - Randal Reedsea",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000153,Self Centaured,self centaured,The noble centaur can generally be found in the open plains of Antonica. Their most prominent villages can be found in South Karana and Goru`Kar Mesa.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000155,Amazing!,amazing!,The fearsome minotaur and the closely related tizmak are often found dwelling in labyrinth-like cave structures.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000156,No Vacancy,no vacancy,It was not an uncommon sight to see travelers running from griffons in The Commonlands. Their folly was expecting the innkeepers to shoo the mystical beasts away.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000158,Puzzling,puzzling,"""Sphinxes are as brilliant as they are rare. You are unworthy to slay them if you fail their riddles and you would be too wise to spill their blood if you were capable."" -Noble Jrakil",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000159,My Golden Boots,my golden boots,It is believed that the Efreeti are a creation of Solusek Ro though they exhibit free will which is uncharacteristic of most elemental creations.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000160,Imp-atient,imp-atient,Mephits and imps are a common planar manifestation. Their fighting styles are typically simple and straight forward and their sentience leaves much to be desired.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000161,Elementary,elementary,"""Without mastery over the basic elements your pursuit of power is forfeit. You must attune yourself to the will of the planes and work with its power, not against it."" - Trilith Magi'kot",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000162,Spin Me Right Round,spin me right round,"""The Dervish is a manifestation of planar magic not unlike an elemental. Articles of power or simple debris are enchanted and the creature takes the form of a small tornado."" - Channeler Victus",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000164,Terrorible Tentacles,terrorible tentacles,"A dark aberration of stone that makes its home in places of nightmare and despair, the tentacle terror is not to be underestimated.",5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000165,Denizens of Fear,denizens of fear,The amygdalan are quite simply the essence of fear. A semi-mortal manifestation of Cazic Thule's will.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000168,Eye See What You Did There!,eye see what you did there!,I suggest you don't try and hide from an Evil Eye. They happen to see very well.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000170,Cubic,cubic,The gelatinous cube is an overlooked contributor to the aqueduct ecosystem. Without this noble creature there would be an overabundance of adventurers swarming through the overpopulated waters.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+11000171,"Gnome Tested, Steamwork Approved!","gnome tested, steamwork approved!",Clockwork creatures are a common sight wherever gnomes reside.,5,Skill,"[""Slayer"",""Skill""]",Slayer
+110080,Hunter of The Stonebrunt Mountains,hunter of the stonebrunt mountains,This achievement is gained upon defeating the following rare monsters in The Stonebrunt Mountains:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+110180,Hunter of The Warrens,hunter of the warrens,This achievement is gained upon defeating the following rare monsters in The Warrens:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+11050,"Shaman's Casting Proficiency, Level 50","shaman's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+111000,11000 Alternate Advancement Points,11000 alternate advancement points,This achievement is completed by spending 11000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11150,"Necromancer's Casting Proficiency, Level 50","necromancer's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+112000,12000 Alternate Advancement Points,12000 alternate advancement points,This achievement is completed by spending 12000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11250,"Wizard's Casting Proficiency, Level 50","wizard's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+113000,13000 Alternate Advancement Points,13000 alternate advancement points,This achievement is completed by spending 13000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11350,"Magician's Casting Proficiency, Level 50","magician's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+114000,14000 Alternate Advancement Points,14000 alternate advancement points,This achievement is completed by spending 14000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11450,"Enchanter's Casting Proficiency, Level 50","enchanter's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+115000,15000 Alternate Advancement Points,15000 alternate advancement points,This achievement is completed by spending 15000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+11550,"Beastlord's Casting Proficiency, Level 50","beastlord's casting proficiency, level 50",This achievement is completed by reaching the maximum skill in all casting skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+116000,16000 Alternate Advancement Points,16000 alternate advancement points,This achievement is completed by spending 16000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+117000,17000 Alternate Advancement Points,17000 alternate advancement points,This achievement is completed by spending 17000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+118000,18000 Alternate Advancement Points,18000 alternate advancement points,This achievement is completed by spending 18000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+118640,Conqueror of The Plane of Hate,conqueror of the plane of hate,This achievement is gained upon completing the following raids in The Plane of Hate:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+119000,19000 Alternate Advancement Points,19000 alternate advancement points,This achievement is completed by spending 19000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+120000,20000 Alternate Advancement Points,20000 alternate advancement points,This achievement is completed by spending 20000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+12080,Kelethin Quests - Gandak's Ill-Fated Trip,kelethin quests - gandak's ill-fated trip,This achievement is gained upon completing the following Kelethin quest.,5,,[],
+122500,22500 Alternate Advancement Points,22500 alternate advancement points,This achievement is completed by spending 22500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+125000,25000 Alternate Advancement Points,25000 alternate advancement points,This achievement is completed by spending 25000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+127500,27500 Alternate Advancement Points,27500 alternate advancement points,This achievement is completed by spending 27500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+130000,30000 Alternate Advancement Points,30000 alternate advancement points,This achievement is completed by spending 30000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+132500,32500 Alternate Advancement Points,32500 alternate advancement points,This achievement is completed by spending 32500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+135000,35000 Alternate Advancement Points,35000 alternate advancement points,This achievement is completed by spending 35000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+137500,37500 Alternate Advancement Points,37500 alternate advancement points,This achievement is completed by spending 37500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+139280,Hunter of North Desert of Ro,hunter of north desert of ro,This achievement is gained upon defeating the following rare monsters in North Desert of Ro:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+139380,Hunter of South Desert of Ro,hunter of south desert of ro,This achievement is gained upon defeating the following rare monsters in South Desert of Ro:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+140000,40000 Alternate Advancement Points,40000 alternate advancement points,This achievement is completed by spending 40000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+140780,Hunter of Highpass Hold,hunter of highpass hold,This achievement is gained upon defeating the following rare monsters in Highpass Hold:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+140980,Hunter of The Ocean of Tears,hunter of the ocean of tears,This achievement is gained upon defeating the following rare monsters in The Ocean of Tears:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+141580,Hunter of The Misty Thicket,hunter of the misty thicket,This achievement is gained upon defeating the following rare monsters in The Misty Thicket:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+142500,42500 Alternate Advancement Points,42500 alternate advancement points,This achievement is completed by spending 42500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+144880,Hunter of The Steamfont Mountains,hunter of the steamfont mountains,This achievement is gained upon defeating the following rare monsters in The Steamfont Mountains:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+145000,45000 Alternate Advancement Points,45000 alternate advancement points,This achievement is completed by spending 45000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+147500,47500 Alternate Advancement Points,47500 alternate advancement points,This achievement is completed by spending 47500 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+15,Level 15,level 15,This achievement is completed by reaching level 15.,10,Level,"[""General"",""Level""]",General
+150000,50000 Alternate Advancement Points,50000 alternate advancement points,This achievement is completed by spending 50000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+151880,Hunter of The Invaded Lair of the Splitpaw,hunter of the invaded lair of the splitpaw,This achievement is gained upon defeating the following rare monsters in The Invaded Lair of the Splitpaw (Enhanced):,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+153940,Conqueror of The Hole,conqueror of the hole,This achievement is gained upon completing the following raid in The Hole:,10,Raids,"[""EverQuest"",""Raids""]",EverQuest
+153980,Hunter of The Hole,hunter of the hole,This achievement is gained upon defeating the following rare monsters in The Hole:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+154880,Hunter of Accursed Temple of Cazic-Thule,hunter of accursed temple of cazic-thule,This achievement is gained upon defeating the following rare monsters in Accursed Temple of Cazic-Thule:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+158680,Hunter of The Plane of Hate,hunter of the plane of hate,This achievement is gained upon defeating the following rare monsters in The Plane of Hate:,30,Hunter,"[""EverQuest"",""Hunter""]",EverQuest
+160000,55000 Alternate Advancement Points,55000 alternate advancement points,This achievement is completed by spending 55000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160010,60000 Alternate Advancement Points,60000 alternate advancement points,This achievement is completed by spending 60000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160020,65000 Alternate Advancement Points,65000 alternate advancement points,This achievement is completed by spending 65000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160030,70000 Alternate Advancement Points,70000 alternate advancement points,This achievement is completed by spending 70000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160040,75000 Alternate Advancement Points,75000 alternate advancement points,This achievement is completed by spending 75000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160050,80000 Alternate Advancement Points,80000 alternate advancement points,This achievement is completed by spending 80000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160060,85000 Alternate Advancement Points,85000 alternate advancement points,This achievement is completed by spending 85000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160070,90000 Alternate Advancement Points,90000 alternate advancement points,This achievement is completed by spending 90000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160080,95000 Alternate Advancement Points,95000 alternate advancement points,This achievement is completed by spending 95000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160090,100000 Alternate Advancement Points,100000 alternate advancement points,This achievement is completed by spending 100000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160100,110000 Alternate Advancement Points,110000 alternate advancement points,This achievement is completed by spending 110000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160110,120000 Alternate Advancement Points,120000 alternate advancement points,This achievement is completed by spending 120000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160120,130000 Alternate Advancement Points,130000 alternate advancement points,This achievement is completed by spending 130000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160130,140000 Alternate Advancement Points,140000 alternate advancement points,This achievement is completed by spending 140000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160140,150000 Alternate Advancement Points,150000 alternate advancement points,This achievement is completed by spending 150000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160150,160000 Alternate Advancement Points,160000 alternate advancement points,This achievement is completed by spending 160000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160160,170000 Alternate Advancement Points,170000 alternate advancement points,This achievement is completed by spending 170000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160170,180000 Alternate Advancement Points,180000 alternate advancement points,This achievement is completed by spending 180000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160180,190000 Alternate Advancement Points,190000 alternate advancement points,This achievement is completed by spending 190000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+160190,200000 Alternate Advancement Points,200000 alternate advancement points,This achievement is completed by spending 200000 alternate advancement points.,10,Advancement,"[""General"",""Advancement""]",General
+20,Level 20,level 20,This achievement is completed by reaching level 20.,10,Level,"[""General"",""Level""]",General
+20000100,Race Unlock - Human (Qeynos),race unlock - human (qeynos),Completing this achievement will allow you to select Human as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000101,Race Unlock - Human (Freeport),race unlock - human (freeport),Completing this achievement will allow you to select Human as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000102,Race Unlock - Barbarian,race unlock - barbarian,Completing this achievement will allow you to select Barbarian as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000103,Race Unlock - Erudite,race unlock - erudite,Completing this achievement will allow you to select Erudite as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000104,Race Unlock - Wood Elf,race unlock - wood elf,Completing this achievement will allow you to select Wood Elf as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000105,Race Unlock - High Elf,race unlock - high elf,Completing this achievement will allow you to select - High Elf as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000106,Race Unlock - Dark Elf,race unlock - dark elf,Completing this achievement will allow you to select - Dark Elf as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000107,Race Unlock - Half Elf,race unlock - half elf,Completing this achievement will allow you to select Half Elf as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000108,Race Unlock - Dwarf,race unlock - dwarf,Completing this achievement will allow you to select Dwarf as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000109,Race Unlock - Troll,race unlock - troll,Completing this achievement will allow you to select Troll as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000110,Race Unlock - Ogre,race unlock - ogre,Completing this achievement will allow you to select Ogre as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000111,Race Unlock - Halfling,race unlock - halfling,Completing this achievement will allow you to select Halfling as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000112,Race Unlock - Gnome,race unlock - gnome,Completing this achievement will allow you to select Gnome as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000113,Race Unlock - Iksar,race unlock - iksar,Completing this achievement will allow you to select Iksar as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000114,Race Unlock - Kerran,race unlock - kerran,Completing this achievement will allow you to select Kerran as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000115,Race Unlock - Froglok,race unlock - froglok,Completing this achievement will allow you to select Froglok as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000116,Race Unlock - Drakkin,race unlock - drakkin,Completing this achievement will allow you to select Drakkin as a Race in Loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000117,Race Unlock - Half Dark Elves,race unlock - half dark elves,Completing this achievement will allow you to select Half Dark Elf as a race in loadouts.,5,Races,"[""Untapped Potential"",""Races""]",Untapped Potential
+20000201,Primary Class Unlock - Warrior,primary class unlock - warrior,Completing this achievement will allow you to select Warrior as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000202,Primary Class Unlock - Cleric,primary class unlock - cleric,Completing this achievement will allow you to select Cleric as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000203,Primary Class Unlock - Paladin,primary class unlock - paladin,Completing this achievement will allow you to select Paladin as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000204,Primary Class Unlock - Ranger,primary class unlock - ranger,Completing this achievement will allow you to select Ranger as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000205,Primary Class Unlock - Shadowknight,primary class unlock - shadowknight,Completing this achievement will allow you to select Shadowknight as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000206,Primary Class Unlock - Druid,primary class unlock - druid,Completing this achievement will allow you to select Druid as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000207,Primary Class Unlock - Monk,primary class unlock - monk,Completing this achievement will allow you to select Monk as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000208,Primary Class Unlock - Bard,primary class unlock - bard,Completing this achievement will allow you to select Bard as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000209,Primary Class Unlock - Rogue,primary class unlock - rogue,Completing this achievement will allow you to select Rogue as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000210,Primary Class Unlock - Shaman,primary class unlock - shaman,Completing this achievement will allow you to select Shaman as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000211,Primary Class Unlock - Necromancer,primary class unlock - necromancer,Completing this achievement will allow you to select Necromancer as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000212,Primary Class Unlock - Wizard,primary class unlock - wizard,Completing this achievement will allow you to select Wizard as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000213,Primary Class Unlock - Magician,primary class unlock - magician,Completing this achievement will allow you to select Magician as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000214,Primary Class Unlock - Enchanter,primary class unlock - enchanter,Completing this achievement will allow you to select Enchanter as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000215,Primary Class Unlock - Beastlord,primary class unlock - beastlord,Completing this achievement will allow you to select Beastlord as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000216,Primary Class Unlock - Berserker,primary class unlock - berserker,Completing this achievement will allow you to select Berserker as a Primary Class in Loadouts.,5,Classes,"[""Untapped Potential"",""Classes""]",Untapped Potential
+20000301,Deity Unlock - Agnostic,deity unlock - agnostic,Completing this achievement will allow you to select Agnostic as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000302,Deity Unlock - Bertoxxulous,deity unlock - bertoxxulous,Completing this achievement will allow you to select Bertoxxulous as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000303,Deity Unlock - Brell Serilis,deity unlock - brell serilis,Completing this achievement will allow you to select Brell Serilis as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000304,Deity Unlock - Cazic Thule,deity unlock - cazic thule,Completing this achievement will allow you to select Cazic Thule as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000305,Deity Unlock - Erollisi Marr,deity unlock - erollisi marr,Completing this achievement will allow you to select Erollisi Marr as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000306,Deity Unlock - Bristlebane,deity unlock - bristlebane,Completing this achievement will allow you to select Bristlebane as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000307,Deity Unlock - Innoruuk,deity unlock - innoruuk,Completing this achievement will allow you to select Innoruuk as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000308,Deity Unlock - Karana,deity unlock - karana,Completing this achievement will allow you to select Karana as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000309,Deity Unlock - Mithaniel Marr,deity unlock - mithaniel marr,Completing this achievement will allow you to select Mithaniel Marr as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000310,Deity Unlock - Prexus,deity unlock - prexus,Completing this achievement will allow you to select Prexus as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000311,Deity Unlock - Quellious,deity unlock - quellious,Completing this achievement will allow you to select Quellious as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000312,Deity Unlock - Rallos Zek,deity unlock - rallos zek,Completing this achievement will allow you to select Rallos Zek as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000313,Deity Unlock - Rodcet Nife,deity unlock - rodcet nife,Completing this achievement will allow you to select Rodcet Nife as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000314,Deity Unlock - Solusek Ro,deity unlock - solusek ro,Completing this achievement will allow you to select Solusek Ro as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000315,Deity Unlock - Tribunal,deity unlock - tribunal,Completing this achievement will allow you to select Tribunal as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000316,Deity Unlock - Tunare,deity unlock - tunare,Completing this achievement will allow you to select Tunare as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000317,Deity Unlock - Veeshan,deity unlock - veeshan,Completing this achievement will allow you to select Veeshan as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000318,Deity Unlock - Luclin,deity unlock - luclin,Completing this achievement will allow you to select Luclin as a Deity in Loadouts.,5,Deity,"[""Untapped Potential"",""Deity""]",Untapped Potential
+20000401,Kunark Premium Edition,kunark premium edition,Awarded to owners of the Kunark Premium Edition.,0,General,"[""EverQuest"",""General""]",EverQuest
+20000402,Kunark Deluxe Edition,kunark deluxe edition,Awarded to owners of the Kunark Deluxe Edition.,0,General,"[""EverQuest"",""General""]",EverQuest
+20001001,Collections: The Planes of Hate and Fear,collections: the planes of hate and fear,Complete every page of The Planes of Hate and Fear in the EverQuest Collections book.,10,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001002,Collections: The Plane of Sky,collections: the plane of sky,Complete every page of The Plane of Sky in the EverQuest Collections book.,10,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001003,Collections: The Planes of Hate and Fear: Iksar,collections: the planes of hate and fear: iksar,Complete every page of The Planes of Hate and Fear: Iksar in the Rulers of Kunark Collections book.,10,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001004,Collections: Kunark Class Armor,collections: kunark class armor,Complete every page of Kunark Class Armor in the Rulers of Kunark Collections book.,10,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001005,Collections: Class Epic Weapons,collections: class epic weapons,Complete every page of Class Epic Weapons in the Rulers of Kunark Collections book.,10,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001006,Collections: EverQuest,collections: everquest,Complete every chapter of the EverQuest Collections book.,25,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001007,Collections: Rulers of Kunark,collections: rulers of kunark,Complete every chapter of the Rulers of Kunark Collections book.,25,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001101,Collections: Anthemion Armor,collections: anthemion armor,Collect every piece of Anthemion Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001102,Collections: Apothic Armor,collections: apothic armor,Collect every piece of Apothic Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001103,Collections: Blighted Armor,collections: blighted armor,Collect every piece of Blighted Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001104,Collections: Carmine Armor,collections: carmine armor,Collect every piece of Carmine Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001105,Collections: Ethereal Mist Armor,collections: ethereal mist armor,Collect every piece of Ethereal Mist Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001106,Collections: Imbrued Armor,collections: imbrued armor,Collect every piece of Imbrued Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001107,Collections: Indicolite Armor,collections: indicolite armor,Collect every piece of Indicolite Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001108,Collections: Insidious Armor,collections: insidious armor,Collect every piece of Insidious Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001109,Collections: Lustrous Russet Armor,collections: lustrous russet armor,Collect every piece of Lustrous Russet Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001110,Collections: Midnight Clad Armor,collections: midnight clad armor,Collect every piece of Midnight Clad Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001111,Collections: Rune Etched Armor,collections: rune etched armor,Collect every piece of Rune Etched Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001112,Collections: Shadow Rage Armor,collections: shadow rage armor,Collect every piece of Shadow Rage Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001113,Collections: Shiverback-hide Armor,collections: shiverback-hide armor,Collect every piece of Shiverback-hide Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001114,Collections: Thorny Vine Armor,collections: thorny vine armor,Collect every piece of Thorny Vine Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001115,Collections: Umbral Armor,collections: umbral armor,Collect every piece of Umbral Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001116,Collections: Valorium Armor,collections: valorium armor,Collect every piece of Valorium Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001117,Collections: Vermiculated Armor,collections: vermiculated armor,Collect every piece of Vermiculated Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001118,Collections: Woven Shadow Armor,collections: woven shadow armor,Collect every piece of Woven Shadow Armor in the EverQuest Collections book.,5,Collections,"[""EverQuest"",""Collections""]",EverQuest
+20001135,Collections: Greenmist Armor,collections: greenmist armor,Collect every piece of Greenmist Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001136,Collections: Legionnaire Scale Armor,collections: legionnaire scale armor,Collect every piece of Legionnaire Scale Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001137,Collections: Scaled Hierophant Armor,collections: scaled hierophant armor,Collect every piece of Scaled Hierophant Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001138,Collections: Cobalt Armor,collections: cobalt armor,Collect every piece of Cobalt Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001139,Collections: Donal's Mourning Armor,collections: donal's mourning armor,Collect every piece of Donal's Mourning Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001140,Collections: Deepwater Armor,collections: deepwater armor,Collect every piece of Deepwater Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001141,Collections: Tolan's Darkwood Armor,collections: tolan's darkwood armor,Collect every piece of Tolan's Darkwood Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001142,Collections: Blood Ember Armor,collections: blood ember armor,Collect every piece of Blood Ember Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001143,Collections: Elder Spiritist's Armor,collections: elder spiritist's armor,Collect every piece of Elder Spiritist's Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001144,Collections: Singing Steel Armor,collections: singing steel armor,Collect every piece of Singing Steel Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001145,Collections: Mrylokar's Armor,collections: mrylokar's armor,Collect every piece of Mrylokar's Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001146,Collections: Jaundiced Bone Armor,collections: jaundiced bone armor,Collect every piece of Jaundiced Bone Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001147,Collections: Wild Lord's Armor,collections: wild lord's armor,Collect every piece of Wild Lord's Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001148,Collections: Wrath Armor,collections: wrath armor,Collect every piece of Wrath Armor in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001149,Collections: Bard Epic,collections: bard epic,Collect the Bard epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001150,Collections: Berserker Epic,collections: berserker epic,Collect the Berserker epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001151,Collections: Cleric Epic,collections: cleric epic,Collect the Cleric epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001152,Collections: Druid Epic,collections: druid epic,Collect the Druid epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001153,Collections: Enchanter Epic,collections: enchanter epic,Collect the Enchanter epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001154,Collections: Magician Epic,collections: magician epic,Collect the Magician epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001155,Collections: Monk Epic,collections: monk epic,Collect the Monk epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001156,Collections: Necromancer Epic,collections: necromancer epic,Collect the Necromancer epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001157,Collections: Paladin Epic,collections: paladin epic,Collect the Paladin epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001158,Collections: Ranger Epic,collections: ranger epic,Collect the Ranger epic weapons in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001159,Collections: Rogue Epic,collections: rogue epic,Collect the Rogue epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001160,Collections: Shadow Knight Epic,collections: shadow knight epic,Collect the Shadow Knight epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001161,Collections: Shaman Epic,collections: shaman epic,Collect the Shaman epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001162,Collections: Warrior Epic,collections: warrior epic,Collect the Warrior epic weapons in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001163,Collections: Wizard Epic,collections: wizard epic,Collect the Wizard epic weapon in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+20001164,Collections: Beastlord Epic,collections: beastlord epic,Collect the Beastlord epic weapons in the Rulers of Kunark Collections book.,5,Collections,"[""Rulers of Kunark"",""Collections""]",Rulers of Kunark
+200084,Conqueror of The Rulers of Kunark,conqueror of the rulers of kunark,This achievement is gained upon completing all the raids in The Rulers of Kunark.,40,General,"[""Rulers of Kunark"",""General""]",Rulers of Kunark
+200085,Ruinslayer,ruinslayer,This achievement is gained upon completing the following achievements:,30,General,"[""Rulers of Kunark"",""General""]",Rulers of Kunark
+200090,Rulers of Kunark Explorer,rulers of kunark explorer,This achievement is gained upon visiting all the zones in the Rulers of Kunark.,10,General,"[""Rulers of Kunark"",""General""]",Rulers of Kunark
+20150,"Warrior's Combat Proficiency, Level 50","warrior's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20250,"Cleric's Combat Proficiency, Level 50","cleric's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20350,"Paladin's Combat Proficiency, Level 50","paladin's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20450,"Ranger's Combat Proficiency, Level 50","ranger's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20550,"Shadow Knight's Combat Proficiency, Level 50","shadow knight's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20650,"Druid's Combat Proficiency, Level 50","druid's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+20750,"Monk's Combat Proficiency, Level 50","monk's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+207800,The Field of Bone Traveler,the field of bone traveler,This achievement is gained upon visiting The Field of Bone.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+207880,Hunter of The Field of Bone,hunter of the field of bone,This achievement is gained upon defeating the following rare monsters in The Field of Bone:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+207900,The Warsliks Woods Traveler,the warsliks woods traveler,This achievement is gained upon visiting The Warsliks Woods.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+207980,Hunter of The Warsliks Woods,hunter of the warsliks woods,This achievement is gained upon defeating the following rare monsters in The Warsliks Woods:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208100,The Temple of Droga Traveler,the temple of droga traveler,This achievement is gained upon visiting The Temple of Droga.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208180,Hunter of The Temple of Droga,hunter of the temple of droga,This achievement is gained upon defeating the following rare monsters in The Temple of Droga:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208300,The Swamp of No Hope Traveler,the swamp of no hope traveler,This achievement is gained upon visiting The Swamp of No Hope.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208380,Hunter of The Swamp of No Hope,hunter of the swamp of no hope,This achievement is gained upon defeating the following rare monsters in The Swamp of No Hope:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208400,Tomar's Terrorfields Traveler,tomar's terrorfields traveler,This achievement is gained upon visiting Tomar's Terrorfields.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+20850,"Bard's Combat Proficiency, Level 50","bard's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+208500,Lake of Ill Omen Traveler,lake of ill omen traveler,This achievement is gained upon visiting Lake of Ill Omen.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208580,Hunter of Lake of Ill Omen,hunter of lake of ill omen,This achievement is gained upon defeating the following rare monsters in Lake of Ill Omen:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208600,The Dreadlands Traveler,the dreadlands traveler,This achievement is gained upon visiting The Dreadlands.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208680,Hunter of The Dreadlands,hunter of the dreadlands,This achievement is gained upon defeating the following rare monsters in The Dreadlands:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208700,The Burning Wood Traveler,the burning wood traveler,This achievement is gained upon visiting The Burning Wood.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208780,Hunter of The Burning Wood,hunter of the burning wood,This achievement is gained upon defeating the following rare monsters in The Burning Wood:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208800,Kaesora Traveler,kaesora traveler,This achievement is gained upon visiting Kaesora.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208880,Hunter of Kaesora,hunter of kaesora,This achievement is gained upon defeating the following rare monsters in Kaesora:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+208900,The Ruins of Sebilis Traveler,the ruins of sebilis traveler,This achievement is gained upon visiting The Ruins of Sebilis.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+208940,Conqueror of The Ruins of Sebilis,conqueror of the ruins of sebilis,This achievement is gained upon completing the following raid in The Ruins of Sebilis:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+208980,Hunter of The Ruins of Sebilis,hunter of the ruins of sebilis,This achievement is gained upon defeating the following rare monsters in The Ruins of Sebilis:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+209000,The City of Mist Traveler,the city of mist traveler,This achievement is gained upon visiting The City of Mist.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209080,Hunter of The City of Mist,hunter of the city of mist,This achievement is gained upon defeating the following rare monsters in The City of Mist:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+209100,The Skyfire Mountains Traveler,the skyfire mountains traveler,This achievement is gained upon visiting The Skyfire Mountains.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209140,Conqueror of The Skyfire Mountains,conqueror of the skyfire mountains,This achievement is gained upon completing the following raids in The Skyfire Mountains:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+209200,Frontier Mountains Traveler,frontier mountains traveler,This achievement is gained upon visiting Frontier Mountains.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209280,Hunter of Frontier Mountains,hunter of frontier mountains,This achievement is gained upon defeating the following rare monsters in Frontier Mountains:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+209300,The Overthere Traveler,the overthere traveler,This achievement is gained upon visiting The Overthere.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209400,The Emerald Jungle Traveler,the emerald jungle traveler,This achievement is gained upon visiting The Emerald Jungle.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209480,Hunter of The Emerald Jungle,hunter of the emerald jungle,This achievement is gained upon defeating the following rare monsters in The Emerald Jungle:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+20950,"Rogue's Combat Proficiency, Level 50","rogue's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+209500,Trakanon's Teeth Traveler,trakanon's teeth traveler,This achievement is gained upon visiting Trakanon's Teeth.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209580,Hunter of Trakanon's Teeth,hunter of trakanon's teeth,This achievement is gained upon defeating the following rare monsters in Trakanon's Teeth:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+209600,Timorous Deep Traveler,timorous deep traveler,This achievement is gained upon visiting Timorous Deep.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209640,Conqueror of Timorous Deep,conqueror of timorous deep,This achievement is gained upon completing the following raid in Timorous Deep:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+209680,Hunter of Timorous Deep,hunter of timorous deep,This achievement is gained upon defeating the following rare monsters in Timorous Deep:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+209700,Kurn's Tower Traveler,kurn's tower traveler,This achievement is gained upon visiting Kurn's Tower.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+209780,Hunter of Kurn's Tower,hunter of kurn's tower,This achievement is gained upon defeating the following rare monsters in Kurn's Tower:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+210200,Karnor's Castle Traveler,karnor's castle traveler,This achievement is gained upon visiting Karnor's Castle.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210240,Conqueror of Karnor's Castle,conqueror of karnor's castle,This achievement is gained upon completing the following raid in Karnor's Castle:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+210280,Hunter of Karnor's Castle,hunter of karnor's castle,This achievement is gained upon defeating the following rare monsters in Karnor's Castle:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+210300,Chardok Traveler,chardok traveler,This achievement is gained upon visiting Chardok.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210340,Conqueror of Chardok,conqueror of chardok,This achievement is gained upon completing the following raids in Chardok:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+210380,Hunter of Chardok,hunter of chardok,This achievement is gained upon defeating the following rare monsters in Chardok:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+210400,The Crypt of Dalnir Traveler,the crypt of dalnir traveler,This achievement is gained upon visiting The Crypt of Dalnir.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210480,Hunter of The Crypt of Dalnir,hunter of the crypt of dalnir,This achievement is gained upon defeating the following rare monsters in The Crypt of Dalnir:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+21050,"Shaman's Combat Proficiency, Level 50","shaman's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+210500,The Howling Stones Traveler,the howling stones traveler,This achievement is gained upon visiting The Howling Stones.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210580,Hunter of The Howling Stones,hunter of the howling stones,This achievement is gained upon defeating the following rare monsters in The Howling Stones:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+210600,Cabilis Traveler,cabilis traveler,This achievement is gained upon visiting Cabilis.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210700,The Mines of Nurga Traveler,the mines of nurga traveler,This achievement is gained upon visiting The Mines of Nurga.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210800,Veeshan's Peak Traveler,veeshan's peak traveler,This achievement is gained upon visiting Veeshan's Peak.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210840,Conqueror of Veeshan's Peak,conqueror of veeshan's peak,This achievement is gained upon completing the following raids in Veeshan's Peak:,10,Raids,"[""Rulers of Kunark"",""Raids""]",Rulers of Kunark
+210880,Hunter of Veeshan's Peak,hunter of veeshan's peak,This achievement is gained upon defeating the following rare monsters in Veeshan's Peak:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+210900,Veksar Traveler,veksar traveler,This achievement is gained upon visiting Veksar.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+210980,Hunter of Veksar,hunter of veksar,This achievement is gained upon defeating the following rare monsters in Veksar:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+21150,"Necromancer's Combat Proficiency, Level 50","necromancer's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+21250,"Wizard's Combat Proficiency, Level 50","wizard's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+21350,"Magician's Combat Proficiency, Level 50","magician's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+21450,"Enchanter's Combat Proficiency, Level 50","enchanter's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+21550,"Beastlord's Combat Proficiency, Level 50","beastlord's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+21650,"Berserker's Combat Proficiency, Level 50","berserker's combat proficiency, level 50",This achievement is completed by reaching the maximum skill in all combat skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+227700,Chardok: The Halls of Betrayal Traveler,chardok: the halls of betrayal traveler,This achievement is gained upon visiting Chardok: The Halls of Betrayal.,10,Exploration,"[""Rulers of Kunark"",""Exploration""]",Rulers of Kunark
+227780,Hunter of Chardok: The Halls of Betrayal,hunter of chardok: the halls of betrayal,This achievement is gained upon defeating the following rare monsters in Chardok: The Halls of Betrayal:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+25,Level 25,level 25,This achievement is completed by reaching level 25.,10,Level,"[""General"",""Level""]",General
+250880,Hunter of Veeshan's Peak,hunter of veeshan's peak,This achievement is gained upon defeating the following rare monsters in Veeshan's Peak:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+258180,Hunter of The Temple of Droga,hunter of the temple of droga,This achievement is gained upon defeating the following rare monsters in The Temple of Droga:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+2600,An Epic Request,an epic request,This achievement is gained upon completion of the task 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2601,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2602,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2603,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2604,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2605,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2606,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2607,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+260780,Hunter of The Mines of Nurga,hunter of the mines of nurga,This achievement is gained upon defeating the following rare monsters in The Mines of Nurga:,30,Hunter,"[""Rulers of Kunark"",""Hunter""]",Rulers of Kunark
+2608,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2609,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2610,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2611,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2612,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2613,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2614,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2615,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+2616,An Epic Retelling,an epic retelling,This achievement is gained upon an interesting retelling of 'An Epic Request'.,10,Class,"[""General"",""Class""]",General
+30,Level 30,level 30,This achievement is completed by reaching level 30.,10,Level,"[""General"",""Level""]",General
+300050,Scars of Velious Explorer,scars of velious explorer,This achievement is gained upon visiting all the zones in the Scars of Velious.,10,General,"[""Scars of Velious"",""General""]",Scars of Velious
+300080,Scarslayer,scarslayer,This achievement is gained upon completing the following achievements:,30,General,"[""Scars of Velious"",""General""]",Scars of Velious
+300084,Conqueror of The Scars of Velious,conqueror of the scars of velious,This achievement is gained upon completing all the raids in The Scars of Velious.,40,General,"[""Scars of Velious"",""General""]",Scars of Velious
+30850,"Bard's Instrument Proficiency, Level 50","bard's instrument proficiency, level 50",This achievement is completed by reaching the maximum skill in all instrument skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+311000,The Iceclad Ocean Traveler,the iceclad ocean traveler,This achievement is gained upon visiting The Iceclad Ocean.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311040,Conqueror of The Iceclad Ocean,conqueror of the iceclad ocean,This achievement is gained upon completing the following raids in The Iceclad Ocean:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311080,Hunter of The Iceclad Ocean,hunter of the iceclad ocean,This achievement is gained upon defeating the following rare monsters in The Iceclad Ocean:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311100,The Tower of Frozen Shadow Traveler,the tower of frozen shadow traveler,This achievement is gained upon visiting The Tower of Frozen Shadow.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311180,Hunter of The Tower of Frozen Shadow,hunter of the tower of frozen shadow,This achievement is gained upon defeating the following rare monsters in The Tower of Frozen Shadow:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311200,Velketor's Labyrinth Traveler,velketor's labyrinth traveler,This achievement is gained upon visiting Velketor's Labyrinth.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311240,Conqueror of Velketor's Labyrinth,conqueror of velketor's labyrinth,This achievement is gained upon completing the following raids in Velketor's Labyrinth:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311280,Hunter of Velketor's Labyrinth,hunter of velketor's labyrinth,This achievement is gained upon defeating the following rare monsters in Velketor's Labyrinth:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311300,Kael Drakkel Traveler,kael drakkel traveler,This achievement is gained upon visiting Kael Drakkel.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311340,Conqueror of Kael Drakkel,conqueror of kael drakkel,This achievement is gained upon completing the following raids in Kael Drakkel:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311380,Hunter of Kael Drakkel,hunter of kael drakkel,This achievement is gained upon defeating the following rare monsters in Kael Drakkel:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311400,Skyshrine Traveler,skyshrine traveler,This achievement is gained upon visiting Skyshrine.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311440,Conqueror of Skyshrine,conqueror of skyshrine,This achievement is gained upon completing the following raids in Skyshrine:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311500,The City of Thurgadin Traveler,the city of thurgadin traveler,This achievement is gained upon visiting The City of Thurgadin.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311600,Eastern Wastes Traveler,eastern wastes traveler,This achievement is gained upon visiting Eastern Wastes.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311680,Hunter of Eastern Wastes,hunter of eastern wastes,This achievement is gained upon defeating the following rare monsters in Eastern Wastes:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311700,Cobalt Scar Traveler,cobalt scar traveler,This achievement is gained upon visiting Cobalt Scar.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311740,Conqueror of Cobalt Scar,conqueror of cobalt scar,This achievement is gained upon completing the following raids in Cobalt Scar:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311780,Hunter of Cobalt Scar,hunter of cobalt scar,This achievement is gained upon defeating the following rare monsters in Cobalt Scar:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311800,The Great Divide Traveler,the great divide traveler,This achievement is gained upon visiting The Great Divide.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311840,Conqueror of The Great Divide,conqueror of the great divide,This achievement is gained upon completing the following raids in The Great Divide:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311880,Hunter of The Great Divide,hunter of the great divide,This achievement is gained upon defeating the following rare monsters in The Great Divide:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+311900,The Wakening Land Traveler,the wakening land traveler,This achievement is gained upon visiting The Wakening Land.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+311940,Conqueror of The Wakening Land,conqueror of the wakening land,This achievement is gained upon completing the following raids in The Wakening Land:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+311980,Hunter of The Wakening Land,hunter of the wakening land,This achievement is gained upon defeating the following rare monsters in The Wakening Land:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+312000,The Western Wastes Traveler,the western wastes traveler,This achievement is gained upon visiting The Western Wastes.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312040,Conqueror of The Western Wastes,conqueror of the western wastes,This achievement is gained upon completing the following raids in The Western Wastes:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+312080,Hunter of The Western Wastes,hunter of the western wastes,This achievement is gained upon defeating the following rare monsters in The Western Wastes:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+312100,The Crystal Caverns Traveler,the crystal caverns traveler,This achievement is gained upon visiting The Crystal Caverns.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312180,Hunter of The Crystal Caverns,hunter of the crystal caverns,This achievement is gained upon defeating the following rare monsters in The Crystal Caverns:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+312300,Dragon Necropolis Traveler,dragon necropolis traveler,This achievement is gained upon visiting Dragon Necropolis.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312340,Conqueror of Dragon Necropolis,conqueror of dragon necropolis,This achievement is gained upon completing the following raids in Dragon Necropolis:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+312380,Hunter of Dragon Necropolis,hunter of dragon necropolis,This achievement is gained upon defeating the following rare monsters in Dragon Necropolis:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+312400,The Temple of Veeshan Traveler,the temple of veeshan traveler,This achievement is gained upon visiting The Temple of Veeshan.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312440,Conqueror of The Temple of Veeshan,conqueror of the temple of veeshan,This achievement is gained upon completing the following raids in The Temple of Veeshan:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+312500,Siren's Grotto Traveler,siren's grotto traveler,This achievement is gained upon visiting Siren's Grotto.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312580,Hunter of Siren's Grotto,hunter of siren's grotto,This achievement is gained upon defeating the following rare monsters in Siren's Grotto:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+312600,The Plane of Mischief Traveler,the plane of mischief traveler,This achievement is gained upon visiting The Plane of Mischief.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312700,The Plane of Growth Traveler,the plane of growth traveler,This achievement is gained upon visiting The Plane of Growth.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312740,Conqueror of The Plane of Growth,conqueror of the plane of growth,This achievement is gained upon completing the following raids in The Plane of Growth:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+312800,The Sleeper's Tomb Traveler,the sleeper's tomb traveler,This achievement is gained upon visiting The Sleeper's Tomb.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312900,Icewell Keep Traveler,icewell keep traveler,This achievement is gained upon visiting Icewell Keep.,10,Exploration,"[""Scars of Velious"",""Exploration""]",Scars of Velious
+312940,Conqueror of Icewell Keep,conqueror of icewell keep,This achievement is gained upon completing the following raids in Icewell Keep:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+312980,Hunter of Icewell Keep,hunter of icewell keep,This achievement is gained upon defeating the following rare monsters in Icewell Keep:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+35,Level 35,level 35,This achievement is completed by reaching level 35.,10,Level,"[""General"",""Level""]",General
+352640,Conqueror of The Plane of Mischief,conqueror of the plane of mischief,This achievement is gained upon completing the following raids in The Plane of Mischief:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+352680,Hunter of The Plane of Mischief,hunter of the plane of mischief,This achievement is gained upon defeating the following rare monsters in The Plane of Mischief:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+380240,Conqueror of The Sleeper's Tomb,conqueror of the sleeper's tomb,This achievement is gained upon completing the following raids in The Sleeper's Tomb:,10,Raids,"[""Scars of Velious"",""Raids""]",Scars of Velious
+380280,Hunter of The Sleeper's Tomb,hunter of the sleeper's tomb,This achievement is gained upon defeating the following rare monsters in The Sleeper's Tomb:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+380380,Hunter of Skyshrine,hunter of skyshrine,This achievement is gained upon defeating the following rare monsters in Skyshrine:,30,Hunter,"[""Scars of Velious"",""Hunter""]",Scars of Velious
+40,Level 40,level 40,This achievement is completed by reaching level 40.,10,Level,"[""General"",""Level""]",General
+40450,"Ranger's Specialized Proficiency, Level 50","ranger's specialized proficiency, level 50",This achievement is completed by reaching the maximum skill in all specialized skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+40750,"Monk's Specialized Proficiency, Level 50","monk's specialized proficiency, level 50",This achievement is completed by reaching the maximum skill in all specialized skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+40850,"Bard's Specialized Proficiency, Level 50","bard's specialized proficiency, level 50",This achievement is completed by reaching the maximum skill in all specialized skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+40950,"Rogue's Specialized Proficiency, Level 50","rogue's specialized proficiency, level 50",This achievement is completed by reaching the maximum skill in all specialized skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+41650,"Berserker's Specialized Proficiency, Level 50","berserker's specialized proficiency, level 50",This achievement is completed by reaching the maximum skill in all specialized skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+45,Level 45,level 45,This achievement is completed by reaching level 45.,10,Level,"[""General"",""Level""]",General
+5,Level 5,level 5,This achievement is completed by reaching level 5.,10,Level,"[""General"",""Level""]",General
+50,Level 50,level 50,This achievement is completed by reaching level 50.,10,Level,"[""General"",""Level""]",General
+555050,Fishing (50),fishing (50),This achievement is completed by reaching 50 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555100,Fishing (100),fishing (100),This achievement is completed by reaching 100 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555150,Fishing (150),fishing (150),This achievement is completed by reaching 150 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555200,Fishing (200),fishing (200),This achievement is completed by reaching 200 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555210,Fishing (210),fishing (210),This achievement is completed by reaching 210 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555220,Fishing (220),fishing (220),This achievement is completed by reaching 220 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555230,Fishing (230),fishing (230),This achievement is completed by reaching 230 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555240,Fishing (240),fishing (240),This achievement is completed by reaching 240 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555250,Fishing (250),fishing (250),This achievement is completed by reaching 250 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+555500,Fishing (500),fishing (500),This achievement is completed by reaching 500 skill in Fishing.,10,Fishing,"[""Tradeskill"",""Fishing""]",Tradeskill
+557050,Tinkering (50),tinkering (50),This achievement is completed by reaching 50 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557100,Tinkering (100),tinkering (100),This achievement is completed by reaching 100 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557150,Tinkering (150),tinkering (150),This achievement is completed by reaching 150 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557200,Tinkering (200),tinkering (200),This achievement is completed by reaching 200 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557250,Tinkering (250),tinkering (250),This achievement is completed by reaching 250 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557300,Tinkering (300),tinkering (300),This achievement is completed by reaching 300 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557310,Tinkering (310),tinkering (310),This achievement is completed by reaching 310 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557320,Tinkering (320),tinkering (320),This achievement is completed by reaching 320 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557330,Tinkering (330),tinkering (330),This achievement is completed by reaching 330 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557340,Tinkering (340),tinkering (340),This achievement is completed by reaching 340 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+557350,Tinkering (350),tinkering (350),This achievement is completed by reaching 350 skill in Tinkering.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559050,Alchemy (50),alchemy (50),This achievement is completed by reaching 50 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559100,Alchemy (100),alchemy (100),This achievement is completed by reaching 100 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559150,Alchemy (150),alchemy (150),This achievement is completed by reaching 150 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559200,Alchemy (200),alchemy (200),This achievement is completed by reaching 200 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559250,Alchemy (250),alchemy (250),This achievement is completed by reaching 250 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559300,Alchemy (300),alchemy (300),This achievement is completed by reaching 300 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559310,Alchemy (310),alchemy (310),This achievement is completed by reaching 310 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559320,Alchemy (320),alchemy (320),This achievement is completed by reaching 320 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559330,Alchemy (330),alchemy (330),This achievement is completed by reaching 330 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559340,Alchemy (340),alchemy (340),This achievement is completed by reaching 340 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+559350,Alchemy (350),alchemy (350),This achievement is completed by reaching 350 skill in Alchemy.,10,Special,"[""Tradeskill"",""Special""]",Tradeskill
+560050,Baking (50),baking (50),This achievement is completed by reaching 50 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560100,Baking (100),baking (100),This achievement is completed by reaching 100 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560150,Baking (150),baking (150),This achievement is completed by reaching 150 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560200,Baking (200),baking (200),This achievement is completed by reaching 200 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560250,Baking (250),baking (250),This achievement is completed by reaching 250 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560300,Baking (300),baking (300),This achievement is completed by reaching 300 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560310,Baking (310),baking (310),This achievement is completed by reaching 310 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560320,Baking (320),baking (320),This achievement is completed by reaching 320 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560330,Baking (330),baking (330),This achievement is completed by reaching 330 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560340,Baking (340),baking (340),This achievement is completed by reaching 340 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+560350,Baking (350),baking (350),This achievement is completed by reaching 350 skill in Baking.,10,Baking,"[""Tradeskill"",""Baking""]",Tradeskill
+561050,Tailoring (50),tailoring (50),This achievement is completed by reaching 50 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561100,Tailoring (100),tailoring (100),This achievement is completed by reaching 100 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561150,Tailoring (150),tailoring (150),This achievement is completed by reaching 150 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561200,Tailoring (200),tailoring (200),This achievement is completed by reaching 200 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561250,Tailoring (250),tailoring (250),This achievement is completed by reaching 250 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561300,Tailoring (300),tailoring (300),This achievement is completed by reaching 300 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561310,Tailoring (310),tailoring (310),This achievement is completed by reaching 310 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561320,Tailoring (320),tailoring (320),This achievement is completed by reaching 320 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561330,Tailoring (330),tailoring (330),This achievement is completed by reaching 330 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561340,Tailoring (340),tailoring (340),This achievement is completed by reaching 340 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+561350,Tailoring (350),tailoring (350),This achievement is completed by reaching 350 skill in Tailoring.,10,Tailoring,"[""Tradeskill"",""Tailoring""]",Tradeskill
+563050,Smithing (50),smithing (50),This achievement is completed by reaching 50 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563100,Smithing (100),smithing (100),This achievement is completed by reaching 100 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563150,Smithing (150),smithing (150),This achievement is completed by reaching 150 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563200,Smithing (200),smithing (200),This achievement is completed by reaching 200 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563250,Smithing (250),smithing (250),This achievement is completed by reaching 250 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563300,Smithing (300),smithing (300),This achievement is completed by reaching 300 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563310,Smithing (310),smithing (310),This achievement is completed by reaching 310 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563320,Smithing (320),smithing (320),This achievement is completed by reaching 320 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563330,Smithing (330),smithing (330),This achievement is completed by reaching 330 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563340,Smithing (340),smithing (340),This achievement is completed by reaching 340 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+563350,Smithing (350),smithing (350),This achievement is completed by reaching 350 skill in Smithing.,10,Blacksmithing,"[""Tradeskill"",""Blacksmithing""]",Tradeskill
+564050,Fletching (50),fletching (50),This achievement is completed by reaching 50 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564100,Fletching (100),fletching (100),This achievement is completed by reaching 100 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564150,Fletching (150),fletching (150),This achievement is completed by reaching 150 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564200,Fletching (200),fletching (200),This achievement is completed by reaching 200 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564250,Fletching (250),fletching (250),This achievement is completed by reaching 250 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564300,Fletching (300),fletching (300),This achievement is completed by reaching 300 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564310,Fletching (310),fletching (310),This achievement is completed by reaching 310 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564320,Fletching (320),fletching (320),This achievement is completed by reaching 320 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564330,Fletching (330),fletching (330),This achievement is completed by reaching 330 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564340,Fletching (340),fletching (340),This achievement is completed by reaching 340 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+564350,Fletching (350),fletching (350),This achievement is completed by reaching 350 skill in Fletching.,10,Fletching,"[""Tradeskill"",""Fletching""]",Tradeskill
+565050,Brewing (50),brewing (50),This achievement is completed by reaching 50 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565100,Brewing (100),brewing (100),This achievement is completed by reaching 100 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565150,Brewing (150),brewing (150),This achievement is completed by reaching 150 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565200,Brewing (200),brewing (200),This achievement is completed by reaching 200 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565250,Brewing (250),brewing (250),This achievement is completed by reaching 250 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565300,Brewing (300),brewing (300),This achievement is completed by reaching 300 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565310,Brewing (310),brewing (310),This achievement is completed by reaching 310 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565320,Brewing (320),brewing (320),This achievement is completed by reaching 320 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565330,Brewing (330),brewing (330),This achievement is completed by reaching 330 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565340,Brewing (340),brewing (340),This achievement is completed by reaching 340 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+565350,Brewing (350),brewing (350),This achievement is completed by reaching 350 skill in Brewing.,10,Brewing,"[""Tradeskill"",""Brewing""]",Tradeskill
+568050,Jewelcrafting (50),jewelcrafting (50),This achievement is completed by reaching 50 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568100,Jewelcrafting (100),jewelcrafting (100),This achievement is completed by reaching 100 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568150,Jewelcrafting (150),jewelcrafting (150),This achievement is completed by reaching 150 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568200,Jewelcrafting (200),jewelcrafting (200),This achievement is completed by reaching 200 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568250,Jewelcrafting (250),jewelcrafting (250),This achievement is completed by reaching 250 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568300,Jewelcrafting (300),jewelcrafting (300),This achievement is completed by reaching 300 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568310,Jewelcrafting (310),jewelcrafting (310),This achievement is completed by reaching 310 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568320,Jewelcrafting (320),jewelcrafting (320),This achievement is completed by reaching 320 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568330,Jewelcrafting (330),jewelcrafting (330),This achievement is completed by reaching 330 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568340,Jewelcrafting (340),jewelcrafting (340),This achievement is completed by reaching 340 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+568350,Jewelcrafting (350),jewelcrafting (350),This achievement is completed by reaching 350 skill in Jewelcrafting.,10,Jewelcrafting,"[""Tradeskill"",""Jewelcrafting""]",Tradeskill
+569050,Pottery (50),pottery (50),This achievement is completed by reaching 50 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569100,Pottery (100),pottery (100),This achievement is completed by reaching 100 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569150,Pottery (150),pottery (150),This achievement is completed by reaching 150 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569200,Pottery (200),pottery (200),This achievement is completed by reaching 200 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569250,Pottery (250),pottery (250),This achievement is completed by reaching 250 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569300,Pottery (300),pottery (300),This achievement is completed by reaching 300 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569310,Pottery (310),pottery (310),This achievement is completed by reaching 310 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569320,Pottery (320),pottery (320),This achievement is completed by reaching 320 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569330,Pottery (330),pottery (330),This achievement is completed by reaching 330 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569340,Pottery (340),pottery (340),This achievement is completed by reaching 340 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+569350,Pottery (350),pottery (350),This achievement is completed by reaching 350 skill in Pottery.,10,Pottery,"[""Tradeskill"",""Pottery""]",Tradeskill
+590100,A Wandering Artisan,a wandering artisan,A notable craftsman seeks help,10,Quests,"[""Tradeskill"",""Quests""]",Tradeskill
+590101,The Artisan's Wares,the artisan's wares,This achievement is gained upon recovering all of Lebounde's lost equipment:,10,Quests,"[""Tradeskill"",""Quests""]",Tradeskill
+590110,The Artisan's Work,the artisan's work,Lebounde in Halas has returned to work,10,Quests,"[""Tradeskill"",""Quests""]",Tradeskill
+590111,The Artisan's Prize,the artisan's prize,This achievement is gained by obtaining The Artisan's Prize from Lebounde in Halas:,10,Quests,"[""Tradeskill"",""Quests""]",Tradeskill
+60150,"Warrior's Utility Proficiency, Level 50","warrior's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60250,"Cleric's Utility Proficiency, Level 50","cleric's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60350,"Paladin's Utility Proficiency, Level 50","paladin's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60450,"Ranger's Utility Proficiency, Level 50","ranger's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60550,"Shadow Knight's Utility Proficiency, Level 50","shadow knight's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60650,"Druid's Utility Proficiency, Level 50","druid's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60750,"Monk's Utility Proficiency, Level 50","monk's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60850,"Bard's Utility Proficiency, Level 50","bard's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+60950,"Rogue's Utility Proficiency, Level 50","rogue's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61050,"Shaman's Utility Proficiency, Level 50","shaman's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61150,"Necromancer's Utility Proficiency, Level 50","necromancer's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61250,"Wizard's Utility Proficiency, Level 50","wizard's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61350,"Magician's Utility Proficiency, Level 50","magician's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61450,"Enchanter's Utility Proficiency, Level 50","enchanter's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61550,"Beastlord's Utility Proficiency, Level 50","beastlord's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+61650,"Berserker's Utility Proficiency, Level 50","berserker's utility proficiency, level 50",This achievement is completed by reaching the maximum skill in all utility skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+701,Ready to Run,ready to run,"This achievement proves the player has either completed the tutorial, or purchased two pairs of Boots of the Long Road.",5,Special,"[""General"",""Special""]",General
+70150,"Warrior's Weapon Proficiency, Level 50","warrior's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70250,"Cleric's Weapon Proficiency, Level 50","cleric's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70350,"Paladin's Weapon Proficiency, Level 50","paladin's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70450,"Ranger's Weapon Proficiency, Level 50","ranger's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70550,"Shadow Knight's Weapon Proficiency, Level 50","shadow knight's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70650,"Druid's Weapon Proficiency, Level 50","druid's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70750,"Monk's Weapon Proficiency, Level 50","monk's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70850,"Bard's Weapon Proficiency, Level 50","bard's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+70950,"Rogue's Weapon Proficiency, Level 50","rogue's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71050,"Shaman's Weapon Proficiency, Level 50","shaman's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71150,"Necromancer's Weapon Proficiency, Level 50","necromancer's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71250,"Wizard's Weapon Proficiency, Level 50","wizard's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71350,"Magician's Weapon Proficiency, Level 50","magician's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71450,"Enchanter's Weapon Proficiency, Level 50","enchanter's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71550,"Beastlord's Weapon Proficiency, Level 50","beastlord's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+71650,"Berserker's Weapon Proficiency, Level 50","berserker's weapon proficiency, level 50",This achievement is completed by reaching the maximum skill in all weapon skills at level 50.,10,Skills,"[""General"",""Skills""]",General
+80220,Arcane Scientists,arcane scientists,This achievement is completed by reaching maximum faction standing with Arcane Scientists.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80221,Bloodsabers,bloodsabers,This achievement is completed by reaching maximum faction standing with Bloodsabers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80223,Circle of Unseen Hands,circle of unseen hands,This achievement is completed by reaching maximum faction standing with Circle of Unseen Hands.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80226,Clerics of Tunare,clerics of tunare,This achievement is completed by reaching maximum faction standing with Clerics of Tunare.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80227,Clerics of Underfoot,clerics of underfoot,This achievement is completed by reaching maximum faction standing with Clerics of Underfoot.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80228,Clurg,clurg,This achievement is completed by reaching maximum faction standing with Clurg.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80229,Coalition of Tradefolk,coalition of tradefolk,This achievement is completed by reaching maximum faction standing with Coalition of Tradefolk.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80230,Corrupt Qeynos Guards,corrupt qeynos guards,This achievement is completed by reaching maximum faction standing with Corrupt Qeynos Guards.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80231,Craftkeepers,craftkeepers,This achievement is completed by reaching maximum faction standing with Craftkeepers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80232,Craknek Warriors,craknek warriors,This achievement is completed by reaching maximum faction standing with Craknek Warriors.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80233,Crimson Hands,crimson hands,This achievement is completed by reaching maximum faction standing with Crimson Hands.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80235,DaBashers,dabashers,This achievement is completed by reaching maximum faction standing with DaBashers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80236,Dark Bargainers,dark bargainers,This achievement is completed by reaching maximum faction standing with Dark Bargainers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80237,Dark Ones,dark ones,This achievement is completed by reaching maximum faction standing with Dark Ones.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80238,Dark Reflection,dark reflection,This achievement is completed by reaching maximum faction standing with Dark Reflection.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80239,The Dead,the dead,This achievement is completed by reaching maximum faction standing with The Dead.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80240,Deepmuses,deepmuses,This achievement is completed by reaching maximum faction standing with Deepmuses.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80241,Deeppockets,deeppockets,This achievement is completed by reaching maximum faction standing with Deeppockets.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80242,Deepwater Knights,deepwater knights,This achievement is completed by reaching maximum faction standing with Deepwater Knights.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80244,Ebon Mask,ebon mask,This achievement is completed by reaching maximum faction standing with Ebon Mask.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80245,Eldritch Collective,eldritch collective,This achievement is completed by reaching maximum faction standing with Eldritch Collective.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80246,Faydarks Champions,faydarks champions,This achievement is completed by reaching maximum faction standing with Faydarks Champions.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80254,Gate Callers,gate callers,This achievement is completed by reaching maximum faction standing with Gate Callers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80255,Gem Choppers,gem choppers,This achievement is completed by reaching maximum faction standing with Gem Choppers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80261,Green Blood Knights,green blood knights,This achievement is completed by reaching maximum faction standing with Green Blood Knights.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80262,Guards of Qeynos,guards of qeynos,This achievement is completed by reaching maximum faction standing with Guards of Qeynos.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80263,Guardians of the Vale,guardians of the vale,This achievement is completed by reaching maximum faction standing with Guardians of the Vale.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80265,Heretics,heretics,This achievement is completed by reaching maximum faction standing with Heretics.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80266,High Council of Erudin,high council of erudin,This achievement is completed by reaching maximum faction standing with High Council of Erudin.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80267,High Guard of Erudin,high guard of erudin,This achievement is completed by reaching maximum faction standing with High Guard of Erudin.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80270,Indigo Brotherhood,indigo brotherhood,This achievement is completed by reaching maximum faction standing with Indigo Brotherhood.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80271,Dismal Rage,dismal rage,This achievement is completed by reaching maximum faction standing with Dismal Rage.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80274,Kazon Stormhammer,kazon stormhammer,This achievement is completed by reaching maximum faction standing with Kazon Stormhammer.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80275,Keepers of the Art,keepers of the art,This achievement is completed by reaching maximum faction standing with Keepers of the Art.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80276,Kelethin Merchants,kelethin merchants,This achievement is completed by reaching maximum faction standing with Kelethin Merchants.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80279,King Tearis Thex,king tearis thex,This achievement is completed by reaching maximum faction standing with King Tearis Thex.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80280,Knights of Thunder,knights of thunder,This achievement is completed by reaching maximum faction standing with Knights of Thunder.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80281,Knights of Truth,knights of truth,This achievement is completed by reaching maximum faction standing with Knights of Truth.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80288,Merchants of Ak`Anon,merchants of ak'anon,This achievement is completed by reaching maximum faction standing with Merchants of Ak`Anon.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80289,Merchants of Erudin,merchants of erudin,This achievement is completed by reaching maximum faction standing with Merchants of Erudin.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80290,Merchants of Kaladim,merchants of kaladim,This achievement is completed by reaching maximum faction standing with Merchants of Kaladim.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80291,Merchants of Qeynos,merchants of qeynos,This achievement is completed by reaching maximum faction standing with Merchants of Qeynos.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80292,Merchants of Rivervale,merchants of rivervale,This achievement is completed by reaching maximum faction standing with Merchants of Rivervale.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80293,Miners Guild 249,miners guild 249,This achievement is completed by reaching maximum faction standing with Miners Guild 249.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80297,Paladins of Underfoot,paladins of underfoot,This achievement is completed by reaching maximum faction standing with Paladins of Underfoot.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80300,Priests of Mischief,priests of mischief,This achievement is completed by reaching maximum faction standing with Priests of Mischief.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80305,Rogues of the White Rose,rogues of the white rose,This achievement is completed by reaching maximum faction standing with Rogues of the White Rose.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80308,Shadowknights of Night Keep,shadowknights of night keep,This achievement is completed by reaching maximum faction standing with Shadowknights of Night Keep.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80309,Silent Fist Clan,silent fist clan,This achievement is completed by reaching maximum faction standing with Silent Fist Clan.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80310,Soldiers of Tunare,soldiers of tunare,This achievement is completed by reaching maximum faction standing with Soldiers of Tunare.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80311,Steel Warriors,steel warriors,This achievement is completed by reaching maximum faction standing with Steel Warriors.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80312,Storm Guard,storm guard,This achievement is completed by reaching maximum faction standing with Storm Guard.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80316,Tunare's Scouts,tunare's scouts,This achievement is completed by reaching maximum faction standing with Tunare's Scouts.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80320,Wolves of the North,wolves of the north,This achievement is completed by reaching maximum faction standing with Wolves of the North.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80322,Miners Guild 628,miners guild 628,This achievement is completed by reaching maximum faction standing with Miners Guild 628.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80325,Merchants of Felwithe,merchants of felwithe,This achievement is completed by reaching maximum faction standing with Merchants of Felwithe.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80326,Emerald Warriors,emerald warriors,This achievement is completed by reaching maximum faction standing with Emerald Warriors.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80327,Shamen of Justice,shamen of justice,This achievement is completed by reaching maximum faction standing with Shamen of Justice.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80328,Merchants of Halas,merchants of halas,This achievement is completed by reaching maximum faction standing with Merchants of Halas.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80329,Carson McCabe,carson mccabe,This achievement is completed by reaching maximum faction standing with Carson McCabe.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80330,The Freeport Militia,the freeport militia,This achievement is completed by reaching maximum faction standing with The Freeport Militia.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80333,King Ak`Anon,king ak'anon,This achievement is completed by reaching maximum faction standing with King Ak`Anon.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80334,Dreadguard Outer,dreadguard outer,This achievement is completed by reaching maximum faction standing with Dreadguard Outer.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80336,Coalition of Tradefolk Underground,coalition of tradefolk underground,This achievement is completed by reaching maximum faction standing with Coalition of Tradefolk Underground.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80337,Oggok Guards,oggok guards,This achievement is completed by reaching maximum faction standing with Oggok Guards.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80338,Merchants of Oggok,merchants of oggok,This achievement is completed by reaching maximum faction standing with Merchants of Oggok.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80340,Priests of Innoruuk,priests of innoruuk,This achievement is completed by reaching maximum faction standing with Priests of Innoruuk.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80341,Priests of Life,priests of life,This achievement is completed by reaching maximum faction standing with Priests of Life.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80355,Storm Reapers,storm reapers,This achievement is completed by reaching maximum faction standing with Storm Reapers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80361,Ashen Order,ashen order,This achievement is completed by reaching maximum faction standing with Ashen Order.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80362,Priests of Marr,priests of marr,This achievement is completed by reaching maximum faction standing with Priests of Marr.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80363,The Spurned,the spurned,This achievement is completed by reaching maximum faction standing with The Spurned.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80370,Dreadguard Inner,dreadguard inner,This achievement is completed by reaching maximum faction standing with Dreadguard Inner.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80376,Grobb Merchants,grobb merchants,This achievement is completed by reaching maximum faction standing with Grobb Merchants.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80382,Kerra Isle,kerra isle,This achievement is completed by reaching maximum faction standing with Kerra Isle.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80394,Shamen of War,shamen of war,This achievement is completed by reaching maximum faction standing with Shamen of War.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80401,Song Weavers,song weavers,This achievement is completed by reaching maximum faction standing with Song Weavers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+80722,New Sebilis Expedition,new sebilis expedition,This achievement is completed by reaching maximum faction standing with New Sebilis Expedition.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+81709,Protectors of Gukta,protectors of gukta,This achievement is completed by reaching maximum faction standing with Protectors of Gukta.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+81716,High Council of Gukta,high council of gukta,This achievement is completed by reaching maximum faction standing with High Council of Gukta.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+81717,Lorekeepers of Gukta,lorekeepers of gukta,This achievement is completed by reaching maximum faction standing with Lorekeepers of Gukta.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+81718,Guktan Elders,guktan elders,This achievement is completed by reaching maximum faction standing with Guktan Elders.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+81720,Guktan Suppliers,guktan suppliers,This achievement is completed by reaching maximum faction standing with Guktan Suppliers.,10,Progression,"[""EverQuest"",""Progression""]",EverQuest
+90000,Bone Crafted Key,bone crafted key,This key unlocks the elevator that leads to the inner sanctum of New Paineel.,10,Keys,"[""General"",""Keys""]",General
+90001,Hole Key,hole key,This key unlocks the entrance to the Ruins of Old Paineel.,10,Keys,"[""General"",""Keys""]",General
+90002,Islands of Sky Keys,islands of sky keys,These keys unlock the portals connecting the islands in the Plane of Sky.,10,Keys,"[""General"",""Keys""]",General
+90003,Efreeti's Key,efreeti's key,This key unlocks the portal within the first island in the Plane of Sky.,10,Keys,"[""General"",""Keys""]",General
+90004,Trakanon Idol,trakanon idol,This key unlocks the entrance to the Ruins of Sebilis.,10,Keys,"[""General"",""Keys""]",General
+90005,Key to Charasis,key to charasis,This key unlocks the entrance to the Ruins of Charasis (The Howling Stones).,10,Keys,"[""General"",""Keys""]",General
+90006,Hand of Glory,hand of glory,This key unlocks the doors within the Ruins of Charasis (The Howling Stones).,10,Keys,"[""General"",""Keys""]",General
+90007,Palace of Ghiosk Key,palace of ghiosk key,This key unlocks the door to the Palace of Ghiosk within Torsis (The City of Mist).,10,Keys,"[""General"",""Keys""]",General
+90008,Key of Veeshan,key of veeshan,"This key unlocks the entrance to Veeshan's Peak, until the arrival of Dry Sapara.",10,Keys,"[""General"",""Keys""]",General
+90009,Cipher of Veeshan,cipher of veeshan,"This key unlocks the entrance to Veeshan's Peak, after the arrival of Dry Sapara.",10,Keys,"[""General"",""Keys""]",General
+90010,Keys of Frozen Shadow (SoV),keys of frozen shadow (sov),These keys unlock the portals connecting the floors in the Tower of Frozen Shadow.,10,Keys,"[""General"",""Keys""]",General
+90011,Shrine Key,shrine key,This key unlocks the portal to the Cobalt Scar.,10,Keys,"[""General"",""Keys""]",General
+90012,Sleeper's Key,sleeper's key,This key unlocks the entrance to the Sleeper's Tomb.,10,Keys,"[""General"",""Keys""]",General
+90058,Be Our Guest,be our guest,You have been granted entrance to Nektropos Castle.,10,Keys,"[""General"",""Keys""]",General
+90059,The Tragic Tale of House Everling,the tragic tale of house everling,Solve The Tragic Tale of House Everling.,10,General,"[""EverQuest"",""General""]",EverQuest

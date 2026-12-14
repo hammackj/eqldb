@@ -1,0 +1,27 @@
+[package]
+name = "eqldb-export"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "eqldb-export"
+path = "src/main.rs"
+
+[dependencies]
+eqldb-core = { path = "../eqldb-core" }
+eqlparser-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+time = { workspace = true }
+rusqlite = { workspace = true }
+sha2 = { workspace = true }
+
+[dev-dependencies]
+# One test writes a gzipped copy of a log so it can assert that the plain file
+# and the compressed one are the same log. `held_prefix_digest` decompresses;
+# the test has to be able to compress, or it would only ever prove that two
+# identical plain files agree, which was never in doubt.
+flate2 = { workspace = true }

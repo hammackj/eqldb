@@ -1,0 +1,497 @@
+{
+ "old": "2026-11-04-pre-patch",
+ "new": "2026-11-04-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [
+    "ERROR: Aborting load of %s because it contains corrupt model data (see previous error).",
+    "ERROR: Corrupt model data in %s: model '%s' (EQM version %u) face %u of %u has vertex index %u (corner %d) but the model only has %u vertices. Root cause: invalid face/vertex data in the EQG; aborting the load of this file to avoid an out-of-bounds read in CSimpleModelDefinition::InitFacesFromEQMData."
+   ],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6193272,
+   "size_after": 6194296,
+   "said": [
+    "built Nov 4 2026 05:05:36 (was Oct 26 2026 17:29:50)",
+    "25 strings added, 34 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-11-04 13:12 UTC (was 2026-10-27 00:36 UTC)",
+    "6 strings added, 2 removed"
+   ]
+  },
+  {
+   "path": "Textures/Alternate 1/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "Textures/Alternate 3/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9843699,
+   "size_after": 9846032,
+   "said": [
+    "8 database strings added, 18 changed, 1 removed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "Advanced lighting could not be enabled (render target creation failed); leaving it off.",
+    "Allows multiple pets based on the number of pet classes in your loadout.",
+    "Anchored Invocation",
+    "EQNSDV.DLG",
+    "EQNSDV.EQUIPMENT",
+    "EQNSDV.EQUIPMENT_ASSOCIATION",
+    "EQNSDV.EQUIPMENT_SET",
+    "EQNSDV.EQUIPMENT_SUBSET",
+    "EQNSDV.ITEM_BASE",
+    "EQNSDV.ITEM_LIST",
+    "EQNSDV.ITEM_SOCKETS",
+    "EQNSDV.ITEM_SPELL_DATA",
+    "EQNSDV.ITEM_SPELL_SKILL_DATA",
+    "EQNSDV.NPC_DIALOGUE_ASSOCIATIONS",
+    "EQNSDV.QST",
+    "EQNSDV.SCRIPT",
+    "EQNSDV.TREASURE_CLASS_ASSOCIATIONS",
+    "Increases accuracy by 15%, reduces damage by 15%, reduces detrimental spell resists by -35%, adds 25% chance to resist loss of control effects. Doubles HP regeneration when out of combat.",
+    "Reduces damage by 55% and immune to loss of control effects but movement speed reduced by 33%. Endurance costs are 5% less than defensive stance.",
+    "Summoner Arte",
+    "This face is not currently unlocked for selection.",
+    "Triumvirate Arte",
+    "Unyielding Arte",
+    "Weapon Affinity",
+    "Weapon Affinity Stance",
+    "While casting your position can not change and casting can not be interrupted.",
+    "Your weapon proc rate is doubled.",
+    "Zone requests advanced lighting but this device does not support multipass lighting; leaving it off."
+   ],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15659128,
+   "size_after": 15676536,
+   "said": [
+    "built Nov 4 2026 05:03:08 (was Oct 26 2026 17:27:14)",
+    "212 strings added, 142 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1677432,
+   "size_after": 1679992,
+   "said": [
+    "signed 2026-11-04 13:13 UTC (was 2026-10-27 00:37 UTC)",
+    "31 strings added, 41 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 457369,
+   "size_after": 457826,
+   "said": [
+    "14 strings added"
+   ]
+  },
+  {
+   "path": "globalhdf_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 585132,
+   "size_after": 583897,
+   "said": []
+  },
+  {
+   "path": "nektropos.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 31203108,
+   "size_after": 32353708,
+   "said": []
+  },
+  {
+   "path": "nektropos.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2704043,
+   "size_after": 2896709,
+   "said": []
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38380848,
+   "size_after": 38381032,
+   "said": [
+    "6 spells changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5221768,
+   "size_after": 5222040,
+   "said": [
+    "messages written for Perfect Technique, Fading Memories, Summoner's Rune, Blood Scar"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_CharacterCreation.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 119290,
+   "size_after": 120184,
+   "said": [
+    "1 control added: CC_FaceLocked_Label",
+    "1 control changed: CharacterCreation"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerCustomizationWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 8984,
+   "size_after": 9550,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42482,
+   "size_after": 43092,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42717,
+   "size_after": 43329,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42656,
+   "size_after": 43268,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42571,
+   "size_after": 43183,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42730,
+   "size_after": 43342,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42669,
+   "size_after": 43281,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42586,
+   "size_after": 43198,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42482,
+   "size_after": 43092,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42717,
+   "size_after": 43329,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42656,
+   "size_after": 43268,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42571,
+   "size_after": 43183,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42730,
+   "size_after": 43342,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42669,
+   "size_after": 43281,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42586,
+   "size_after": 43198,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: IW_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_CharacterCreation.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 119337,
+   "size_after": 120231,
+   "said": [
+    "1 control added: CC_FaceLocked_Label",
+    "1 control changed: CharacterCreation"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerCustomizationWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9109,
+   "size_after": 9675,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 41377,
+   "size_after": 41992,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42852,
+   "size_after": 43465,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42848,
+   "size_after": 43461,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42818,
+   "size_after": 43431,
+   "said": [
+    "2 controls added: PW_ArteInfo, PW_InvocationInfo",
+    "1 control changed: PlayerSubWindow",
+    "1 control removed: PW_InvocationLabel"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42839,
+   "size_after": 43454,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42927,
+   "size_after": 43542,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 42948,
+   "size_after": 43563,
+   "said": [
+    "1 control added: PW_ArteInfo",
+    "1 control changed: PlayerSubWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262188,
+   "size_after": 262188,
+   "said": []
+  }
+ ]
+}

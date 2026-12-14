@@ -1,0 +1,4459 @@
+faction,who,kind,adjust
+106,Dark Elf,race,-500
+106,Half Elf,race,-50
+106,Barbarian,race,-50
+106,Drakkin,race,-50
+106,Gnome,race,-50
+106,Guktan,race,-50
+106,Human,race,-50
+106,Iksar,race,-750
+106,Kerran,race,-50
+106,Ogre,race,-750
+106,Troll,race,-750
+121,Dark Elf,race,-200
+121,Iksar,race,-725
+121,Ogre,race,-625
+121,Rogue,class,-200
+121,Troll,race,-625
+1522,Brell Serilis,deity,-800
+1522,Dark Elf,race,-50
+1522,Erollisi Marr,deity,-800
+1522,Half Elf,race,-50
+1522,High Elf,race,-800
+1522,Mithaniel Marr,deity,-800
+1522,Rallos Zek,deity,-50
+1522,Rodcet Nife,deity,-800
+1522,Solusek Ro,deity,-50
+1522,Wood Elf,race,-800
+1522,Barbarian,race,-50
+1522,Bard,class,-50
+1522,Beastlord,class,-50
+1522,Berserker,class,-50
+1522,Bertoxxulous,deity,-50
+1522,Cazic-Thule,deity,-50
+1522,Cleric,class,-50
+1522,Drakkin,race,-50
+1522,Druid,class,-800
+1522,Dwarf,race,-800
+1522,Enchanter,class,-50
+1522,Erudite,race,-50
+1522,Fizzlethorp,deity,-50
+1522,Gnome,race,-50
+1522,Guktan,race,-50
+1522,Halfling,race,-800
+1522,Human,race,-50
+1522,Iksar,race,-50
+1522,Innoruuk,deity,-50
+1522,Karana,deity,-800
+1522,Kerran,race,-50
+1522,Magician,class,-50
+1522,Monk,class,-800
+1522,Necromancer,class,-50
+1522,Ogre,race,-50
+1522,Paladin,class,-800
+1522,Prexus,deity,-800
+1522,Quellious,deity,-800
+1522,Ranger,class,-800
+1522,Rogue,class,-50
+1522,ShadowKnight,class,-50
+1522,Shaman,class,-50
+1522,Tribunal,deity,-800
+1522,Troll,race,-50
+1522,Tunare,deity,-800
+1522,Veeshan,deity,-50
+1522,Warrior,class,-50
+1522,Wizard,class,-50
+1587,Dark Elf,race,-1000
+1587,Half Elf,race,-1000
+1587,High Elf,race,-1000
+1587,Wood Elf,race,-1000
+1587,Barbarian,race,-1000
+1587,Drakkin,race,-1000
+1587,Dwarf,race,-1000
+1587,Erudite,race,-1000
+1587,Gnome,race,-1000
+1587,Guktan,race,-1000
+1587,Halfling,race,-1000
+1587,Human,race,-1000
+1587,Iksar,race,-1000
+1587,Kerran,race,-1000
+1587,Ogre,race,-1000
+1587,Troll,race,-1000
+1593,Dark Elf,race,-450
+1593,Rallos Zek,deity,-450
+1593,Bertoxxulous,deity,-1000
+1593,Cazic-Thule,deity,-1000
+1593,Iksar,race,-800
+1593,Innoruuk,deity,-1000
+1593,Ogre,race,-450
+1593,Troll,race,-450
+1597,Dark Elf,race,-350
+1597,Rallos Zek,deity,-80
+1597,Barbarian,race,-20
+1597,Bertoxxulous,deity,-350
+1597,Cazic-Thule,deity,-350
+1597,Iksar,race,-750
+1597,Innoruuk,deity,-350
+1597,Karana,deity,100
+1597,Kerran,race,-50
+1597,Ogre,race,-750
+1597,Prexus,deity,50
+1597,Troll,race,-750
+1597,Tunare,deity,50
+1598,Brell Serilis,deity,100
+1598,Dark Elf,race,-50
+1598,Half Elf,race,-50
+1598,High Elf,race,-50
+1598,Wood Elf,race,-50
+1598,Barbarian,race,-50
+1598,Drakkin,race,-50
+1598,Dwarf,race,-50
+1598,Erudite,race,-50
+1598,Gnome,race,-50
+1598,Guktan,race,-50
+1598,Halfling,race,-50
+1598,Human,race,-50
+1598,Iksar,race,-50
+1598,Kerran,race,-50
+1598,Ogre,race,-50
+1598,Troll,race,-50
+1599,Dark Elf,race,-1000
+1599,Half Elf,race,-1000
+1599,High Elf,race,-1000
+1599,Wood Elf,race,-1000
+1599,Barbarian,race,-1000
+1599,Drakkin,race,-1000
+1599,Dwarf,race,-1000
+1599,Erudite,race,-1000
+1599,Gnome,race,-1000
+1599,Guktan,race,-1000
+1599,Halfling,race,-1000
+1599,Human,race,-1000
+1599,Iksar,race,-1000
+1599,Kerran,race,-1000
+1599,Ogre,race,-1000
+1599,Troll,race,-1000
+1600,Dark Elf,race,-1000
+1600,Half Elf,race,-1000
+1600,High Elf,race,-1000
+1600,Wood Elf,race,-1000
+1600,Barbarian,race,-1000
+1600,Drakkin,race,-1000
+1600,Dwarf,race,-1000
+1600,Erudite,race,-1000
+1600,Gnome,race,-1000
+1600,Guktan,race,-1000
+1600,Halfling,race,-1000
+1600,Human,race,-1000
+1600,Iksar,race,-1000
+1600,Kerran,race,-1000
+1600,Ogre,race,-1000
+1600,Troll,race,-1000
+1601,Dark Elf,race,-475
+1601,Half Elf,race,-475
+1601,High Elf,race,-475
+1601,Wood Elf,race,-475
+1601,Barbarian,race,-475
+1601,Drakkin,race,-475
+1601,Dwarf,race,-475
+1601,Erudite,race,-475
+1601,Gnome,race,-475
+1601,Guktan,race,-475
+1601,Halfling,race,-475
+1601,Human,race,-475
+1601,Iksar,race,-475
+1601,Kerran,race,-475
+1601,Ogre,race,-475
+1601,Rogue,class,100
+1601,Troll,race,-475
+1603,Dark Elf,race,-75
+1603,Half Elf,race,-75
+1603,High Elf,race,-75
+1603,Wood Elf,race,-75
+1603,Barbarian,race,-75
+1603,Bertoxxulous,deity,-400
+1603,Cazic-Thule,deity,-400
+1603,Drakkin,race,-75
+1603,Dwarf,race,-75
+1603,Erudite,race,-75
+1603,Gnome,race,-75
+1603,Guktan,race,-75
+1603,Halfling,race,-75
+1603,Human,race,-75
+1603,Iksar,race,-75
+1603,Innoruuk,deity,-400
+1603,Karana,deity,75
+1603,Kerran,race,-75
+1603,Ogre,race,-75
+1603,Prexus,deity,75
+1603,Troll,race,-75
+1603,Tunare,deity,75
+1604,Brell Serilis,deity,-1000
+1604,Dark Elf,race,-475
+1604,Erollisi Marr,deity,-500
+1604,Half Elf,race,-475
+1604,High Elf,race,-475
+1604,Mithaniel Marr,deity,-500
+1604,Rodcet Nife,deity,-500
+1604,Solusek Ro,deity,-500
+1604,Wood Elf,race,-475
+1604,Barbarian,race,-475
+1604,Bertoxxulous,deity,-500
+1604,Cazic-Thule,deity,-500
+1604,Drakkin,race,-475
+1604,Dwarf,race,-1000
+1604,Erudite,race,-475
+1604,Fizzlethorp,deity,-500
+1604,Gnome,race,-1000
+1604,Guktan,race,-475
+1604,Halfling,race,-475
+1604,Human,race,-475
+1604,Iksar,race,-475
+1604,Innoruuk,deity,-500
+1604,Karana,deity,-500
+1604,Kerran,race,-475
+1604,Ogre,race,-475
+1604,Prexus,deity,-500
+1604,Quellious,deity,-500
+1604,Tribunal,deity,-500
+1604,Troll,race,-475
+1604,Tunare,deity,-500
+1604,Veeshan,deity,-500
+1620,Dark Elf,race,-500
+1620,Half Elf,race,-250
+1620,High Elf,race,-50
+1620,Barbarian,race,-450
+1620,Drakkin,race,-250
+1620,Dwarf,race,-250
+1620,Erudite,race,-250
+1620,Gnome,race,-250
+1620,Guktan,race,-250
+1620,Halfling,race,-50
+1620,Human,race,-250
+1620,Iksar,race,-500
+1620,Kerran,race,-250
+1620,Ogre,race,-500
+1620,Troll,race,-500
+1622,Dark Elf,race,-480
+1622,Half Elf,race,-480
+1622,High Elf,race,-480
+1622,Wood Elf,race,-480
+1622,Barbarian,race,-480
+1622,Drakkin,race,-480
+1622,Dwarf,race,-480
+1622,Erudite,race,-480
+1622,Gnome,race,-480
+1622,Guktan,race,-480
+1622,Halfling,race,-480
+1622,Human,race,-480
+1622,Iksar,race,-480
+1622,Kerran,race,-480
+1622,Ogre,race,-480
+1622,Troll,race,-480
+1630,Solusek Ro,deity,100
+1630,Bard,class,-600
+1630,Beastlord,class,-600
+1630,Berserker,class,-600
+1630,Cleric,class,-600
+1630,Druid,class,-600
+1630,Enchanter,class,-600
+1630,Magician,class,-600
+1630,Monk,class,-600
+1630,Necromancer,class,-500
+1630,Paladin,class,-600
+1630,Ranger,class,-600
+1630,Rogue,class,-600
+1630,ShadowKnight,class,-500
+1630,Shaman,class,-600
+1630,Warrior,class,-600
+1630,Wizard,class,-600
+1665,Brell Serilis,deity,-500
+1665,Dark Elf,race,-1000
+1665,Erollisi Marr,deity,-500
+1665,Half Elf,race,-1000
+1665,High Elf,race,-1000
+1665,Mithaniel Marr,deity,-500
+1665,Rallos Zek,deity,-500
+1665,Rodcet Nife,deity,-500
+1665,Solusek Ro,deity,-500
+1665,Wood Elf,race,-1000
+1665,Barbarian,race,-1000
+1665,Bertoxxulous,deity,-500
+1665,Cazic-Thule,deity,-500
+1665,Drakkin,race,-1000
+1665,Dwarf,race,-1000
+1665,Erudite,race,-1000
+1665,Fizzlethorp,deity,-500
+1665,Gnome,race,-1000
+1665,Guktan,race,-1000
+1665,Halfling,race,-1000
+1665,Human,race,-1000
+1665,Iksar,race,-1000
+1665,Innoruuk,deity,-500
+1665,Karana,deity,-500
+1665,Kerran,race,-1000
+1665,Ogre,race,-1000
+1665,Prexus,deity,-500
+1665,Quellious,deity,-500
+1665,Tribunal,deity,-500
+1665,Troll,race,-1000
+1665,Tunare,deity,-500
+1665,Veeshan,deity,-500
+1704,Dark Elf,race,-1000
+1704,Mithaniel Marr,deity,100
+1704,Iksar,race,-1000
+1704,Ogre,race,-1000
+1704,Troll,race,-1000
+1709,Dark Elf,race,-1000
+1709,Iksar,race,-1000
+1709,Ogre,race,-1000
+1709,Troll,race,-1000
+1711,Dark Elf,race,-1000
+1711,Iksar,race,-1000
+1711,Ogre,race,-1000
+1711,Troll,race,-1000
+1712,Dark Elf,race,-1000
+1712,Iksar,race,-1000
+1712,Ogre,race,-1000
+1712,Troll,race,-1000
+1713,Dark Elf,race,-1000
+1713,Iksar,race,-1000
+1713,Ogre,race,-1000
+1713,Troll,race,-1000
+1714,Dark Elf,race,-1000
+1714,Iksar,race,-1000
+1714,Ogre,race,-1000
+1714,Troll,race,-1000
+1715,Dark Elf,race,-1000
+1715,Iksar,race,-1000
+1715,Ogre,race,-1000
+1715,Troll,race,-1000
+1716,Dark Elf,race,-1000
+1716,Guktan,race,100
+1716,Iksar,race,-1000
+1716,Ogre,race,-1000
+1716,Troll,race,-1000
+1717,Dark Elf,race,-1000
+1717,Guktan,race,100
+1717,Iksar,race,-1000
+1717,Ogre,race,-1000
+1717,Troll,race,-1000
+1718,Dark Elf,race,-1000
+1718,Guktan,race,100
+1718,Iksar,race,-1000
+1718,Ogre,race,-1000
+1718,Troll,race,-1000
+1719,Dark Elf,race,-1000
+1719,Iksar,race,-1000
+1719,Ogre,race,-1000
+1719,Troll,race,-1000
+1720,Dark Elf,race,-1000
+1720,Mithaniel Marr,deity,50
+1720,Guktan,race,100
+1720,Iksar,race,-1000
+1720,Ogre,race,-1000
+1720,Troll,race,-1000
+1722,Dark Elf,race,-1000
+1722,Half Elf,race,-1000
+1722,High Elf,race,-1000
+1722,Wood Elf,race,-1000
+1722,Barbarian,race,-1000
+1722,Drakkin,race,-1000
+1722,Dwarf,race,-1000
+1722,Erudite,race,-1000
+1722,Gnome,race,-1000
+1722,Guktan,race,-1000
+1722,Halfling,race,-1000
+1722,Human,race,-1000
+1722,Iksar,race,-1000
+1722,Kerran,race,-1000
+1722,Ogre,race,-1000
+1722,Troll,race,-1000
+1728,Dark Elf,race,-1000
+1728,Half Elf,race,-1000
+1728,High Elf,race,-1000
+1728,Wood Elf,race,-1000
+1728,Barbarian,race,-1000
+1728,Drakkin,race,-1000
+1728,Dwarf,race,-1000
+1728,Erudite,race,-1000
+1728,Gnome,race,-1000
+1728,Guktan,race,-1000
+1728,Halfling,race,-1000
+1728,Human,race,-1000
+1728,Iksar,race,-1000
+1728,Kerran,race,-1000
+1728,Ogre,race,-1000
+1728,Troll,race,-1000
+1729,Dark Elf,race,-1000
+1729,Half Elf,race,-1000
+1729,High Elf,race,-1000
+1729,Wood Elf,race,-1000
+1729,Barbarian,race,-1000
+1729,Drakkin,race,-1000
+1729,Dwarf,race,-1000
+1729,Erudite,race,-1000
+1729,Gnome,race,-1000
+1729,Guktan,race,-1000
+1729,Halfling,race,-1000
+1729,Human,race,-1000
+1729,Iksar,race,-1000
+1729,Kerran,race,-1000
+1729,Ogre,race,-1000
+1729,Troll,race,-1000
+1732,Dark Elf,race,-1000
+1732,Half Elf,race,-1000
+1732,High Elf,race,-1000
+1732,Wood Elf,race,-1000
+1732,Barbarian,race,-1000
+1732,Drakkin,race,-1000
+1732,Dwarf,race,-1000
+1732,Erudite,race,-1000
+1732,Gnome,race,-1000
+1732,Guktan,race,-1000
+1732,Halfling,race,-1000
+1732,Human,race,-1000
+1732,Iksar,race,-1000
+1732,Kerran,race,-1000
+1732,Ogre,race,-1000
+1732,Troll,race,-1000
+1883,Dark Elf,race,-2000
+1883,Half Elf,race,-2000
+1883,High Elf,race,-2000
+1883,Wood Elf,race,-2000
+1883,Barbarian,race,-2000
+1883,Drakkin,race,-2000
+1883,Dwarf,race,-2000
+1883,Erudite,race,-2000
+1883,Gnome,race,-2000
+1883,Guktan,race,-2000
+1883,Halfling,race,-2000
+1883,Human,race,-2000
+1883,Iksar,race,-2000
+1883,Kerran,race,-2000
+1883,Ogre,race,-2000
+1883,Troll,race,-2000
+217,Dark Elf,race,-500
+217,Half Elf,race,-500
+217,High Elf,race,-500
+217,Wood Elf,race,-500
+217,Barbarian,race,-500
+217,Cazic-Thule,deity,-500
+217,Drakkin,race,-500
+217,Dwarf,race,-500
+217,Erudite,race,-500
+217,Gnome,race,-500
+217,Guktan,race,-500
+217,Halfling,race,-500
+217,Human,race,-500
+217,Kerran,race,-500
+217,Ogre,race,-500
+217,Troll,race,-500
+218,Brell Serilis,deity,-1000
+218,Dark Elf,race,-1000
+218,Erollisi Marr,deity,-1000
+218,Half Elf,race,-1000
+218,High Elf,race,-1000
+218,Mithaniel Marr,deity,-1000
+218,Rallos Zek,deity,-1000
+218,Rodcet Nife,deity,-1000
+218,Solusek Ro,deity,-1000
+218,Wood Elf,race,-1000
+218,Barbarian,race,-1000
+218,Bertoxxulous,deity,-1000
+218,Drakkin,race,-1000
+218,Dwarf,race,-1000
+218,Erudite,race,-1000
+218,Fizzlethorp,deity,-1000
+218,Gnome,race,-1000
+218,Guktan,race,-1000
+218,Halfling,race,-1000
+218,Human,race,-1000
+218,Iksar,race,-1000
+218,Innoruuk,deity,-1000
+218,Karana,deity,-1000
+218,Kerran,race,-1000
+218,Ogre,race,-1000
+218,Prexus,deity,-1000
+218,Quellious,deity,-1000
+218,Tribunal,deity,-1000
+218,Troll,race,-1000
+218,Tunare,deity,-1000
+218,Veeshan,deity,-1000
+219,Dark Elf,race,-200
+219,Iksar,race,-375
+219,Ogre,race,-375
+219,Troll,race,-375
+220,Brell Serilis,deity,-50
+220,Dark Elf,race,-300
+220,Half Elf,race,50
+220,Rallos Zek,deity,-300
+220,Solusek Ro,deity,25
+220,Wood Elf,race,-50
+220,Barbarian,race,-50
+220,Bertoxxulous,deity,-200
+220,Cazic-Thule,deity,-300
+220,Drakkin,race,50
+220,Dwarf,race,-150
+220,Enchanter,class,50
+220,Fizzlethorp,deity,-50
+220,Guktan,race,50
+220,Halfling,race,-50
+220,Human,race,50
+220,Iksar,race,-1000
+220,Innoruuk,deity,-200
+220,Kerran,race,-50
+220,Magician,class,50
+220,Necromancer,class,-200
+220,Ogre,race,-750
+220,ShadowKnight,class,-200
+220,Troll,race,-750
+220,Veeshan,deity,-300
+220,Wizard,class,50
+221,Brell Serilis,deity,-750
+221,Dark Elf,race,-50
+221,Erollisi Marr,deity,-750
+221,Half Elf,race,50
+221,High Elf,race,-300
+221,Mithaniel Marr,deity,-750
+221,Rallos Zek,deity,-750
+221,Rodcet Nife,deity,-750
+221,Solusek Ro,deity,-750
+221,Wood Elf,race,-300
+221,Barbarian,race,-300
+221,Bertoxxulous,deity,100
+221,Cazic-Thule,deity,-15
+221,Drakkin,race,50
+221,Druid,class,-200
+221,Dwarf,race,-300
+221,Erudite,race,-25
+221,Fizzlethorp,deity,-750
+221,Gnome,race,-25
+221,Guktan,race,50
+221,Halfling,race,-300
+221,Human,race,50
+221,Iksar,race,-300
+221,Innoruuk,deity,-15
+221,Karana,deity,-750
+221,Kerran,race,-300
+221,Necromancer,class,50
+221,Ogre,race,-250
+221,Paladin,class,-750
+221,Prexus,deity,-750
+221,Quellious,deity,-750
+221,Ranger,class,-300
+221,Rogue,class,-25
+221,ShadowKnight,class,50
+221,Tribunal,deity,-750
+221,Troll,race,-300
+221,Tunare,deity,-750
+221,Veeshan,deity,-750
+222,Dark Elf,race,-400
+222,Half Elf,race,-750
+222,High Elf,race,-750
+222,Wood Elf,race,-750
+222,Barbarian,race,-750
+222,Bertoxxulous,deity,50
+222,Cazic-Thule,deity,50
+222,Drakkin,race,-750
+222,Dwarf,race,-750
+222,Erudite,race,-750
+222,Gnome,race,-750
+222,Guktan,race,-750
+222,Halfling,race,-750
+222,Human,race,-750
+222,Iksar,race,-750
+222,Innoruuk,deity,50
+222,Kerran,race,-750
+222,Ogre,race,-200
+222,Troll,race,50
+223,Brell Serilis,deity,-100
+223,Dark Elf,race,-50
+223,Erollisi Marr,deity,-100
+223,Half Elf,race,50
+223,High Elf,race,-300
+223,Mithaniel Marr,deity,-100
+223,Rallos Zek,deity,-100
+223,Solusek Ro,deity,-100
+223,Wood Elf,race,-50
+223,Barbarian,race,-25
+223,Bard,class,-25
+223,Beastlord,class,-100
+223,Cazic-Thule,deity,-300
+223,Drakkin,race,50
+223,Druid,class,-100
+223,Dwarf,race,-150
+223,Enchanter,class,-100
+223,Erudite,race,-75
+223,Fizzlethorp,deity,50
+223,Gnome,race,-75
+223,Guktan,race,50
+223,Halfling,race,-50
+223,Human,race,50
+223,Iksar,race,-750
+223,Innoruuk,deity,-200
+223,Kerran,race,-25
+223,Magician,class,-100
+223,Monk,class,-100
+223,Necromancer,class,-50
+223,Ogre,race,-500
+223,Paladin,class,-100
+223,Prexus,deity,-100
+223,Quellious,deity,-100
+223,Ranger,class,-100
+223,Rogue,class,50
+223,ShadowKnight,class,-50
+223,Shaman,class,-100
+223,Tribunal,deity,-200
+223,Troll,race,-750
+223,Tunare,deity,-100
+223,Veeshan,deity,-200
+223,Wizard,class,-100
+225,Dark Elf,race,-875
+225,Half Elf,race,-875
+225,High Elf,race,-875
+225,Wood Elf,race,-875
+225,Barbarian,race,-875
+225,Drakkin,race,-875
+225,Dwarf,race,-875
+225,Erudite,race,-875
+225,Gnome,race,-875
+225,Guktan,race,-875
+225,Halfling,race,-875
+225,Human,race,-875
+225,Iksar,race,-875
+225,Kerran,race,-875
+225,Ogre,race,-625
+225,Troll,race,-625
+226,Dark Elf,race,-50
+226,Bertoxxulous,deity,-200
+226,Cazic-Thule,deity,-200
+226,Gnome,race,-10
+226,Iksar,race,-200
+226,Innoruuk,deity,-200
+226,Karana,deity,10
+226,Necromancer,class,-200
+226,Ogre,race,-100
+226,ShadowKnight,class,-200
+226,Troll,race,-100
+226,Tunare,deity,100
+226,Veeshan,deity,-100
+227,Brell Serilis,deity,100
+227,Dark Elf,race,-100
+227,Half Elf,race,-10
+227,High Elf,race,-10
+227,Wood Elf,race,-10
+227,Barbarian,race,-10
+227,Bertoxxulous,deity,-200
+227,Cazic-Thule,deity,-200
+227,Drakkin,race,-10
+227,Fizzlethorp,deity,10
+227,Guktan,race,-10
+227,Human,race,-10
+227,Iksar,race,-200
+227,Innoruuk,deity,-200
+227,Kerran,race,-10
+227,Necromancer,class,-200
+227,Ogre,race,-100
+227,ShadowKnight,class,-200
+227,Troll,race,-100
+227,Veeshan,deity,-200
+228,Dark Elf,race,-25
+228,Half Elf,race,-750
+228,High Elf,race,-750
+228,Wood Elf,race,-750
+228,Barbarian,race,-750
+228,Drakkin,race,-750
+228,Gnome,race,-750
+228,Guktan,race,-750
+228,Halfling,race,-750
+228,Human,race,-750
+228,Iksar,race,-1000
+228,Kerran,race,-750
+228,Troll,race,-1000
+229,Dark Elf,race,-200
+229,Iksar,race,-375
+229,Ogre,race,-375
+229,Rogue,class,-200
+229,Troll,race,-375
+230,Brell Serilis,deity,-25
+230,Dark Elf,race,-150
+230,Erollisi Marr,deity,-25
+230,High Elf,race,-200
+230,Mithaniel Marr,deity,-25
+230,Rallos Zek,deity,-25
+230,Rodcet Nife,deity,-25
+230,Solusek Ro,deity,-25
+230,Wood Elf,race,-200
+230,Barbarian,race,-50
+230,Beastlord,class,-100
+230,Bertoxxulous,deity,50
+230,Cazic-Thule,deity,-25
+230,Drakkin,race,50
+230,Druid,class,-100
+230,Dwarf,race,-200
+230,Erudite,race,-150
+230,Fizzlethorp,deity,-25
+230,Gnome,race,-50
+230,Guktan,race,50
+230,Halfling,race,-150
+230,Human,race,50
+230,Iksar,race,-1000
+230,Karana,deity,-25
+230,Kerran,race,-50
+230,Monk,class,-100
+230,Necromancer,class,-50
+230,Ogre,race,-750
+230,Paladin,class,-100
+230,Prexus,deity,-25
+230,Quellious,deity,-25
+230,Ranger,class,-100
+230,Rogue,class,-10
+230,Shaman,class,-100
+230,Tribunal,deity,-100
+230,Troll,race,-850
+230,Tunare,deity,-25
+231,Brell Serilis,deity,-100
+231,Dark Elf,race,-300
+231,Erollisi Marr,deity,-50
+231,Half Elf,race,-100
+231,High Elf,race,-50
+231,Mithaniel Marr,deity,-50
+231,Rallos Zek,deity,-300
+231,Rodcet Nife,deity,-50
+231,Solusek Ro,deity,-50
+231,Wood Elf,race,-100
+231,Barbarian,race,-100
+231,Bard,class,-50
+231,Beastlord,class,-50
+231,Berserker,class,-50
+231,Bertoxxulous,deity,-200
+231,Cazic-Thule,deity,-300
+231,Drakkin,race,-100
+231,Druid,class,-50
+231,Dwarf,race,-150
+231,Enchanter,class,50
+231,Erudite,race,50
+231,Fizzlethorp,deity,-100
+231,Gnome,race,-100
+231,Guktan,race,-100
+231,Halfling,race,-100
+231,Human,race,-100
+231,Iksar,race,-750
+231,Innoruuk,deity,-200
+231,Karana,deity,-50
+231,Kerran,race,-100
+231,Monk,class,-50
+231,Necromancer,class,-200
+231,Ogre,race,-750
+231,Ranger,class,-50
+231,Rogue,class,-50
+231,ShadowKnight,class,-200
+231,Shaman,class,-50
+231,Tribunal,deity,-50
+231,Troll,race,-750
+231,Tunare,deity,-50
+231,Veeshan,deity,-300
+231,Warrior,class,-50
+232,Brell Serilis,deity,-500
+232,Dark Elf,race,-10
+232,Erollisi Marr,deity,-500
+232,Half Elf,race,-750
+232,High Elf,race,-750
+232,Mithaniel Marr,deity,-500
+232,Rallos Zek,deity,50
+232,Rodcet Nife,deity,-500
+232,Solusek Ro,deity,-500
+232,Wood Elf,race,-750
+232,Barbarian,race,-750
+232,Bertoxxulous,deity,-50
+232,Cazic-Thule,deity,50
+232,Drakkin,race,-501
+232,Dwarf,race,-1000
+232,Erudite,race,-501
+232,Fizzlethorp,deity,-500
+232,Gnome,race,-501
+232,Guktan,race,-501
+232,Halfling,race,-750
+232,Human,race,-501
+232,Iksar,race,-750
+232,Karana,deity,-500
+232,Kerran,race,-750
+232,Ogre,race,50
+232,Prexus,deity,-500
+232,Quellious,deity,-500
+232,ShadowKnight,class,-50
+232,Tribunal,deity,-100
+232,Troll,race,-499
+232,Tunare,deity,-500
+232,Warrior,class,50
+233,Brell Serilis,deity,-50
+233,Dark Elf,race,-300
+233,Erollisi Marr,deity,-50
+233,Half Elf,race,-100
+233,High Elf,race,-25
+233,Mithaniel Marr,deity,-50
+233,Rallos Zek,deity,-50
+233,Rodcet Nife,deity,-50
+233,Wood Elf,race,-100
+233,Barbarian,race,-100
+233,Bard,class,-50
+233,Beastlord,class,-50
+233,Berserker,class,-50
+233,Bertoxxulous,deity,-200
+233,Cazic-Thule,deity,-300
+233,Drakkin,race,-100
+233,Druid,class,-50
+233,Dwarf,race,-150
+233,Erudite,race,50
+233,Fizzlethorp,deity,-50
+233,Gnome,race,-15
+233,Guktan,race,-100
+233,Halfling,race,-100
+233,Human,race,-100
+233,Iksar,race,-750
+233,Innoruuk,deity,-200
+233,Karana,deity,-50
+233,Kerran,race,-100
+233,Monk,class,-50
+233,Necromancer,class,-200
+233,Ogre,race,-750
+233,Ranger,class,-50
+233,Rogue,class,-50
+233,ShadowKnight,class,-200
+233,Shaman,class,-50
+233,Tribunal,deity,-50
+233,Troll,race,-750
+233,Tunare,deity,-50
+233,Veeshan,deity,-300
+233,Warrior,class,-50
+233,Wizard,class,50
+234,Dark Elf,race,-490
+234,Half Elf,race,-750
+234,High Elf,race,-1000
+234,Wood Elf,race,-1000
+234,Barbarian,race,-750
+234,Drakkin,race,-750
+234,Dwarf,race,-750
+234,Erudite,race,-750
+234,Gnome,race,-750
+234,Guktan,race,-750
+234,Halfling,race,-750
+234,Human,race,-750
+234,Iksar,race,-750
+234,Kerran,race,-750
+234,Ogre,race,-750
+234,Troll,race,-750
+235,Brell Serilis,deity,-200
+235,Dark Elf,race,-250
+235,Erollisi Marr,deity,-100
+235,Half Elf,race,-1000
+235,High Elf,race,-1000
+235,Mithaniel Marr,deity,-100
+235,Rallos Zek,deity,100
+235,Rodcet Nife,deity,-100
+235,Solusek Ro,deity,-100
+235,Wood Elf,race,-1000
+235,Barbarian,race,-1000
+235,Bertoxxulous,deity,-100
+235,Cazic-Thule,deity,50
+235,Drakkin,race,-1000
+235,Dwarf,race,-1000
+235,Erudite,race,-1000
+235,Fizzlethorp,deity,-100
+235,Gnome,race,-1000
+235,Guktan,race,-1000
+235,Halfling,race,-1000
+235,Human,race,-1000
+235,Iksar,race,-1000
+235,Innoruuk,deity,50
+235,Karana,deity,-100
+235,Kerran,race,-1000
+235,Ogre,race,-200
+235,Prexus,deity,-100
+235,Quellious,deity,-100
+235,ShadowKnight,class,-200
+235,Tribunal,deity,-50
+235,Troll,race,50
+235,Tunare,deity,-200
+235,Warrior,class,50
+236,Brell Serilis,deity,-200
+236,Dark Elf,race,50
+236,Erollisi Marr,deity,-200
+236,Half Elf,race,-75
+236,High Elf,race,-99
+236,Mithaniel Marr,deity,-200
+236,Rodcet Nife,deity,-50
+236,Wood Elf,race,-90
+236,Barbarian,race,-50
+236,Bard,class,-10
+236,Beastlord,class,-10
+236,Berserker,class,-10
+236,Drakkin,race,-50
+236,Druid,class,-600
+236,Dwarf,race,-50
+236,Erudite,race,-10
+236,Fizzlethorp,deity,-10
+236,Gnome,race,-50
+236,Guktan,race,-50
+236,Halfling,race,-50
+236,Human,race,-50
+236,Iksar,race,-50
+236,Innoruuk,deity,50
+236,Karana,deity,-200
+236,Kerran,race,-50
+236,Monk,class,-10
+236,Necromancer,class,50
+236,Ogre,race,-50
+236,Paladin,class,-600
+236,Prexus,deity,-50
+236,Quellious,deity,-300
+236,Ranger,class,-10
+236,Rogue,class,-25
+236,ShadowKnight,class,50
+236,Shaman,class,-10
+236,Tribunal,deity,-200
+236,Troll,race,-50
+236,Tunare,deity,-300
+237,Brell Serilis,deity,-600
+237,Dark Elf,race,-50
+237,Erollisi Marr,deity,-600
+237,Half Elf,race,-750
+237,High Elf,race,-750
+237,Mithaniel Marr,deity,-600
+237,Rallos Zek,deity,-50
+237,Rodcet Nife,deity,-600
+237,Solusek Ro,deity,-600
+237,Wood Elf,race,-750
+237,Barbarian,race,-750
+237,Bertoxxulous,deity,-50
+237,Cazic-Thule,deity,50
+237,Drakkin,race,-500
+237,Druid,class,-1000
+237,Dwarf,race,-750
+237,Erudite,race,-500
+237,Fizzlethorp,deity,-600
+237,Gnome,race,-500
+237,Guktan,race,-500
+237,Halfling,race,-750
+237,Human,race,-500
+237,Iksar,race,-750
+237,Innoruuk,deity,50
+237,Karana,deity,-600
+237,Kerran,race,-750
+237,Necromancer,class,25
+237,Ogre,race,-500
+237,Paladin,class,-1000
+237,Prexus,deity,-600
+237,Quellious,deity,-600
+237,Ranger,class,-1000
+237,ShadowKnight,class,50
+237,Tribunal,deity,-600
+237,Troll,race,50
+237,Tunare,deity,-600
+237,Veeshan,deity,-300
+238,Brell Serilis,deity,-100
+238,Erollisi Marr,deity,-100
+238,Half Elf,race,-75
+238,High Elf,race,-100
+238,Mithaniel Marr,deity,-100
+238,Rodcet Nife,deity,-450
+238,Solusek Ro,deity,-50
+238,Wood Elf,race,-50
+238,Barbarian,race,-50
+238,Bertoxxulous,deity,100
+238,Cazic-Thule,deity,25
+238,Drakkin,race,-25
+238,Dwarf,race,-100
+238,Enchanter,class,50
+238,Erudite,race,-10
+238,Fizzlethorp,deity,-100
+238,Gnome,race,50
+238,Guktan,race,-25
+238,Halfling,race,-100
+238,Human,race,-25
+238,Iksar,race,-150
+238,Innoruuk,deity,25
+238,Karana,deity,-100
+238,Kerran,race,-50
+238,Magician,class,50
+238,Necromancer,class,50
+238,Ogre,race,-50
+238,Paladin,class,-200
+238,Prexus,deity,-100
+238,Quellious,deity,-200
+238,Ranger,class,-200
+238,Rogue,class,50
+238,ShadowKnight,class,50
+238,Tribunal,deity,-200
+238,Troll,race,-75
+238,Tunare,deity,-300
+238,Veeshan,deity,25
+238,Wizard,class,50
+239,Brell Serilis,deity,-200
+239,Dark Elf,race,50
+239,Erollisi Marr,deity,-200
+239,Half Elf,race,-500
+239,High Elf,race,-500
+239,Mithaniel Marr,deity,-200
+239,Rallos Zek,deity,-100
+239,Rodcet Nife,deity,-200
+239,Solusek Ro,deity,-200
+239,Wood Elf,race,-500
+239,Barbarian,race,-100
+239,Bertoxxulous,deity,-25
+239,Cazic-Thule,deity,-25
+239,Drakkin,race,-50
+239,Druid,class,-500
+239,Dwarf,race,-500
+239,Enchanter,class,-200
+239,Erudite,race,-25
+239,Fizzlethorp,deity,-200
+239,Gnome,race,-100
+239,Guktan,race,-50
+239,Halfling,race,-100
+239,Human,race,-50
+239,Iksar,race,-500
+239,Innoruuk,deity,50
+239,Karana,deity,-200
+239,Kerran,race,-100
+239,Magician,class,-200
+239,Necromancer,class,50
+239,Ogre,race,-450
+239,Paladin,class,-750
+239,Prexus,deity,-200
+239,Quellious,deity,-200
+239,Ranger,class,-500
+239,ShadowKnight,class,50
+239,Tribunal,deity,-200
+239,Troll,race,-400
+239,Tunare,deity,-750
+239,Veeshan,deity,-200
+239,Wizard,class,-200
+240,Brell Serilis,deity,100
+240,Dark Elf,race,-250
+240,High Elf,race,-50
+240,Barbarian,race,-50
+240,Berserker,class,50
+240,Bertoxxulous,deity,-200
+240,Cleric,class,50
+240,Drakkin,race,-50
+240,Erudite,race,-50
+240,Fizzlethorp,deity,100
+240,Gnome,race,50
+240,Guktan,race,-50
+240,Human,race,-50
+240,Iksar,race,-500
+240,Innoruuk,deity,-200
+240,Kerran,race,-50
+240,Necromancer,class,-200
+240,Ogre,race,-450
+240,Paladin,class,50
+240,Prexus,deity,50
+240,Rogue,class,50
+240,ShadowKnight,class,-200
+240,Troll,race,-500
+240,Veeshan,deity,50
+240,Warrior,class,50
+241,Dark Elf,race,-200
+241,Half Elf,race,-50
+241,High Elf,race,-75
+241,Mithaniel Marr,deity,-25
+241,Wood Elf,race,-25
+241,Barbarian,race,-50
+241,Bertoxxulous,deity,-50
+241,Drakkin,race,-50
+241,Dwarf,race,-50
+241,Erudite,race,-75
+241,Fizzlethorp,deity,25
+241,Gnome,race,-25
+241,Guktan,race,-50
+241,Halfling,race,50
+241,Human,race,-50
+241,Iksar,race,-800
+241,Innoruuk,deity,-100
+241,Kerran,race,-50
+241,Necromancer,class,-25
+241,Ogre,race,-600
+241,Paladin,class,-50
+241,Quellious,deity,10
+241,Rogue,class,50
+241,ShadowKnight,class,-50
+241,Tribunal,deity,-100
+241,Troll,race,-800
+241,Veeshan,deity,-75
+242,Dark Elf,race,-500
+242,Half Elf,race,-140
+242,High Elf,race,-30
+242,Wood Elf,race,-50
+242,Barbarian,race,-200
+242,Bertoxxulous,deity,-200
+242,Cazic-Thule,deity,-200
+242,Drakkin,race,-150
+242,Dwarf,race,-300
+242,Erudite,race,50
+242,Gnome,race,-40
+242,Guktan,race,-150
+242,Halfling,race,-150
+242,Human,race,-150
+242,Iksar,race,-1000
+242,Innoruuk,deity,-200
+242,Kerran,race,-200
+242,Necromancer,class,-200
+242,Ogre,race,-750
+242,Paladin,class,50
+242,Prexus,deity,100
+242,Rogue,class,-50
+242,ShadowKnight,class,-200
+242,Troll,race,-750
+243,Dark Elf,race,-100
+243,Iksar,race,-100
+243,Necromancer,class,-200
+243,Ogre,race,-100
+243,ShadowKnight,class,-200
+243,Troll,race,-100
+244,Brell Serilis,deity,-150
+244,Dark Elf,race,50
+244,Erollisi Marr,deity,-600
+244,Half Elf,race,-600
+244,High Elf,race,-600
+244,Mithaniel Marr,deity,-600
+244,Rodcet Nife,deity,-300
+244,Solusek Ro,deity,-25
+244,Wood Elf,race,-600
+244,Barbarian,race,-300
+244,Bertoxxulous,deity,25
+244,Cazic-Thule,deity,25
+244,Drakkin,race,-200
+244,Druid,class,-200
+244,Dwarf,race,-600
+244,Erudite,race,-300
+244,Fizzlethorp,deity,25
+244,Gnome,race,-150
+244,Guktan,race,-200
+244,Halfling,race,-600
+244,Human,race,-200
+244,Iksar,race,-600
+244,Innoruuk,deity,50
+244,Karana,deity,-600
+244,Kerran,race,-300
+244,Monk,class,-200
+244,Necromancer,class,50
+244,Ogre,race,-150
+244,Paladin,class,-500
+244,Prexus,deity,-600
+244,Quellious,deity,-600
+244,Ranger,class,-200
+244,Rogue,class,50
+244,Tribunal,deity,-600
+244,Troll,race,-100
+244,Tunare,deity,-600
+244,Veeshan,deity,-25
+245,Brell Serilis,deity,50
+245,Dark Elf,race,-500
+245,Half Elf,race,-25
+245,High Elf,race,-25
+245,Solusek Ro,deity,50
+245,Wood Elf,race,-25
+245,Barbarian,race,-50
+245,Bard,class,-25
+245,Beastlord,class,-25
+245,Berserker,class,-25
+245,Bertoxxulous,deity,-200
+245,Cazic-Thule,deity,-300
+245,Cleric,class,-25
+245,Drakkin,race,-25
+245,Druid,class,-25
+245,Dwarf,race,-25
+245,Enchanter,class,50
+245,Erudite,race,-25
+245,Gnome,race,50
+245,Guktan,race,-25
+245,Halfling,race,-10
+245,Human,race,-25
+245,Iksar,race,-800
+245,Innoruuk,deity,-300
+245,Kerran,race,-50
+245,Magician,class,50
+245,Monk,class,-25
+245,Necromancer,class,-50
+245,Ogre,race,-750
+245,Paladin,class,-25
+245,Ranger,class,-25
+245,Rogue,class,-100
+245,ShadowKnight,class,-200
+245,Shaman,class,-25
+245,Troll,race,-800
+245,Warrior,class,-25
+245,Wizard,class,50
+246,Dark Elf,race,-750
+246,Half Elf,race,50
+246,High Elf,race,50
+246,Wood Elf,race,50
+246,Barbarian,race,-10
+246,Bertoxxulous,deity,-300
+246,Cazic-Thule,deity,-400
+246,Drakkin,race,-10
+246,Dwarf,race,-25
+246,Gnome,race,-10
+246,Guktan,race,-10
+246,Halfling,race,-10
+246,Human,race,-10
+246,Iksar,race,-750
+246,Innoruuk,deity,-600
+246,Kerran,race,-10
+246,Necromancer,class,-200
+246,Ogre,race,-750
+246,Ranger,class,50
+246,ShadowKnight,class,-200
+246,Troll,race,-750
+246,Tunare,deity,50
+247,Dark Elf,race,-1000
+247,Half Elf,race,-1000
+247,High Elf,race,-1000
+247,Wood Elf,race,-1000
+247,Barbarian,race,-1000
+247,Drakkin,race,-1000
+247,Druid,class,-1000
+247,Dwarf,race,-1000
+247,Erudite,race,-1000
+247,Gnome,race,-1000
+247,Guktan,race,-1000
+247,Halfling,race,-1000
+247,Human,race,-1000
+247,Iksar,race,-1000
+247,Kerran,race,-1000
+247,Ogre,race,-1000
+247,Paladin,class,-1000
+247,Ranger,class,-1000
+247,Troll,race,-1000
+248,Dark Elf,race,-1000
+248,Rallos Zek,deity,-25
+248,Barbarian,race,-50
+248,Bertoxxulous,deity,-1000
+248,Cazic-Thule,deity,-1000
+248,Drakkin,race,-25
+248,Dwarf,race,-25
+248,Erudite,race,-50
+248,Gnome,race,-10
+248,Guktan,race,-25
+248,Halfling,race,-10
+248,Human,race,-25
+248,Iksar,race,-1000
+248,Innoruuk,deity,-1000
+248,Kerran,race,-50
+248,Necromancer,class,-1000
+248,Ogre,race,-1000
+248,Prexus,deity,50
+248,ShadowKnight,class,-1000
+248,Troll,race,-1000
+248,Tunare,deity,50
+248,Veeshan,deity,-25
+249,Dark Elf,race,-2000
+249,Half Elf,race,-2000
+249,High Elf,race,-2000
+249,Wood Elf,race,-2000
+249,Barbarian,race,-2000
+249,Drakkin,race,-2000
+249,Dwarf,race,-2000
+249,Erudite,race,-2000
+249,Gnome,race,-2000
+249,Guktan,race,-2000
+249,Halfling,race,-2000
+249,Human,race,-2000
+249,Iksar,race,-1000
+249,Kerran,race,-2000
+249,Ogre,race,-2000
+249,Troll,race,-2000
+250,Dark Elf,race,-1000
+250,Half Elf,race,-1000
+250,High Elf,race,-1000
+250,Wood Elf,race,-1000
+250,Barbarian,race,-1000
+250,Drakkin,race,-1000
+250,Dwarf,race,-1000
+250,Erudite,race,-1000
+250,Gnome,race,-1000
+250,Guktan,race,-1000
+250,Halfling,race,-1000
+250,Human,race,-1000
+250,Iksar,race,-1000
+250,Kerran,race,-1000
+250,Ogre,race,-1000
+250,Troll,race,-1000
+251,Dark Elf,race,-650
+251,Half Elf,race,-499
+251,High Elf,race,-499
+251,Rallos Zek,deity,-250
+251,Wood Elf,race,-499
+251,Barbarian,race,-499
+251,Bertoxxulous,deity,-1000
+251,Cazic-Thule,deity,-1000
+251,Drakkin,race,-499
+251,Dwarf,race,-499
+251,Erudite,race,-499
+251,Gnome,race,-499
+251,Guktan,race,-499
+251,Halfling,race,-499
+251,Human,race,-499
+251,Iksar,race,-1000
+251,Innoruuk,deity,-1000
+251,Kerran,race,-499
+251,Ogre,race,-750
+251,Troll,race,-1000
+252,Dark Elf,race,-1000
+252,Half Elf,race,-1000
+252,High Elf,race,-1000
+252,Wood Elf,race,-1000
+252,Barbarian,race,-1000
+252,Drakkin,race,-1000
+252,Dwarf,race,-1000
+252,Erudite,race,-1000
+252,Gnome,race,-1000
+252,Guktan,race,-1000
+252,Halfling,race,-1000
+252,Human,race,-1000
+252,Iksar,race,-1000
+252,Kerran,race,-1000
+252,Ogre,race,-1000
+252,Troll,race,-1000
+253,Dark Elf,race,-1000
+253,Half Elf,race,-1000
+253,High Elf,race,-1000
+253,Wood Elf,race,-1000
+253,Barbarian,race,-1000
+253,Drakkin,race,-1000
+253,Dwarf,race,-1000
+253,Erudite,race,-1000
+253,Gnome,race,-1000
+253,Guktan,race,-1000
+253,Halfling,race,-1000
+253,Human,race,-1000
+253,Iksar,race,-1000
+253,Kerran,race,-1000
+253,Ogre,race,-1000
+253,Troll,race,-1000
+254,Brell Serilis,deity,-50
+254,Dark Elf,race,-500
+254,Erollisi Marr,deity,-50
+254,Half Elf,race,-25
+254,High Elf,race,-10
+254,Mithaniel Marr,deity,-50
+254,Rallos Zek,deity,-50
+254,Rodcet Nife,deity,-50
+254,Solusek Ro,deity,-50
+254,Wood Elf,race,-50
+254,Barbarian,race,-100
+254,Bard,class,-50
+254,Beastlord,class,-50
+254,Berserker,class,-50
+254,Bertoxxulous,deity,-200
+254,Cazic-Thule,deity,-300
+254,Cleric,class,-50
+254,Drakkin,race,-50
+254,Druid,class,-50
+254,Dwarf,race,-150
+254,Erudite,race,50
+254,Fizzlethorp,deity,-50
+254,Gnome,race,-25
+254,Guktan,race,-50
+254,Halfling,race,-100
+254,Human,race,-50
+254,Iksar,race,-750
+254,Innoruuk,deity,-200
+254,Karana,deity,-50
+254,Kerran,race,-100
+254,Magician,class,50
+254,Monk,class,-50
+254,Necromancer,class,-200
+254,Ogre,race,-750
+254,Paladin,class,-50
+254,Ranger,class,-50
+254,Rogue,class,-50
+254,ShadowKnight,class,-200
+254,Shaman,class,-50
+254,Tribunal,deity,-50
+254,Troll,race,-750
+254,Tunare,deity,-50
+254,Veeshan,deity,-150
+254,Warrior,class,-50
+255,Brell Serilis,deity,50
+255,Dark Elf,race,-500
+255,Erollisi Marr,deity,-10
+255,Half Elf,race,-50
+255,High Elf,race,-50
+255,Mithaniel Marr,deity,-10
+255,Rallos Zek,deity,50
+255,Rodcet Nife,deity,-10
+255,Solusek Ro,deity,-10
+255,Wood Elf,race,-25
+255,Barbarian,race,-100
+255,Berserker,class,50
+255,Bertoxxulous,deity,-200
+255,Cazic-Thule,deity,-400
+255,Drakkin,race,-50
+255,Druid,class,50
+255,Dwarf,race,-25
+255,Erudite,race,-50
+255,Fizzlethorp,deity,50
+255,Gnome,race,50
+255,Guktan,race,-50
+255,Halfling,race,-10
+255,Human,race,-50
+255,Iksar,race,-1000
+255,Innoruuk,deity,-400
+255,Karana,deity,-10
+255,Kerran,race,-100
+255,Necromancer,class,-200
+255,Ogre,race,-750
+255,Paladin,class,50
+255,Prexus,deity,-10
+255,Quellious,deity,-10
+255,Ranger,class,50
+255,ShadowKnight,class,-200
+255,Tribunal,deity,-10
+255,Troll,race,-850
+255,Tunare,deity,-10
+255,Veeshan,deity,-10
+255,Warrior,class,50
+256,Dark Elf,race,-1000
+256,Half Elf,race,-1000
+256,High Elf,race,-1000
+256,Wood Elf,race,-1000
+256,Barbarian,race,-1000
+256,Drakkin,race,-1000
+256,Dwarf,race,-1000
+256,Erudite,race,-1000
+256,Gnome,race,-1000
+256,Guktan,race,-1000
+256,Halfling,race,-1000
+256,Human,race,-1000
+256,Iksar,race,-1000
+256,Kerran,race,-1000
+256,Ogre,race,-1000
+256,Troll,race,-1000
+257,Dark Elf,race,-1000
+257,Half Elf,race,-1000
+257,High Elf,race,-1000
+257,Wood Elf,race,-1000
+257,Barbarian,race,-1000
+257,Drakkin,race,-1000
+257,Dwarf,race,-1000
+257,Erudite,race,-1000
+257,Gnome,race,-1000
+257,Guktan,race,-1000
+257,Halfling,race,-1000
+257,Human,race,-1000
+257,Iksar,race,-1000
+257,Kerran,race,-1000
+257,Ogre,race,-1000
+257,Troll,race,-1000
+258,Dark Elf,race,-1000
+258,Half Elf,race,-1000
+258,High Elf,race,-1000
+258,Wood Elf,race,-1000
+258,Barbarian,race,-1000
+258,Drakkin,race,-1000
+258,Dwarf,race,-1000
+258,Erudite,race,-1000
+258,Gnome,race,-1000
+258,Guktan,race,-1000
+258,Halfling,race,-1000
+258,Human,race,-1000
+258,Iksar,race,-1000
+258,Kerran,race,-1000
+258,Ogre,race,-1000
+258,Troll,race,-1000
+259,Dark Elf,race,-1000
+259,Half Elf,race,-1000
+259,High Elf,race,-1000
+259,Wood Elf,race,-1000
+259,Barbarian,race,-1000
+259,Drakkin,race,-1000
+259,Dwarf,race,-1000
+259,Erudite,race,-1000
+259,Gnome,race,-1000
+259,Guktan,race,-1000
+259,Halfling,race,-1000
+259,Human,race,-1000
+259,Iksar,race,-1000
+259,Kerran,race,-1000
+259,Ogre,race,-1000
+259,Troll,race,-1000
+261,Dark Elf,race,-250
+261,Half Elf,race,-750
+261,High Elf,race,-750
+261,Rallos Zek,deity,75
+261,Wood Elf,race,-750
+261,Barbarian,race,-750
+261,Cazic-Thule,deity,50
+261,Drakkin,race,-750
+261,Dwarf,race,-1000
+261,Erudite,race,-900
+261,Gnome,race,-750
+261,Guktan,race,-750
+261,Halfling,race,-750
+261,Human,race,-750
+261,Iksar,race,-750
+261,Kerran,race,-750
+261,Ogre,race,50
+261,ShadowKnight,class,50
+261,Troll,race,-350
+261,Warrior,class,-25
+262,Dark Elf,race,-300
+262,Half Elf,race,-25
+262,High Elf,race,-50
+262,Rodcet Nife,deity,50
+262,Wood Elf,race,-50
+262,Barbarian,race,-75
+262,Bertoxxulous,deity,-200
+262,Cazic-Thule,deity,-300
+262,Druid,class,10
+262,Dwarf,race,-75
+262,Erudite,race,-100
+262,Fizzlethorp,deity,-100
+262,Gnome,race,-50
+262,Halfling,race,-25
+262,Iksar,race,-1000
+262,Innoruuk,deity,-200
+262,Karana,deity,50
+262,Kerran,race,-75
+262,Monk,class,10
+262,Necromancer,class,-200
+262,Ogre,race,-750
+262,Paladin,class,25
+262,Ranger,class,10
+262,Rogue,class,-50
+262,ShadowKnight,class,-200
+262,Tribunal,deity,50
+262,Troll,race,-1000
+262,Veeshan,deity,-150
+263,Brell Serilis,deity,25
+263,Dark Elf,race,-300
+263,Half Elf,race,-10
+263,High Elf,race,-25
+263,Rallos Zek,deity,50
+263,Rodcet Nife,deity,15
+263,Barbarian,race,-25
+263,Berserker,class,50
+263,Bertoxxulous,deity,-400
+263,Cazic-Thule,deity,-300
+263,Drakkin,race,-15
+263,Druid,class,50
+263,Dwarf,race,-5
+263,Erudite,race,-25
+263,Fizzlethorp,deity,25
+263,Guktan,race,-15
+263,Halfling,race,50
+263,Human,race,-15
+263,Iksar,race,-1000
+263,Innoruuk,deity,-300
+263,Karana,deity,25
+263,Kerran,race,-25
+263,Necromancer,class,-300
+263,Ogre,race,-700
+263,Paladin,class,25
+263,Quellious,deity,25
+263,Ranger,class,25
+263,ShadowKnight,class,-300
+263,Troll,race,-750
+263,Tunare,deity,15
+263,Warrior,class,50
+264,Dark Elf,race,-1000
+264,Half Elf,race,-50
+264,High Elf,race,-50
+264,Rallos Zek,deity,-25
+264,Wood Elf,race,-50
+264,Barbarian,race,-50
+264,Bertoxxulous,deity,-1000
+264,Cazic-Thule,deity,-1000
+264,Drakkin,race,-50
+264,Dwarf,race,-50
+264,Erudite,race,-50
+264,Gnome,race,-50
+264,Guktan,race,-50
+264,Halfling,race,-50
+264,Human,race,-50
+264,Iksar,race,-1000
+264,Innoruuk,deity,-1000
+264,Kerran,race,-50
+264,Monk,class,50
+264,Necromancer,class,-1000
+264,Ogre,race,-1000
+264,ShadowKnight,class,-1000
+264,Troll,race,-1000
+264,Veeshan,deity,-10
+265,Brell Serilis,deity,-475
+265,Dark Elf,race,25
+265,Erollisi Marr,deity,-475
+265,Half Elf,race,-600
+265,High Elf,race,-600
+265,Mithaniel Marr,deity,-475
+265,Rallos Zek,deity,-25
+265,Rodcet Nife,deity,-475
+265,Solusek Ro,deity,-475
+265,Wood Elf,race,-600
+265,Barbarian,race,-600
+265,Bard,class,-100
+265,Bertoxxulous,deity,0
+265,Cazic-Thule,deity,100
+265,Drakkin,race,-500
+265,Druid,class,-200
+265,Dwarf,race,-600
+265,Enchanter,class,-200
+265,Fizzlethorp,deity,-475
+265,Gnome,race,-600
+265,Guktan,race,-500
+265,Halfling,race,-600
+265,Human,race,-600
+265,Iksar,race,-800
+265,Innoruuk,deity,0
+265,Karana,deity,-475
+265,Kerran,race,-500
+265,Magician,class,-200
+265,Monk,class,-100
+265,Ogre,race,-800
+265,Paladin,class,-200
+265,Prexus,deity,-475
+265,Quellious,deity,-475
+265,Ranger,class,-25
+265,Tribunal,deity,-475
+265,Troll,race,-800
+265,Tunare,deity,-475
+265,Veeshan,deity,-475
+265,Wizard,class,-200
+266,Dark Elf,race,-500
+266,Half Elf,race,-1
+266,High Elf,race,-1
+266,Wood Elf,race,-1
+266,Barbarian,race,-1
+266,Bertoxxulous,deity,-100
+266,Cazic-Thule,deity,-100
+266,Drakkin,race,-1
+266,Gnome,race,-1
+266,Guktan,race,-1
+266,Halfling,race,-1
+266,Human,race,-1
+266,Iksar,race,-600
+266,Innoruuk,deity,-200
+266,Kerran,race,-1
+266,Necromancer,class,-200
+266,Ogre,race,-500
+266,Rogue,class,-50
+266,ShadowKnight,class,-200
+266,Troll,race,-500
+267,Dark Elf,race,-500
+267,Half Elf,race,-25
+267,High Elf,race,-25
+267,Wood Elf,race,-25
+267,Barbarian,race,-50
+267,Bertoxxulous,deity,-100
+267,Cazic-Thule,deity,-100
+267,Drakkin,race,-25
+267,Dwarf,race,-200
+267,Erudite,race,50
+267,Gnome,race,-25
+267,Guktan,race,-25
+267,Halfling,race,-50
+267,Human,race,-25
+267,Iksar,race,-725
+267,Innoruuk,deity,-200
+267,Kerran,race,-50
+267,Necromancer,class,-200
+267,Ogre,race,-625
+267,Rogue,class,-50
+267,ShadowKnight,class,-200
+267,Troll,race,-625
+269,Dark Elf,race,-450
+269,Rallos Zek,deity,-150
+269,Bertoxxulous,deity,-450
+269,Cazic-Thule,deity,-450
+269,Iksar,race,-1000
+269,Innoruuk,deity,-450
+269,Karana,deity,50
+269,Necromancer,class,-550
+269,Ogre,race,-750
+269,Ranger,class,50
+269,ShadowKnight,class,-550
+269,Troll,race,-1000
+269,Tunare,deity,50
+270,Brell Serilis,deity,-300
+270,Dark Elf,race,50
+270,Erollisi Marr,deity,-600
+270,Half Elf,race,-50
+270,High Elf,race,-750
+270,Mithaniel Marr,deity,-400
+270,Rallos Zek,deity,50
+270,Rodcet Nife,deity,-200
+270,Solusek Ro,deity,-50
+270,Wood Elf,race,-750
+270,Barbarian,race,-500
+270,Berserker,class,50
+270,Bertoxxulous,deity,25
+270,Cazic-Thule,deity,25
+270,Drakkin,race,-500
+270,Druid,class,-600
+270,Dwarf,race,-500
+270,Erudite,race,-125
+270,Fizzlethorp,deity,-150
+270,Gnome,race,-150
+270,Guktan,race,-500
+270,Halfling,race,-500
+270,Human,race,-500
+270,Iksar,race,-1000
+270,Innoruuk,deity,50
+270,Karana,deity,-400
+270,Kerran,race,-500
+270,Ogre,race,-350
+270,Paladin,class,-600
+270,Prexus,deity,-100
+270,Quellious,deity,-300
+270,Ranger,class,-25
+270,ShadowKnight,class,-50
+270,Tribunal,deity,-500
+270,Troll,race,-250
+270,Tunare,deity,-600
+270,Veeshan,deity,25
+270,Warrior,class,50
+271,Brell Serilis,deity,-100
+271,Dark Elf,race,25
+271,Erollisi Marr,deity,-100
+271,Half Elf,race,50
+271,High Elf,race,-200
+271,Mithaniel Marr,deity,-100
+271,Rallos Zek,deity,-25
+271,Rodcet Nife,deity,-100
+271,Solusek Ro,deity,-50
+271,Wood Elf,race,-175
+271,Barbarian,race,-30
+271,Bertoxxulous,deity,50
+271,Cazic-Thule,deity,25
+271,Drakkin,race,50
+271,Druid,class,-200
+271,Dwarf,race,-150
+271,Erudite,race,25
+271,Fizzlethorp,deity,-100
+271,Gnome,race,-25
+271,Guktan,race,50
+271,Halfling,race,-175
+271,Human,race,50
+271,Iksar,race,-375
+271,Innoruuk,deity,100
+271,Karana,deity,-100
+271,Kerran,race,-30
+271,Necromancer,class,50
+271,Ogre,race,-25
+271,Paladin,class,-200
+271,Prexus,deity,-200
+271,Quellious,deity,-200
+271,Ranger,class,-200
+271,ShadowKnight,class,50
+271,Tribunal,deity,-300
+271,Troll,race,-75
+271,Tunare,deity,-200
+271,Veeshan,deity,25
+272,Brell Serilis,deity,-50
+272,Dark Elf,race,-400
+272,Erollisi Marr,deity,-50
+272,Half Elf,race,50
+272,High Elf,race,-50
+272,Mithaniel Marr,deity,-50
+272,Rallos Zek,deity,-150
+272,Rodcet Nife,deity,-50
+272,Solusek Ro,deity,-50
+272,Wood Elf,race,25
+272,Barbarian,race,-200
+272,Bertoxxulous,deity,-550
+272,Cazic-Thule,deity,-400
+272,Drakkin,race,50
+272,Druid,class,50
+272,Dwarf,race,-200
+272,Erudite,race,-200
+272,Fizzlethorp,deity,-50
+272,Gnome,race,-100
+272,Guktan,race,50
+272,Human,race,50
+272,Iksar,race,-1000
+272,Innoruuk,deity,-400
+272,Karana,deity,100
+272,Kerran,race,-200
+272,Necromancer,class,-200
+272,Ogre,race,-750
+272,Prexus,deity,-50
+272,Quellious,deity,-50
+272,Rogue,class,-100
+272,ShadowKnight,class,-200
+272,Tribunal,deity,-50
+272,Troll,race,-850
+272,Tunare,deity,100
+272,Veeshan,deity,-200
+273,Dark Elf,race,-200
+273,Iksar,race,-275
+273,Ogre,race,-375
+273,Troll,race,-375
+274,Dark Elf,race,-500
+274,Half Elf,race,-10
+274,High Elf,race,-10
+274,Wood Elf,race,-10
+274,Barbarian,race,-5
+274,Drakkin,race,-10
+274,Gnome,race,-10
+274,Guktan,race,-10
+274,Halfling,race,-10
+274,Human,race,-10
+274,Iksar,race,-1000
+274,Kerran,race,-5
+274,Necromancer,class,-200
+274,Ogre,race,-750
+274,ShadowKnight,class,-200
+274,Troll,race,-750
+275,Dark Elf,race,-1000
+275,Erollisi Marr,deity,25
+275,Half Elf,race,-10
+275,High Elf,race,50
+275,Mithaniel Marr,deity,25
+275,Solusek Ro,deity,50
+275,Barbarian,race,-75
+275,Bertoxxulous,deity,-200
+275,Cazic-Thule,deity,-200
+275,Drakkin,race,-10
+275,Dwarf,race,-75
+275,Enchanter,class,50
+275,Gnome,race,-25
+275,Guktan,race,-10
+275,Halfling,race,-10
+275,Human,race,-10
+275,Iksar,race,-1000
+275,Innoruuk,deity,-400
+275,Karana,deity,25
+275,Kerran,race,-75
+275,Magician,class,50
+275,Necromancer,class,-200
+275,Ogre,race,-750
+275,ShadowKnight,class,-200
+275,Tribunal,deity,75
+275,Troll,race,-750
+275,Wizard,class,50
+276,Dark Elf,race,-750
+276,Erollisi Marr,deity,10
+276,High Elf,race,80
+276,Mithaniel Marr,deity,10
+276,Rodcet Nife,deity,25
+276,Wood Elf,race,100
+276,Barbarian,race,-75
+276,Bertoxxulous,deity,-100
+276,Cazic-Thule,deity,-100
+276,Drakkin,race,-50
+276,Druid,class,30
+276,Dwarf,race,-75
+276,Erudite,race,-20
+276,Gnome,race,-50
+276,Guktan,race,-50
+276,Halfling,race,-25
+276,Human,race,-50
+276,Iksar,race,-750
+276,Innoruuk,deity,-100
+276,Kerran,race,-75
+276,Necromancer,class,-200
+276,Ogre,race,-750
+276,Paladin,class,20
+276,Quellious,deity,20
+276,Ranger,class,30
+276,Rogue,class,-10
+276,ShadowKnight,class,-200
+276,Troll,race,-750
+276,Tunare,deity,50
+276,Veeshan,deity,-50
+277,Dark Elf,race,-500
+277,Half Elf,race,-300
+277,High Elf,race,-300
+277,Solusek Ro,deity,-200
+277,Wood Elf,race,-300
+277,Barbarian,race,-450
+277,Bertoxxulous,deity,-200
+277,Cazic-Thule,deity,-200
+277,Drakkin,race,-450
+277,Druid,class,50
+277,Dwarf,race,-450
+277,Erudite,race,-600
+277,Fizzlethorp,deity,50
+277,Gnome,race,-500
+277,Guktan,race,-450
+277,Halfling,race,-300
+277,Human,race,-450
+277,Iksar,race,-1000
+277,Innoruuk,deity,-200
+277,Kerran,race,-450
+277,Necromancer,class,-200
+277,Ogre,race,-500
+277,Prexus,deity,-200
+277,Ranger,class,50
+277,ShadowKnight,class,-200
+277,Troll,race,-850
+277,Tunare,deity,50
+278,Half Elf,race,-500
+278,High Elf,race,-750
+278,Wood Elf,race,-750
+278,Barbarian,race,-500
+278,Drakkin,race,-500
+278,Gnome,race,-500
+278,Guktan,race,-500
+278,Halfling,race,-500
+278,Human,race,-500
+278,Iksar,race,-750
+278,Kerran,race,-500
+278,Ogre,race,-1
+278,Paladin,class,-200
+278,Ranger,class,-200
+278,Troll,race,-1
+279,Dark Elf,race,-1000
+279,Half Elf,race,-1
+279,Barbarian,race,-1
+279,Drakkin,race,-1
+279,Gnome,race,-1
+279,Guktan,race,-1
+279,Halfling,race,-1
+279,Human,race,-1
+279,Iksar,race,-1000
+279,Kerran,race,-1
+279,Necromancer,class,-200
+279,Ogre,race,-750
+279,ShadowKnight,class,-200
+279,Troll,race,-750
+280,Dark Elf,race,-300
+280,Half Elf,race,50
+280,Rodcet Nife,deity,25
+280,Bertoxxulous,deity,-200
+280,Cazic-Thule,deity,-200
+280,Drakkin,race,50
+280,Guktan,race,50
+280,Human,race,50
+280,Iksar,race,-1000
+280,Innoruuk,deity,-200
+280,Karana,deity,100
+280,Necromancer,class,-200
+280,Ogre,race,-700
+280,Paladin,class,50
+280,Rogue,class,-50
+280,ShadowKnight,class,-200
+280,Troll,race,-1000
+280,Tunare,deity,10
+280,Veeshan,deity,-25
+281,Dark Elf,race,-350
+281,Erollisi Marr,deity,50
+281,Mithaniel Marr,deity,100
+281,Rodcet Nife,deity,25
+281,Barbarian,race,-10
+281,Bertoxxulous,deity,-200
+281,Cazic-Thule,deity,-200
+281,Druid,class,25
+281,Dwarf,race,-10
+281,Iksar,race,-1000
+281,Innoruuk,deity,-200
+281,Karana,deity,10
+281,Kerran,race,-10
+281,Monk,class,10
+281,Necromancer,class,-200
+281,Ogre,race,-750
+281,Paladin,class,50
+281,Ranger,class,25
+281,Rogue,class,-100
+281,ShadowKnight,class,-200
+281,Tribunal,deity,50
+281,Troll,race,-750
+281,Veeshan,deity,-100
+282,Dark Elf,race,-1000
+282,Half Elf,race,-1000
+282,High Elf,race,-1000
+282,Wood Elf,race,-1000
+282,Barbarian,race,-1000
+282,Drakkin,race,-1000
+282,Dwarf,race,-1000
+282,Erudite,race,-1000
+282,Gnome,race,-1000
+282,Guktan,race,-1000
+282,Halfling,race,-1000
+282,Human,race,-1000
+282,Iksar,race,-1000
+282,Kerran,race,-1000
+282,Ogre,race,-1000
+282,Troll,race,-1000
+283,Dark Elf,race,-1000
+283,Half Elf,race,-1000
+283,High Elf,race,-1000
+283,Wood Elf,race,-1000
+283,Barbarian,race,-1000
+283,Drakkin,race,-1000
+283,Dwarf,race,-1000
+283,Erudite,race,-1000
+283,Gnome,race,-1000
+283,Guktan,race,-1000
+283,Halfling,race,-1000
+283,Human,race,-1000
+283,Iksar,race,-1000
+283,Kerran,race,-1000
+283,Ogre,race,-1000
+283,Troll,race,-1000
+284,Dark Elf,race,-50
+284,Erollisi Marr,deity,50
+284,Half Elf,race,50
+284,Rallos Zek,deity,-25
+284,Wood Elf,race,25
+284,Barbarian,race,-25
+284,Bard,class,100
+284,Bertoxxulous,deity,-200
+284,Cazic-Thule,deity,-200
+284,Drakkin,race,50
+284,Dwarf,race,-25
+284,Fizzlethorp,deity,50
+284,Guktan,race,50
+284,Human,race,50
+284,Iksar,race,-600
+284,Innoruuk,deity,-200
+284,Karana,deity,50
+284,Kerran,race,-25
+284,Necromancer,class,-25
+284,Ogre,race,-550
+284,Prexus,deity,50
+284,Rogue,class,25
+284,ShadowKnight,class,-25
+284,Troll,race,-600
+284,Tunare,deity,50
+284,Veeshan,deity,-50
+285,Dark Elf,race,-2000
+285,Half Elf,race,-2000
+285,High Elf,race,-2000
+285,Wood Elf,race,-2000
+285,Barbarian,race,-2000
+285,Drakkin,race,-2000
+285,Dwarf,race,-2000
+285,Erudite,race,-2000
+285,Gnome,race,-2000
+285,Guktan,race,-2000
+285,Halfling,race,-2000
+285,Human,race,-2000
+285,Iksar,race,-1000
+285,Kerran,race,-2000
+285,Ogre,race,-2000
+285,Troll,race,-2000
+286,Bertoxxulous,deity,-100
+286,Cazic-Thule,deity,-100
+286,Halfling,race,375
+286,Innoruuk,deity,-200
+287,Dark Elf,race,-1000
+287,Half Elf,race,-1000
+287,High Elf,race,-1000
+287,Wood Elf,race,-1000
+287,Barbarian,race,-1000
+287,Drakkin,race,-1000
+287,Gnome,race,-1000
+287,Guktan,race,-1000
+287,Halfling,race,-1000
+287,Human,race,-1000
+287,Iksar,race,-1000
+287,Kerran,race,-1000
+287,Ogre,race,-1000
+287,Troll,race,-1000
+288,Dark Elf,race,-99
+288,Half Elf,race,-50
+288,High Elf,race,-50
+288,Rallos Zek,deity,-25
+288,Wood Elf,race,-50
+288,Barbarian,race,-50
+288,Bertoxxulous,deity,-25
+288,Cazic-Thule,deity,-25
+288,Drakkin,race,-50
+288,Dwarf,race,-75
+288,Erudite,race,-25
+288,Gnome,race,50
+288,Guktan,race,-50
+288,Halfling,race,-10
+288,Human,race,-50
+288,Iksar,race,-750
+288,Innoruuk,deity,-25
+288,Kerran,race,-50
+288,Necromancer,class,-50
+288,Ogre,race,-750
+288,Rogue,class,-50
+288,ShadowKnight,class,-50
+288,Troll,race,-750
+289,Dark Elf,race,-99
+289,Half Elf,race,-60
+289,High Elf,race,-25
+289,Wood Elf,race,-60
+289,Barbarian,race,-75
+289,Drakkin,race,-50
+289,Gnome,race,-60
+289,Guktan,race,-50
+289,Halfling,race,-60
+289,Human,race,-50
+289,Iksar,race,-750
+289,Kerran,race,-75
+289,Necromancer,class,-200
+289,Ogre,race,-500
+289,Paladin,class,10
+289,Rogue,class,-50
+289,ShadowKnight,class,-200
+289,Troll,race,-750
+290,Brell Serilis,deity,75
+290,Dark Elf,race,-750
+290,Half Elf,race,-75
+290,High Elf,race,-80
+290,Rallos Zek,deity,-100
+290,Solusek Ro,deity,-50
+290,Wood Elf,race,-75
+290,Barbarian,race,50
+290,Bertoxxulous,deity,-300
+290,Cazic-Thule,deity,-300
+290,Drakkin,race,-50
+290,Dwarf,race,100
+290,Enchanter,class,-10
+290,Erudite,race,-80
+290,Gnome,race,-15
+290,Guktan,race,-50
+290,Halfling,race,-20
+290,Human,race,-50
+290,Iksar,race,-800
+290,Innoruuk,deity,-300
+290,Kerran,race,50
+290,Magician,class,-10
+290,Necromancer,class,-200
+290,Ogre,race,-900
+290,Paladin,class,10
+290,Prexus,deity,-25
+290,Rogue,class,-50
+290,ShadowKnight,class,-200
+290,Tribunal,deity,50
+290,Troll,race,-800
+290,Veeshan,deity,-50
+290,Wizard,class,-10
+291,Dark Elf,race,-250
+291,Half Elf,race,50
+291,High Elf,race,-50
+291,Rodcet Nife,deity,50
+291,Wood Elf,race,-50
+291,Barbarian,race,-25
+291,Bertoxxulous,deity,-50
+291,Cazic-Thule,deity,-50
+291,Drakkin,race,50
+291,Dwarf,race,-50
+291,Erudite,race,-25
+291,Gnome,race,-10
+291,Guktan,race,50
+291,Halfling,race,-10
+291,Human,race,50
+291,Iksar,race,-750
+291,Innoruuk,deity,-50
+291,Karana,deity,50
+291,Kerran,race,-25
+291,Necromancer,class,-25
+291,Ogre,race,-500
+291,Paladin,class,50
+291,Rogue,class,-25
+291,ShadowKnight,class,-25
+291,Troll,race,-750
+291,Veeshan,deity,-50
+292,Dark Elf,race,-450
+292,High Elf,race,-20
+292,Wood Elf,race,-10
+292,Barbarian,race,-30
+292,Drakkin,race,-25
+292,Dwarf,race,-30
+292,Erudite,race,-40
+292,Gnome,race,-5
+292,Guktan,race,-25
+292,Halfling,race,100
+292,Human,race,-25
+292,Iksar,race,-900
+292,Kerran,race,-30
+292,Necromancer,class,-200
+292,Ogre,race,-900
+292,Rogue,class,-10
+292,ShadowKnight,class,-200
+292,Troll,race,-900
+293,Dark Elf,race,-500
+293,Half Elf,race,-50
+293,High Elf,race,-50
+293,Wood Elf,race,-50
+293,Drakkin,race,-1
+293,Gnome,race,-1
+293,Guktan,race,-1
+293,Halfling,race,-5
+293,Human,race,-1
+293,Iksar,race,-750
+293,Necromancer,class,-200
+293,Ogre,race,-750
+293,Rogue,class,-10
+293,ShadowKnight,class,-200
+293,Troll,race,-750
+295,Dark Elf,race,-1000
+295,Half Elf,race,-1000
+295,High Elf,race,-1000
+295,Wood Elf,race,-1000
+295,Barbarian,race,-1000
+295,Drakkin,race,-1000
+295,Dwarf,race,-1000
+295,Erudite,race,-1000
+295,Gnome,race,-1000
+295,Guktan,race,-1000
+295,Halfling,race,-1000
+295,Human,race,-1000
+295,Iksar,race,-1000
+295,Kerran,race,-1000
+295,Ogre,race,-1000
+295,Troll,race,-1000
+296,Brell Serilis,deity,-150
+296,Dark Elf,race,50
+296,Erollisi Marr,deity,-150
+296,High Elf,race,-500
+296,Mithaniel Marr,deity,-150
+296,Rallos Zek,deity,-150
+296,Rodcet Nife,deity,-150
+296,Solusek Ro,deity,-150
+296,Wood Elf,race,-500
+296,Bertoxxulous,deity,25
+296,Cazic-Thule,deity,25
+296,Dwarf,race,-500
+296,Enchanter,class,50
+296,Fizzlethorp,deity,-150
+296,Halfling,race,-500
+296,Iksar,race,-500
+296,Innoruuk,deity,100
+296,Karana,deity,-150
+296,Magician,class,50
+296,Necromancer,class,50
+296,Paladin,class,-200
+296,Prexus,deity,-150
+296,Quellious,deity,-150
+296,ShadowKnight,class,50
+296,Tribunal,deity,-150
+296,Tunare,deity,-450
+296,Wizard,class,50
+297,Brell Serilis,deity,1000
+297,Dark Elf,race,-750
+297,Half Elf,race,-1
+297,High Elf,race,-1
+297,Wood Elf,race,-1
+297,Bertoxxulous,deity,-200
+297,Cazic-Thule,deity,-200
+297,Drakkin,race,-1
+297,Guktan,race,-1
+297,Human,race,-1
+297,Iksar,race,-1000
+297,Innoruuk,deity,-200
+297,Necromancer,class,-200
+297,Ogre,race,-750
+297,ShadowKnight,class,-200
+297,Troll,race,-750
+298,Dark Elf,race,-750
+298,Rallos Zek,deity,-500
+298,Erudite,race,50
+298,Iksar,race,-750
+298,Necromancer,class,-200
+298,Ogre,race,-750
+298,Paladin,class,50
+298,Quellious,deity,100
+298,Rogue,class,-50
+298,ShadowKnight,class,-200
+298,Troll,race,-750
+299,Brell Serilis,deity,-1000
+299,Dark Elf,race,-1000
+299,Erollisi Marr,deity,-1000
+299,Half Elf,race,-1000
+299,High Elf,race,-1000
+299,Mithaniel Marr,deity,-1000
+299,Rallos Zek,deity,-1000
+299,Rodcet Nife,deity,-1000
+299,Solusek Ro,deity,-1000
+299,Wood Elf,race,-1000
+299,Barbarian,race,-1000
+299,Bertoxxulous,deity,-1000
+299,Cazic-Thule,deity,-1000
+299,Drakkin,race,-1000
+299,Dwarf,race,-1000
+299,Erudite,race,-1000
+299,Fizzlethorp,deity,-1000
+299,Gnome,race,-1000
+299,Guktan,race,-1000
+299,Halfling,race,-1000
+299,Human,race,-1000
+299,Iksar,race,-1000
+299,Innoruuk,deity,-1000
+299,Karana,deity,-1000
+299,Kerran,race,-1000
+299,Ogre,race,-1000
+299,Prexus,deity,-1000
+299,Quellious,deity,-1000
+299,Tribunal,deity,-1000
+299,Troll,race,-1000
+299,Tunare,deity,-1000
+299,Veeshan,deity,-1000
+300,Dark Elf,race,-675
+300,Mithaniel Marr,deity,-100
+300,Wood Elf,race,25
+300,Bertoxxulous,deity,-600
+300,Cazic-Thule,deity,-600
+300,Dwarf,race,-25
+300,Erudite,race,-25
+300,Fizzlethorp,deity,100
+300,Gnome,race,10
+300,Halfling,race,50
+300,Iksar,race,-800
+300,Innoruuk,deity,-600
+300,Karana,deity,50
+300,Necromancer,class,-200
+300,Ogre,race,-800
+300,Prexus,deity,25
+300,Quellious,deity,25
+300,ShadowKnight,class,-200
+300,Tribunal,deity,-100
+300,Troll,race,-800
+300,Tunare,deity,25
+302,Brell Serilis,deity,-25
+302,Dark Elf,race,-400
+302,Half Elf,race,50
+302,High Elf,race,-100
+302,Rallos Zek,deity,-25
+302,Solusek Ro,deity,-50
+302,Barbarian,race,-50
+302,Bertoxxulous,deity,-450
+302,Cazic-Thule,deity,-300
+302,Drakkin,race,50
+302,Druid,class,25
+302,Dwarf,race,-125
+302,Erudite,race,-150
+302,Fizzlethorp,deity,-25
+302,Gnome,race,-100
+302,Guktan,race,50
+302,Halfling,race,-50
+302,Human,race,50
+302,Iksar,race,-850
+302,Innoruuk,deity,-300
+302,Karana,deity,100
+302,Kerran,race,-50
+302,Necromancer,class,-200
+302,Ogre,race,-750
+302,Prexus,deity,25
+302,Ranger,class,50
+302,Rogue,class,-50
+302,ShadowKnight,class,-200
+302,Troll,race,-850
+302,Tunare,deity,100
+302,Veeshan,deity,-200
+303,Half Elf,race,-500
+303,High Elf,race,-750
+303,Wood Elf,race,-500
+303,Barbarian,race,-500
+303,Drakkin,race,-500
+303,Gnome,race,-500
+303,Guktan,race,-500
+303,Halfling,race,-500
+303,Human,race,-500
+303,Iksar,race,-500
+303,Kerran,race,-500
+304,Brell Serilis,deity,-25
+304,Dark Elf,race,-25
+304,Half Elf,race,-75
+304,High Elf,race,-25
+304,Wood Elf,race,-75
+304,Barbarian,race,-75
+304,Drakkin,race,-75
+304,Dwarf,race,-75
+304,Erudite,race,-50
+304,Fizzlethorp,deity,-10
+304,Gnome,race,-75
+304,Guktan,race,-75
+304,Halfling,race,-75
+304,Human,race,-75
+304,Iksar,race,-75
+304,Kerran,race,-75
+304,Ogre,race,-75
+304,Tribunal,deity,-10
+304,Troll,race,-75
+304,Veeshan,deity,25
+305,Dark Elf,race,-750
+305,Half Elf,race,-99
+305,High Elf,race,-99
+305,Rallos Zek,deity,25
+305,Wood Elf,race,-99
+305,Barbarian,race,50
+305,Bard,class,-1
+305,Beastlord,class,-1
+305,Berserker,class,-1
+305,Bertoxxulous,deity,-350
+305,Cazic-Thule,deity,-750
+305,Cleric,class,-1
+305,Drakkin,race,-99
+305,Druid,class,-1
+305,Enchanter,class,-1
+305,Fizzlethorp,deity,50
+305,Gnome,race,-99
+305,Guktan,race,-99
+305,Halfling,race,-99
+305,Human,race,-99
+305,Iksar,race,-750
+305,Innoruuk,deity,-350
+305,Karana,deity,25
+305,Kerran,race,50
+305,Magician,class,-1
+305,Monk,class,-1
+305,Necromancer,class,-200
+305,Ogre,race,-750
+305,Paladin,class,-1
+305,Prexus,deity,25
+305,Ranger,class,-1
+305,Rogue,class,50
+305,ShadowKnight,class,-200
+305,Shaman,class,-1
+305,Tribunal,deity,50
+305,Troll,race,-750
+305,Wizard,class,-1
+306,Dark Elf,race,-1000
+306,Half Elf,race,-1000
+306,High Elf,race,-1000
+306,Wood Elf,race,-1000
+306,Barbarian,race,-1000
+306,Drakkin,race,-1000
+306,Dwarf,race,-1000
+306,Erudite,race,-1000
+306,Gnome,race,-1000
+306,Guktan,race,-1000
+306,Halfling,race,-1000
+306,Human,race,-1000
+306,Iksar,race,-1000
+306,Kerran,race,-1000
+306,Ogre,race,-1000
+306,Troll,race,-1000
+307,Dark Elf,race,-1000
+307,Half Elf,race,-1000
+307,High Elf,race,-1000
+307,Wood Elf,race,-1000
+307,Barbarian,race,-1000
+307,Drakkin,race,-1000
+307,Dwarf,race,-1000
+307,Erudite,race,-1000
+307,Gnome,race,-1000
+307,Guktan,race,-1000
+307,Halfling,race,-1000
+307,Human,race,-1000
+307,Iksar,race,-1000
+307,Kerran,race,-1000
+307,Ogre,race,-1000
+307,Troll,race,-1000
+308,Brell Serilis,deity,-200
+308,Dark Elf,race,-200
+308,Erollisi Marr,deity,-200
+308,Half Elf,race,-750
+308,High Elf,race,-750
+308,Mithaniel Marr,deity,-200
+308,Rallos Zek,deity,-50
+308,Rodcet Nife,deity,-200
+308,Solusek Ro,deity,-200
+308,Wood Elf,race,-750
+308,Barbarian,race,-750
+308,Bard,class,-200
+308,Berserker,class,-200
+308,Cazic-Thule,deity,50
+308,Cleric,class,-200
+308,Drakkin,race,-750
+308,Druid,class,-200
+308,Dwarf,race,-750
+308,Enchanter,class,-200
+308,Erudite,race,-750
+308,Fizzlethorp,deity,-200
+308,Gnome,race,-750
+308,Guktan,race,-750
+308,Halfling,race,-750
+308,Human,race,-750
+308,Iksar,race,-750
+308,Innoruuk,deity,50
+308,Karana,deity,-200
+308,Kerran,race,-750
+308,Magician,class,-200
+308,Monk,class,-200
+308,Necromancer,class,-50
+308,Ogre,race,-250
+308,Paladin,class,-1000
+308,Prexus,deity,-200
+308,Quellious,deity,-200
+308,Ranger,class,-200
+308,Rogue,class,-100
+308,ShadowKnight,class,50
+308,Tribunal,deity,-200
+308,Troll,race,50
+308,Tunare,deity,-200
+308,Veeshan,deity,-200
+308,Warrior,class,-200
+308,Wizard,class,-200
+309,Dark Elf,race,-50
+309,Half Elf,race,50
+309,Rallos Zek,deity,-25
+309,Bard,class,-25
+309,Beastlord,class,-25
+309,Berserker,class,-25
+309,Bertoxxulous,deity,-200
+309,Cazic-Thule,deity,-200
+309,Cleric,class,-25
+309,Drakkin,race,50
+309,Druid,class,-25
+309,Enchanter,class,-25
+309,Guktan,race,50
+309,Human,race,50
+309,Iksar,race,-1000
+309,Innoruuk,deity,-200
+309,Magician,class,-25
+309,Monk,class,50
+309,Necromancer,class,-200
+309,Ogre,race,-650
+309,Paladin,class,-25
+309,Quellious,deity,50
+309,Ranger,class,-25
+309,Rogue,class,-50
+309,ShadowKnight,class,-200
+309,Shaman,class,-25
+309,Tribunal,deity,25
+309,Troll,race,-700
+309,Veeshan,deity,-25
+309,Warrior,class,-25
+309,Wizard,class,-25
+310,Dark Elf,race,-1000
+310,Half Elf,race,50
+310,High Elf,race,25
+310,Wood Elf,race,50
+310,Barbarian,race,-25
+310,Bertoxxulous,deity,-200
+310,Cazic-Thule,deity,-200
+310,Drakkin,race,-25
+310,Druid,class,50
+310,Dwarf,race,-25
+310,Erudite,race,-25
+310,Guktan,race,-25
+310,Human,race,-25
+310,Iksar,race,-1000
+310,Innoruuk,deity,-400
+310,Karana,deity,10
+310,Kerran,race,-25
+310,Necromancer,class,-200
+310,Ogre,race,-600
+310,Prexus,deity,10
+310,ShadowKnight,class,-200
+310,Troll,race,-800
+310,Tunare,deity,100
+311,Dark Elf,race,-200
+311,Half Elf,race,50
+311,High Elf,race,-50
+311,Rallos Zek,deity,50
+311,Wood Elf,race,-50
+311,Bertoxxulous,deity,-50
+311,Cazic-Thule,deity,-200
+311,Drakkin,race,50
+311,Dwarf,race,-25
+311,Erudite,race,-50
+311,Gnome,race,-50
+311,Guktan,race,50
+311,Halfling,race,-50
+311,Human,race,50
+311,Iksar,race,-400
+311,Innoruuk,deity,-50
+311,Necromancer,class,-200
+311,Ogre,race,-200
+311,ShadowKnight,class,-200
+311,Troll,race,-300
+311,Warrior,class,50
+312,Brell Serilis,deity,50
+312,Dark Elf,race,-750
+312,Half Elf,race,-80
+312,High Elf,race,-150
+312,Rallos Zek,deity,-500
+312,Wood Elf,race,-100
+312,Barbarian,race,50
+312,Berserker,class,50
+312,Bertoxxulous,deity,-500
+312,Cazic-Thule,deity,-500
+312,Drakkin,race,-75
+312,Dwarf,race,50
+312,Enchanter,class,-25
+312,Erudite,race,-150
+312,Gnome,race,-15
+312,Guktan,race,-75
+312,Halfling,race,-25
+312,Human,race,-75
+312,Iksar,race,-750
+312,Innoruuk,deity,-500
+312,Kerran,race,50
+312,Magician,class,-25
+312,Necromancer,class,-200
+312,Ogre,race,-1000
+312,Quellious,deity,-10
+312,Rogue,class,-25
+312,ShadowKnight,class,-200
+312,Troll,race,-900
+312,Tunare,deity,-50
+312,Veeshan,deity,-100
+312,Warrior,class,50
+312,Wizard,class,-25
+313,Dark Elf,race,-1000
+313,Half Elf,race,-1000
+313,High Elf,race,-1000
+313,Wood Elf,race,-1000
+313,Barbarian,race,-1000
+313,Beastlord,class,-1000
+313,Drakkin,race,-1000
+313,Dwarf,race,-1000
+313,Enchanter,class,-1000
+313,Erudite,race,-1000
+313,Gnome,race,-1000
+313,Guktan,race,-1000
+313,Halfling,race,-1000
+313,Human,race,-1000
+313,Iksar,race,-1000
+313,Kerran,race,-1000
+313,Magician,class,-1000
+313,Necromancer,class,-1000
+313,Ogre,race,-1000
+313,Paladin,class,-1000
+313,Prexus,deity,50
+313,Ranger,class,-1000
+313,ShadowKnight,class,-1000
+313,Shaman,class,-1000
+313,Troll,race,-1000
+313,Wizard,class,-1000
+315,Dark Elf,race,-1000
+315,Half Elf,race,-1000
+315,High Elf,race,-1000
+315,Wood Elf,race,-1000
+315,Barbarian,race,-1000
+315,Drakkin,race,-1000
+315,Dwarf,race,-1000
+315,Erudite,race,-1000
+315,Gnome,race,-1000
+315,Guktan,race,-1000
+315,Halfling,race,-1000
+315,Human,race,-1000
+315,Iksar,race,-1000
+315,Kerran,race,-1000
+315,Ogre,race,-1000
+315,Troll,race,-1000
+315,Veeshan,deity,-20
+316,Dark Elf,race,-750
+316,Half Elf,race,50
+316,High Elf,race,50
+316,Wood Elf,race,100
+316,Barbarian,race,-1
+316,Bertoxxulous,deity,-200
+316,Cazic-Thule,deity,-200
+316,Drakkin,race,-1
+316,Fizzlethorp,deity,50
+316,Gnome,race,-1
+316,Guktan,race,-1
+316,Human,race,-1
+316,Iksar,race,-750
+316,Innoruuk,deity,-800
+316,Karana,deity,50
+316,Kerran,race,-1
+316,Necromancer,class,-200
+316,Ogre,race,-750
+316,Prexus,deity,100
+316,Rogue,class,50
+316,ShadowKnight,class,-200
+316,Troll,race,-750
+316,Tunare,deity,100
+317,Dark Elf,race,-1000
+317,Half Elf,race,-1000
+317,High Elf,race,-1000
+317,Wood Elf,race,-1000
+317,Barbarian,race,-1000
+317,Drakkin,race,-1000
+317,Dwarf,race,-1000
+317,Erudite,race,-1000
+317,Gnome,race,-1000
+317,Guktan,race,-1000
+317,Halfling,race,-1000
+317,Human,race,-1000
+317,Iksar,race,-1000
+317,Kerran,race,-1000
+317,Ogre,race,-1000
+317,Paladin,class,-200
+317,Troll,race,-1000
+318,Brell Serilis,deity,-1000
+318,Dark Elf,race,-75
+318,Erollisi Marr,deity,-1000
+318,Half Elf,race,-1000
+318,High Elf,race,-1000
+318,Mithaniel Marr,deity,-1000
+318,Rodcet Nife,deity,-1000
+318,Solusek Ro,deity,-5
+318,Wood Elf,race,-1000
+318,Barbarian,race,-1000
+318,Drakkin,race,-75
+318,Dwarf,race,-1000
+318,Erudite,race,-75
+318,Fizzlethorp,deity,-5
+318,Gnome,race,-75
+318,Guktan,race,-75
+318,Halfling,race,-1000
+318,Human,race,-75
+318,Iksar,race,-1000
+318,Karana,deity,-1000
+318,Kerran,race,-1000
+318,Ogre,race,-75
+318,Prexus,deity,-1000
+318,Quellious,deity,-1000
+318,Tribunal,deity,-1000
+318,Troll,race,-75
+318,Tunare,deity,-1000
+318,Veeshan,deity,-1000
+319,Dark Elf,race,-1000
+319,Half Elf,race,-1000
+319,High Elf,race,-1000
+319,Wood Elf,race,-1000
+319,Barbarian,race,-1000
+319,Drakkin,race,-1000
+319,Dwarf,race,-1000
+319,Erudite,race,-1000
+319,Gnome,race,-1000
+319,Guktan,race,-1000
+319,Halfling,race,-1000
+319,Human,race,-1000
+319,Iksar,race,-1000
+319,Kerran,race,-1000
+319,Ogre,race,-1000
+319,Troll,race,-1000
+320,Dark Elf,race,-750
+320,Erollisi Marr,deity,25
+320,Half Elf,race,-75
+320,High Elf,race,-150
+320,Mithaniel Marr,deity,25
+320,Rallos Zek,deity,50
+320,Solusek Ro,deity,-25
+320,Wood Elf,race,-100
+320,Barbarian,race,50
+320,Bard,class,25
+320,Berserker,class,50
+320,Bertoxxulous,deity,-500
+320,Cazic-Thule,deity,-500
+320,Drakkin,race,-50
+320,Dwarf,race,25
+320,Enchanter,class,-50
+320,Erudite,race,-100
+320,Gnome,race,-25
+320,Guktan,race,-50
+320,Halfling,race,-25
+320,Human,race,-50
+320,Iksar,race,-1000
+320,Innoruuk,deity,-500
+320,Kerran,race,50
+320,Magician,class,-50
+320,Necromancer,class,-400
+320,Ogre,race,-600
+320,Rogue,class,-10
+320,ShadowKnight,class,-200
+320,Tribunal,deity,75
+320,Troll,race,-900
+320,Warrior,class,50
+320,Wizard,class,-50
+321,Dark Elf,race,-875
+321,Half Elf,race,-875
+321,High Elf,race,-875
+321,Wood Elf,race,-875
+321,Barbarian,race,-875
+321,Drakkin,race,-875
+321,Druid,class,-200
+321,Dwarf,race,-875
+321,Erudite,race,-875
+321,Gnome,race,-875
+321,Guktan,race,-875
+321,Halfling,race,-875
+321,Human,race,-875
+321,Iksar,race,-875
+321,Kerran,race,-875
+321,Ogre,race,-625
+321,Ranger,class,-200
+321,Troll,race,-625
+322,Brell Serilis,deity,50
+322,Dark Elf,race,-550
+322,Half Elf,race,-50
+322,High Elf,race,-50
+322,Rallos Zek,deity,-200
+322,Wood Elf,race,-50
+322,Bard,class,-10
+322,Beastlord,class,-10
+322,Berserker,class,-10
+322,Bertoxxulous,deity,-300
+322,Cazic-Thule,deity,-300
+322,Cleric,class,-10
+322,Druid,class,-10
+322,Dwarf,race,50
+322,Enchanter,class,-10
+322,Fizzlethorp,deity,50
+322,Iksar,race,-750
+322,Innoruuk,deity,-300
+322,Magician,class,-10
+322,Monk,class,-10
+322,Necromancer,class,-200
+322,Ogre,race,-750
+322,Paladin,class,-10
+322,Ranger,class,-10
+322,Rogue,class,50
+322,ShadowKnight,class,-200
+322,Shaman,class,-10
+322,Tribunal,deity,-50
+322,Troll,race,-750
+322,Wizard,class,-10
+323,Brell Serilis,deity,50
+323,Dark Elf,race,-750
+323,Half Elf,race,-25
+323,High Elf,race,-80
+323,Wood Elf,race,-50
+323,Barbarian,race,-75
+323,Berserker,class,50
+323,Bertoxxulous,deity,-200
+323,Cazic-Thule,deity,-200
+323,Drakkin,race,-75
+323,Dwarf,race,-25
+323,Erudite,race,-80
+323,Gnome,race,50
+323,Guktan,race,-75
+323,Halfling,race,-25
+323,Human,race,-75
+323,Iksar,race,-1000
+323,Innoruuk,deity,-200
+323,Kerran,race,-75
+323,Necromancer,class,-200
+323,Ogre,race,-750
+323,Rogue,class,-25
+323,ShadowKnight,class,-600
+323,Troll,race,-750
+323,Tunare,deity,25
+323,Veeshan,deity,-200
+323,Warrior,class,50
+324,Dark Elf,race,-200
+324,High Elf,race,-200
+324,Rallos Zek,deity,-100
+324,Solusek Ro,deity,-100
+324,Barbarian,race,-200
+324,Bertoxxulous,deity,-200
+324,Cazic-Thule,deity,-200
+324,Druid,class,375
+324,Dwarf,race,-200
+324,Erudite,race,-200
+324,Gnome,race,-200
+324,Iksar,race,-250
+324,Innoruuk,deity,-200
+324,Karana,deity,100
+324,Kerran,race,-200
+324,Necromancer,class,-200
+324,Ogre,race,-200
+324,Prexus,deity,100
+324,Troll,race,-200
+324,Tunare,deity,500
+325,Dark Elf,race,-750
+325,Half Elf,race,-20
+325,Wood Elf,race,-5
+325,Barbarian,race,-30
+325,Drakkin,race,-30
+325,Gnome,race,-10
+325,Guktan,race,-30
+325,Halfling,race,-10
+325,Human,race,-30
+325,Iksar,race,-750
+325,Kerran,race,-30
+325,Necromancer,class,-200
+325,Ogre,race,-750
+325,Rogue,class,-50
+325,ShadowKnight,class,-200
+325,Troll,race,-750
+326,Brell Serilis,deity,-50
+326,Dark Elf,race,-750
+326,Half Elf,race,50
+326,High Elf,race,50
+326,Solusek Ro,deity,-50
+326,Wood Elf,race,50
+326,Barbarian,race,-50
+326,Bertoxxulous,deity,-200
+326,Cazic-Thule,deity,-200
+326,Drakkin,race,-50
+326,Dwarf,race,-50
+326,Erudite,race,-50
+326,Fizzlethorp,deity,-25
+326,Gnome,race,-25
+326,Guktan,race,-50
+326,Halfling,race,-10
+326,Human,race,-50
+326,Iksar,race,-1000
+326,Innoruuk,deity,-200
+326,Kerran,race,-50
+326,Necromancer,class,-200
+326,Ogre,race,-750
+326,ShadowKnight,class,-200
+326,Troll,race,-750
+326,Tunare,deity,50
+326,Veeshan,deity,-50
+326,Warrior,class,50
+327,Dark Elf,race,-750
+327,Half Elf,race,-25
+327,High Elf,race,-100
+327,Wood Elf,race,-100
+327,Barbarian,race,50
+327,Beastlord,class,50
+327,Bertoxxulous,deity,-200
+327,Cazic-Thule,deity,-200
+327,Drakkin,race,-25
+327,Erudite,race,-100
+327,Fizzlethorp,deity,-100
+327,Gnome,race,-25
+327,Guktan,race,-25
+327,Halfling,race,-25
+327,Human,race,-25
+327,Iksar,race,-1000
+327,Innoruuk,deity,-200
+327,Kerran,race,50
+327,Necromancer,class,-200
+327,Ogre,race,-750
+327,Rogue,class,-200
+327,ShadowKnight,class,-200
+327,Shaman,class,50
+327,Tribunal,deity,100
+327,Troll,race,-900
+328,Dark Elf,race,-750
+328,Half Elf,race,-99
+328,High Elf,race,-99
+328,Wood Elf,race,-99
+328,Drakkin,race,-50
+328,Gnome,race,-30
+328,Guktan,race,-50
+328,Halfling,race,-20
+328,Human,race,-50
+328,Iksar,race,-750
+328,Necromancer,class,-200
+328,Ogre,race,-750
+328,Rogue,class,-10
+328,ShadowKnight,class,-200
+328,Troll,race,-750
+329,Dark Elf,race,-200
+329,Bertoxxulous,deity,-100
+329,Cazic-Thule,deity,-100
+329,Iksar,race,-475
+329,Innoruuk,deity,-100
+329,Ogre,race,-375
+329,Troll,race,-375
+329,Veeshan,deity,-200
+330,Dark Elf,race,-150
+330,Erollisi Marr,deity,-100
+330,High Elf,race,-50
+330,Mithaniel Marr,deity,-100
+330,Rallos Zek,deity,25
+330,Rodcet Nife,deity,-25
+330,Wood Elf,race,-25
+330,Barbarian,race,-25
+330,Bertoxxulous,deity,-25
+330,Cazic-Thule,deity,-50
+330,Dwarf,race,-25
+330,Erudite,race,-25
+330,Fizzlethorp,deity,25
+330,Gnome,race,-25
+330,Halfling,race,-25
+330,Iksar,race,-600
+330,Innoruuk,deity,-25
+330,Kerran,race,-25
+330,Ogre,race,-550
+330,Paladin,class,-50
+330,Ranger,class,-25
+330,Rogue,class,25
+330,Tribunal,deity,-100
+330,Troll,race,-600
+330,Tunare,deity,-25
+331,Rogue,class,-180
+332,Brell Serilis,deity,-50
+332,Dark Elf,race,-300
+332,Half Elf,race,-75
+332,High Elf,race,-200
+332,Mithaniel Marr,deity,-50
+332,Rallos Zek,deity,-75
+332,Rodcet Nife,deity,-30
+332,Solusek Ro,deity,-50
+332,Wood Elf,race,-200
+332,Barbarian,race,-50
+332,Bertoxxulous,deity,-200
+332,Cazic-Thule,deity,-300
+332,Dwarf,race,-150
+332,Enchanter,class,-50
+332,Erudite,race,-50
+332,Gnome,race,-100
+332,Halfling,race,-25
+332,Iksar,race,-750
+332,Innoruuk,deity,-300
+332,Kerran,race,-50
+332,Magician,class,-50
+332,Necromancer,class,-300
+332,Ogre,race,-500
+332,Paladin,class,-50
+332,Prexus,deity,-50
+332,Quellious,deity,-50
+332,Ranger,class,-25
+332,Rogue,class,50
+332,ShadowKnight,class,-200
+332,Tribunal,deity,-200
+332,Troll,race,-750
+332,Tunare,deity,-10
+332,Veeshan,deity,-300
+332,Wizard,class,-50
+333,Dark Elf,race,-750
+333,Erollisi Marr,deity,-100
+333,Half Elf,race,-10
+333,High Elf,race,-10
+333,Wood Elf,race,-10
+333,Barbarian,race,-10
+333,Bertoxxulous,deity,-200
+333,Drakkin,race,-10
+333,Dwarf,race,-10
+333,Erudite,race,-10
+333,Gnome,race,50
+333,Guktan,race,-10
+333,Halfling,race,-10
+333,Human,race,-10
+333,Iksar,race,-750
+333,Innoruuk,deity,-200
+333,Kerran,race,-10
+333,Necromancer,class,-200
+333,Ogre,race,-750
+333,ShadowKnight,class,-200
+333,Troll,race,-750
+334,Brell Serilis,deity,-500
+334,Dark Elf,race,50
+334,Erollisi Marr,deity,-500
+334,Half Elf,race,-750
+334,High Elf,race,-750
+334,Mithaniel Marr,deity,-500
+334,Rallos Zek,deity,-50
+334,Rodcet Nife,deity,-500
+334,Solusek Ro,deity,-25
+334,Wood Elf,race,-750
+334,Barbarian,race,-750
+334,Bard,class,-50
+334,Beastlord,class,-50
+334,Bertoxxulous,deity,-25
+334,Cazic-Thule,deity,-25
+334,Drakkin,race,-500
+334,Druid,class,-750
+334,Dwarf,race,-750
+334,Erudite,race,-400
+334,Fizzlethorp,deity,-500
+334,Gnome,race,-500
+334,Guktan,race,-500
+334,Halfling,race,-750
+334,Human,race,-500
+334,Iksar,race,-750
+334,Innoruuk,deity,50
+334,Karana,deity,-500
+334,Kerran,race,-750
+334,Monk,class,-100
+334,Necromancer,class,50
+334,Ogre,race,-200
+334,Paladin,class,-750
+334,Prexus,deity,-500
+334,Quellious,deity,-500
+334,Ranger,class,50
+334,ShadowKnight,class,50
+334,Shaman,class,-50
+334,Tribunal,deity,-500
+334,Troll,race,-200
+334,Tunare,deity,-500
+334,Veeshan,deity,-25
+336,Dark Elf,race,-75
+336,Erollisi Marr,deity,-5
+336,Half Elf,race,50
+336,High Elf,race,-50
+336,Mithaniel Marr,deity,-10
+336,Bertoxxulous,deity,-25
+336,Cazic-Thule,deity,-50
+336,Drakkin,race,50
+336,Dwarf,race,-50
+336,Erudite,race,-50
+336,Fizzlethorp,deity,50
+336,Gnome,race,-50
+336,Guktan,race,50
+336,Halfling,race,-50
+336,Human,race,50
+336,Iksar,race,-400
+336,Innoruuk,deity,25
+336,Ogre,race,-200
+336,Paladin,class,-50
+336,Ranger,class,-25
+336,Rogue,class,50
+336,Tribunal,deity,-25
+336,Troll,race,-300
+337,Half Elf,race,-875
+337,High Elf,race,-875
+337,Wood Elf,race,-875
+337,Barbarian,race,-875
+337,Drakkin,race,-875
+337,Dwarf,race,-875
+337,Enchanter,class,-200
+337,Erudite,race,-875
+337,Gnome,race,-875
+337,Guktan,race,-875
+337,Halfling,race,-875
+337,Human,race,-875
+337,Iksar,race,-875
+337,Kerran,race,-875
+337,Magician,class,-200
+337,Ogre,race,875
+337,Paladin,class,-200
+337,Ranger,class,-200
+337,Rogue,class,-50
+337,Wizard,class,-200
+338,Dark Elf,race,-50
+338,Half Elf,race,-750
+338,High Elf,race,-750
+338,Wood Elf,race,-750
+338,Barbarian,race,-750
+338,Drakkin,race,-750
+338,Enchanter,class,-200
+338,Gnome,race,-750
+338,Guktan,race,-750
+338,Halfling,race,-750
+338,Human,race,-750
+338,Iksar,race,-1000
+338,Kerran,race,-750
+338,Magician,class,-200
+338,Ogre,race,1000
+338,Paladin,class,-200
+338,Ranger,class,-200
+338,Rogue,class,-50
+338,Troll,race,-50
+338,Wizard,class,-200
+340,Brell Serilis,deity,-200
+340,Dark Elf,race,50
+340,Erollisi Marr,deity,-600
+340,Half Elf,race,-50
+340,High Elf,race,-800
+340,Mithaniel Marr,deity,-200
+340,Rallos Zek,deity,-200
+340,Rodcet Nife,deity,-200
+340,Solusek Ro,deity,-200
+340,Wood Elf,race,-600
+340,Barbarian,race,-500
+340,Bertoxxulous,deity,-200
+340,Cazic-Thule,deity,-100
+340,Drakkin,race,-250
+340,Druid,class,-200
+340,Dwarf,race,-500
+340,Erudite,race,-200
+340,Fizzlethorp,deity,-200
+340,Gnome,race,-250
+340,Guktan,race,-250
+340,Halfling,race,-600
+340,Human,race,-250
+340,Iksar,race,-600
+340,Innoruuk,deity,100
+340,Karana,deity,-200
+340,Kerran,race,-500
+340,Necromancer,class,25
+340,Ogre,race,-250
+340,Paladin,class,-200
+340,Prexus,deity,-200
+340,Quellious,deity,-200
+340,Ranger,class,-200
+340,ShadowKnight,class,50
+340,Tribunal,deity,-200
+340,Troll,race,-200
+340,Tunare,deity,-600
+340,Veeshan,deity,-200
+341,Brell Serilis,deity,-50
+341,Dark Elf,race,-200
+341,Erollisi Marr,deity,-25
+341,High Elf,race,-25
+341,Mithaniel Marr,deity,-25
+341,Rallos Zek,deity,-200
+341,Rodcet Nife,deity,100
+341,Solusek Ro,deity,-100
+341,Wood Elf,race,-25
+341,Barbarian,race,-25
+341,Bertoxxulous,deity,-200
+341,Cazic-Thule,deity,-200
+341,Dwarf,race,-25
+341,Erudite,race,-25
+341,Fizzlethorp,deity,-50
+341,Gnome,race,-25
+341,Halfling,race,-25
+341,Iksar,race,-850
+341,Innoruuk,deity,-200
+341,Kerran,race,-25
+341,Necromancer,class,-200
+341,Ogre,race,-750
+341,Prexus,deity,-25
+341,ShadowKnight,class,-200
+341,Tribunal,deity,-25
+341,Troll,race,-850
+341,Veeshan,deity,-100
+342,Brell Serilis,deity,-100
+342,Dark Elf,race,-400
+342,Half Elf,race,50
+342,Rallos Zek,deity,-200
+342,Rodcet Nife,deity,50
+342,Solusek Ro,deity,50
+342,Wood Elf,race,-200
+342,Barbarian,race,-200
+342,Bertoxxulous,deity,-200
+342,Cazic-Thule,deity,-300
+342,Drakkin,race,50
+342,Dwarf,race,-200
+342,Enchanter,class,50
+342,Erudite,race,-25
+342,Fizzlethorp,deity,-100
+342,Gnome,race,-50
+342,Guktan,race,50
+342,Halfling,race,-50
+342,Human,race,50
+342,Iksar,race,-850
+342,Innoruuk,deity,-200
+342,Karana,deity,50
+342,Kerran,race,-200
+342,Magician,class,50
+342,Necromancer,class,-200
+342,Ogre,race,-750
+342,Prexus,deity,-100
+342,Quellious,deity,-100
+342,ShadowKnight,class,-200
+342,Tribunal,deity,-25
+342,Troll,race,-850
+342,Veeshan,deity,-300
+342,Wizard,class,50
+343,Dark Elf,race,-600
+343,Half Elf,race,-600
+343,High Elf,race,-600
+343,Wood Elf,race,-600
+343,Barbarian,race,-600
+343,Drakkin,race,-600
+343,Druid,class,750
+343,Dwarf,race,-600
+343,Erudite,race,-600
+343,Gnome,race,-600
+343,Guktan,race,-600
+343,Halfling,race,-600
+343,Human,race,-600
+343,Iksar,race,-600
+343,Kerran,race,-600
+343,Ogre,race,-600
+343,Ranger,class,750
+343,Troll,race,-600
+343,Tunare,deity,750
+345,Brell Serilis,deity,-5
+345,Dark Elf,race,-500
+345,Half Elf,race,-10
+345,High Elf,race,-50
+345,Rallos Zek,deity,-50
+345,Solusek Ro,deity,-20
+345,Wood Elf,race,-50
+345,Barbarian,race,-25
+345,Bertoxxulous,deity,-750
+345,Cazic-Thule,deity,-500
+345,Dwarf,race,-60
+345,Enchanter,class,-50
+345,Erudite,race,-70
+345,Fizzlethorp,deity,-20
+345,Gnome,race,-50
+345,Halfling,race,-10
+345,Iksar,race,-750
+345,Innoruuk,deity,-500
+345,Kerran,race,-25
+345,Magician,class,-50
+345,Necromancer,class,-400
+345,Ogre,race,-750
+345,Prexus,deity,-3
+345,Rogue,class,-25
+345,ShadowKnight,class,-400
+345,Troll,race,-750
+345,Tunare,deity,-5
+345,Veeshan,deity,-80
+345,Wizard,class,-50
+346,Dark Elf,race,-300
+346,Erollisi Marr,deity,50
+346,Mithaniel Marr,deity,75
+346,Rodcet Nife,deity,75
+346,Bertoxxulous,deity,-300
+346,Cazic-Thule,deity,-300
+346,Drakkin,race,50
+346,Guktan,race,50
+346,Human,race,50
+346,Iksar,race,-750
+346,Innoruuk,deity,-200
+346,Karana,deity,100
+346,Necromancer,class,-300
+346,Ogre,race,-750
+346,Rogue,class,-50
+346,ShadowKnight,class,-300
+346,Tribunal,deity,50
+346,Troll,race,-750
+355,Dark Elf,race,-200
+355,Half Elf,race,25
+355,Rodcet Nife,deity,25
+355,Wood Elf,race,25
+355,Bertoxxulous,deity,-200
+355,Cazic-Thule,deity,-200
+355,Druid,class,50
+355,Erudite,race,-10
+355,Halfling,race,50
+355,Iksar,race,-750
+355,Innoruuk,deity,-200
+355,Karana,deity,50
+355,Necromancer,class,-200
+355,Ogre,race,-700
+355,Paladin,class,50
+355,Prexus,deity,25
+355,Quellious,deity,25
+355,Ranger,class,50
+355,Rogue,class,-25
+355,ShadowKnight,class,-200
+355,Troll,race,-800
+355,Tunare,deity,25
+355,Veeshan,deity,-25
+361,Dark Elf,race,-1000
+361,Iksar,race,-1000
+361,Monk,class,100
+361,Necromancer,class,-200
+361,Ogre,race,-1000
+361,Rogue,class,-100
+361,ShadowKnight,class,-200
+361,Troll,race,-1000
+362,Dark Elf,race,-200
+362,Erollisi Marr,deity,100
+362,Half Elf,race,50
+362,Mithaniel Marr,deity,75
+362,Rallos Zek,deity,-100
+362,Bertoxxulous,deity,-200
+362,Cazic-Thule,deity,-100
+362,Drakkin,race,50
+362,Guktan,race,50
+362,Human,race,50
+362,Iksar,race,-800
+362,Innoruuk,deity,-200
+362,Necromancer,class,-200
+362,Ogre,race,-600
+362,Paladin,class,50
+362,ShadowKnight,class,-200
+362,Troll,race,-800
+363,Brell Serilis,deity,-200
+363,Dark Elf,race,50
+363,Erollisi Marr,deity,-200
+363,Half Elf,race,-25
+363,High Elf,race,-700
+363,Mithaniel Marr,deity,-200
+363,Rallos Zek,deity,-200
+363,Rodcet Nife,deity,-200
+363,Solusek Ro,deity,50
+363,Wood Elf,race,-600
+363,Barbarian,race,-500
+363,Bertoxxulous,deity,25
+363,Cazic-Thule,deity,25
+363,Drakkin,race,-250
+363,Druid,class,-350
+363,Dwarf,race,-500
+363,Enchanter,class,50
+363,Erudite,race,-150
+363,Fizzlethorp,deity,-200
+363,Gnome,race,-150
+363,Guktan,race,-250
+363,Halfling,race,-550
+363,Human,race,-250
+363,Iksar,race,-350
+363,Innoruuk,deity,50
+363,Karana,deity,-200
+363,Kerran,race,-500
+363,Magician,class,50
+363,Necromancer,class,-50
+363,Ogre,race,-300
+363,Paladin,class,-350
+363,Prexus,deity,-200
+363,Quellious,deity,-200
+363,Ranger,class,-350
+363,Tribunal,deity,-150
+363,Troll,race,-250
+363,Tunare,deity,-600
+363,Veeshan,deity,-150
+363,Wizard,class,50
+364,Brell Serilis,deity,-1000
+364,Dark Elf,race,-1000
+364,Erollisi Marr,deity,-1000
+364,Half Elf,race,-1000
+364,High Elf,race,-1000
+364,Mithaniel Marr,deity,-1000
+364,Rallos Zek,deity,50
+364,Rodcet Nife,deity,-1000
+364,Solusek Ro,deity,-1000
+364,Wood Elf,race,-1000
+364,Barbarian,race,-1000
+364,Bertoxxulous,deity,-1000
+364,Cazic-Thule,deity,-1000
+364,Drakkin,race,-1000
+364,Dwarf,race,-1000
+364,Erudite,race,-1000
+364,Fizzlethorp,deity,-1000
+364,Gnome,race,-1000
+364,Guktan,race,-1000
+364,Halfling,race,-1000
+364,Human,race,-1000
+364,Iksar,race,-1000
+364,Innoruuk,deity,-1000
+364,Karana,deity,-1000
+364,Kerran,race,-1000
+364,Ogre,race,-1000
+364,Paladin,class,-100
+364,Prexus,deity,-1000
+364,Quellious,deity,-1000
+364,Tribunal,deity,-1000
+364,Troll,race,-1000
+364,Tunare,deity,-1000
+364,Veeshan,deity,-1000
+366,Brell Serilis,deity,-200
+366,Dark Elf,race,-200
+366,Erollisi Marr,deity,-750
+366,High Elf,race,-300
+366,Mithaniel Marr,deity,-750
+366,Rallos Zek,deity,-750
+366,Rodcet Nife,deity,-200
+366,Solusek Ro,deity,-750
+366,Wood Elf,race,-300
+366,Barbarian,race,-200
+366,Bard,class,-550
+366,Beastlord,class,-550
+366,Berserker,class,-550
+366,Bertoxxulous,deity,-750
+366,Cazic-Thule,deity,-750
+366,Cleric,class,-550
+366,Druid,class,-600
+366,Dwarf,race,-200
+366,Enchanter,class,-550
+366,Erudite,race,-200
+366,Gnome,race,-300
+366,Iksar,race,-750
+366,Innoruuk,deity,-750
+366,Kerran,race,-200
+366,Magician,class,-550
+366,Monk,class,-550
+366,Necromancer,class,-550
+366,Ogre,race,-550
+366,Paladin,class,-600
+366,Prexus,deity,-750
+366,Quellious,deity,-750
+366,Ranger,class,-550
+366,Rogue,class,-400
+366,ShadowKnight,class,-600
+366,Shaman,class,-550
+366,Tribunal,deity,-1000
+366,Troll,race,-750
+366,Tunare,deity,-200
+366,Veeshan,deity,-750
+366,Warrior,class,-550
+366,Wizard,class,-550
+370,Brell Serilis,deity,-750
+370,Dark Elf,race,50
+370,Erollisi Marr,deity,-750
+370,Half Elf,race,-875
+370,High Elf,race,-875
+370,Mithaniel Marr,deity,-750
+370,Rallos Zek,deity,-50
+370,Rodcet Nife,deity,-750
+370,Solusek Ro,deity,-75
+370,Wood Elf,race,-875
+370,Barbarian,race,-875
+370,Bertoxxulous,deity,0
+370,Cazic-Thule,deity,-25
+370,Drakkin,race,-200
+370,Druid,class,-750
+370,Dwarf,race,-875
+370,Erudite,race,-200
+370,Fizzlethorp,deity,-75
+370,Gnome,race,-200
+370,Guktan,race,-200
+370,Halfling,race,-875
+370,Human,race,-200
+370,Iksar,race,-875
+370,Innoruuk,deity,50
+370,Karana,deity,-750
+370,Kerran,race,-875
+370,Monk,class,-300
+370,Necromancer,class,50
+370,Ogre,race,-450
+370,Paladin,class,-750
+370,Prexus,deity,-750
+370,Quellious,deity,-750
+370,Ranger,class,25
+370,Rogue,class,25
+370,ShadowKnight,class,50
+370,Tribunal,deity,-750
+370,Troll,race,-400
+370,Tunare,deity,-750
+370,Veeshan,deity,-150
+371,Dark Elf,race,1000
+371,Half Elf,race,-875
+371,High Elf,race,-875
+371,Wood Elf,race,-875
+371,Barbarian,race,-875
+371,Drakkin,race,-875
+371,Dwarf,race,-875
+371,Erudite,race,-875
+371,Gnome,race,-875
+371,Guktan,race,-875
+371,Halfling,race,-875
+371,Human,race,-875
+371,Iksar,race,-875
+371,Kerran,race,-875
+371,Ogre,race,1000
+371,Troll,race,1000
+372,Dark Elf,race,-875
+372,Half Elf,race,-875
+372,High Elf,race,-875
+372,Wood Elf,race,-875
+372,Barbarian,race,-875
+372,Drakkin,race,-875
+372,Dwarf,race,-875
+372,Erudite,race,-875
+372,Gnome,race,-875
+372,Guktan,race,-875
+372,Halfling,race,-875
+372,Human,race,-875
+372,Iksar,race,-875
+372,Kerran,race,-875
+372,Ogre,race,-875
+372,Troll,race,-875
+373,Dark Elf,race,-750
+373,Half Elf,race,-750
+373,High Elf,race,-750
+373,Wood Elf,race,-750
+373,Barbarian,race,-750
+373,Drakkin,race,-750
+373,Dwarf,race,-750
+373,Erudite,race,-750
+373,Gnome,race,-750
+373,Guktan,race,-750
+373,Halfling,race,-750
+373,Human,race,-750
+373,Iksar,race,-750
+373,Kerran,race,-750
+373,Ogre,race,-750
+373,Troll,race,-750
+375,Dark Elf,race,-1000
+375,Half Elf,race,-1000
+375,High Elf,race,-1000
+375,Wood Elf,race,-1000
+375,Barbarian,race,-1000
+375,Drakkin,race,-1000
+375,Dwarf,race,-1000
+375,Erudite,race,-1000
+375,Gnome,race,-1000
+375,Guktan,race,-1000
+375,Halfling,race,-1000
+375,Human,race,-1000
+375,Iksar,race,-1000
+375,Kerran,race,-1000
+375,Ogre,race,-1000
+375,Troll,race,-1000
+376,Troll,race,1000
+377,Dark Elf,race,-250
+377,Half Elf,race,-875
+377,High Elf,race,-875
+377,Wood Elf,race,-875
+377,Barbarian,race,-875
+377,Drakkin,race,-875
+377,Dwarf,race,-875
+377,Erudite,race,-875
+377,Gnome,race,-875
+377,Guktan,race,-875
+377,Halfling,race,-875
+377,Human,race,-875
+377,Iksar,race,-875
+377,Kerran,race,-875
+377,Ogre,race,-200
+377,ShadowKnight,class,-200
+377,Troll,race,50
+378,Dark Elf,race,-1500
+378,Half Elf,race,-1000
+378,High Elf,race,-1200
+378,Wood Elf,race,-700
+378,Barbarian,race,-1700
+378,Drakkin,race,-1600
+378,Dwarf,race,-1300
+378,Erudite,race,-1700
+378,Gnome,race,-1000
+378,Guktan,race,-1600
+378,Halfling,race,-525
+378,Human,race,-1600
+378,Iksar,race,-2000
+378,Kerran,race,-1700
+378,Necromancer,class,-500
+378,Ogre,race,-2000
+378,ShadowKnight,class,-500
+378,Troll,race,-2000
+379,Brell Serilis,deity,25
+379,Dark Elf,race,-550
+379,Half Elf,race,-550
+379,High Elf,race,-700
+379,Wood Elf,race,-700
+379,Barbarian,race,-550
+379,Bertoxxulous,deity,-100
+379,Cazic-Thule,deity,-50
+379,Drakkin,race,-550
+379,Dwarf,race,-500
+379,Erudite,race,-550
+379,Fizzlethorp,deity,25
+379,Gnome,race,-550
+379,Guktan,race,-550
+379,Halfling,race,-550
+379,Human,race,-550
+379,Iksar,race,-800
+379,Innoruuk,deity,-200
+379,Kerran,race,-550
+379,Ogre,race,-800
+379,Rogue,class,50
+379,Tribunal,deity,-50
+379,Troll,race,-700
+382,Dark Elf,race,-1000
+382,Half Elf,race,-50
+382,High Elf,race,-25
+382,Barbarian,race,-50
+382,Bertoxxulous,deity,-1000
+382,Cazic-Thule,deity,-1000
+382,Drakkin,race,-50
+382,Dwarf,race,-50
+382,Erudite,race,-1000
+382,Gnome,race,-50
+382,Guktan,race,-50
+382,Halfling,race,-50
+382,Human,race,-50
+382,Iksar,race,-1000
+382,Innoruuk,deity,-1000
+382,Kerran,race,50
+382,Necromancer,class,-1000
+382,Ogre,race,-1000
+382,ShadowKnight,class,-1000
+382,Troll,race,-1000
+382,Tunare,deity,25
+387,Dark Elf,race,-1000
+387,Half Elf,race,-1000
+387,High Elf,race,-1000
+387,Wood Elf,race,-1000
+387,Barbarian,race,-1000
+387,Drakkin,race,-1000
+387,Dwarf,race,-1000
+387,Erudite,race,-1000
+387,Gnome,race,-1000
+387,Guktan,race,-1000
+387,Halfling,race,-1000
+387,Human,race,-1000
+387,Iksar,race,-1000
+387,Kerran,race,-1000
+387,Ogre,race,-1000
+387,Troll,race,-1000
+388,Dark Elf,race,-750
+388,Iksar,race,-1000
+388,Ogre,race,-850
+388,Troll,race,-1000
+394,Brell Serilis,deity,-600
+394,Dark Elf,race,-50
+394,Erollisi Marr,deity,-600
+394,Half Elf,race,-600
+394,High Elf,race,-600
+394,Mithaniel Marr,deity,-600
+394,Rallos Zek,deity,100
+394,Rodcet Nife,deity,-600
+394,Solusek Ro,deity,-600
+394,Wood Elf,race,-600
+394,Barbarian,race,-400
+394,Beastlord,class,50
+394,Berserker,class,25
+394,Bertoxxulous,deity,-50
+394,Cazic-Thule,deity,50
+394,Drakkin,race,-500
+394,Druid,class,-750
+394,Dwarf,race,-600
+394,Erudite,race,-600
+394,Fizzlethorp,deity,-600
+394,Gnome,race,-400
+394,Guktan,race,-500
+394,Halfling,race,-600
+394,Human,race,-500
+394,Iksar,race,-600
+394,Innoruuk,deity,-50
+394,Karana,deity,-600
+394,Kerran,race,-400
+394,Necromancer,class,25
+394,Ogre,race,50
+394,Paladin,class,-750
+394,Prexus,deity,-600
+394,Quellious,deity,-600
+394,Ranger,class,-750
+394,ShadowKnight,class,25
+394,Shaman,class,50
+394,Tribunal,deity,-600
+394,Troll,race,-500
+394,Tunare,deity,-600
+394,Warrior,class,25
+398,Dark Elf,race,-1000
+398,Half Elf,race,-1000
+398,High Elf,race,-1000
+398,Wood Elf,race,-1000
+398,Barbarian,race,-1000
+398,Drakkin,race,-1000
+398,Dwarf,race,-1000
+398,Erudite,race,-1000
+398,Gnome,race,-1000
+398,Guktan,race,-1000
+398,Halfling,race,-1000
+398,Human,race,-1000
+398,Iksar,race,-1000
+398,Kerran,race,-1000
+398,Ogre,race,-1000
+398,Troll,race,-1000
+401,Dark Elf,race,-1000
+401,Half Elf,race,50
+401,High Elf,race,50
+401,Wood Elf,race,50
+401,Barbarian,race,-25
+401,Bard,class,50
+401,Drakkin,race,-25
+401,Dwarf,race,-25
+401,Guktan,race,-25
+401,Human,race,-25
+401,Iksar,race,-1000
+401,Kerran,race,-25
+401,Necromancer,class,-200
+401,Ogre,race,-600
+401,ShadowKnight,class,-300
+401,Troll,race,-800
+404,Bard,class,-100
+404,Berserker,class,-100
+404,Cleric,class,-100
+404,Druid,class,-100
+404,Enchanter,class,-100
+404,Magician,class,-100
+404,Monk,class,-100
+404,Necromancer,class,-100
+404,Paladin,class,-100
+404,Ranger,class,-100
+404,Rogue,class,-100
+404,ShadowKnight,class,-100
+404,Warrior,class,-100
+404,Wizard,class,-100
+412,Dark Elf,race,-475
+412,Half Elf,race,-475
+412,High Elf,race,-475
+412,Rallos Zek,deity,-75
+412,Wood Elf,race,-475
+412,Barbarian,race,-475
+412,Bertoxxulous,deity,-500
+412,Cazic-Thule,deity,-500
+412,Drakkin,race,-475
+412,Dwarf,race,-475
+412,Erudite,race,-475
+412,Gnome,race,-475
+412,Guktan,race,-475
+412,Halfling,race,-475
+412,Human,race,-475
+412,Iksar,race,-1000
+412,Innoruuk,deity,-500
+412,Kerran,race,-475
+412,Necromancer,class,-200
+412,Ogre,race,-1000
+412,ShadowKnight,class,-200
+412,Troll,race,-1000
+412,Tunare,deity,25
+412,Veeshan,deity,-100
+415,Solusek Ro,deity,50
+415,Drakkin,race,50
+415,Guktan,race,50
+415,Human,race,50
+415,Wizard,class,50
+416,Dark Elf,race,-400
+416,Half Elf,race,-400
+416,High Elf,race,-400
+416,Solusek Ro,deity,-25
+416,Wood Elf,race,-400
+416,Barbarian,race,-400
+416,Drakkin,race,-400
+416,Dwarf,race,-400
+416,Erudite,race,-400
+416,Gnome,race,-400
+416,Guktan,race,-400
+416,Halfling,race,-400
+416,Human,race,-400
+416,Iksar,race,-400
+416,Kerran,race,-400
+416,Ogre,race,-400
+416,Troll,race,-400
+416,Wizard,class,-25
+417,Dark Elf,race,-750
+417,Rallos Zek,deity,-750
+417,Bertoxxulous,deity,-750
+417,Cazic-Thule,deity,-750
+417,Innoruuk,deity,-750
+417,Ogre,race,-750
+417,Troll,race,-750
+418,Brell Serilis,deity,-750
+418,Erollisi Marr,deity,-750
+418,Half Elf,race,-750
+418,High Elf,race,-750
+418,Mithaniel Marr,deity,-750
+418,Rodcet Nife,deity,-750
+418,Solusek Ro,deity,-750
+418,Wood Elf,race,-750
+418,Barbarian,race,-750
+418,Drakkin,race,-750
+418,Dwarf,race,-750
+418,Erudite,race,-750
+418,Fizzlethorp,deity,-750
+418,Gnome,race,-750
+418,Guktan,race,-750
+418,Halfling,race,-750
+418,Human,race,-750
+418,Karana,deity,-750
+418,Kerran,race,-750
+418,Prexus,deity,-750
+418,Quellious,deity,-750
+418,Tribunal,deity,-750
+418,Tunare,deity,-750
+418,Veeshan,deity,-750
+420,Brell Serilis,deity,-1000
+420,Dark Elf,race,-1000
+420,Erollisi Marr,deity,-1000
+420,Half Elf,race,-1000
+420,High Elf,race,-1000
+420,Mithaniel Marr,deity,-1000
+420,Rallos Zek,deity,-1000
+420,Rodcet Nife,deity,-1000
+420,Solusek Ro,deity,-1000
+420,Wood Elf,race,-1000
+420,Barbarian,race,-1000
+420,Bertoxxulous,deity,-1000
+420,Cazic-Thule,deity,-1000
+420,Drakkin,race,-1000
+420,Dwarf,race,-1000
+420,Erudite,race,-1000
+420,Fizzlethorp,deity,-1000
+420,Gnome,race,-1000
+420,Guktan,race,-1000
+420,Halfling,race,-1000
+420,Human,race,-1000
+420,Iksar,race,-1000
+420,Karana,deity,-1000
+420,Kerran,race,-1000
+420,Ogre,race,-1000
+420,Prexus,deity,-1000
+420,Quellious,deity,-1000
+420,Tribunal,deity,-1000
+420,Troll,race,-1000
+420,Tunare,deity,-1000
+420,Veeshan,deity,-1000
+421,Brell Serilis,deity,-1000
+421,Dark Elf,race,150
+421,Erollisi Marr,deity,-1000
+421,Half Elf,race,-1000
+421,High Elf,race,-1000
+421,Mithaniel Marr,deity,-1000
+421,Rodcet Nife,deity,-1000
+421,Solusek Ro,deity,-1000
+421,Wood Elf,race,-1000
+421,Barbarian,race,-1000
+421,Drakkin,race,-600
+421,Druid,class,-500
+421,Dwarf,race,-1000
+421,Erudite,race,-600
+421,Fizzlethorp,deity,-1000
+421,Gnome,race,-600
+421,Guktan,race,-600
+421,Halfling,race,-1000
+421,Human,race,-600
+421,Iksar,race,-1000
+421,Innoruuk,deity,150
+421,Karana,deity,-1000
+421,Kerran,race,-1000
+421,Necromancer,class,50
+421,Ogre,race,-200
+421,Paladin,class,-500
+421,Prexus,deity,-1000
+421,Quellious,deity,-1000
+421,Ranger,class,-500
+421,ShadowKnight,class,50
+421,Tribunal,deity,-1000
+421,Troll,race,-200
+421,Tunare,deity,-1000
+421,Veeshan,deity,-1000
+422,Brell Serilis,deity,100
+422,Dark Elf,race,-1000
+422,Erollisi Marr,deity,100
+422,Rallos Zek,deity,-250
+422,Rodcet Nife,deity,100
+422,Bertoxxulous,deity,-1000
+422,Cazic-Thule,deity,-1000
+422,Druid,class,100
+422,Iksar,race,-1000
+422,Innoruuk,deity,-1000
+422,Karana,deity,100
+422,Necromancer,class,-1000
+422,Ogre,race,-1000
+422,Paladin,class,100
+422,Ranger,class,100
+422,ShadowKnight,class,-1000
+422,Troll,race,-1000
+422,Tunare,deity,100
+423,Dark Elf,race,-1000
+423,Half Elf,race,-1000
+423,High Elf,race,-1000
+423,Wood Elf,race,-1000
+423,Barbarian,race,-1000
+423,Drakkin,race,-1000
+423,Dwarf,race,-1000
+423,Erudite,race,-1000
+423,Gnome,race,-1000
+423,Guktan,race,-1000
+423,Halfling,race,-1000
+423,Human,race,-1000
+423,Iksar,race,-1000
+423,Kerran,race,-1000
+423,Ogre,race,-1000
+423,Troll,race,-1000
+425,Brell Serilis,deity,-1000
+425,Dark Elf,race,-1100
+425,Erollisi Marr,deity,-1000
+425,Half Elf,race,-1000
+425,High Elf,race,-1000
+425,Mithaniel Marr,deity,-1000
+425,Rallos Zek,deity,-1000
+425,Rodcet Nife,deity,-1000
+425,Solusek Ro,deity,-1000
+425,Wood Elf,race,-1000
+425,Barbarian,race,-1000
+425,Bertoxxulous,deity,-1000
+425,Cazic-Thule,deity,-1000
+425,Drakkin,race,-1000
+425,Dwarf,race,-1000
+425,Erudite,race,-1000
+425,Fizzlethorp,deity,-1000
+425,Gnome,race,-1000
+425,Guktan,race,-1000
+425,Halfling,race,-1000
+425,Human,race,-1000
+425,Iksar,race,-1000
+425,Innoruuk,deity,-1100
+425,Karana,deity,-1000
+425,Kerran,race,-1000
+425,Ogre,race,-1000
+425,Prexus,deity,-1000
+425,Quellious,deity,-1000
+425,Tribunal,deity,-1000
+425,Troll,race,-1000
+425,Tunare,deity,-1000
+425,Veeshan,deity,-1000
+426,Dark Elf,race,-1000
+426,Half Elf,race,-1000
+426,High Elf,race,-1000
+426,Wood Elf,race,-1000
+426,Barbarian,race,-1000
+426,Drakkin,race,-1000
+426,Dwarf,race,-1000
+426,Erudite,race,-1000
+426,Gnome,race,-1000
+426,Guktan,race,-1000
+426,Halfling,race,-1000
+426,Human,race,-1000
+426,Iksar,race,-1000
+426,Kerran,race,-1000
+426,Ogre,race,-1000
+426,Troll,race,-1000
+427,Dark Elf,race,-400
+427,Half Elf,race,-400
+427,High Elf,race,-400
+427,Wood Elf,race,-400
+427,Barbarian,race,-400
+427,Drakkin,race,-400
+427,Dwarf,race,-400
+427,Erudite,race,-400
+427,Gnome,race,-400
+427,Guktan,race,-400
+427,Halfling,race,-400
+427,Human,race,-400
+427,Iksar,race,-400
+427,Kerran,race,-400
+427,Ogre,race,-400
+427,Troll,race,-400
+427,Tunare,deity,200
+428,Brell Serilis,deity,200
+428,Dark Elf,race,-600
+428,Half Elf,race,-600
+428,High Elf,race,-600
+428,Wood Elf,race,-600
+428,Barbarian,race,-600
+428,Drakkin,race,-600
+428,Dwarf,race,-600
+428,Erudite,race,-1000
+428,Gnome,race,-600
+428,Guktan,race,-600
+428,Halfling,race,-600
+428,Human,race,-600
+428,Iksar,race,-600
+428,Kerran,race,-600
+428,Ogre,race,-600
+428,Troll,race,-600
+428,Veeshan,deity,-1000
+440,Brell Serilis,deity,-200
+440,Dark Elf,race,-150
+440,Erollisi Marr,deity,-250
+440,Half Elf,race,-150
+440,High Elf,race,-150
+440,Mithaniel Marr,deity,-200
+440,Rallos Zek,deity,-100
+440,Rodcet Nife,deity,-200
+440,Solusek Ro,deity,-75
+440,Wood Elf,race,-150
+440,Barbarian,race,-100
+440,Bertoxxulous,deity,-50
+440,Cazic-Thule,deity,250
+440,Drakkin,race,-1000
+440,Dwarf,race,-90
+440,Erudite,race,-100
+440,Fizzlethorp,deity,-125
+440,Gnome,race,-100
+440,Guktan,race,-100
+440,Halfling,race,-75
+440,Human,race,-100
+440,Iksar,race,50
+440,Innoruuk,deity,-50
+440,Karana,deity,-75
+440,Kerran,race,-50
+440,Ogre,race,-75
+440,Prexus,deity,-150
+440,Quellious,deity,-250
+440,Tribunal,deity,-125
+440,Troll,race,-50
+440,Tunare,deity,-250
+440,Veeshan,deity,-500
+441,Brell Serilis,deity,-200
+441,Dark Elf,race,-150
+441,Erollisi Marr,deity,-250
+441,Half Elf,race,-150
+441,High Elf,race,-150
+441,Mithaniel Marr,deity,-200
+441,Rallos Zek,deity,-100
+441,Rodcet Nife,deity,-200
+441,Solusek Ro,deity,-75
+441,Wood Elf,race,-150
+441,Barbarian,race,-100
+441,Bertoxxulous,deity,-50
+441,Cazic-Thule,deity,250
+441,Drakkin,race,-1000
+441,Dwarf,race,-90
+441,Erudite,race,-100
+441,Fizzlethorp,deity,-125
+441,Gnome,race,-100
+441,Guktan,race,-100
+441,Halfling,race,-75
+441,Human,race,-100
+441,Iksar,race,50
+441,Innoruuk,deity,-50
+441,Karana,deity,-75
+441,Kerran,race,-50
+441,Ogre,race,-75
+441,Prexus,deity,-150
+441,Quellious,deity,-250
+441,Tribunal,deity,-125
+441,Troll,race,-50
+441,Tunare,deity,-250
+441,Veeshan,deity,-500
+441,Warrior,class,50
+442,Brell Serilis,deity,-200
+442,Dark Elf,race,-150
+442,Erollisi Marr,deity,-250
+442,Half Elf,race,-150
+442,High Elf,race,-150
+442,Mithaniel Marr,deity,-200
+442,Rallos Zek,deity,-100
+442,Rodcet Nife,deity,-200
+442,Solusek Ro,deity,-75
+442,Wood Elf,race,-150
+442,Barbarian,race,-100
+442,Bertoxxulous,deity,-150
+442,Cazic-Thule,deity,275
+442,Drakkin,race,-1000
+442,Dwarf,race,-90
+442,Erudite,race,-100
+442,Fizzlethorp,deity,-125
+442,Gnome,race,-100
+442,Guktan,race,-100
+442,Halfling,race,-75
+442,Human,race,-100
+442,Iksar,race,50
+442,Innoruuk,deity,-150
+442,Karana,deity,-75
+442,Kerran,race,-50
+442,Ogre,race,-75
+442,Prexus,deity,-150
+442,Quellious,deity,-250
+442,ShadowKnight,class,75
+442,Tribunal,deity,-125
+442,Troll,race,-50
+442,Tunare,deity,-250
+442,Veeshan,deity,-500
+443,Brell Serilis,deity,-200
+443,Dark Elf,race,-150
+443,Erollisi Marr,deity,-250
+443,Half Elf,race,-150
+443,High Elf,race,-150
+443,Mithaniel Marr,deity,-200
+443,Rallos Zek,deity,-100
+443,Rodcet Nife,deity,-200
+443,Solusek Ro,deity,-75
+443,Wood Elf,race,-150
+443,Barbarian,race,-100
+443,Bertoxxulous,deity,-150
+443,Cazic-Thule,deity,300
+443,Drakkin,race,-1000
+443,Druid,class,-75
+443,Dwarf,race,-90
+443,Erudite,race,-100
+443,Fizzlethorp,deity,-125
+443,Gnome,race,-100
+443,Guktan,race,-100
+443,Halfling,race,-75
+443,Human,race,-100
+443,Iksar,race,50
+443,Karana,deity,-75
+443,Kerran,race,-50
+443,Necromancer,class,50
+443,Ogre,race,-75
+443,Paladin,class,-75
+443,Prexus,deity,-150
+443,Quellious,deity,-250
+443,Ranger,class,-75
+443,Tribunal,deity,-125
+443,Troll,race,-50
+443,Tunare,deity,-250
+443,Veeshan,deity,-500
+444,Brell Serilis,deity,-200
+444,Dark Elf,race,-150
+444,Erollisi Marr,deity,-250
+444,Half Elf,race,-150
+444,High Elf,race,-150
+444,Mithaniel Marr,deity,-200
+444,Rallos Zek,deity,-100
+444,Rodcet Nife,deity,-200
+444,Solusek Ro,deity,-75
+444,Wood Elf,race,-150
+444,Barbarian,race,-100
+444,Bertoxxulous,deity,-50
+444,Cazic-Thule,deity,250
+444,Drakkin,race,-1000
+444,Dwarf,race,-90
+444,Erudite,race,-100
+444,Fizzlethorp,deity,-125
+444,Gnome,race,-100
+444,Guktan,race,-100
+444,Halfling,race,-75
+444,Human,race,-100
+444,Iksar,race,50
+444,Innoruuk,deity,-50
+444,Karana,deity,-75
+444,Kerran,race,-50
+444,Monk,class,50
+444,Ogre,race,-75
+444,Prexus,deity,-150
+444,Quellious,deity,-250
+444,Tribunal,deity,-125
+444,Troll,race,-50
+444,Tunare,deity,-250
+444,Veeshan,deity,-500
+445,Brell Serilis,deity,-200
+445,Dark Elf,race,-150
+445,Erollisi Marr,deity,-250
+445,Half Elf,race,-150
+445,High Elf,race,-150
+445,Mithaniel Marr,deity,-200
+445,Rallos Zek,deity,-100
+445,Rodcet Nife,deity,-200
+445,Solusek Ro,deity,-75
+445,Wood Elf,race,-150
+445,Barbarian,race,-100
+445,Beastlord,class,50
+445,Bertoxxulous,deity,-50
+445,Cazic-Thule,deity,300
+445,Drakkin,race,-1000
+445,Dwarf,race,-90
+445,Erudite,race,-100
+445,Fizzlethorp,deity,-125
+445,Gnome,race,-100
+445,Guktan,race,-100
+445,Halfling,race,-75
+445,Human,race,-100
+445,Iksar,race,50
+445,Innoruuk,deity,-50
+445,Karana,deity,-75
+445,Kerran,race,-50
+445,Ogre,race,-75
+445,Prexus,deity,-150
+445,Quellious,deity,-250
+445,Shaman,class,50
+445,Tribunal,deity,-125
+445,Troll,race,-50
+445,Tunare,deity,-250
+445,Veeshan,deity,-500
+446,Brell Serilis,deity,-1000
+446,Dark Elf,race,-1000
+446,Erollisi Marr,deity,-1000
+446,Half Elf,race,-1000
+446,High Elf,race,-1000
+446,Mithaniel Marr,deity,-1000
+446,Rallos Zek,deity,-1000
+446,Rodcet Nife,deity,-1000
+446,Solusek Ro,deity,-1000
+446,Wood Elf,race,-1000
+446,Barbarian,race,-1000
+446,Bertoxxulous,deity,-1000
+446,Cazic-Thule,deity,-1000
+446,Drakkin,race,-1000
+446,Dwarf,race,-1000
+446,Erudite,race,-1000
+446,Fizzlethorp,deity,-1000
+446,Gnome,race,-1000
+446,Guktan,race,-1000
+446,Halfling,race,-1000
+446,Human,race,-1000
+446,Iksar,race,-1000
+446,Innoruuk,deity,-1000
+446,Karana,deity,-1000
+446,Kerran,race,-1000
+446,Ogre,race,-1000
+446,Prexus,deity,-1000
+446,Quellious,deity,-1000
+446,Tribunal,deity,-1000
+446,Troll,race,-1000
+446,Tunare,deity,-1000
+446,Veeshan,deity,-1000
+450,Dark Elf,race,-1000
+450,Half Elf,race,-1000
+450,High Elf,race,-1000
+450,Wood Elf,race,-1000
+450,Barbarian,race,-1000
+450,Drakkin,race,-1000
+450,Dwarf,race,-1000
+450,Erudite,race,-1000
+450,Gnome,race,-1000
+450,Guktan,race,-1000
+450,Halfling,race,-1000
+450,Human,race,-1000
+450,Iksar,race,-1000
+450,Kerran,race,-1000
+450,Ogre,race,-1000
+450,Troll,race,-1000
+451,Dark Elf,race,-800
+451,Half Elf,race,-800
+451,High Elf,race,-800
+451,Wood Elf,race,-800
+451,Barbarian,race,-800
+451,Drakkin,race,-800
+451,Dwarf,race,-800
+451,Erudite,race,-800
+451,Gnome,race,-800
+451,Guktan,race,-800
+451,Halfling,race,-800
+451,Human,race,-800
+451,Iksar,race,-800
+451,Kerran,race,-800
+451,Ogre,race,-800
+451,Troll,race,-800
+452,Dark Elf,race,-1000
+452,Half Elf,race,-600
+452,High Elf,race,-600
+452,Wood Elf,race,-600
+452,Barbarian,race,-1000
+452,Drakkin,race,-600
+452,Druid,class,150
+452,Dwarf,race,-1000
+452,Erudite,race,-1000
+452,Gnome,race,-1000
+452,Guktan,race,-600
+452,Halfling,race,-600
+452,Human,race,-600
+452,Iksar,race,-1000
+452,Kerran,race,-1000
+452,Ogre,race,-1000
+452,Troll,race,-1000
+452,Tunare,deity,150
+454,Brell Serilis,deity,-1000
+454,Dark Elf,race,-1000
+454,Erollisi Marr,deity,-1000
+454,Half Elf,race,-1000
+454,High Elf,race,-1000
+454,Mithaniel Marr,deity,-1000
+454,Rallos Zek,deity,-1000
+454,Rodcet Nife,deity,-1000
+454,Solusek Ro,deity,-1000
+454,Wood Elf,race,-1000
+454,Barbarian,race,-1000
+454,Bertoxxulous,deity,-1000
+454,Cazic-Thule,deity,-1000
+454,Drakkin,race,-1000
+454,Dwarf,race,-1000
+454,Erudite,race,-1000
+454,Fizzlethorp,deity,-1000
+454,Gnome,race,-1000
+454,Guktan,race,-1000
+454,Halfling,race,-1000
+454,Human,race,-1000
+454,Iksar,race,-1000
+454,Innoruuk,deity,-1000
+454,Karana,deity,-1000
+454,Kerran,race,-1000
+454,Ogre,race,-1000
+454,Prexus,deity,-1000
+454,Quellious,deity,-1000
+454,Tribunal,deity,-1000
+454,Troll,race,-1000
+454,Tunare,deity,-1000
+454,Veeshan,deity,-1000
+455,Brell Serilis,deity,-1000
+455,Dark Elf,race,-1000
+455,Erollisi Marr,deity,-1000
+455,Half Elf,race,-1000
+455,High Elf,race,-1000
+455,Mithaniel Marr,deity,-1000
+455,Rallos Zek,deity,-1000
+455,Rodcet Nife,deity,-1000
+455,Solusek Ro,deity,-1000
+455,Wood Elf,race,-1000
+455,Barbarian,race,-1000
+455,Bard,class,-1000
+455,Beastlord,class,-1000
+455,Berserker,class,-1000
+455,Bertoxxulous,deity,-1000
+455,Cazic-Thule,deity,-1000
+455,Cleric,class,-1000
+455,Drakkin,race,-1000
+455,Druid,class,-1000
+455,Dwarf,race,-1000
+455,Enchanter,class,-1000
+455,Erudite,race,-1000
+455,Fizzlethorp,deity,-1000
+455,Gnome,race,-1000
+455,Guktan,race,-1000
+455,Halfling,race,-1000
+455,Human,race,-1000
+455,Iksar,race,-1000
+455,Innoruuk,deity,-1000
+455,Karana,deity,-1000
+455,Kerran,race,-1000
+455,Magician,class,-1000
+455,Necromancer,class,-1000
+455,Ogre,race,-1000
+455,Paladin,class,-1000
+455,Prexus,deity,-1000
+455,Quellious,deity,-1000
+455,Ranger,class,-1000
+455,ShadowKnight,class,-1000
+455,Shaman,class,-1000
+455,Tribunal,deity,-1000
+455,Troll,race,-1000
+455,Tunare,deity,-1000
+455,Veeshan,deity,100
+455,Wizard,class,-1000
+471,Dark Elf,race,-800
+471,Half Elf,race,-800
+471,High Elf,race,-800
+471,Rallos Zek,deity,200
+471,Wood Elf,race,-800
+471,Barbarian,race,-800
+471,Drakkin,race,-800
+471,Dwarf,race,-800
+471,Erudite,race,-800
+471,Gnome,race,-800
+471,Guktan,race,-800
+471,Halfling,race,-800
+471,Human,race,-800
+471,Iksar,race,-800
+471,Kerran,race,-800
+471,Ogre,race,-800
+471,Troll,race,-800
+473,Dark Elf,race,-500
+473,Iksar,race,-500
+473,Necromancer,class,-300
+473,Ogre,race,-500
+473,ShadowKnight,class,-300
+473,Troll,race,-500
+474,Dark Elf,race,-99
+474,Half Elf,race,-99
+474,High Elf,race,-99
+474,Wood Elf,race,-99
+474,Barbarian,race,-99
+474,Drakkin,race,-99
+474,Dwarf,race,-99
+474,Erudite,race,-99
+474,Gnome,race,-99
+474,Guktan,race,-99
+474,Halfling,race,-99
+474,Human,race,-99
+474,Iksar,race,-99
+474,Kerran,race,-99
+474,Ogre,race,-99
+474,Troll,race,-99
+475,Dark Elf,race,-875
+475,Half Elf,race,-875
+475,High Elf,race,-875
+475,Wood Elf,race,-875
+475,Barbarian,race,-875
+475,Drakkin,race,-875
+475,Dwarf,race,-875
+475,Erudite,race,-875
+475,Gnome,race,-875
+475,Guktan,race,-875
+475,Halfling,race,-875
+475,Human,race,-875
+475,Iksar,race,-875
+475,Kerran,race,-875
+475,Ogre,race,-875
+475,Troll,race,-875
+65,Dark Elf,race,-700
+65,Half Elf,race,-600
+65,High Elf,race,-600
+65,Wood Elf,race,-600
+65,Barbarian,race,-600
+65,Drakkin,race,-600
+65,Dwarf,race,-600
+65,Erudite,race,-600
+65,Gnome,race,-600
+65,Guktan,race,-600
+65,Halfling,race,-600
+65,Human,race,-600
+65,Iksar,race,-1000
+65,Kerran,race,-600
+65,Ogre,race,-750
+65,Troll,race,-750
+722,Brell Serilis,deity,-200
+722,Dark Elf,race,-200
+722,Erollisi Marr,deity,-200
+722,Half Elf,race,-200
+722,High Elf,race,-200
+722,Mithaniel Marr,deity,-200
+722,Rallos Zek,deity,-200
+722,Rodcet Nife,deity,-200
+722,Solusek Ro,deity,-200
+722,Wood Elf,race,-200
+722,Barbarian,race,-200
+722,Bertoxxulous,deity,-50
+722,Drakkin,race,-200
+722,Dwarf,race,-200
+722,Erudite,race,-200
+722,Fizzlethorp,deity,-200
+722,Gnome,race,-200
+722,Guktan,race,-200
+722,Halfling,race,-200
+722,Human,race,-200
+722,Iksar,race,50
+722,Innoruuk,deity,-50
+722,Karana,deity,-200
+722,Kerran,race,-200
+722,Ogre,race,-200
+722,Prexus,deity,-200
+722,Quellious,deity,-200
+722,Tribunal,deity,-200
+722,Troll,race,-200
+722,Tunare,deity,-200
+722,Veeshan,deity,-1500

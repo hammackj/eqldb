@@ -1,0 +1,16 @@
+[Unit]
+Description=eqldb PostgreSQL backup, daily
+
+[Timer]
+OnCalendar=daily
+# A workstation is not always on at 00:00, and a backup that only runs when
+# the machine happens to be awake at the right minute is one that quietly
+# stops happening.
+Persistent=true
+# Deliberately not the same window as eqldb-backup.timer's 30m. That one is
+# local and finishes in seconds; this one holds an ssh connection and a dump
+# open, and two backups racing for the same disk is a slower version of both.
+RandomizedDelaySec=45m
+
+[Install]
+WantedBy=timers.target

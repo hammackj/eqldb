@@ -1,0 +1,16 @@
+{
+ "loose": [
+  {
+   "what": "added",
+   "after": "resources-sky-colormap-defaultnightnomoon-dds.png",
+   "after_size": [
+    32,
+    32
+   ],
+   "paths": [
+    "Resources/sky/colormap-defaultnightnomoon.dds"
+   ]
+  }
+ ],
+ "textures": []
+}

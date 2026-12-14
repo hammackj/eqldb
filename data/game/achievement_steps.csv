@@ -1,0 +1,3340 @@
+achievement,seq,idx,kind,value,text,optional
+10,0,1,task,10,Reach Level 10,0
+10,1,2,achievement,1610,Meet or Exceed the Level Cap (10),0
+100000050,0,1,task,270856,Faydwer Explorer,0
+100000050,1,2,task,270859,Northeast Antonica Explorer,0
+100000050,2,3,task,270858,Northwest Antonica Explorer,0
+100000050,3,4,task,270857,Odus Explorer,0
+100000050,4,5,task,270861,Southeast Antonica Explorer,0
+100000050,5,6,task,270860,Southwest Antonica Explorer,0
+100000050,6,7,task,270862,The Planes Explorer,0
+100000050,7,8,item,270865,Special Events Explorer,1
+100000050,8,9,item,270864,Housing Explorer,1
+100000050,9,10,item,270863,Guild Locals Explorer,1
+100000051,0,1,task,270765,Ak'Anon Traveler,0
+100000051,1,2,task,270766,Butcherblock Mountains Traveler,0
+100000051,10,11,task,270770,The Estate of Unrest Traveler,0
+100000051,11,12,task,270760,The Greater Faydark Traveler,0
+100000051,12,13,task,270762,The Lesser Faydark Traveler,0
+100000051,13,14,task,270772,The Ocean of Tears Traveler,0
+100000051,14,15,task,270764,The Steamfont Mountains Traveler,0
+100000051,2,3,task,270761,Crushbone Traveler,0
+100000051,3,4,task,270769,Dagnor's Cauldron Traveler,0
+100000051,4,5,task,270771,Kedge Keep Traveler,0
+100000051,5,6,task,270768,North Kaladim Traveler,0
+100000051,6,7,task,270758,Northern Felwithe Traveler,0
+100000051,7,8,task,270767,South Kaladim Traveler,0
+100000051,8,9,task,270759,Southern Felwithe Traveler,0
+100000051,9,10,task,270763,The Castle of Mistmoore Traveler,0
+100000052,0,1,task,270773,Erud's Crossing Traveler,0
+100000052,1,2,task,270774,Erudin Traveler,0
+100000052,2,3,task,270777,Paineel Traveler,0
+100000052,3,4,task,270775,The Erudin Palace Traveler,0
+100000052,4,5,task,270778,The Ruins of Old Paineel Traveler,0
+100000052,5,6,task,270780,The Stonebrunt Mountains Traveler,0
+100000052,6,7,task,270779,The Warrens Traveler,0
+100000052,7,8,task,270776,Toxxulia Forest Traveler,0
+100000053,0,1,task,270803,Blackburrow Traveler,0
+100000053,1,2,task,270811,Eastern Plains of Karana Traveler,0
+100000053,10,11,task,270800,The Qeynos Aqueduct System Traveler,0
+100000053,11,12,task,270801,The Qeynos Hills Traveler,0
+100000053,12,13,task,270802,The Surefall Glade Traveler,0
+100000053,13,14,task,270809,The Western Plains of Karana Traveler,0
+100000053,2,3,task,270806,Everfrost Peaks Traveler,0
+100000053,3,4,task,270807,Halas Traveler,0
+100000053,4,5,item,270804,Jaggedpine Forest Traveler,1
+100000053,5,6,item,270805,Nedaria's Landing Traveler,1
+100000053,6,7,task,270799,North Qeynos Traveler,0
+100000053,7,8,task,270798,South Qeynos Traveler,0
+100000053,8,9,task,270810,The Northern Plains of Karana Traveler,0
+100000053,9,10,task,270808,The Permafrost Caverns Traveler,0
+100000054,0,1,task,270816,Befallen Traveler,0
+100000054,1,2,task,270812,East Freeport Traveler,0
+100000054,10,11,task,270827,Neriak - Third Gate Traveler,0
+100000054,11,12,task,270818,Rivervale Traveler,0
+100000054,12,13,task,270831,Solusek's Eye Traveler,0
+100000054,13,14,item,270833,The Caverns of Exile Traveler,1
+100000054,14,15,task,270815,The Commonlands Traveler,0
+100000054,15,16,task,270821,The Gorge of King Xorbb Traveler,0
+100000054,16,17,task,270828,The Lavastorm Mountains Traveler,0
+100000054,17,18,task,270820,The Liberated Citadel of Runnyeye Traveler,0
+100000054,18,19,task,270819,The Misty Thicket Traveler,0
+100000054,19,20,task,270824,The Nektulos Forest Traveler,0
+100000054,2,3,item,270814,Freeport Sewers Traveler,1
+100000054,20,21,task,270829,The Temple of Solusek Ro Traveler,0
+100000054,21,22,task,270813,West Freeport Traveler,0
+100000054,3,4,task,270823,High Keep Traveler,0
+100000054,4,5,task,270822,Highpass Hold Traveler,0
+100000054,5,6,task,270817,Kithicor Forest Traveler,0
+100000054,6,7,task,270832,Nagafen's Lair Traveler,0
+100000054,7,8,task,270830,Najena Traveler,0
+100000054,8,9,task,270826,Neriak - Commons Traveler,0
+100000054,9,10,task,270825,Neriak - Foreign Quarter Traveler,0
+100000055,0,1,task,270783,Lake Rathetear Traveler,0
+100000055,1,2,task,270788,Oggok Traveler,0
+100000055,2,3,task,270789,Temple of Cazic-Thule Traveler,0
+100000055,3,4,task,270784,The Arena Traveler,0
+100000055,4,5,task,270787,The Feerrott Traveler,0
+100000055,5,6,task,270782,The Lair of the Splitpaw Traveler,0
+100000055,6,7,task,270786,The Rathe Mountains Traveler,0
+100000055,7,8,task,270781,The Southern Plains of Karana Traveler,0
+100000056,0,1,task,270795,Grobb Traveler,0
+100000056,1,2,task,270796,The City of Guk Traveler,0
+100000056,2,3,task,270794,The Innothule Swamp Traveler,0
+100000056,3,4,task,270790,The Northern Desert of Ro Traveler,0
+100000056,4,5,task,270791,The Southern Desert of Ro Traveler,0
+100000056,5,6,task,270797,The Ruins of Old Guk Traveler,0
+100000057,0,1,task,270852,The Plane of Fear Traveler,0
+100000057,1,2,task,270853,The Plane of Hate Traveler,0
+100000057,2,3,task,270854,The Plane of Sky Traveler,0
+100000100,0,1,task,270000,Visit South Qeynos,0
+100000200,0,1,task,270001,Visit North Qeynos,0
+100000300,0,1,task,270002,Visit The Surefall Glade,0
+100000400,0,1,task,270003,Visit The Qeynos Hills,0
+100000500,0,1,task,270004,Visit Highpass Hold,0
+100000600,0,1,task,270005,Visit High Keep,0
+100000800,0,0,achievement,700,Visibility Requires Kunark,0
+100000800,1,1,task,270006,Visit North Freeport,0
+100000900,0,1,task,270007,Visit West Freeport,0
+100001000,0,1,task,270008,Visit East Freeport,0
+100001100,0,1,task,270009,Visit The Liberated Citadel of Runnyeye,0
+100001200,0,1,task,270010,Visit The Western Plains of Karana,0
+100001300,0,1,task,270011,Visit The Northern Plains of Karana,0
+100001400,0,1,task,270012,Visit The Southern Plains of Karana,0
+100001500,0,1,task,270013,Visit Eastern Plains of Karana,0
+100001600,0,1,task,270014,Visit The Gorge of King Xorbb,0
+100001700,0,1,task,270015,Visit Blackburrow,0
+100001800,0,1,task,270016,Visit The Lair of the Splitpaw,0
+100001900,0,1,task,270017,Visit Rivervale,0
+100002000,0,1,task,270018,Visit Kithicor Forest,0
+100002300,0,1,task,270021,Visit The Erudin Palace,0
+100002400,0,1,task,270022,Visit Erudin,0
+100002500,0,1,task,270023,Visit The Nektulos Forest,0
+100002700,0,1,task,270024,Visit The Lavastorm Mountains,0
+100002900,0,1,task,270025,Visit Halas,0
+100003000,0,1,task,270026,Visit Everfrost Peaks,0
+100003100,0,1,task,270027,Visit Solusek's Eye,0
+100003200,0,1,task,270028,Visit Nagafen's Lair,0
+100003300,0,1,task,270029,Visit The Misty Thicket,0
+100003400,0,1,task,270030,Visit The Northern Desert of Ro,0
+100003450,0,1,task,270033,Visit The Oasis of Marr,0
+100003500,0,1,task,270031,Visit The Southern Desert of Ro,0
+100003600,0,1,task,270032,Visit Befallen,0
+100003800,0,1,task,270034,Visit Toxxulia Forest,0
+100003900,0,1,task,270035,Visit The Ruins of Old Paineel,0
+100004000,0,1,task,270036,Visit Neriak - Foreign Quarter,0
+100004100,0,1,task,270037,Visit Neriak - Commons,0
+100004200,0,1,task,270038,Visit Neriak - Third Gate,0
+100004400,0,1,task,270039,Visit Najena,0
+100004500,0,1,task,270040,Visit The Qeynos Aqueduct System,0
+100004600,0,1,task,270041,Visit The Innothule Swamp,0
+100004700,0,1,task,270042,Visit The Feerrott,0
+100004800,0,1,task,270043,Visit Temple of Cazic-Thule,0
+100004900,0,1,task,270044,Visit Oggok,0
+100005,0,1,task,100005,Spend 5 Alternate Advancement Points,0
+100005,1,2,achievement,110005,Meet or Exceed the AA Count Cap (5),0
+100005000,0,1,task,270045,Visit The Rathe Mountains,0
+100005100,0,1,task,270046,Visit Lake Rathetear,0
+100005200,0,1,task,270047,Visit Grobb,0
+100005400,0,1,task,270048,Visit The Greater Faydark,0
+100005500,0,1,task,270049,Visit Ak'Anon,0
+100005600,0,1,task,270050,Visit The Steamfont Mountains,0
+100005700,0,1,task,270051,Visit The Lesser Faydark,0
+100005800,0,1,task,270052,Visit Crushbone,0
+100005900,0,1,task,270053,Visit The Castle of Mistmoore,0
+100006000,0,1,task,270054,Visit South Kaladim,0
+100006100,0,1,task,270055,Visit Northern Felwithe,0
+100006200,0,1,task,270056,Visit Southern Felwithe,0
+100006300,0,1,task,270057,Visit The Estate of Unrest,0
+100006400,0,1,task,270058,Visit Kedge Keep,0
+100006500,0,1,task,270059,Visit The City of Guk,0
+100006600,0,1,task,270060,Visit The Ruins of Old Guk,0
+100006700,0,1,task,270061,Visit North Kaladim,0
+100006800,0,1,task,270062,Visit Butcherblock Mountains,0
+100006900,0,1,task,270063,Visit The Ocean of Tears,0
+100007000,0,1,task,270064,Visit Dagnor's Cauldron,0
+100007100,0,1,task,270065,Visit The Plane of Sky,0
+100007200,0,1,task,270066,Visit The Plane of Fear,0
+100007300,0,1,task,270067,Visit The Permafrost Caverns,0
+100007500,0,1,task,270069,Visit Paineel,0
+100007700,0,1,task,270070,Visit The Arena,0
+100008000,0,1,task,270073,Visit The Temple of Solusek Ro,0
+100009800,0,1,task,270091,Visit Erud's Crossing,0
+100010,0,1,task,100010,Spend 10 Alternate Advancement Points,0
+100010,1,2,achievement,110010,Meet or Exceed the AA Count Cap (10),0
+100010000,0,1,task,270092,Visit The Stonebrunt Mountains,0
+100010100,0,1,task,270093,Visit The Warrens,0
+100018600,0,1,task,270151,Visit The Plane of Hate,0
+100020,0,1,task,100020,Spend 20 Alternate Advancement Points,0
+100020,1,2,achievement,110020,Meet or Exceed the AA Count Cap (20),0
+100030,0,1,task,100030,Spend 30 Alternate Advancement Points,0
+100030,1,2,achievement,110030,Meet or Exceed the AA Count Cap (30),0
+100034400,0,1,task,270283,Visit the Guild Lobby,0
+100034500,0,1,task,270284,Visit your Guild Hall,0
+100040,0,1,task,100040,Spend 40 Alternate Advancement Points,0
+100040,1,2,achievement,110040,Meet or Exceed the AA Count Cap (40),0
+100040800,0,1,task,270343,Visit The Commonlands,0
+100049300,0,1,task,270423,Visit the Light Wedding Chapel,0
+100049400,0,1,task,270424,Visit the Dark Wedding Chapel,0
+100049500,0,1,task,270425,Visit Dragoncrypt,0
+100050,0,1,task,100050,Spend 50 Alternate Advancement Points,0
+100050,1,2,achievement,110050,Meet or Exceed the AA Count Cap (50),0
+100060,0,1,item,1001520,Conqueror of The Caverns of Exile,1
+100060,1,2,task,1001484,Conqueror of Kedge Keep,0
+100060,2,3,task,1001485,Conqueror of Nagafen's Lair,0
+100060,3,4,task,1001486,Conqueror of The Permafrost Caverns,0
+100060,4,5,task,1001487,Conqueror of The Plane of Fear,0
+100060,5,6,task,1001488,Conqueror of The Plane of Hate,0
+100060,6,7,task,1001489,Conqueror of The Plane of Sky,0
+100060,7,8,task,1001490,Conqueror of The Ruins of Old Paineel or The Hole,0
+100071400,0,1,task,270440,Visit a Three Room House with Stucco Interior,0
+100071500,0,1,task,270441,Visit a One Room House with Stucco Interior,0
+100071600,0,1,task,270442,Visit a Three Room House with Wood Interior,0
+100071700,0,1,task,270443,Visit a Three Room House with Stone Interior,0
+100071800,0,1,task,270444,Visit a One Room House with Wood Interior,0
+100071900,0,1,task,270445,Visit a One Room House with Stone Interior,0
+100072300,0,1,task,270449,Visit a Hermit's Hideaway House,0
+100073700,0,1,task,270462,Visit a Palatial Guild Hall,0
+100073800,0,1,task,270463,Visit a Grand Guild Hall,0
+100075,0,1,task,100075,Spend 75 Alternate Advancement Points,0
+100075,1,2,achievement,110075,Meet or Exceed the AA Count Cap (75),0
+100075100,0,1,task,270476,Visit a Modest Guild Hall,0
+100076600,0,1,task,270477,Visit an Evantil's Abode House,0
+100077400,0,1,task,270478,Visit a Bixie Hive House,0
+100085,0,1,task,1001002,Hunter of Faydwer,0
+100085,1,2,task,1001005,Hunter of Northeast Antonica,0
+100085,2,3,task,1001004,Hunter of Northwest Antonica,0
+100085,3,4,task,1001003,Hunter of Odus,0
+100085,4,5,task,1001007,Hunter of Southeast Antonica,0
+100085,5,6,task,1001006,Hunter of Southwest Antonica,0
+100085,6,7,item,1001008,Hunter of The Planes,1
+100090,0,1,task,1001015,Hunter of Butcherblock Mountains,0
+100090,1,2,task,1001013,Hunter of The Castle of Mistmoore,0
+100090,2,3,task,1001011,Hunter of Crushbone,0
+100090,3,4,task,1001016,Hunter of Dagnor's Cauldron,0
+100090,4,5,task,1001017,Hunter of The Estate of Unrest,0
+100090,5,6,task,1001018,Hunter of Kedge Keep,0
+100090,6,7,task,1001012,Hunter of The Lesser Faydark,0
+100090,7,8,task,1001019,Hunter of The Ocean of Tears,0
+100090,8,9,task,1001014,Hunter of The Steamfont Mountains,0
+100095,0,1,task,1001022,Hunter of The Ruins of Old Paineel or The Hole,0
+100095,1,2,task,1001024,Hunter of The Stonebrunt Mountains,0
+100095,2,3,item,1001021,Hunter of Toxxulia Forest,1
+100095,3,4,task,1001025,Hunter of The Warrens,0
+1001,0,1,task,1016,Obtain the Blade of Tactics,0
+1001,1,2,task,1017,Obtain the Blade of Strategy,0
+1001,2,2,achievement,1303,Meet or Exceed the Class Requirement (Warrior),0
+100100,0,1,task,100100,Spend 100 Alternate Advancement Points,0
+100100,1,2,achievement,110100,Meet or Exceed the AA Count Cap (100),0
+100101,0,1,task,1001034,Hunter of Everfrost Peaks,0
+100101,1,2,item,1001033,Hunter of Jaggedpine Forest,1
+100101,2,3,item,1001517,Hunter of Nedaria's Landing,1
+100101,3,4,task,1001037,Hunter of The Northern Plains of Karana,0
+100101,4,5,task,1001035,Hunter of The Permafrost Caverns,0
+100101,5,6,task,1001031,Hunter of The Qeynos Aqueduct System,0
+100101,6,7,task,1001032,Hunter of The Qeynos Hills,0
+100101,7,8,task,1001036,Hunter of The Western Plains of Karana,0
+100105,0,1,task,1001042,Hunter of Befallen,0
+100105,1,2,item,1001081,Hunter of The Caverns of Exile,1
+100105,10,11,task,1001049,Hunter of Solusek's Eye,0
+100105,2,3,item,1001041,Hunter of Freeport Sewers,1
+100105,3,4,task,1001045,Hunter of The Gorge of King Xorbb,0
+100105,4,5,task,1001046,Hunter of Highpass Hold,0
+100105,5,6,task,1001047,Hunter of The Lavastorm Mountains,0
+100105,6,7,item,1001044,Hunter of Runnyeye,1
+100105,7,8,task,1001043,Hunter of The Misty Thicket,0
+100105,8,9,task,1001050,Hunter of Nagafen's Lair,0
+100105,9,10,task,1001048,Hunter of Najena,0
+100110,0,1,task,1001055,Hunter of The Feerrott,0
+100110,1,2,task,1001052,Hunter of The Lair of the Splitpaw or The Invaded Lair of the Splitpaw,0
+100110,2,3,task,1001054,Hunter of The Rathe Mountains,0
+100110,3,4,task,1001051,Hunter of The Southern Plains of Karana,0
+100110,4,5,task,1001056,Hunter of Temple of Cazic-Thule or Accursed Temple of Cazic-Thule,0
+100115,0,1,task,1001063,Hunter of The City of Guk,0
+100115,1,2,task,1001061,Hunter of North Desert of Ro,0
+100115,2,3,task,1001064,Hunter of The Ruins of Old Guk,0
+100115,3,4,task,1001062,Hunter of South Desert of Ro,0
+100120,0,1,task,1001071,Hunter of The Plane of Hate,0
+100125,0,1,task,100125,Spend 125 Alternate Advancement Points,0
+100125,1,2,achievement,110125,Meet or Exceed the AA Count Cap (125),0
+100150,0,1,task,100150,Spend 150 Alternate Advancement Points,0
+100150,1,2,achievement,110150,Meet or Exceed the AA Count Cap (150),0
+100175,0,1,task,100175,Spend 175 Alternate Advancement Points,0
+100175,1,2,achievement,110175,Meet or Exceed the AA Count Cap (175),0
+1002,0,1,task,1004,Obtain the Water Sprinkler of Nem Ankh,0
+1002,1,2,achievement,1304,Meet or Exceed the Class Requirement (Cleric),0
+100200,0,1,task,100200,Spend 200 Alternate Advancement Points,0
+100200,1,2,achievement,110200,Meet or Exceed the AA Count Cap (200),0
+100201,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+100201,1,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+100250,0,1,task,100250,Spend 250 Alternate Advancement Points,0
+100250,1,2,achievement,110250,Meet or Exceed the AA Count Cap (250),0
+1003,0,1,task,1010,Obtain the Fiery Defender,0
+1003,1,2,achievement,1305,Meet or Exceed the Class Requirement (Paladin),0
+100300,0,1,task,100300,Spend 300 Alternate Advancement Points,0
+100300,1,2,achievement,110300,Meet or Exceed the AA Count Cap (300),0
+100350,0,1,task,100350,Spend 350 Alternate Advancement Points,0
+100350,1,2,achievement,110350,Meet or Exceed the AA Count Cap (350),0
+1004,0,1,task,1011,Obtain Earthcaller,0
+1004,1,1,task,1012,Obtain Swiftwind,0
+1004,2,2,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+100400,0,1,task,100400,Spend 400 Alternate Advancement Points,0
+100400,1,2,achievement,110400,Meet or Exceed the AA Count Cap (400),0
+100450,0,1,task,100450,Spend 450 Alternate Advancement Points,0
+100450,1,2,achievement,110450,Meet or Exceed the AA Count Cap (450),0
+100480,0,1,task,1001101,Pyzjn,0
+100480,1,2,task,1001102,Varsoon,0
+1005,0,1,task,1014,Obtain Innoruuk's Curse,0
+1005,1,2,achievement,1307,Meet or Exceed the Class Requirement (Shadowknight),0
+10050,0,0,achievement,10014,On a Level Locked Server,0
+10050,1,0,task,10050,Reach level 60,0
+100500,0,1,task,100500,Spend 500 Alternate Advancement Points,0
+100500,1,2,achievement,110500,Meet or Exceed the AA Count Cap (500),0
+10051,0,0,achievement,10014,On a Level Locked Server,0
+10051,1,0,task,10051,Reach level 65,0
+10052,0,0,achievement,10014,On a Level Locked Server,0
+10052,1,0,task,10052,Reach level 70,0
+10053,0,0,achievement,10014,On a Level Locked Server,0
+10053,1,0,task,10053,Reach level 75,0
+10054,0,0,achievement,10014,On a Level Locked Server,0
+10054,1,0,task,10054,Reach level 80,0
+10055,0,0,achievement,10014,On a Level Locked Server,0
+10055,1,0,task,10055,Reach level 85,0
+10056,0,0,achievement,10014,On a Level Locked Server,0
+10056,1,0,task,10056,Reach level 90,0
+10057,0,0,achievement,10014,On a Level Locked Server,0
+10057,1,0,task,10057,Reach level 95,0
+10058,0,0,achievement,10014,On a Level Locked Server,0
+10058,1,0,task,10058,Reach level 100,0
+10059,0,0,achievement,10014,On a Level Locked Server,0
+10059,1,0,task,10059,Reach level 105,0
+1006,0,1,task,1005,Obtain the Nature Walkers Scimitar,0
+1006,1,2,achievement,1308,Meet or Exceed the Class Requirement (Druid),0
+10060,0,0,achievement,10014,On a Level Locked Server,0
+10060,1,0,task,10060,Reach level 110,0
+100600,0,1,task,100600,Spend 600 Alternate Advancement Points,0
+100600,1,2,achievement,110600,Meet or Exceed the AA Count Cap (600),0
+10061,0,0,achievement,10014,On a Level Locked Server,0
+10061,1,0,task,10061,Reach level 115,0
+10062,0,0,achievement,10014,On a Level Locked Server,0
+10062,1,0,task,10062,Reach level 120,0
+10063,0,0,achievement,10014,On a Level Locked Server,0
+10063,1,0,task,10063,Reach level 125,0
+1007,0,1,task,1008,Obtain the Celestial Fists,0
+1007,1,2,achievement,1309,Meet or Exceed the Class Requirement (Monk),0
+100700,0,1,task,100700,Spend 700 Alternate Advancement Points,0
+100700,1,2,achievement,110700,Meet or Exceed the AA Count Cap (700),0
+1008,0,1,task,1000,Obtain the Singing Short Sword,0
+1008,1,2,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+100800,0,1,task,100800,Spend 800 Alternate Advancement Points,0
+100800,1,2,achievement,110800,Meet or Exceed the AA Count Cap (800),0
+1009,0,1,task,1013,Obtain the Ragebringer,0
+1009,1,2,achievement,1311,Meet or Exceed the Class Requirement (Rogue),0
+100900,0,1,task,100900,Spend 900 Alternate Advancement Points,0
+100900,1,2,achievement,110900,Meet or Exceed the AA Count Cap (900),0
+1010,0,1,task,1015,Obtain the Spear of Fate,0
+1010,1,2,achievement,1312,Meet or Exceed the Class Requirement (Shaman),0
+101000,0,1,task,101000,Spend 1000 Alternate Advancement Points,0
+101000,1,2,achievement,111000,Meet or Exceed the AA Count Cap (1000),0
+1011,0,1,task,1009,Obtain the Scythe of the Shadowed Soul,0
+1011,1,2,achievement,1313,Meet or Exceed the Class Requirement (Necromancer),0
+101180,0,1,task,1001492,a goblin janitor,0
+101180,1,2,task,1001108,The Sporali Moldmaster,0
+1012,0,1,task,1019,Obtain the Staff of the Four,0
+1012,1,2,achievement,1314,Meet or Exceed the Class Requirement (Wizard),0
+101250,0,1,task,101250,Spend 1250 Alternate Advancement Points,0
+101250,1,2,achievement,111250,Meet or Exceed the AA Count Cap (1250),0
+101280,0,1,task,1001109,a werewolf bandit,0
+1013,0,1,task,1007,Obtain the Orb of Mastery,0
+1013,1,2,achievement,1315,Meet or Exceed the Class Requirement (Magician),0
+101380,0,1,task,1001110,Ashenpaw,0
+101380,1,2,task,1001491,Bristletoe,0
+101380,2,3,task,1001111,Callowwing,0
+101380,3,4,task,1001112,Grimtooth,0
+101380,4,5,task,1001113,Korvik the Cursed,0
+101380,5,6,task,1001114,Lieutenant Midraim,0
+101380,6,7,task,1001115,Swiftclaw,0
+101380,7,8,task,1001116,Timbur the tiny,0
+1014,0,1,task,1006,Obtain the Staff of the Serpent,0
+1014,1,2,achievement,1316,Meet or Exceed the Class Requirement (Enchanter),0
+101480,0,1,task,1001124,Grizzleknot,0
+101480,1,2,task,1001118,Knari Morawk,0
+101480,10,11,task,1001123,Synger Foxfyre,0
+101480,11,12,item,1001131,Tesch Val Deval`Nmak,0
+101480,12,13,item,1001132,Tesch Val Kadvem,0
+101480,2,3,task,1001119,Kroldir Thunderhoof,0
+101480,3,4,task,1001126,Lord Grimrot,0
+101480,4,5,task,1001117,Marik Clubthorn,0
+101480,5,6,task,1001121,Mroon,0
+101480,6,7,task,1001122,Narra Tanith,0
+101480,7,8,item,1001134,Nisch Val Torash Mashk,0
+101480,8,9,task,1001125,Quillmane,0
+101480,9,10,item,1001133,Rosch Val L`Vlor,0
+1015,0,1,task,1001,Obtain the Claw of the Savage Spirit,0
+1015,1,1,task,1002,Obtain the Claw of the Savage Spirit,0
+1015,2,2,achievement,1317,Meet or Exceed the Class Requirement (Beastlord),0
+101500,0,1,task,101500,Spend 1500 Alternate Advancement Points,0
+101500,1,2,achievement,111500,Meet or Exceed the AA Count Cap (1500),0
+1016,0,1,task,1003,Obtain the Kerasian Axe of Ire,0
+1016,1,2,achievement,1318,Meet or Exceed the Class Requirement (Berserker),0
+101680,0,1,task,1001128,Brahhm,0
+101680,1,2,task,1001130,King Xorbb,0
+101680,2,3,task,1001127,Spinflint,0
+101680,3,4,task,1001129,Yymp the infernal,0
+101750,0,1,task,101750,Spend 1750 Alternate Advancement Points,0
+101750,1,2,achievement,111750,Meet or Exceed the AA Count Cap (1750),0
+101880,0,1,achievement,1001501,The Lair of the Splitpaw - Availability,0
+101880,1,2,task,1001134,Nisch Val Torash Mashk,0
+101880,2,3,task,1001133,Rosch Val L`Vlor,0
+101880,3,4,task,1001131,Tesch Val Deval`Nmak,0
+101880,4,5,task,1001132,Tesch Val Kadvem,0
+102000,0,1,task,102000,Spend 2000 Alternate Advancement Points,0
+102000,1,2,achievement,112000,Meet or Exceed the AA Count Cap (2000),0
+102250,0,1,task,102250,Spend 2250 Alternate Advancement Points,0
+102250,1,2,achievement,112250,Meet or Exceed the AA Count Cap (2250),0
+10250,0,0,achievement,1304,Meet or Exceed the Class Requirement (Cleric),0
+10250,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+10250,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+10250,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+10250,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+10250,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+10250,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+10250,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+102500,0,1,task,102500,Spend 2500 Alternate Advancement Points,0
+102500,1,2,achievement,112500,Meet or Exceed the AA Count Cap (2500),0
+102750,0,1,task,102750,Spend 2750 Alternate Advancement Points,0
+102750,1,2,achievement,112750,Meet or Exceed the AA Count Cap (2750),0
+102780,0,1,item,1001382,Brognot,1
+102780,1,2,item,1001390,Burnt Overlord,1
+102780,10,11,item,1001391,Shadowhand,1
+102780,11,12,item,1001388,Shadowsoul,1
+102780,12,13,item,1001392,Solusek Goblin Assassin,1
+102780,13,14,item,1001386,Solusek Goblin Commander,1
+102780,14,15,item,1001387,Solusek Goblin Lookout,1
+102780,15,16,item,1001380,Swirlstone,1
+102780,16,17,task,1001135,Tisella,0
+102780,17,18,task,1001137,a warbone monk,0
+102780,18,19,task,1001138,a warbone spearman,0
+102780,2,3,item,1001384,Cinder Goblin Overseer,1
+102780,3,4,item,1001381,Flamebite,1
+102780,4,5,item,1001383,Flameclaw,1
+102780,5,6,item,1001389,Lavaspinner Protector,1
+102780,6,7,task,1001136,a lesser nightmare,0
+102780,7,8,item,1001385,Molgo,1
+102780,8,9,item,1001379,Scorchfist,1
+102780,9,10,item,1001378,Scorchwing,1
+103000,0,1,task,103000,Spend 3000 Alternate Advancement Points,0
+103000,1,2,achievement,113000,Meet or Exceed the AA Count Cap (3000),0
+103080,0,1,task,1001139,Dark Assassin,0
+103180,0,1,task,1001151,Captain Bipnubble,0
+103180,1,2,task,1001152,CWG Model EXG,0
+103180,10,11,task,1001153,lava elemental,0
+103180,11,12,task,1001144,reckless efreeti,0
+103180,12,13,task,1001141,Singe,0
+103180,13,14,task,1001148,Solusek goblin king,0
+103180,2,3,task,1001145,fire goblin bartender,0
+103180,3,4,task,1001140,flame goblin foreman,0
+103180,4,5,task,1001150,Gabbie Mardoddle,0
+103180,5,6,task,1001146,goblin high shaman,0
+103180,6,7,task,1001143,inferno goblin captain,0
+103180,7,8,task,1001147,inferno goblin torturer,0
+103180,8,9,task,1001142,Kindle,0
+103180,9,10,task,1001149,kobold predator,0
+103240,0,1,task,1001457,Lord Nagafen,0
+103250,0,1,task,103250,Spend 3250 Alternate Advancement Points,0
+103250,1,2,achievement,113250,Meet or Exceed the AA Count Cap (3250),0
+103280,0,1,task,1001155,a death beetle,0
+103280,1,2,task,1001162,Efreeti Lord Djarn,0
+103280,10,11,task,1001161,a stone spider,0
+103280,11,12,task,1001164,Warlord Skarlon,0
+103280,2,3,task,1001154,a guano harvester,0
+103280,3,4,task,1001163,King Tranix,0
+103280,4,5,task,1001158,a kobold champion,0
+103280,5,6,task,1001159,a kobold king,0
+103280,6,7,task,1001156,a kobold noble,0
+103280,7,8,task,1001157,a kobold priest,0
+103280,8,9,task,1001165,Magus Rokyl,0
+103280,9,10,task,1001160,a noxious spider,0
+10350,0,0,achievement,1305,Meet or Exceed the Class Requirement (Paladin),0
+10350,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+10350,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+10350,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+10350,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+10350,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+10350,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+10350,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+103500,0,1,task,103500,Spend 3500 Alternate Advancement Points,0
+103500,1,2,achievement,113500,Meet or Exceed the AA Count Cap (3500),0
+103680,0,1,task,1001173,Priest Amiaz,0
+103680,1,2,task,1001174,the thaumaturgist,0
+103750,0,1,task,103750,Spend 3750 Alternate Advancement Points,0
+103750,1,2,achievement,113750,Meet or Exceed the AA Count Cap (3750),0
+103940,0,1,achievement,1001515,The Ruins of Old Paineel - Availability,0
+103940,1,2,task,1001459,Master Yael,0
+103980,0,1,achievement,1001502,The Ruins of Old Paineel - Availability,0
+103980,1,2,task,1001186,bejeweled elemental,0
+103980,10,11,task,1001192,Slizik the Mighty,0
+103980,11,12,task,1001181,Stonegrinder Minion,0
+103980,12,13,task,1001183,Stonesoul the Unmoving,0
+103980,13,14,task,1001191,Ulrik the Devout,0
+103980,2,3,task,1001190,Commander Yarik,0
+103980,3,4,task,1001182,Gibartik,0
+103980,4,5,task,1001189,Initiate Sirlis,0
+103980,5,6,task,1001187,Irslak the Wretched,0
+103980,6,7,task,1001184,muck covered elemental,0
+103980,7,8,task,1001188,Niltoth the Unholy,0
+103980,8,9,task,1001193,Retseth Tretse,0
+103980,9,10,task,1001185,Rocksoul,0
+104000,0,1,task,104000,Spend 4000 Alternate Advancement Points,0
+104000,1,2,achievement,114000,Meet or Exceed the AA Count Cap (4000),0
+104250,0,1,task,104250,Spend 4250 Alternate Advancement Points,0
+104250,1,2,achievement,114250,Meet or Exceed the AA Count Cap (4250),0
+104480,0,1,task,1001194,Drelzna,0
+104480,1,2,task,1001197,Ekeros,0
+104480,2,3,task,1001196,Najena,0
+104480,3,4,task,1001199,Officer Grush,0
+104480,4,5,task,1001195,Rathyl,0
+104480,5,6,task,1001198,Trazdon,0
+104480,6,7,task,1001200,The Widowmistress,0
+10450,0,0,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+10450,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+10450,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+10450,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+10450,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+10450,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+10450,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+10450,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+104500,0,1,task,104500,Spend 4500 Alternate Advancement Points,0
+104500,1,2,achievement,114500,Meet or Exceed the AA Count Cap (4500),0
+104580,0,1,task,1001201,an injured rat,0
+104580,1,2,task,1001204,a nesting rat,0
+104580,2,3,task,1001203,a shady mercenary,0
+104580,3,4,task,1001202,an undead knight,0
+104750,0,1,task,104750,Spend 4750 Alternate Advancement Points,0
+104750,1,2,achievement,114750,Meet or Exceed the AA Count Cap (4750),0
+104780,0,1,task,1001205,a Silverflank guardian,0
+104780,1,2,item,1001211,Tae Ew Archon,0
+104780,2,3,item,1001210,Tae Ew Diviner,0
+104780,3,4,item,1001510,a Tae Ew Spiritualist,0
+104780,4,5,item,1001209,Tae Ew Templar,0
+104780,5,6,item,1001212,Thul Tae Ew Cenobite,0
+104880,0,1,achievement,1001503,Temple of Cazic-Thule - Availability,0
+104880,1,2,task,1001213,Avatar of Fear,0
+104880,2,3,task,1001212,Cazic Cenobite,0
+104880,3,4,task,1001206,a clay golem,0
+104880,4,5,task,1001510,a lizard ritualist,0
+104880,5,6,task,1001208,a steel golem,0
+104880,6,7,task,1001207,a stone golem,0
+104880,7,8,task,1001211,Tae Ew Archon,0
+104880,8,9,task,1001210,Tae Ew Diviner,0
+104880,9,10,task,1001209,Tae Ew Templar,0
+105000,0,1,task,105000,Spend 5000 Alternate Advancement Points,0
+105000,1,2,achievement,115000,Meet or Exceed the AA Count Cap (5000),0
+105080,0,1,item,1001394,Bloodneedle,0
+105080,1,2,task,1001496,Mortificator Syythrak,0
+105080,2,3,task,1001215,Oculys Ogrefiend,0
+105080,3,4,task,1001214,Petrifin,0
+105080,4,5,task,1001495,Quid Rilstone,0
+105080,5,6,item,1001296,Shardwing,0
+105080,6,7,item,1001393,Yun Jerahk the Poisoned,0
+105180,0,1,task,1001216,a gnoll embalmer,0
+10550,0,0,achievement,1307,Meet or Exceed the Class Requirement (ShadowKnight),0
+10550,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+10550,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+10550,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+10550,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+10550,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+10550,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+10550,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+105500,0,1,task,105500,Spend 5500 Alternate Advancement Points,0
+105500,1,2,achievement,115500,Meet or Exceed the AA Count Cap (5500),0
+105780,0,1,task,1001218,Crookstinger,0
+105780,1,2,task,1001222,Mina Glimmerwing,0
+105780,2,3,task,1001220,Old Dimshimmer,0
+105780,3,4,task,1001219,Queen Nasheeji,0
+105780,4,5,task,1001221,Whimsy Larktwitter,0
+105880,0,1,task,1001224,orc trainer,0
+105880,1,2,task,1001223,orc warlord,0
+105980,0,1,task,1001229,an avenging caitiff,0
+105980,1,2,task,1001234,Butler Syncall,0
+105980,2,3,task,1001227,a cloaked dhampyre,0
+105980,3,4,task,1001226,Garton Viswin,0
+105980,4,5,task,1001225,a glyphed ghoul,0
+105980,5,6,task,1001228,Lasna Cheroon,0
+105980,6,7,task,1001232,Maid Issis,0
+105980,7,8,task,1001230,Mynthi Davissi or a werewolf gypsy,0
+106000,0,1,task,106000,Spend 6000 Alternate Advancement Points,0
+106000,1,2,achievement,116000,Meet or Exceed the AA Count Cap (6000),0
+106380,0,1,task,1001236,Garanel Rucksif,0
+106380,1,2,task,1001521,lesser blade fiend,0
+106380,2,3,task,1001237,a reanimated hand,0
+106380,3,4,task,1001238,reclusive ghoul magus,0
+106380,4,5,task,1001240,an undead barkeep,0
+106380,5,6,task,1001239,an undead knight of Unrest,0
+106440,0,1,task,1001458,Phinigel Autropos,0
+106480,0,1,task,1001248,Cauldronboil,0
+106480,1,2,task,1001247,Coralyn Kelpmaiden,0
+106480,2,3,task,1001242,a ferocious hammerhead,0
+106480,3,4,task,1001243,a fierce impaler,0
+106480,4,5,task,1001241,a frenzied cauldron shark,0
+106480,5,6,task,1001244,a seahorse matriarch,0
+106480,6,7,task,1001245,a seahorse patriarch,0
+106480,7,8,task,1001246,Shellara Ebbhunter,0
+106480,8,9,task,1001249,Undertow,0
+10650,0,0,achievement,1308,Meet or Exceed the Class Requirement (Druid),0
+10650,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+10650,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+10650,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+10650,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+10650,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+10650,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+10650,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+106500,0,1,task,106500,Spend 6500 Alternate Advancement Points,0
+106500,1,2,achievement,116500,Meet or Exceed the AA Count Cap (6500),0
+106580,0,1,task,1001256,an ancient croc,0
+106580,1,2,task,1001251,a froglok gaz squire,0
+106580,2,3,task,1001250,a froglok realist,0
+106580,3,4,task,1001253,a froglok scryer,0
+106580,4,5,task,1001255,the froglok shin lord,0
+106580,5,6,task,1001257,a froglok summoner,0
+106580,6,7,task,1001254,the froglok warden,0
+106580,7,8,task,1001252,a giant heart spider,0
+106680,0,1,task,1001266,a frenzied ghoul,0
+106680,1,2,task,1001272,a froglok crusader,0
+106680,10,11,task,1001265,a ghoul executioner,0
+106680,11,12,task,1001269,the ghoul lord,0
+106680,12,13,task,1001259,a ghoul ritualist,0
+106680,13,14,task,1001264,a ghoul sage,0
+106680,14,15,task,1001261,a ghoul savant,0
+106680,15,16,task,1001267,a ghoul sentinel,0
+106680,16,17,task,1001260,a ghoul supplier,0
+106680,17,18,task,1001271,a minotaur elder,0
+106680,18,19,task,1001270,a minotaur patriarch,0
+106680,19,20,task,1001258,a reanimated hand,0
+106680,2,3,task,1001277,a froglok herbalist,0
+106680,3,4,task,1001275,the froglok king,0
+106680,4,5,task,1001273,a froglok noble,0
+106680,5,6,task,1001276,a froglok tactician,0
+106680,6,7,task,1001274,a froglok yun priest,0
+106680,7,8,task,1001268,the ghoul arch magus,0
+106680,8,9,task,1001262,a ghoul assassin,0
+106680,9,10,task,1001263,a ghoul cavalier,0
+106880,0,1,task,1001278,Glubbsink,0
+107000,0,1,task,107000,Spend 7000 Alternate Advancement Points,0
+107000,1,2,achievement,117000,Meet or Exceed the AA Count Cap (7000),0
+107080,0,1,task,1001285,Barnacle Bones,0
+107080,1,2,task,1001286,Bilge Farfathom,0
+107080,2,3,task,1001282,Flotsam,0
+107080,3,4,task,1001283,Jetsam,0
+107080,4,5,task,1001284,Squallslither,0
+107140,0,1,task,1001470,Bazzt Zzzt,0
+107140,1,2,task,1001461,Eye of Veeshan,0
+107140,10,12,task,1001462,a thunder spirit princess,0
+107140,2,4,task,1001467,Gorgalosk,0
+107140,3,5,task,1001518,Hand of Veeshan,0
+107140,4,6,task,1001468,Keeper of Souls,0
+107140,5,7,task,1001463,Noble Dojorn,0
+107140,6,8,task,1001464,Overseer of Air,0
+107140,7,9,task,1001465,Protector of Sky,0
+107140,8,10,task,1001471,Sister of the Spire,0
+107140,9,11,task,1001469,The Spiroc Lord,0
+107240,0,1,task,1001472,Cazic-Thule,0
+107240,1,2,task,1001477,a dracoliche,0
+107240,2,3,task,1001474,Dread,0
+107240,3,4,task,1001475,Fright,0
+107240,4,5,task,1001476,Terror,0
+107340,0,1,task,1001460,Lady Vox,0
+107380,0,1,task,1001287,an elite honor guard,0
+107380,1,2,task,1001294,a goblin alchemist,0
+107380,2,3,task,1001295,a goblin archaeologist,0
+107380,3,4,task,1001292,a goblin jailmaster,0
+107380,4,5,task,1001293,a goblin preacher,0
+107380,5,6,task,1001291,a goblin scryer,0
+107380,6,7,task,1001288,High Priest Zaharn,0
+107380,7,8,task,1001290,an injured polar bear,0
+107380,8,9,task,1001289,King Thex`Ka IV,0
+107500,0,1,task,107500,Spend 7500 Alternate Advancement Points,0
+107500,1,2,achievement,117500,Meet or Exceed the AA Count Cap (7500),0
+108000,0,1,task,108000,Spend 8000 Alternate Advancement Points,0
+108000,1,2,achievement,118000,Meet or Exceed the AA Count Cap (8000),0
+108500,0,1,task,108500,Spend 8500 Alternate Advancement Points,0
+108500,1,2,achievement,118500,Meet or Exceed the AA Count Cap (8500),0
+109000,0,1,task,109000,Spend 9000 Alternate Advancement Points,0
+109000,1,2,achievement,119000,Meet or Exceed the AA Count Cap (9000),0
+109500,0,1,task,109500,Spend 9500 Alternate Advancement Points,0
+109500,1,2,achievement,119500,Meet or Exceed the AA Count Cap (9500),0
+110000,0,1,task,110000,Spend 10000 Alternate Advancement Points,0
+110000,1,2,achievement,120000,Meet or Exceed the AA Count Cap (10000),0
+11000000,0,1,task,300001,"Complete the achievement ""A Force of Nature""",0
+11000000,1,2,task,300002,"Complete the achievement ""Highly Decorated""",0
+11000000,2,3,task,300003,"Complete the achievement ""Progressive""",0
+11000001,0,1,task,300004,"Complete the achievement ""Doesn't Play Well With Others""",0
+11000001,1,2,task,300005,"Complete the achievement ""Don't Bug Me""",0
+11000001,10,11,task,300014,"Complete the achievement ""BBBBBAAAARRRKKKK!!!!!""",0
+11000001,11,12,task,300015,"Complete the achievement ""Puttin' On The Dog""",0
+11000001,12,13,task,300016,"Complete the achievement ""It's Alive!""",0
+11000001,13,14,task,300017,"Complete the achievement ""Plants Concrete and Stone""",0
+11000001,14,15,task,300018,"Complete the achievement ""Here Be Dragons!""",0
+11000001,15,16,task,300019,"Complete the achievement ""Might They Be Giants?""",0
+11000001,16,17,task,300020,"Complete the achievement ""Legendary Creatures""",0
+11000001,17,18,task,300021,"Complete the achievement ""Planes, Trains and Element-iles""",0
+11000001,18,19,task,300022,"Complete the achievement ""A Sight for Sore Eyes""",0
+11000001,19,20,task,300023,"Complete the achievement ""Domo Arigato""",0
+11000001,2,3,task,300006,"Complete the achievement ""I Hate Snakes!""",0
+11000001,20,21,item,300024,"Complete the achievement ""Foreign Affair""",1
+11000001,21,22,item,300025,"Complete the achievement ""Invaders in a Strange Land""",1
+11000001,22,23,task,300026,"Complete the achievement ""Your god has found you lacking.""",0
+11000001,23,24,task,300027,"Complete the achievement ""Table Flipper""",0
+11000001,3,4,task,300007,"Complete the achievement ""Pesticide""",0
+11000001,4,5,task,300008,"Complete the achievement ""We are the dead!""",0
+11000001,5,6,task,300009,"Complete the achievement ""Strange Weather""",0
+11000001,6,7,task,300010,"Complete the achievement ""The Zookeeper""",0
+11000001,7,8,task,300011,"Complete the achievement ""Swordfishmermaid""",0
+11000001,8,9,task,300012,"Complete the achievement ""Orc stomp!""",0
+11000001,9,10,task,300013,"Complete the achievement ""Ugly creature near my feet...""",0
+11000002,0,1,task,300028,"Complete the achievement ""I'm a People Person!""",0
+11000002,1,2,task,300029,"Complete the achievement ""What Keeps Mankind Alive?""",0
+11000002,10,11,task,300038,"Complete the achievement ""Eight legs are better than one!""",0
+11000002,11,12,task,300039,"Complete the achievement ""The Hounds""",0
+11000002,12,13,task,300040,"Complete the achievement ""The Cat's Pajamas""",0
+11000002,13,14,task,300041,"Complete the achievement ""Bird Flew""",0
+11000002,14,15,task,300042,"Complete the achievement ""Monkey Business""",0
+11000002,15,16,item,300043,"Complete the achievement ""I'm Boared!""",1
+11000002,16,17,task,300044,"Complete the achievement ""Orc Kill!""",0
+11000002,17,18,task,300045,"Complete the achievement ""Me thinks that you'll be good to eat!""",0
+11000002,18,19,task,300046,"Complete the achievement ""Gnolling is Half the Battle""",0
+11000002,19,20,task,300047,"Complete the achievement ""Kobolded Killer""",0
+11000002,2,3,task,300030,"Complete the achievement ""Three letter word for dead...""",0
+11000002,20,21,task,300048,"Complete the achievement ""Gooooooooooooooolem!""",0
+11000002,21,22,item,300049,"Complete the achievement ""Drawing Life From a Stone""",1
+11000002,22,23,item,300050,"Complete the achievement ""Living Stone I presume?""",1
+11000002,23,24,item,300051,"Complete the achievement ""Herbicide""",1
+11000002,24,25,task,300052,"Complete the achievement ""Dragonbane""",0
+11000002,25,26,task,300053,"Complete the achievement ""You call that a dragon?""",0
+11000002,26,27,task,300054,"Complete the achievement ""A Giant Problem""",0
+11000002,27,28,task,300055,"Complete the achievement ""Shorter People""",0
+11000002,28,29,task,300056,"Complete the achievement ""Slayer of Mystical Horses""",0
+11000002,29,30,item,300057,"Complete the achievement ""It's Plane to See""",1
+11000002,3,4,task,300031,"Complete the achievement ""Short People""",0
+11000002,30,31,task,300058,"Complete the achievement ""Breakdown Dead Ahead""",0
+11000002,31,32,item,300059,"Complete the achievement ""Natives of Velious""",1
+11000002,32,33,item,300060,"Complete the achievement ""Natives of Luclin""",1
+11000002,33,34,item,300061,"Complete the achievement ""Natives of Taelosia""",1
+11000002,34,35,item,300062,"Complete the achievement ""Natives of Kuua""",1
+11000002,35,36,item,300063,"Complete the achievement ""Natives of Alaris""",1
+11000002,36,37,item,300064,"Complete the achievement ""Such Anguish""",1
+11000002,4,5,task,300032,"Complete the achievement ""Simple Folk of the Ykesha""",0
+11000002,5,6,task,300033,"Complete the achievement ""Bounced!""",0
+11000002,6,7,task,300034,"Complete the achievement ""Mostly Kunzar""",0
+11000002,7,8,task,300035,"Complete the achievement ""Catnipped in the bud.""",0
+11000002,8,9,task,300036,"Complete the achievement ""Amphibicide""",0
+11000002,9,10,task,300037,"Complete the achievement ""Rats!""",0
+11000003,0,1,task,300065,"Complete the achievement ""Oh the Humanity!""",0
+11000003,1,2,task,300066,"Complete the achievement ""Barbarous""",0
+11000003,10,11,task,300074,"Complete the achievement ""Axe me no questions.""",0
+11000003,100,101,task,300161,"Complete the achievement ""Elementary""",0
+11000003,101,102,task,300162,"Complete the achievement ""Spin Me Right Round""",0
+11000003,102,103,item,300365,"Complete the achievement ""Reader's Die Jest""",1
+11000003,103,104,item,300366,"Complete the achievement ""Witch Mount?""",1
+11000003,104,105,item,300163,"Complete the achievement ""They Call Me The Riftseeker""",1
+11000003,105,106,task,300164,"Complete the achievement ""Terrorible Tentacles""",0
+11000003,106,107,task,300165,"Complete the achievement ""Denizens of Fear""",0
+11000003,107,108,item,300166,"Complete the achievement ""Insatiable""",1
+11000003,108,109,item,300167,"Complete the achievement ""You look lovely""",1
+11000003,109,110,task,300168,"Complete the achievement ""Eye see what you did there!""",0
+11000003,11,12,item,300075,"Complete the achievement ""Dainy it's cold outside.""",1
+11000003,110,111,item,300169,"Complete the achievement ""Goo-dness Gracious!""",1
+11000003,111,112,task,300170,"Complete the achievement ""Cubic""",0
+11000003,112,113,task,300171,"Complete the achievement ""Gnome Tested, Steamwork Approved!""",0
+11000003,113,114,item,300172,"Complete the achievement ""Discord Sounds Out of Tune""",1
+11000003,114,115,item,300370,"Complete the achievement ""Terror from the Stars""",1
+11000003,12,13,task,300076,"Complete the achievement ""Fuzzyfeet""",0
+11000003,13,14,task,300077,"Complete the achievement ""A Clockwork Gnome""",0
+11000003,14,15,task,300078,"Complete the achievement ""Here's Yer Grozmok""",0
+11000003,15,16,task,300079,"Complete the achievement ""Get Stupid""",0
+11000003,16,17,item,300080,"Complete the achievement ""Icky!""",1
+11000003,17,18,item,300081,"Complete the achievement ""Why the Kylong faces?""",1
+11000003,18,19,item,300082,"Complete the achievement ""Good Luck, Bad Guk""",1
+11000003,19,20,task,300083,"Complete the achievement ""It's a frog eat frog world""",0
+11000003,2,3,task,300067,"Complete the achievement ""Hardly Erudite of You""",0
+11000003,20,21,item,300084,"Complete the achievement ""Rrrribit!""",1
+11000003,21,22,item,300085,"Complete the achievement ""Moonkitty""",1
+11000003,22,23,task,300086,"Complete the achievement ""Not a Kerran the world!""",0
+11000003,23,24,task,300087,"Complete the achievement ""Bat Country!""",0
+11000003,24,25,task,300088,"Complete the achievement ""Rat Killer""",0
+11000003,25,26,task,300089,"Complete the achievement ""Armadilloed and Dangerous""",0
+11000003,26,27,task,300090,"Complete the achievement ""It Stinks!""",0
+11000003,27,28,item,300091,"Complete the achievement ""Bunnyslayer""",1
+11000003,28,29,task,300092,"Complete the achievement ""You dirty ratman!""",0
+11000003,29,30,item,300093,"Complete the achievement ""Of Micelike Men""",1
+11000003,3,4,item,300068,"Complete the achievement ""Drackity Drak""",1
+11000003,30,31,item,300094,"Complete the achievement ""Badger, Badger, Badger...""",1
+11000003,31,32,task,300095,"Complete the achievement ""Beetlemania""",0
+11000003,32,33,task,300096,"Complete the achievement ""Leechy Keen""",0
+11000003,33,34,item,300097,"Complete the achievement ""Corathus!""",1
+11000003,34,35,item,300098,"Complete the achievement ""Army Ants""",1
+11000003,35,36,task,300099,"Complete the achievement ""Shoo fly!""",0
+11000003,36,37,task,300100,"Complete the achievement ""Get the broom!""",0
+11000003,37,38,item,300101,"Complete the achievement ""A Web of Lies""",1
+11000003,38,39,item,300102,"Complete the achievement ""Fury of Soriz""",1
+11000003,39,40,task,300103,"Complete the achievement ""Snake in the Grass""",0
+11000003,4,5,task,300069,"Complete the achievement ""Wood you could you?""",0
+11000003,40,41,task,300104,"Complete the achievement ""A Bone to Pick With You""",0
+11000003,41,42,task,300105,"Complete the achievement ""Stake Dinner""",0
+11000003,42,43,task,300106,"Complete the achievement ""Hide your brains!""",0
+11000003,43,44,task,300107,"Complete the achievement ""Mummy Dearest""",0
+11000003,44,45,task,300108,"Complete the achievement ""Ghoul on the Hill""",0
+11000003,45,46,task,300109,"Complete the achievement ""Round of Applause""",0
+11000003,46,47,task,300110,"Complete the achievement ""Ghosts of Frostfell Past""",0
+11000003,47,48,item,300111,"Complete the achievement ""50 Shades Repaid""",1
+11000003,48,49,item,300112,"Complete the achievement ""Suit up!""",1
+11000003,49,50,task,300113,"Complete the achievement ""New Tricks""",0
+11000003,5,6,task,300070,"Complete the achievement ""Highly Uncivilized""",0
+11000003,50,51,task,300114,"Complete the achievement ""Got your Tongue?""",0
+11000003,51,52,task,300115,"Complete the achievement ""Featherbrained Plan""",0
+11000003,52,53,task,300116,"Complete the achievement ""Better Get a Barrel""",0
+11000003,53,54,task,300117,"Complete the achievement ""Bear with me""",0
+11000003,54,55,item,300360,"Complete the achievement ""Achievement: Spider-Bear""",1
+11000003,55,56,task,300118,"Complete the achievement ""The Elephant in the Room""",0
+11000003,56,57,item,300119,"Complete the achievement ""Overthere in the Wastes""",1
+11000003,57,58,task,300120,"Complete the achievement ""These boots were made for...""",0
+11000003,58,59,item,300121,"Complete the achievement ""Guess you didn't like turtles.""",1
+11000003,59,60,item,300122,"Complete the achievement ""What has science done!?""",1
+11000003,6,7,task,300071,"Complete the achievement ""Dark Elf Antonican, Please!""",0
+11000003,60,61,item,300123,"Complete the achievement ""Have you seen my bucket?""",1
+11000003,61,62,item,300124,"Complete the achievement ""Seacow!""",1
+11000003,62,63,item,300125,"Complete the achievement ""A molkor?""",1
+11000003,63,64,item,300126,"Complete the achievement ""Sealephant""",1
+11000003,64,65,item,300127,"Complete the achievement ""A Horse of Course""",1
+11000003,65,66,task,300128,"Complete the achievement ""Plenty of fish in the sea.""",0
+11000003,66,67,item,300129,"Complete the achievement ""Why so crabby?""",1
+11000003,67,68,task,300130,"Complete the achievement ""Orc weapons, your blood will spill!""",0
+11000003,68,69,task,300131,"Complete the achievement ""New Frontiers""",0
+11000003,69,70,task,300132,"Complete the achievement ""The More You Gnoll!""",0
+11000003,7,8,task,300072,"Complete the achievement ""Now .49999%""",0
+11000003,70,71,task,300133,"Complete the achievement ""World Warrens Three""",0
+11000003,71,72,task,300134,"Complete the achievement ""Alliz Tae Ew""",0
+11000003,72,73,item,300135,"Complete the achievement ""Sarnak Slayer""",1
+11000003,73,74,item,300136,"Complete the achievement ""Don't be Shellfish!""",1
+11000003,74,75,item,300137,"Complete the achievement ""Innoruuk's Gift""",1
+11000003,75,76,item,300359,"Complete the achievement ""Shadows of Lxanvom""",1
+11000003,76,77,item,300138,"Complete the achievement ""A Fallen Empire""",1
+11000003,77,78,item,300139,"Complete the achievement ""You can call me Alaran""",1
+11000003,78,79,task,300140,"Complete the achievement ""Re-Extinction""",0
+11000003,79,80,task,300141,"Complete the achievement ""Aquatic Allure""",0
+11000003,8,9,item,300073,"Complete the achievement ""It was called Tunaria""",1
+11000003,80,81,task,300142,"Complete the achievement ""I said Argyle!""",0
+11000003,81,82,task,300143,"Complete the achievement ""You're not scaring anyone.""",0
+11000003,82,83,task,300144,"Complete the achievement ""Lumberer""",0
+11000003,83,84,task,300145,"Complete the achievement ""Mushroom Hunting""",0
+11000003,84,85,task,300146,"Complete the achievement ""Stop dragon this out.""",0
+11000003,85,86,item,300147,"Complete the achievement ""Quit dragon your heels!""",1
+11000003,86,87,task,300148,"Complete the achievement ""You keep dragon me into this.""",0
+11000003,87,88,item,300367,"Complete the achievement ""Dino-sore!""",1
+11000003,88,89,task,300149,"Complete the achievement ""A Small Giant Problem""",0
+11000003,89,90,task,300150,"Complete the achievement ""Fairicide""",0
+11000003,9,10,item,300368,"Complete the achievement ""In Your Eyes""",1
+11000003,90,91,task,300151,"Complete the achievement ""For the Hive!""",0
+11000003,91,92,task,300152,"Complete the achievement ""Jumjummery""",0
+11000003,92,93,task,300153,"Complete the achievement ""Self Centaured""",0
+11000003,93,94,item,300154,"Complete the achievement ""You're Faunny""",1
+11000003,94,95,task,300155,"Complete the achievement ""Amazing!""",0
+11000003,95,96,task,300156,"Complete the achievement ""No Vacancy""",0
+11000003,96,97,item,300157,"Complete the achievement ""Half Man, Half Scorpion, Half Lion.""",1
+11000003,97,98,task,300158,"Complete the achievement ""Puzzling""",0
+11000003,98,99,task,300159,"Complete the achievement ""My Golden Boots""",0
+11000003,99,100,task,300160,"Complete the achievement ""Imp-atient""",0
+11000004,0,1,task,300173,The playable races.,0
+11000005,0,1,task,300174,"Beetles, Cliknars, Corathus Beasts, Drachnids, Insects, Leeches, Mosquitoes, Spiders, Ursarachnids.",0
+11000006,0,1,task,300175,"Alligators, Basilisks, Crocodiles, Lizard Men, Sarnaks, Shissar, Snakes, Sokokar, and Turtles.",0
+11000007,0,1,task,300176,"Armadillos, Bats, Bubonians, Burynai, Molerats, Rabbits, Ratmen, Rats, Skunks and Werebats.",0
+11000008,0,1,task,300177,"Animated Armors, Ghosts, Ghouls, Mummies, Shades, Skeletons, Spectres, Vampires, and Zombies.",0
+11000009,0,1,task,300178,"Chokidais, Drolvargs, Hynids, Lions, Pumas, Rotdogs, Tigers, Werewolves, Wolves, Worgs, and Wrulons.",0
+11000010,0,1,task,300179,"Apes, Bears, Birds, Boars, Mammoths, Mystical Horses, Othmirs, Rhinos, Sea Mammals, and Swinetors.",0
+11000011,0,1,task,300180,"Crabs, Fishes, Hraquis, Kedge, Krakens, Mermaids, Nymphs, Piranhas, Seahorses, Sharks, and Sirens.",0
+11000012,0,1,task,300181,Orcs and Wereorcs.,0
+11000013,0,1,task,300182,Goblins and Nightmare Goblins.,0
+11000014,0,1,task,300183,Gnolls,0
+11000015,0,1,task,300184,Kobolds,0
+11000016,0,1,task,300185,"Brellian Constructs, Gargoyles, Gingerbread Men, Golems, Marionettes, Muddites, and Scarecrows.",0
+11000017,0,1,task,300186,"Crystal Creatures, Grekens, Living Plants, Shriekers, Sporalis, Stonegrabbers, and Treants.",0
+11000018,0,1,task,300187,"Dinosaurs, Dracoliches, Dragons, Drakes, Drixies, Raptors, Witherans, Wurms, and Wyverns.",0
+11000019,0,1,task,300188,Giants,0
+11000020,0,1,task,300189,"Bixies, Brownies, Centaurs, Fairies, Griffins, Manticores, Minotaurs, Pixies, Satyr, and Sphinxes.",0
+11000021,0,1,task,300190,"Dervishes, Efreetis, Elementals, Imps, Nilborien, Riftseekers, Scrykin, Stormriders, and Wraiths.",0
+11000022,0,1,task,300191,"Amygdalans, Cubes, Eyes, Goos, Gorgons, Harpies, Luggalds, Shiliskins, Tentacle Terrors, and Xulous.",0
+11000023,0,1,task,300192,"Clockwork: Beetles, Boars, Dragons, Rats, Snakes, Spiders, Gnomeworks, Copters, and Tin Soldiers.",0
+11000026,0,1,task,300195,The avatar of a deity.,0
+11000027,0,1,task,300196,"Barrels, Bones, Boxes, Chests, Clocks, Coffins, Mimics, Tables, Totems, Traps, Vases, and Webs.",0
+11000028,0,1,task,300198,Barbarians,0
+11000028,1,2,task,300203,Dark Elves,0
+11000028,10,12,task,300210,Iksars,0
+11000028,11,13,task,300209,Ogres,0
+11000028,12,14,task,300208,Trolls,0
+11000028,13,15,task,300212,Kerran,0
+11000028,14,16,task,300201,Wood Elves,0
+11000028,2,4,task,300205,Dwarves,0
+11000028,3,5,task,300199,Erudites,0
+11000028,4,6,task,300211,Frogloks,0
+11000028,5,7,task,300207,Gnomes,0
+11000028,6,8,task,300204,Half Elves,0
+11000028,7,9,task,300206,Halflings,0
+11000028,8,10,task,300202,High Elves,0
+11000028,9,11,task,300197,Humans,0
+11000029,0,1,task,300213,"Barbarians, Drakkin, Erudites, and Humans.",0
+11000030,0,1,task,300214,"Dark Elves, Elddar Elves, Fire Elves, Half Elves, High Elves, Sand Elves, and Wood Elves.",0
+11000031,0,1,task,300215,"Coldain, Dwarves, Gnomes, and Halflings.",0
+11000032,0,1,task,300216,Trolls,0
+11000033,0,1,task,300217,Ogres,0
+11000034,0,1,task,300218,Iksars and Kylong Iksars of Veksar.,0
+11000035,0,1,task,300219,Kerrans and Vah Shir.,0
+11000036,0,1,task,300220,"Frogloks, Frogs, Guktans, and Tadpoles.",0
+11000037,0,1,task,300221,"Armadillos, Bubonians, Burynai, Molerats, Rabbits, Ratmen, Rats, and Skunks.",0
+11000038,0,1,task,300222,"Drachnids, Scorpions, Spiders, and Ursarachnids.",0
+11000039,0,1,task,300223,"Chokidais, Drolvargs, Hynids, Rotdogs, Werewolves, Wolves, and Worgs.",0
+11000040,0,1,task,300224,"Cats, Lions, Pumas, Sabertooths, Scarlet Cheetahs, Tigers, Topiary Lions, and Wrulons.",0
+11000041,0,1,task,300225,"Aviaks, Blood Ravens, Cockatrices, Hawks, and Parrots.",0
+11000042,0,1,task,300226,"Gorillas, Holgresh, and Yetis.",0
+11000044,0,1,task,300228,Orcs and Wereorcs.,0
+11000045,0,1,task,300229,Goblins and Nightmare Goblins.,0
+11000046,0,1,task,300230,Gnolls,0
+11000047,0,1,task,300231,Kobolds,0
+11000048,0,1,task,300232,"Gingerbread Men, Golems, Muddites, and Statues.",0
+11000052,0,1,task,300236,True Dragons,0
+11000053,0,1,task,300237,"Dinosaurs, Dracoliches, Lesser Dragons, Drakes, Drixies, Raptors, Witherans, Wurms, and Wyverns.",0
+11000054,0,1,task,300238,Giants,0
+11000055,0,1,task,300239,"Bixies, Brownies, Dryads, Fairies, and Pixies.",0
+11000056,0,1,task,300240,"Kirins, Nightmares, Pegasus, and Unicorns.",0
+11000058,0,1,task,300242,"Clockwork: Beetles, Boars, Dragons, Rats, Snakes, Spiders, Gnomeworks, Copters, and Tin Soldiers.",0
+11000065,0,1,task,300249,Humans,0
+11000066,0,1,task,300250,Barbarians,0
+11000067,0,1,task,300251,Erudites,0
+11000069,0,1,task,300253,Wood Elves,0
+11000070,0,1,task,300254,High Elves,0
+11000071,0,1,task,300255,Dark Elves,0
+11000072,0,1,task,300256,Half Elves,0
+11000074,0,1,task,300258,Dwarves,0
+11000076,0,1,task,300260,Halflings,0
+11000077,0,1,task,300261,Gnomes,0
+11000078,0,1,task,300262,Trolls,0
+11000079,0,1,task,300263,Ogres,0
+11000080,0,1,task,300264,Iksars,0
+11000083,0,1,task,300267,Frogloks and Tadpoles.,0
+11000086,0,1,task,300270,Kerrans,0
+11000087,0,1,task,300271,Bats and Werebats.,0
+11000088,0,1,task,300272,Rats and Molerats.,0
+11000089,0,1,task,300273,Armadillos,0
+11000090,0,1,task,300274,Skunks,0
+11000092,0,1,task,300276,Ratmen,0
+11000095,0,1,task,300279,"Beetles, Insects, Lightcrawlers, Shik'Nars, and Underbulks.",0
+11000096,0,1,task,300280,"Leeches, Ticks, and Vacuum Worms.",0
+11000099,0,1,task,300283,"Butterflies, Flies, Malarians, Mosquitoes, Tsetsians, and Wasps.",0
+11000100,0,1,task,300284,Scorpions and Spiders.,0
+11000103,0,1,task,300287,Snakes,0
+11000104,0,1,task,300288,Skeletons,0
+11000105,0,1,task,300289,Vampires,0
+11000106,0,1,task,300290,"Hags, Ghouls, and Zombies.",0
+11000107,0,1,task,300291,Mummies,0
+11000108,0,1,task,300292,Ghouls,0
+11000109,0,1,task,300293,Animated Hands,0
+11000110,0,1,task,300294,"Banshees, Ghosts, Spectres, Spirits, and Wisps.",0
+11000113,0,1,task,300297,"Chokidais, Drolvargs, Hynids, Rotdogs, Scaled Wolves, Sonic Wolves, Werewolves, Wolves, and Worgs.",0
+11000114,0,1,task,300298,"Cats, Lions, Pumas, Sabertooths, Scarlet Cheetahs, Tigers, Topiary Lions, and Wrulons.",0
+11000115,0,1,task,300299,"Aviaks, Blood Ravens, Cockatrices, Hawks, and Parrots.",0
+11000116,0,1,task,300300,"Gorillas, Holgresh, and Yetis.",0
+11000117,0,1,task,300301,"Bears, Kodiaks, Owlbears, and Pandas.",0
+11000118,0,1,task,300302,Elephants and Mammoths.,0
+11000120,0,1,task,300304,"Alligators, Basilisks, and Crocodiles.",0
+11000128,0,1,task,300312,"Fishes, Piranhas, Seahorses, Sharks, Swordfishes, and Wetfang Minnows.",0
+11000130,0,1,task,300314,Orcs and Wereorcs.,0
+11000131,0,1,task,300315,Goblins and Nightmare Goblins.,0
+11000132,0,1,task,300316,Gnolls,0
+11000133,0,1,task,300317,Kobolds,0
+11000134,0,1,task,300318,Lizard Men,0
+11000140,0,1,task,300324,Kedge,0
+11000141,0,1,task,300325,"Nagas, Mermaids, Nymphs, and Sirens.",0
+11000142,0,1,task,300326,Gargoyles,0
+11000143,0,1,task,300327,Scarecrows and Totems.,0
+11000144,0,1,task,300328,Treants,0
+11000145,0,1,task,300329,Sporalis,0
+11000146,0,1,task,300330,"Dracoliches, Water Dragons, and Witherans.",0
+11000148,0,1,task,300332,"Drakes, Drixies, and Fay Drakes.",0
+11000149,0,1,task,300333,Giants,0
+11000150,0,1,task,300334,"Dryads, Fairies, and Pixies.",0
+11000151,0,1,task,300335,Bixies,0
+11000152,0,1,task,300336,Brownies,0
+11000153,0,1,task,300337,Centaurs,0
+11000155,0,1,task,300339,Minotaurs and Tizmak.,0
+11000156,0,1,task,300340,"Griffons, Griffennes, and Griffins.",0
+11000158,0,1,task,300342,Sphinxes,0
+11000159,0,1,task,300343,Djinns and Efreetis.,0
+11000160,0,1,task,300344,Imps and Mephits.,0
+11000161,0,1,task,300345,Elementals,0
+11000162,0,1,task,300346,Dervishes,0
+11000164,0,1,task,300348,Tentacle Terrors,0
+11000165,0,1,task,300349,Amygdalans,0
+11000168,0,1,task,300352,Evil Eyes,0
+11000170,0,1,task,300354,Gelatinous Cubes,0
+11000171,0,1,task,300355,"Clockwork: Beetles, Boars, Dragons, Rats, Snakes, Spiders, Gnomeworks, Copters, and Tin Soldiers.",0
+110080,0,1,task,1001304,Arglar the Tormentor,0
+110080,1,2,task,1001299,Giang Yin,0
+110080,2,3,task,1001302,Girgak the Bloody,0
+110080,3,4,task,1001305,Hurglak the Destroyer,0
+110080,4,5,task,1001301,Jelquar the Soulslayer,0
+110080,5,6,task,1001303,Rendolr the Maimer,0
+110080,6,7,task,1001297,Rognarog the Infuriated,0
+110080,7,8,task,1001298,Slyder the Ancient,0
+110080,8,9,task,1001300,Snowbeast,0
+110180,0,1,task,1001307,Packmaster Dledsh,0
+110180,1,2,task,1001306,Warlord Drrig,0
+11050,0,0,achievement,1312,Meet or Exceed the Class Requirement (Shaman),0
+11050,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11050,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11050,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11050,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11050,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11050,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11050,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+111000,0,1,task,121000,Spend 11000 Alternate Advancement Points,0
+111000,1,2,achievement,131000,Meet or Exceed the AA Count Cap (11000),0
+11150,0,0,achievement,1313,Meet or Exceed the Class Requirement (Necromancer),0
+11150,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11150,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11150,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11150,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11150,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11150,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11150,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+112000,0,1,task,122000,Spend 12000 Alternate Advancement Points,0
+112000,1,2,achievement,132000,Meet or Exceed the AA Count Cap (12000),0
+11250,0,0,achievement,1314,Meet or Exceed the Class Requirement (Wizard),0
+11250,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11250,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11250,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11250,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11250,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11250,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11250,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+113000,0,1,task,123000,Spend 13000 Alternate Advancement Points,0
+113000,1,2,achievement,133000,Meet or Exceed the AA Count Cap (13000),0
+11350,0,0,achievement,1315,Meet or Exceed the Class Requirement (Magician),0
+11350,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11350,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11350,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11350,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11350,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11350,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11350,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+114000,0,1,task,124000,Spend 14000 Alternate Advancement Points,0
+114000,1,2,achievement,134000,Meet or Exceed the AA Count Cap (14000),0
+11450,0,0,achievement,1316,Meet or Exceed the Class Requirement (Enchanter),0
+11450,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11450,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11450,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11450,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11450,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11450,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11450,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+115000,0,1,task,125000,Spend 15000 Alternate Advancement Points,0
+115000,1,2,achievement,135000,Meet or Exceed the AA Count Cap (15000),0
+11550,0,0,achievement,1317,Meet or Exceed the Class Requirement (Beastlord),0
+11550,1,1,task,150450,Reach the maximum skill in Abjuration at level 50.,0
+11550,2,2,task,150550,Reach the maximum skill in Alteration at level 50.,0
+11550,3,3,task,151350,Reach the maximum skill in Channelling at level 50.,0
+11550,4,4,task,151450,Reach the maximum skill in Conjuration at level 50.,0
+11550,5,5,task,151850,Reach the maximum skill in Divination at level 50.,0
+11550,6,6,task,152450,Reach the maximum skill in Evocation at level 50.,0
+11550,7,7,task,153150,Reach the maximum skill in Meditate at level 50.,0
+116000,0,1,task,126000,Spend 16000 Alternate Advancement Points,0
+116000,1,2,achievement,136000,Meet or Exceed the AA Count Cap (16000),0
+117000,0,1,task,127000,Spend 17000 Alternate Advancement Points,0
+117000,1,2,achievement,137000,Meet or Exceed the AA Count Cap (17000),0
+118000,0,1,task,128000,Spend 18000 Alternate Advancement Points,0
+118000,1,2,achievement,138000,Meet or Exceed the AA Count Cap (18000),0
+118640,0,1,task,1001482,Innoruuk,0
+118640,1,2,task,1001483,Maestro of Rancor,0
+119000,0,1,task,129000,Spend 19000 Alternate Advancement Points,0
+119000,1,2,achievement,139000,Meet or Exceed the AA Count Cap (19000),0
+120000,0,1,task,130000,Spend 20000 Alternate Advancement Points,0
+120000,1,2,achievement,140000,Meet or Exceed the AA Count Cap (20000),0
+12080,0,1,task,12080,"Complete Faerik Windrunner's quest ""Gandak's Ill-Fated Trip"" in The Greater Faydark",0
+122500,0,1,task,140005,Spend 22500 Alternate Advancement Points,0
+122500,1,2,achievement,140065,Meet or Exceed the AA Count Cap (22500),0
+125000,0,1,task,140010,Spend 25000 Alternate Advancement Points,0
+125000,1,2,achievement,140070,Meet or Exceed the AA Count Cap (25000),0
+127500,0,1,task,140015,Spend 27500 Alternate Advancement Points,0
+127500,1,2,achievement,140075,Meet or Exceed the AA Count Cap (27500),0
+130000,0,1,task,140020,Spend 30000 Alternate Advancement Points,0
+130000,1,2,achievement,140080,Meet or Exceed the AA Count Cap (30000),0
+132500,0,1,task,140025,Spend 32500 Alternate Advancement Points,0
+132500,1,2,achievement,140085,Meet or Exceed the AA Count Cap (32500),0
+135000,0,1,task,140030,Spend 35000 Alternate Advancement Points,0
+135000,1,2,achievement,140090,Meet or Exceed the AA Count Cap (35000),0
+137500,0,1,task,140035,Spend 37500 Alternate Advancement Points,0
+137500,1,2,achievement,140095,Meet or Exceed the AA Count Cap (37500),0
+139280,0,1,task,1001167,Dunedigger,0
+139280,1,2,task,1001168,Rahotep,0
+139380,0,1,task,1001169,an ancient cyclops,0
+139380,1,2,task,1001172,Erg Bluntbruiser,0
+139380,2,3,task,1001171,Hatar,0
+139380,3,4,task,1001170,Lockjaw,0
+140000,0,1,task,140040,Spend 40000 Alternate Advancement Points,0
+140000,1,2,achievement,140100,Meet or Exceed the AA Count Cap (40000),0
+140780,0,1,task,1001107,Grenix Mucktail,0
+140780,1,2,task,1001105,Hagnis Shralok,0
+140780,2,3,task,1001104,Recfek Shralok,0
+140780,3,4,task,1001106,Vexven Mucktail,0
+140780,4,5,task,1001103,Vopuk Shralok,0
+140980,0,1,task,1001281,an ancient cyclops,0
+140980,1,3,task,1001280,Mojo the Tainted,0
+141580,0,1,task,1001166,a goblin alchemist,0
+142500,0,1,task,140045,Spend 42500 Alternate Advancement Points,0
+142500,1,2,achievement,140105,Meet or Exceed the AA Count Cap (42500),0
+144880,0,1,task,1001493,Minotaur Hero,0
+144880,1,2,task,1001217,Minotaur Lord,0
+145000,0,1,task,140050,Spend 45000 Alternate Advancement Points,0
+145000,1,2,achievement,140110,Meet or Exceed the AA Count Cap (45000),0
+147500,0,1,task,140055,Spend 47500 Alternate Advancement Points,0
+147500,1,2,achievement,140115,Meet or Exceed the AA Count Cap (47500),0
+15,0,1,task,15,Reach Level 15,0
+15,1,2,achievement,1615,Meet or Exceed the Level Cap (15),0
+150000,0,1,task,140060,Spend 50000 Alternate Advancement Points,0
+150000,1,2,achievement,140120,Meet or Exceed the AA Count Cap (50000),0
+151880,0,1,achievement,1001505,The Invaded Lair of the Splitpaw - Availability,0
+151880,1,2,task,1001414,Overlord Flargor,0
+151880,2,3,task,1001410,Rockbeast Kloorg,0
+151880,3,4,task,1001411,Scorch,0
+151880,4,5,task,1001408,Sertiki the Master of Tides,0
+151880,5,6,task,1001409,Stormrider Hilooa,0
+151880,6,7,task,1001407,a tidal monstrosity,0
+151880,7,8,task,1001413,Vrek Hillsmasher,0
+151880,8,9,task,1001412,Windspirit Glorn,0
+153940,0,1,achievement,1001506,The Hole - Availability,0
+153940,1,2,task,1001516,Echo of Nortlav,0
+153980,0,1,achievement,1001506,The Hole - Availability,0
+153980,1,2,task,1001416,an ancient construct,0
+153980,2,3,task,1001418,an ancient gargoyle,0
+153980,3,4,task,1001415,an old construct,0
+153980,4,5,task,1001417,an old gargoyle,0
+153980,5,6,task,1001420,a ratman inhabitant,0
+153980,6,7,task,1001419,a temple researcher,0
+154880,0,1,achievement,1001504,Accursed Temple of Cazic-Thule - Availability,0
+154880,1,2,task,1001361,a barbed scale piranha,0
+154880,10,11,task,1001377,an enraged Amygdalan,0
+154880,11,12,task,1001335,an enraged disciple,0
+154880,12,13,task,1001345,an enraged jungle raptor,0
+154880,13,14,task,1001346,an enraged tiger raptor,0
+154880,14,15,task,1001363,an envenomed hunter,0
+154880,15,16,task,1001369,a frenzied shiverback,0
+154880,16,17,task,1001347,Frightchaser,0
+154880,17,18,task,1001352,a gelatinous mass,0
+154880,18,19,task,1001375,a graystriped mosquito,0
+154880,19,20,task,1001351,a gyrating mass,0
+154880,2,3,task,1001344,a blood claw raptor,0
+154880,20,21,task,1001364,a noxious jungle spider,0
+154880,21,22,task,1001332,an ooze covered ritualist,0
+154880,22,23,task,1001366,a poisonstrand hunter,0
+154880,23,24,task,1001350,a quivering mass,0
+154880,24,25,task,1001357,a razor fin piranha,0
+154880,25,26,task,1001359,a razor tooth piranha,0
+154880,26,27,task,1001370,a rotting horror,0
+154880,27,28,task,1001371,a rotting shiverback,0
+154880,28,29,task,1001362,Silverfang,0
+154880,29,30,task,1001372,a silverflank shiverback,0
+154880,3,4,task,1001358,a blood fin piranha,0
+154880,30,31,task,1001376,Soul Siphon,0
+154880,31,32,task,1001353,a swirling black mass,0
+154880,32,33,task,1001354,a swirling green mass,0
+154880,33,34,task,1001355,a swirling red mass,0
+154880,34,35,task,1001326,a Tae Ew aggressor,0
+154880,35,36,task,1001330,a Tae Ew bloodfiend,0
+154880,36,37,task,1001327,a Tae Ew convert,0
+154880,37,38,task,1001333,a Tae Ew hunter,0
+154880,38,39,task,1001331,a Tae Ew prophet,0
+154880,39,40,task,1001328,a Tae Ew spear fisher,0
+154880,4,5,task,1001356,a crystaline mass,0
+154880,40,41,task,1001329,a Tae Ew trapper,0
+154880,41,42,task,1001336,a Tae Ew warlord,0
+154880,42,43,task,1001337,a Tae Ew warmaster,0
+154880,43,44,task,1001349,Terrorclaw,0
+154880,44,45,task,1001343,a Thul Tae Ew adept,0
+154880,45,46,task,1001338,a Thul Tae Ew crusader,0
+154880,46,47,task,1001339,a Thul Tae Ew despoiler,0
+154880,47,48,task,1001342,a Thul Tae Ew ritualist,0
+154880,48,49,task,1001340,a Thul Tae Ew spirtcaller,0
+154880,49,50,task,1001341,a Thul Tae Ew torturer,0
+154880,5,6,task,1001360,a diamond scale piranha,0
+154880,50,51,task,1001365,a toxic jungle hunter,0
+154880,51,52,task,1001367,Toxiferious,0
+154880,52,53,task,1001373,a virulent mosquito,0
+154880,6,7,task,1001334,a disciple of Thule,0
+154880,7,8,task,1001374,a diseased mosquito,0
+154880,8,9,task,1001368,Dismay,0
+154880,9,10,task,1001348,Dreadfang,0
+158680,0,1,achievement,1001507,The Plane of Hate - Availability,0
+158680,1,2,task,1001452,Arcanist V`Gimis,0
+158680,10,12,task,1001425,an eerie chest,0
+158680,11,13,task,1001445,Evangelist W`Rixxus,0
+158680,12,14,task,1001435,a frightful chest,0
+158680,13,15,task,1001436,Grandmaster H`Qilm,0
+158680,14,16,task,1001432,Grim Abhorrent Kaltik,0
+158680,15,17,task,1001434,a grotesque rat,0
+158680,16,18,task,1001441,a hatebone broodlord,0
+158680,17,19,task,1001424,a hideous rat,0
+158680,18,20,task,1001433,Lord of Fury,0
+158680,19,21,task,1001423,Lord of Ire,0
+158680,2,3,task,1001450,Arch Lich T`Vaxok,0
+158680,20,22,task,1001429,Lord of Loathing,0
+158680,21,23,task,1001508,Magi P`Tasa,0
+158680,22,24,task,1001439,Master D`Samni,0
+158680,23,25,task,1001421,Master of Spite,0
+158680,24,26,task,1001431,Master of Vengeance,0
+158680,25,27,task,1001426,Master R`Tal,0
+158680,26,28,task,1001440,Mistress A`Zara,0
+158680,27,29,task,1001437,Mistress of Malevolence,0
+158680,28,30,task,1001427,Mistress of Scorn,0
+158680,29,31,task,1001449,Overlord R`Gahbsa,0
+158680,3,4,task,1001451,Archon G`Uvin,0
+158680,30,32,task,1001446,Sorcerer C`Gazin,0
+158680,31,33,task,1001453,Spy Master I`Kavin,0
+158680,32,34,task,1001438,Templar J`Rosix,0
+158680,33,35,task,1001494,thought destroyer,0
+158680,34,36,task,1001428,Vicar M`Kari,0
+158680,35,37,task,1001444,Warlock J`Rath,0
+158680,36,38,task,1001443,Warlord E`Prosio,0
+158680,4,5,task,1001509,an ashenbone broodmaster,0
+158680,5,7,task,1001447,Assassin Z`Jrix,0
+158680,6,8,task,1001422,Avatar of Abhorrence,0
+158680,7,9,task,1001430,Coercer T`Vala,0
+158680,8,10,task,1001442,Dread Knight T`Kamax,0
+158680,9,11,task,1001448,Dread Lord M`Noxin,0
+160000,0,1,task,160001,Spend 55000 Alternate Advancement Points,0
+160000,1,2,achievement,160002,Meet or Exceed the AA Count Cap (55000),0
+160010,0,1,task,160011,Spend 60000 Alternate Advancement Points,0
+160010,1,2,achievement,160012,Meet or Exceed the AA Count Cap (60000),0
+160020,0,1,task,160021,Spend 65000 Alternate Advancement Points,0
+160020,1,2,achievement,160022,Meet or Exceed the AA Count Cap (65000),0
+160030,0,1,task,160031,Spend 70000 Alternate Advancement Points,0
+160030,1,2,achievement,160032,Meet or Exceed the AA Count Cap (70000),0
+160040,0,1,task,160041,Spend 75000 Alternate Advancement Points,0
+160040,1,2,achievement,160042,Meet or Exceed the AA Count Cap (75000),0
+160050,0,1,task,160051,Spend 80000 Alternate Advancement Points,0
+160050,1,2,achievement,160052,Meet or Exceed the AA Count Cap (80000),0
+160060,0,1,task,160061,Spend 85000 Alternate Advancement Points,0
+160060,1,2,achievement,160062,Meet or Exceed the AA Count Cap (85000),0
+160070,0,1,task,160071,Spend 90000 Alternate Advancement Points,0
+160070,1,2,achievement,160072,Meet or Exceed the AA Count Cap (90000),0
+160080,0,1,task,160081,Spend 95000 Alternate Advancement Points,0
+160080,1,2,achievement,160082,Meet or Exceed the AA Count Cap (95000),0
+160090,0,1,task,160091,Spend 100000 Alternate Advancement Points,0
+160090,1,2,achievement,160092,Meet or Exceed the AA Count Cap (100000),0
+160100,0,1,task,160101,Spend 110000 Alternate Advancement Points,0
+160100,1,2,achievement,160102,Meet or Exceed the AA Count Cap (110000),0
+160110,0,1,task,160111,Spend 120000 Alternate Advancement Points,0
+160110,1,2,achievement,160112,Meet or Exceed the AA Count Cap (120000),0
+160120,0,1,task,160121,Spend 130000 Alternate Advancement Points,0
+160120,1,2,achievement,160122,Meet or Exceed the AA Count Cap (130000),0
+160130,0,1,task,160131,Spend 140000 Alternate Advancement Points,0
+160130,1,2,achievement,160132,Meet or Exceed the AA Count Cap (140000),0
+160140,0,1,task,160141,Spend 150000 Alternate Advancement Points,0
+160140,1,2,achievement,160142,Meet or Exceed the AA Count Cap (150000),0
+160150,0,1,task,160151,Spend 160000 Alternate Advancement Points,0
+160150,1,2,achievement,160152,Meet or Exceed the AA Count Cap (160000),0
+160160,0,1,task,160161,Spend 170000 Alternate Advancement Points,0
+160160,1,2,achievement,160162,Meet or Exceed the AA Count Cap (170000),0
+160170,0,1,task,160171,Spend 180000 Alternate Advancement Points,0
+160170,1,2,achievement,160172,Meet or Exceed the AA Count Cap (180000),0
+160180,0,1,task,160181,Spend 190000 Alternate Advancement Points,0
+160180,1,2,achievement,160182,Meet or Exceed the AA Count Cap (190000),0
+160190,0,1,task,160191,Spend 200000 Alternate Advancement Points,0
+160190,1,2,achievement,160192,Meet or Exceed the AA Count Cap (200000),0
+20,0,1,task,20,Reach Level 20,0
+20,1,2,achievement,1620,Meet or Exceed the Level Cap (20),0
+20000100,0,0,task,60291,Get maximum faction with Merchants of Qeynos.,0
+20000100,1,1,task,60262,Get maximum faction with Guards of Qeynos.,0
+20000100,2,2,task,60230,Get maximum faction with Corrupt Qeynos Guard.,0
+20000100,3,7,item,20000121,This achievement will autocomplete if your character was created as a Human.,0
+20000100,4,8,item,20000141,This achievement can by bypassed using a Race Unlock Token.,0
+20000101,0,4,task,60229,Get maximum faction with Coalition of Tradesfolk.,0
+20000101,1,5,task,60330,Get maximum faction with Freeport Militia.,0
+20000101,2,6,task,60281,Get maximum faction with Knights of Truth.,0
+20000101,3,7,item,20000121,This achievement will autocomplete if your character was created as a Human.,0
+20000101,4,8,item,20000141,This achievement can by bypassed using a Race Unlock Token.,0
+20000102,0,0,task,60305,Get maximum faction with Rogues of the White Rose.,0
+20000102,1,1,task,60320,Get maximum faction with Wolves of the North.,0
+20000102,2,2,task,60328,Get maximum faction with Merchants of Halas.,0
+20000102,3,3,item,20000122,This achievement will autocomplete if your character was created as a Barbarian.,0
+20000102,4,4,item,20000142,This achievement can be bypassed using a Race Unlock Token.,0
+20000103,0,0,task,60242,Get maximum faction with Deepwater Knights.,0
+20000103,1,1,task,60266,Get maximum faction with High Council of Erudin.,0
+20000103,2,2,task,60265,Get maximum faction with Heretics.,0
+20000103,3,3,item,20000123,This achievement will autocomplete if your character was created as a Erudite.,0
+20000103,4,4,item,20000143,This achievement can be bypassed using a Race Unlock Token.,0
+20000104,0,0,task,60326,Get maximum faction with Emerald Warriors.,0
+20000104,1,1,task,60310,Get maximum faction with Soldiers of Tunare.,0
+20000104,2,2,task,60276,Get maximum faction with Kelethin Merchants.,0
+20000104,3,3,item,20000124,This achievement will autocomplete if your character was created as a Wood Elf.,0
+20000104,4,4,item,20000144,This achievement can be bypassed using a Race Unlock Token.,0
+20000105,0,0,task,60275,Get maximum faction with Keepers of the Art.,0
+20000105,1,1,task,60325,Get maximum faction with Merchants of Felwithe.,0
+20000105,2,2,task,60226,Get maximum faction with Clerics of Tunare.,0
+20000105,3,3,item,20000125,This achievement will autocomplete if your character was created as a High Elf.,0
+20000105,4,4,item,20000145,This achievement can be bypassed using a Race Unlock Token.,0
+20000106,0,0,task,60370,Get maximum faction with Dreadguard Inner.,0
+20000106,1,1,task,60334,Get maximum faction with Dreadguard Outer.,0
+20000106,2,2,task,60236,Get maximum faction with Dark Bargainers.,0
+20000106,3,3,item,20000126,This achievement will autocomplete if your character was created as a Dark Elf.,0
+20000106,4,4,item,20000146,This achievement can be bypassed using a Race Unlock Token.,0
+20000107,0,0,task,20000107,This achievement will autocomplete when you unlock Human or Wood Elf as a race.,0
+20000107,1,1,item,20000127,This achievement will autocomplete if your character was created as a Half Elf.,0
+20000107,2,2,item,20000147,This achievement can be bypassed using a Race Unlock Token.,0
+20000108,0,0,task,60312,Get maximum faction with Storm Guard.,0
+20000108,1,1,task,60290,Get maximum faction with Merchants of Kaladim.,0
+20000108,2,2,task,60274,Get maximum faction with Kazon Stormhammer.,0
+20000108,3,3,item,20000128,This achievement will autocomplete if your character was created as a Dwarf.,0
+20000108,4,4,item,20000148,This achievement can be bypassed using a Race Unlock Token.,0
+20000109,0,0,task,60235,Get maximum faction with Da Bashers.,0
+20000109,1,1,task,60376,Get maximum faction with Grobb Merchants.,0
+20000109,2,2,task,60237,Get maximum faction with Dark Ones.,0
+20000109,3,3,item,20000129,This achievement will autocomplete if your character was created as a Troll.,0
+20000109,4,4,item,20000149,This achievement can be bypassed using a Race Unlock Token.,0
+20000110,0,0,task,60337,Get maximum faction with Oggok Guards.,0
+20000110,1,1,task,60228,Get maximum faction with Clurg.,0
+20000110,2,2,task,60338,Get maximum faction with Merchants of Oggok.,0
+20000110,3,3,item,20000130,This achievement will autocomplete if your character was created as a Ogre.,0
+20000110,4,4,item,20000150,This achievement can be bypassed using a Race Unlock Token.,0
+20000111,0,0,task,60263,Get maximum faction with Guardians of the Vale.,0
+20000111,1,1,task,60292,Get maximum faction with Merchants of Rivervale.,0
+20000111,2,2,task,60300,Get maximum faction with Priests of Mischief.,0
+20000111,3,3,item,20000131,This achievement will autocomplete if your character was created as a Halfling.,0
+20000111,4,4,item,20000151,This achievement can be bypassed using a Race Unlock Token.,0
+20000112,0,0,task,60333,Get maximum faction with King Ak`Anon.,0
+20000112,1,1,task,60255,Get maximum faction with Gem Choppers.,0
+20000112,2,2,task,60245,Get maximum faction with Eldritch Collective.,0
+20000112,3,3,item,20000132,This achievement will autocomplete if your character was created as a Gnome.,0
+20000112,4,4,item,20000152,This achievement can be bypassed using a Race Unlock Token.,0
+20000113,0,0,task,60722,Get maximum faction with New Sebilisian Expedition.,0
+20000113,1,1,item,20000133,This achievement will autocomplete if your character was created as a Iksar.,0
+20000113,2,2,item,20000153,This achievement can be bypassed using a Race Unlock Token.,0
+20000114,0,0,task,65114,Complete the 'Aid the Kerrans of Kerra Isle' Task.,0
+20000114,1,1,item,20000134,This achievement will autocomplete if your character was created as a Kerran.,0
+20000114,2,2,item,20000154,This achievement can be bypassed using a Race Unlock Token.,0
+20000115,0,0,task,61709,Get maximum faction with Protectors of Gukta.,0
+20000115,1,1,task,61718,Get maximum faction with Guktan Elders.,0
+20000115,2,2,task,61720,Get maximum faction with Guktan Suppliers.,0
+20000115,3,3,item,20000135,This achievement will autocomplete if your character was created as a Froglok.,0
+20000115,4,4,item,20000155,This achievement can be bypassed using a Race Unlock Token.,0
+20000116,0,0,achievement,711,Visibility Requires TSS,0
+20000116,1,0,task,20000116,Future Placeholder for Drakkin Requirements.,0
+20000116,2,1,item,20000136,This achievement will autocomplete if your character was created as a Drakkin.,0
+20000116,3,2,item,20000156,This achievement can be bypassed using a Race Unlock Token.,0
+20000117,0,0,task,20000117,Future Placeholder for Half Dark Elves,0
+20000117,1,2,item,20000157,This achievement can be bypassed using a Race Unlock Token.,0
+20000201,0,0,task,3114569,Obtain Runed Wind Amulet.,0
+20000201,1,1,task,3111674,Obtain Dagas.,0
+20000201,2,2,task,3111675,Obtain Fangol.,0
+20000201,3,3,task,3127701,Obtain Pauldrons of the Blue Sky.,0
+20000201,4,4,task,3114551,Obtain Azure Ruby Ring.,0
+20000201,5,5,task,3111673,Obtain Belt of the Four Winds.,0
+20000201,6,6,item,20000221,This achievement will autocomplete if you chose to confirm your Primary Class as a Warrior.,0
+20000201,7,7,item,20000241,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000202,0,0,task,3127716,Obtain Aegis of the Wind.,0
+20000202,1,1,task,3127717,Obtain Pauldrons of Piety.,0
+20000202,2,2,task,3127718,Obtain Theurgist's Star.,0
+20000202,3,3,task,3114562,Obtain Necklace of Resolution.,0
+20000202,4,4,task,3114563,Obtain Truewind Earring.,0
+20000202,5,5,task,3127719,Obtain Baton of the Sky.,0
+20000202,6,6,item,20000222,This achievement will autocomplete if you chose to confirm your Primary Class as a Cleric.,0
+20000202,7,7,item,20000242,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000203,0,0,task,3102716,Obtain Girdle of Faith.,0
+20000203,1,1,task,3127708,"Obtain Aldryn, Blade of the Ocean.",0
+20000203,2,2,task,3111682,Obtain Truvinan.,0
+20000203,3,3,task,3127709,"Obtain Thelvorn, Blade of Light.",0
+20000203,4,5,item,20000223,This achievement will autocomplete if you chose to confirm your Primary Class as a Paladin.,0
+20000203,5,6,item,20000243,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000204,0,0,task,3114567,Obtain Griffon Talon Necklace.,0
+20000204,1,1,task,3114568,Obtain Thunderforged Earring.,0
+20000204,2,2,task,3111696,Obtain Windstriker.,0
+20000204,3,3,task,3127731,Obtain Dark Cloak of the Sky.,0
+20000204,4,4,task,3102714,Obtain Earthshaker's Mantle.,0
+20000204,5,5,task,3127732,Obtain Arydryidriyorn.,0
+20000204,6,6,item,20000224,This achievement will autocomplete if you chose to confirm your Primary Class as a Ranger.,0
+20000204,7,7,item,20000244,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000205,0,0,task,3127706,Obtain Crimson Ring of the Djinni.,0
+20000205,1,1,task,3111699,Obtain Pearlescent Pauldrons.,0
+20000205,2,2,task,3127705,Obtain Amulet of the Sphinx Eye.,0
+20000205,3,3,task,3127707,Obtain Khyldorn the Blood Drinker.,0
+20000205,4,4,task,3102704,Obtain Pegasus-Hide Belt.,0
+20000205,5,5,task,3111678,Obtain Obtenebrate Mithril Guard.,0
+20000205,6,6,task,3104322,Obtain Blood Sky Face Plate.,0
+20000205,7,7,item,20000225,This achievement will autocomplete if you chose to confirm your Primary Class as a Shadowknight.,0
+20000205,8,8,item,20000245,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000206,0,0,task,3102705,Obtain Nature Walker's Mantle.,0
+20000206,1,1,task,3106411,Obtain Shillelagh.,0
+20000206,2,2,task,3111684,Obtain Honeycomb Belt.,0
+20000206,3,3,task,3114555,Obtain Spiroc Banisher Focus.,0
+20000206,4,4,task,3102706,Obtain Drake-Hide Mask.,0
+20000206,5,5,task,3111683,Obtain Espri.,0
+20000206,6,6,item,20000226,This achievement will autocomplete if you chose to confirm your Primary Class as a Druid.,0
+20000206,7,7,item,20000246,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000207,0,0,task,3127714,Obtain Back Straps of Mastery.,0
+20000207,1,1,task,3101280,Obtain Sandals of Alacrity.,0
+20000207,2,2,task,3127715,Obtain Wu's Fist of Mastery.,0
+20000207,3,3,task,3101281,Obtain Ton Po's Eye Patch.,0
+20000207,4,4,task,3111698,Obtain Golden Sash of Tranquility.,0
+20000207,5,5,task,3101283,Obtain Ton Po's Shoulder Wraps.,0
+20000207,6,6,item,20000227,This achievement will autocomplete if you chose to confirm your Primary Class as a Monk.,0
+20000207,7,7,item,20000247,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000208,0,0,task,3127720,Obtain Mask of Song.,0
+20000208,1,1,task,3127722,Obtain Ervaj's Flute of Flight.,0
+20000208,2,2,task,3127723,Obtain Amulet of the Fae.,0
+20000208,3,3,task,3127725,Obtain Spear of Harmony.,0
+20000208,4,4,task,3127724,Obtain Denon's Horn of Disaster.,0
+20000208,5,5,task,3127721,Obtain Mantle of the Songweaver.,0
+20000208,6,6,item,20000228,This achievement will autocomplete if you chose to confirm your Primary Class as a Bard.,0
+20000208,7,7,item,20000248,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000209,0,0,task,3114552,Obtain Wispy Choker of Vigor.,0
+20000209,1,1,task,3102703,Obtain Griffon Wing Spaulders.,0
+20000209,2,2,task,3127703,Obtain Shimmering Bracer of Protection.,0
+20000209,3,3,task,3127704,Obtain Thornstinger.,0
+20000209,4,4,task,3111676,Obtain Renard's Belt of Quickness.,0
+20000209,5,5,task,3127702,Obtain Crystal Mask.,0
+20000209,6,6,item,20000229,This achievement will autocomplete if you chose to confirm your Primary Class as a Rogue.,0
+20000209,7,7,item,20000249,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000210,0,0,task,3127726,Obtain Amulet of the Fang.,0
+20000210,1,1,task,3127728,Obtain Fairy-Hide Mantle.,0
+20000210,2,2,task,3127729,Obtain Warhammer of the Wind.,0
+20000210,3,3,task,3127727,Obtain Bracelet of the Spirits.,0
+20000210,4,4,task,3111694,Obtain Garduk.,0
+20000210,5,5,task,3127730,Obtain Vermilion Sky Ring.,0
+20000210,6,6,item,20000230,This achievement will autocomplete if you chose to confirm your Primary Class as a Shaman.,0
+20000210,7,7,item,20000250,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000211,0,0,task,3101278,Obtain Cloak of Spiroc Feathers.,0
+20000211,1,1,task,3127713,Obtain Band of Wailing Winds.,0
+20000211,2,2,task,3127712,Obtain Bloody Griffon-Hide Wrist Guard.,0
+20000211,3,3,task,3111689,Obtain Gorgon Head Staff.,0
+20000211,4,4,task,3114560,Obtain Sphinx Heart Amulet.,0
+20000211,5,5,task,3101279,Obtain Bloodsoaked Raiment.,0
+20000211,6,6,item,20000231,This achievement will autocomplete if you chose to confirm your Primary Class as a Necromancer.,0
+20000211,7,7,item,20000251,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000212,0,0,task,3111686,Obtain Solidate Mithril Ring.,0
+20000212,1,1,task,3111685,Obtain Nargon's Staff.,0
+20000212,2,2,task,3101273,Obtain Raiment of Thunder.,0
+20000212,3,3,task,3101271,Obtain Al`Kabor's Cap of Binding.,0
+20000212,4,4,task,3127710,Obtain Amulet of the Void.,0
+20000212,5,5,task,3101272,Obtain Augmentor's Mask.,0
+20000212,6,6,item,20000232,This achievement will autocomplete if you chose to confirm your Primary Class as a Wizard.,0
+20000212,7,7,item,20000252,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000213,0,0,task,3114557,Obtain Gold White Pendant.,0
+20000213,1,1,task,3102708,Obtain Drake-Hide Amice.,0
+20000213,2,2,task,3111568,Obtain Staff of Elemental Mastery: Air.,0
+20000213,3,3,task,3101274,Obtain Bracelet of Clarification.,0
+20000213,4,4,task,3102707,Obtain Mask of Empowerment.,0
+20000213,5,5,task,3111687,Obtain Duennan Shielding Ring.,0
+20000213,6,6,task,3111650,Obtain Staff of the Magister.,0
+20000213,7,7,item,20000233,This achievement will autocomplete if you chose to confirm your Primary Class as a Magician.,0
+20000213,8,8,item,20000253,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000214,0,0,task,3101277,Obtain Sphinx Hair Cord.,0
+20000214,1,1,task,3101276,Obtain Wind Walker's Mantle.,0
+20000214,2,2,task,3101275,Obtain Ivory Mask.,0
+20000214,3,3,task,3114558,Obtain Necklace of Whispering Winds.,0
+20000214,4,4,task,3114559,Obtain Earring of Displacement.,0
+20000214,5,5,task,3127711,Obtain Rod of the Protecting Winds.,0
+20000214,6,6,item,20000234,This achievement will autocomplete if you chose to confirm your Primary Class as a Enchanter.,0
+20000214,7,7,item,20000254,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000215,0,0,task,3277754,Obtain Windhowl and Spirit Render,0
+20000215,1,1,task,3277765,Obtain Azarack Skin Wristwraps,0
+20000215,2,2,task,3277758,Obtain Diaphonous Waistband,0
+20000215,3,3,task,3277761,Obtain Spiroc Beak Earcuff,0
+20000215,4,4,task,3277762,Obtain Griffin-Hide Armguards,0
+20000215,5,5,item,20000235,This achievement will autocomplete if you chose to confirm your Primary Class as a Beastlord.,0
+20000215,6,6,item,20000255,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000216,0,0,task,3277756,Obtain Skycleaver,0
+20000216,1,1,task,3277757,Obtain Cudgel of the Fool,0
+20000216,2,2,task,3277764,Obtain Blood-Drawn Runes,0
+20000216,3,3,task,3277759,Obtain Sash of Ferocity,0
+20000216,4,4,task,3277760,Obtain Molten Coil,0
+20000216,5,6,task,3277763,Obtain Shroud of the Sky,0
+20000216,6,6,item,20000236,This achievement will autocomplete if you chose to confirm your Primary Class as a Berserker.,0
+20000216,7,7,item,20000256,This achievement can be bypassed using a Primary Class Unlock Token.,0
+20000301,0,0,task,20000301,Complete the 'Renouncing Your Faith' task for a mysterious Emissary.,0
+20000301,1,1,item,20000321,This achievement will autocomplete if your character was created as Agnostic.,0
+20000301,2,2,item,20000341,This achievement can be bypassed using a Deity Unlock Token.,0
+20000302,0,0,task,20000302,Future Placeholder for Bertoxxulous Requirements.,0
+20000302,1,1,item,20000322,This achievement will autocomplete if you chose to confirm your Deity as Bertoxxulous.,0
+20000302,2,2,item,20000342,This achievement can be bypassed using a Deity Unlock Token.,0
+20000303,0,0,task,20000303,Future Placeholder for Brell Serilis Requirements.,0
+20000303,1,1,item,20000323,This achievement will autocomplete if you chose to confirm your Deity as Brell Serilis.,0
+20000303,2,2,item,20000343,This achievement can be bypassed using a Deity Unlock Token.,0
+20000304,0,0,task,20000304,Future Placeholder for Cazic Thule Requirements.,0
+20000304,1,1,item,20000324,This achievement will autocomplete if you chose to confirm your Deity as Cazic Thule.,0
+20000304,2,2,item,20000344,This achievement can be bypassed using a Deity Unlock Token.,0
+20000305,0,0,task,20000305,Future Placeholder for Erollisi Marr Requirements.,0
+20000305,1,1,item,20000325,This achievement will autocomplete if you chose to confirm your Deity as Erollisi Marr.,0
+20000305,2,2,item,20000345,This achievement can be bypassed using a Deity Unlock Token.,0
+20000306,0,0,task,20000306,Future Placeholder for Bristlebane Requirements.,0
+20000306,1,1,item,20000326,This achievement will autocomplete if you chose to confirm your Deity as Bristlebane.,0
+20000306,2,2,item,20000346,This achievement can be bypassed using a Deity Unlock Token.,0
+20000307,0,0,task,20000307,Future Placeholder for Innoruuk Requirements.,0
+20000307,1,1,item,20000327,This achievement will autocomplete if you chose to confirm your Deity as Innoruuk.,0
+20000307,2,2,item,20000347,This achievement can be bypassed using a Deity Unlock Token.,0
+20000308,0,0,task,20000308,Future Placeholder for Karana Requirements.,0
+20000308,1,1,item,20000328,This achievement will autocomplete if you chose to confirm your Deity as Karana.,0
+20000308,2,2,item,20000348,This achievement can be bypassed using a Deity Unlock Token.,0
+20000309,0,0,task,20000309,Future Placeholder for Mithaniel Marr Requirements.,0
+20000309,1,1,item,20000329,This achievement will autocomplete if you chose to confirm your Deity as Mithaniel Marr.,0
+20000309,2,2,item,20000349,This achievement can be bypassed using a Deity Unlock Token.,0
+20000310,0,0,task,20000310,Future Placeholder for Prexus Requirements.,0
+20000310,1,1,item,20000330,This achievement will autocomplete if you chose to confirm your Deity as Prexus.,0
+20000310,2,2,item,20000350,This achievement can be bypassed using a Deity Unlock Token.,0
+20000311,0,0,task,20000311,Future Placeholder for Quellious Requirements.,0
+20000311,1,1,item,20000331,This achievement will autocomplete if you chose to confirm your Deity as Quellious.,0
+20000311,2,2,item,20000351,This achievement can be bypassed using a Deity Unlock Token.,0
+20000312,0,0,task,20000312,Future Placeholder for Rallos Zek Requirements.,0
+20000312,1,1,item,20000332,This achievement will autocomplete if you chose to confirm your Deity as Rallos Zek.,0
+20000312,2,2,item,20000352,This achievement can be bypassed using a Deity Unlock Token.,0
+20000313,0,0,task,20000313,Future Placeholder for Rodcet Nife Requirements.,0
+20000313,1,1,item,20000333,This achievement will autocomplete if you chose to confirm your Deity as Rodcet Nife.,0
+20000313,2,2,item,20000353,This achievement can be bypassed using a Deity Unlock Token.,0
+20000314,0,0,task,20000314,Future Placeholder for Solusek Ro Requirements.,0
+20000314,1,1,item,20000334,This achievement will autocomplete if you chose to confirm your Deity as Solusek Ro.,0
+20000314,2,2,item,20000354,This achievement can be bypassed using a Deity Unlock Token.,0
+20000315,0,0,task,20000315,Future Placeholder for Tribunal Requirements.,0
+20000315,1,1,item,20000335,This achievement will autocomplete if you chose to confirm your Deity as Tribunal.,0
+20000315,2,2,item,20000355,This achievement can be bypassed using a Deity Unlock Token.,0
+20000316,0,0,task,20000316,Future Placeholder for Tunare Requirements.,0
+20000316,1,1,item,20000336,This achievement will autocomplete if you chose to confirm your Deity as Tunare.,0
+20000316,2,2,item,20000356,This achievement can be bypassed using a Deity Unlock Token.,0
+20000317,0,0,task,20000317,Future Placeholder for Veeshan Requirements.,0
+20000317,1,1,item,20000337,This achievement will autocomplete if you chose to confirm your Deity as Veeshan.,0
+20000317,2,2,item,20000357,This achievement can be bypassed using a Deity Unlock Token.,0
+20000318,0,0,task,20000318,Future Placeholder for Luclin Requirements.,0
+20000318,1,1,item,20000338,This achievement will autocomplete if you chose to confirm your Deity as Luclin.,0
+20000318,2,2,item,20000358,This achievement can be bypassed using a Deity Unlock Token.,0
+20000401,0,0,task,20000401,Own the Kunark Premium Edition.,0
+20000402,0,0,task,20000402,Own the Kunark Deluxe Edition.,0
+20001001,0,1,task,20001201,Complete Anthemion Armor,0
+20001001,1,2,task,20001202,Complete Apothic Armor,0
+20001001,10,11,task,20001211,Complete Rune Etched Armor,0
+20001001,11,12,task,20001212,Complete Shadow Rage Armor,0
+20001001,12,13,task,20001213,Complete Shiverback-hide Armor,0
+20001001,13,14,task,20001214,Complete Thorny Vine Armor,0
+20001001,14,15,task,20001215,Complete Umbral Armor,0
+20001001,15,16,task,20001216,Complete Valorium Armor,0
+20001001,16,17,task,20001217,Complete Vermiculated Armor,0
+20001001,17,18,task,20001218,Complete Woven Shadow Armor,0
+20001001,2,3,task,20001203,Complete Blighted Armor,0
+20001001,3,4,task,20001204,Complete Carmine Armor,0
+20001001,4,5,task,20001205,Complete Ethereal Mist Armor,0
+20001001,5,6,task,20001206,Complete Imbrued Armor,0
+20001001,6,7,task,20001207,Complete Indicolite Armor,0
+20001001,7,8,task,20001208,Complete Insidious Armor,0
+20001001,8,9,task,20001209,Complete Lustrous Russet Armor,0
+20001001,9,10,task,20001210,Complete Midnight Clad Armor,0
+20001002,0,1,task,20001002,Complete The Plane of Sky,0
+20001003,0,1,task,20001235,Complete Greenmist Armor,0
+20001003,1,2,task,20001236,Complete Legionnaire Scale Armor,0
+20001003,2,3,task,20001237,Complete Scaled Hierophant Armor,0
+20001004,0,1,task,20001238,Complete Cobalt Armor,0
+20001004,1,2,task,20001239,Complete Donal's Mourning Armor,0
+20001004,10,11,task,20001248,Complete Wrath Armor,0
+20001004,2,3,task,20001240,Complete Deepwater Armor,0
+20001004,3,4,task,20001241,Complete Tolan's Darkwood Armor,0
+20001004,4,5,task,20001242,Complete Blood Ember Armor,0
+20001004,5,6,task,20001243,Complete Elder Spiritist's Armor,0
+20001004,6,7,task,20001244,Complete Singing Steel Armor,0
+20001004,7,8,task,20001245,Complete Mrylokar's Armor,0
+20001004,8,9,task,20001246,Complete Jaundiced Bone Armor,0
+20001004,9,10,task,20001247,Complete Wild Lord's Armor,0
+20001005,0,1,task,20001249,Complete Bard Epic,0
+20001005,1,2,task,20001250,Complete Berserker Epic,0
+20001005,10,11,task,20001259,Complete Rogue Epic,0
+20001005,11,12,task,20001260,Complete Shadow Knight Epic,0
+20001005,12,13,task,20001261,Complete Shaman Epic,0
+20001005,13,14,task,20001262,Complete Warrior Epic,0
+20001005,14,15,task,20001263,Complete Wizard Epic,0
+20001005,15,16,task,20001264,Complete Beastlord Epic,0
+20001005,2,3,task,20001251,Complete Cleric Epic,0
+20001005,3,4,task,20001252,Complete Druid Epic,0
+20001005,4,5,task,20001253,Complete Enchanter Epic,0
+20001005,5,6,task,20001254,Complete Magician Epic,0
+20001005,6,7,task,20001255,Complete Monk Epic,0
+20001005,7,8,task,20001256,Complete Necromancer Epic,0
+20001005,8,9,task,20001257,Complete Paladin Epic,0
+20001005,9,10,task,20001258,Complete Ranger Epic,0
+20001006,0,1,task,20001301,Complete The Planes of Hate and Fear,0
+20001006,1,2,task,20001302,Complete The Plane of Sky,0
+20001007,0,1,task,20001303,Complete The Planes of Hate and Fear: Iksar,0
+20001007,1,2,task,20001304,Complete Kunark Class Armor,0
+20001007,2,3,task,20001305,Complete Class Epic Weapons,0
+20001101,0,1,task,20001101,Complete Anthemion Armor,0
+20001102,0,1,task,20001102,Complete Apothic Armor,0
+20001103,0,1,task,20001103,Complete Blighted Armor,0
+20001104,0,1,task,20001104,Complete Carmine Armor,0
+20001105,0,1,task,20001105,Complete Ethereal Mist Armor,0
+20001106,0,1,task,20001106,Complete Imbrued Armor,0
+20001107,0,1,task,20001107,Complete Indicolite Armor,0
+20001108,0,1,task,20001108,Complete Insidious Armor,0
+20001109,0,1,task,20001109,Complete Lustrous Russet Armor,0
+20001110,0,1,task,20001110,Complete Midnight Clad Armor,0
+20001111,0,1,task,20001111,Complete Rune Etched Armor,0
+20001112,0,1,task,20001112,Complete Shadow Rage Armor,0
+20001113,0,1,task,20001113,Complete Shiverback-hide Armor,0
+20001114,0,1,task,20001114,Complete Thorny Vine Armor,0
+20001115,0,1,task,20001115,Complete Umbral Armor,0
+20001116,0,1,task,20001116,Complete Valorium Armor,0
+20001117,0,1,task,20001117,Complete Vermiculated Armor,0
+20001118,0,1,task,20001118,Complete Woven Shadow Armor,0
+20001135,0,1,task,20001135,Complete Greenmist Armor,0
+20001136,0,1,task,20001136,Complete Legionnaire Scale Armor,0
+20001137,0,1,task,20001137,Complete Scaled Hierophant Armor,0
+20001138,0,1,task,20001138,Complete Cobalt Armor,0
+20001139,0,1,task,20001139,Complete Donal's Mourning Armor,0
+20001140,0,1,task,20001140,Complete Deepwater Armor,0
+20001141,0,1,task,20001141,Complete Tolan's Darkwood Armor,0
+20001142,0,1,task,20001142,Complete Blood Ember Armor,0
+20001143,0,1,task,20001143,Complete Elder Spiritist's Armor,0
+20001144,0,1,task,20001144,Complete Singing Steel Armor,0
+20001145,0,1,task,20001145,Complete Mrylokar's Armor,0
+20001146,0,1,task,20001146,Complete Jaundiced Bone Armor,0
+20001147,0,1,task,20001147,Complete Wild Lord's Armor,0
+20001148,0,1,task,20001148,Complete Wrath Armor,0
+20001149,0,1,task,20001149,Complete Bard Epic,0
+20001150,0,1,task,20001150,Complete Berserker Epic,0
+20001151,0,1,task,20001151,Complete Cleric Epic,0
+20001152,0,1,task,20001152,Complete Druid Epic,0
+20001153,0,1,task,20001153,Complete Enchanter Epic,0
+20001154,0,1,task,20001154,Complete Magician Epic,0
+20001155,0,1,task,20001155,Complete Monk Epic,0
+20001156,0,1,task,20001156,Complete Necromancer Epic,0
+20001157,0,1,task,20001157,Complete Paladin Epic,0
+20001158,0,1,task,20001158,Complete Ranger Epic,0
+20001159,0,1,task,20001159,Complete Rogue Epic,0
+20001160,0,1,task,20001160,Complete Shadow Knight Epic,0
+20001161,0,1,task,20001161,Complete Shaman Epic,0
+20001162,0,1,task,20001162,Complete Warrior Epic,0
+20001163,0,1,task,20001163,Complete Wizard Epic,0
+20001164,0,1,task,20001164,Complete Beastlord Epic,0
+200084,0,0,achievement,700,Visibility Requires Kunark,0
+200084,1,1,task,2001359,Conqueror of Chardok,0
+200084,2,3,task,2001305,Conqueror of Karnor's Castle,0
+200084,3,7,task,2001302,Conqueror of The Ruins of Sebilis,0
+200084,4,8,task,2001300,Conqueror of The Skyfire Mountains,0
+200084,5,9,task,2001304,Conqueror of Timorous Deep,0
+200084,6,10,task,2001306,Conqueror of Veeshan's Peak,0
+200085,0,0,achievement,700,Visibility Requires Kunark,0
+200085,1,1,task,2001009,Hunter of The Burning Wood,0
+200085,10,10,task,2001021,Hunter of The Howling Stones,0
+200085,11,11,task,2001010,Hunter of Kaesora,0
+200085,12,12,task,2001018,Hunter of Karnor's Castle,0
+200085,13,13,task,2001017,Hunter of Kurn's Tower,0
+200085,14,14,task,2001007,Hunter of Lake of Ill Omen,0
+200085,15,15,item,2001022,Hunter of The Mines of Nurga,0
+200085,16,16,task,2001011,Hunter of The Ruins of Sebilis,0
+200085,17,17,task,2001358,Hunter of The Swamp of No Hope,0
+200085,18,18,task,2001005,Hunter of The Temple of Droga,0
+200085,19,19,task,2001016,Hunter of Timorous Deep,0
+200085,2,2,task,2001019,Hunter of Chardok,0
+200085,20,20,task,2001015,Hunter of Trakanon's Teeth,0
+200085,21,21,task,2001023,Hunter of Veeshan's Peak,0
+200085,22,22,item,2001025,Hunter of Veksar,0
+200085,23,23,task,2001004,Hunter of The Warsliks Woods,0
+200085,3,3,item,2001026,Hunter of Chardok: The Halls of Betrayal,0
+200085,4,4,task,2001012,Hunter of The City of Mist,0
+200085,5,5,task,2001020,Hunter of The Crypt of Dalnir,0
+200085,6,6,task,2001008,Hunter of The Dreadlands,0
+200085,7,7,task,2001014,Hunter of The Emerald Jungle,0
+200085,8,8,task,2001003,Hunter of The Field of Bone,0
+200085,9,9,task,2001013,Hunter of Frontier Mountains,0
+200090,0,0,achievement,700,Visibility Requires Kunark,0
+200090,1,1,task,270730,Cabilis Traveler,0
+200090,10,10,task,270739,The Crypt of Dalnir Traveler,0
+200090,11,11,task,270740,The Swamp of No Hope Traveler,0
+200090,12,12,task,270741,Lake of Ill Omen Traveler,0
+200090,13,13,task,270742,The Dreadlands Traveler,0
+200090,14,14,task,270743,Karnor's Castle Traveler,0
+200090,15,15,task,270744,Frontier Mountains Traveler,0
+200090,16,16,task,270745,The Temple of Droga Traveler,0
+200090,17,17,task,270746,The Mines of Nurga Traveler,0
+200090,18,18,task,270747,The Burning Wood Traveler,0
+200090,19,19,task,270748,Chardok Traveler,0
+200090,2,2,item,270731,West Cabilis Traveler,0
+200090,20,20,task,270749,Chardok: The Halls of Betrayal Traveler,0
+200090,21,21,task,270750,The Howling Stones Traveler,0
+200090,22,22,task,270751,The Skyfire Mountains Traveler,0
+200090,23,23,task,270752,The Emerald Jungle Traveler,0
+200090,24,24,task,270753,The City of Mist Traveler,0
+200090,25,25,task,270754,Trakanon's Teeth Traveler,0
+200090,26,26,task,270755,The Ruins of Sebilis Traveler,0
+200090,27,27,task,270756,Veksar Traveler,0
+200090,28,28,task,270757,Veeshan's Peak Traveler,0
+200090,3,3,task,270732,Timorous Deep Traveler,0
+200090,4,4,task,270733,Tomar's Terrorfields Traveler,0
+200090,5,5,task,270734,The Overthere Traveler,0
+200090,6,6,task,270735,The Field of Bone Traveler,0
+200090,7,7,task,270736,Kurn's Tower Traveler,0
+200090,8,8,task,270737,Kaesora Traveler,0
+200090,9,9,task,270738,The Warsliks Woods Traveler,0
+20150,0,0,achievement,1303,Meet or Exceed the Class Requirement (Warrior),0
+20150,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20150,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20150,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20150,4,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+20150,5,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20150,6,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20150,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20150,8,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+20250,0,0,achievement,1304,Meet or Exceed the Class Requirement (Cleric),0
+20250,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20250,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20250,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20350,0,0,achievement,1305,Meet or Exceed the Class Requirement (Paladin),0
+20350,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20350,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20350,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20350,4,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20350,5,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20350,6,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20350,7,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+20450,0,0,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+20450,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20450,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20450,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20450,4,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+20450,5,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20450,6,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20450,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20450,8,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+20550,0,0,achievement,1307,Meet or Exceed the Class Requirement (ShadowKnight),0
+20550,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20550,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20550,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20550,4,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20550,5,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20550,6,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20550,7,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+20650,0,0,achievement,1308,Meet or Exceed the Class Requirement (Druid),0
+20650,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20650,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20650,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20750,0,0,achievement,1309,Meet or Exceed the Class Requirement (Monk),0
+20750,1,1,task,151150,Reach the maximum skill in Block at level 50.,0
+20750,2,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20750,3,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20750,4,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20750,5,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+20750,6,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20750,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20750,8,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+207800,0,0,achievement,700,Visibility Requires Kunark,0
+207800,1,1,task,270071,Visit The Field of Bone,0
+207880,0,0,achievement,700,Visibility Requires Kunark,0
+207880,1,1,task,2001032,Burynai Cutter,0
+207880,2,2,task,2001029,Carrion Queen,0
+207880,3,3,task,2001031,Iksar Dakoit,0
+207880,4,4,task,2001028,Scaled Prowler,0
+207880,5,5,task,2001030,Scourgetail Scorpion,0
+207900,0,0,achievement,700,Visibility Requires Kunark,0
+207900,1,1,task,270072,Visit The Warsliks Woods,0
+207980,0,0,achievement,700,Visibility Requires Kunark,0
+207980,1,1,task,2001035,Grachnist the Destroyer,0
+207980,2,2,task,2001033,Iksar Bandit Lord,0
+208100,0,0,achievement,700,Visibility Requires Kunark,0
+208100,1,1,task,270074,Visit The Temple of Droga,0
+208180,0,0,achievement,700,Visibility Requires Kunark,0
+208180,1,1,task,2001036,Chief RokGus,0
+208180,2,2,task,2001037,Soothsayer Dregzak,0
+208180,3,3,achievement,2001501,The Temple of Droga - Availability,0
+208300,0,0,achievement,700,Visibility Requires Kunark,0
+208300,1,1,task,270076,Visit The Swamp of No Hope,0
+208380,0,0,achievement,700,Visibility Requires Kunark,0
+208380,1,1,task,2001328,Blackbone,0
+208380,10,10,task,2001327,Deadeye,0
+208380,11,11,task,2001332,Dred,0
+208380,12,12,task,2001317,Dreesix Ghoultongue,0
+208380,13,13,task,2001349,Ebon Bloodrose,0
+208380,14,14,task,2001325,Fakraa the Forsaken,0
+208380,15,15,task,2001319,Fangor,0
+208380,16,16,task,2001326,Farik the Vile,0
+208380,17,17,task,2001322,Fisherman Grik,0
+208380,18,18,task,2001321,Frayk,0
+208380,19,19,task,2001316,Froszik the Impaler,0
+208380,2,2,task,2001341,Blackwing,0
+208380,20,20,task,2001337,Galeech,0
+208380,21,21,task,2001345,Gluttik,0
+208380,22,22,task,2001353,Gorge,0
+208380,23,23,task,2001335,Grimewurm,0
+208380,24,24,task,2001329,Grizshnok,0
+208380,25,25,task,2001347,Heartblood Fern,0
+208380,26,26,task,2001331,Horkak the Dead,0
+208380,27,27,task,2001340,Ichorspike,0
+208380,28,28,task,2001350,Old Hangman,0
+208380,29,29,task,2001342,Scalek,0
+208380,3,3,task,2001352,Bleeder,0
+208380,30,30,task,2001318,Soblohg,0
+208380,31,31,task,2001344,Thirgus,0
+208380,32,32,task,2001336,Torgis,0
+208380,33,33,task,2001320,Two Tails,0
+208380,34,34,task,2001338,Venomwing,0
+208380,35,35,task,2001323,Vissix,0
+208380,36,36,task,2001348,Weeping Mantrap,0
+208380,37,37,task,2001346,Woggir,0
+208380,38,38,task,2001324,Zagran the Mad,0
+208380,4,4,task,2001334,Bloodgorge,0
+208380,5,5,task,2001330,Bloodskull,0
+208380,6,6,task,2001339,Bloodvein,0
+208380,7,7,task,2001351,Bulsgor,0
+208380,8,8,task,2001343,Crackclaw,0
+208380,9,9,task,2001333,Crookspine,0
+208400,0,0,achievement,700,Visibility Requires Kunark,0
+208400,1,1,task,270077,Visit Tomar's Terrorfields,0
+20850,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+20850,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20850,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20850,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20850,4,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+20850,5,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20850,6,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20850,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+208500,0,0,achievement,700,Visibility Requires Kunark,0
+208500,1,1,task,270078,Visit Lake of Ill Omen,0
+208580,0,0,achievement,700,Visibility Requires Kunark,0
+208580,1,1,task,2001066,a lead explorer,0
+208600,0,0,achievement,700,Visibility Requires Kunark,0
+208600,1,1,task,270079,Visit The Dreadlands,0
+208680,0,0,achievement,700,Visibility Requires Kunark,0
+208680,1,1,task,2001067,a dread widow,0
+208680,2,2,task,2001068,a mountain giant patriarch,0
+208680,3,3,task,2001354,a ravishing drolvarg,0
+208680,4,4,task,2001069,wraithbone champion,0
+208700,0,0,achievement,700,Visibility Requires Kunark,0
+208700,1,1,task,270080,Visit The Burning Wood,0
+208780,0,0,achievement,700,Visibility Requires Kunark,0
+208780,1,1,task,2001071,Gorgul Paclock,0
+208780,2,2,task,2001073,Gullerback,0
+208780,3,3,task,2001070,Korasal Klyseer,0
+208780,4,4,task,2001072,Phurzikon,0
+208800,0,0,achievement,700,Visibility Requires Kunark,0
+208800,1,1,task,270081,Visit Kaesora,0
+208880,0,0,achievement,700,Visibility Requires Kunark,0
+208880,1,1,task,2001081,failed crypt raider,0
+208880,2,2,task,2001074,frenzied strathbone,0
+208880,3,3,task,2001077,hungered ravener,0
+208880,4,4,task,2001078,reaver of Xalgoz,0
+208880,5,5,task,2001076,spectral librarian,0
+208880,6,6,task,2001079,strathbone runelord,0
+208880,7,7,task,2001075,tortured librarian,0
+208880,8,8,task,2001080,Xalgoz,0
+208900,0,0,achievement,700,Visibility Requires Kunark,0
+208900,1,1,task,270082,Visit The Ruins of Sebilis,0
+208940,0,0,achievement,700,Visibility Requires Kunark,0
+208940,1,1,task,2001286,Trakanon,0
+208980,0,0,achievement,700,Visibility Requires Kunark,0
+208980,1,1,task,2001096,Arch Duke Latol,0
+208980,10,10,task,2001099,froglok armsman,0
+208980,11,11,task,2001098,froglok bartender,0
+208980,12,12,task,2001100,froglok chef,0
+208980,13,13,task,2001085,froglok commander,0
+208980,14,14,task,2001088,froglok ostiary,0
+208980,15,15,task,2001090,froglok pickler,0
+208980,16,16,task,2001102,froglok repairer,0
+208980,17,17,task,2001083,Gruplinort,0
+208980,18,18,task,2001095,Harbinger Freglor,0
+208980,19,19,task,2001093,Hierophant Prime Grekal,0
+208980,2,2,task,2001094,Baron Yosig,0
+208980,20,20,task,2001086,myconid spore king,0
+208980,21,21,task,2001082,a necrosis scarab,0
+208980,22,22,task,2001097,sebilite guardian,0
+208980,3,3,task,2001092,blood of chottal,0
+208980,4,4,task,2001084,Brogg,0
+208980,5,5,task,2001091,crypt caretaker,0
+208980,6,6,task,2001087,Emperor Chottal,0
+208980,7,7,task,2001089,frenzied pox scarab,0
+208980,8,8,task,2001103,Froggy,0
+208980,9,9,task,2001101,froglok armorer,0
+209000,0,0,achievement,700,Visibility Requires Kunark,0
+209000,1,1,task,270083,Visit The City of Mist,0
+209080,0,0,achievement,700,Visibility Requires Kunark,0
+209080,1,1,task,2001108,Dread Wraith,0
+209080,2,2,task,2001105,Gyrating Green Slime,0
+209080,3,3,task,2001104,Mighty Golem,0
+209080,4,4,task,2001107,Plaguebone Warlord,0
+209080,5,5,task,2001109,Ravenous War Bone Skeleton,0
+209080,6,6,task,2001110,Terror Wraith,0
+209080,7,7,task,2001106,Tzirathk,0
+209100,0,0,achievement,700,Visibility Requires Kunark,0
+209100,1,1,task,270084,Visit The Skyfire Mountains,0
+209140,0,0,achievement,700,Visibility Requires Kunark,0
+209140,1,1,task,2001299,Talendor,0
+209140,2,2,task,2001285,Gorenaire,0
+209140,3,3,task,2001287,Severilous,0
+209200,0,0,achievement,700,Visibility Requires Kunark,0
+209200,1,1,task,270085,Visit Frontier Mountains,0
+209280,0,0,achievement,700,Visibility Requires Kunark,0
+209280,1,1,task,2001114,a goblin bodyguard,0
+209280,2,2,task,2001111,a goblin fanatic,0
+209280,3,3,task,2001112,a goblin soothsayer,0
+209280,4,4,task,2001115,a goblin warder,0
+209280,5,5,task,2001113,a maddened Burynai,0
+209300,0,0,achievement,700,Visibility Requires Kunark,0
+209300,1,1,task,270086,Visit The Overthere,0
+209400,0,0,achievement,700,Visibility Requires Kunark,0
+209400,1,1,task,270087,Visit The Emerald Jungle,0
+209480,0,0,achievement,700,Visibility Requires Kunark,0
+209480,1,1,task,2001116,Spectral Soldier,0
+20950,0,0,achievement,1311,Meet or Exceed the Class Requirement (Rogue),0
+20950,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+20950,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+20950,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+20950,4,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+20950,5,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+20950,6,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+20950,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+20950,8,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+209500,0,0,achievement,700,Visibility Requires Kunark,0
+209500,1,1,task,270088,Visit Trakanon's Teeth,0
+209580,0,0,achievement,700,Visibility Requires Kunark,0
+209580,1,1,task,2001122,Bloodeye,0
+209580,10,10,task,2001117,Ebon lotus,0
+209580,11,11,task,2001367,Ffroaak,0
+209580,12,12,task,2001368,Flayhte,0
+209580,13,15,task,2001128,Hangman,0
+209580,14,16,task,2001126,Harbinger Dronik,0
+209580,15,17,task,2001369,Harbinger Josk,0
+209580,16,18,task,2001370,Hierophant Ixyl,0
+209580,17,19,task,2001129,Keeper Lasnik,0
+209580,18,20,task,2001371,Keeper Sepsis,0
+209580,19,21,task,2001130,Klok Denris,0
+209580,2,2,task,2001123,Champion Arlek,0
+209580,20,22,task,2001372,Knight Dragol,0
+209580,21,23,task,2001373,Master Fasliw,0
+209580,22,24,task,2001374,Oracle Froskil,0
+209580,23,25,task,2001119,Partisan Yinlen,0
+209580,24,26,task,2001120,Sigra,0
+209580,25,27,task,2001131,Silvermane,0
+209580,26,28,task,2001132,Squire Glik,0
+209580,27,29,task,2001375,Stonebeak,0
+209580,28,30,task,2001376,Throkkok,0
+209580,29,31,task,2001377,Thruke,0
+209580,3,3,task,2001133,Champion Thenrin,0
+209580,30,32,task,2001134,Titail Sinok,0
+209580,31,33,task,2001121,Trakanasaurus Rex,0
+209580,32,34,task,2001378,Vessel Fryn,0
+209580,4,4,task,2001363,Commander Sils,0
+209580,5,5,task,2001124,Crusader Zoglic,0
+209580,6,6,task,2001364,Doom,0
+209580,7,7,task,2001365,Dragontail,0
+209580,8,8,task,2001366,Dreadlord Dekir,0
+209580,9,9,task,2001125,Dreadlord Fanrik,0
+209600,0,0,achievement,700,Visibility Requires Kunark,0
+209600,1,1,task,270089,Visit Timorous Deep,0
+209640,0,0,achievement,700,Visibility Requires Kunark,0
+209640,1,1,task,2001288,Faydedar,0
+209680,0,0,achievement,700,Visibility Requires Kunark,0
+209680,1,7,task,2001141,Halara,0
+209680,2,8,task,2001142,Ugrak da Raider,0
+209700,0,0,achievement,700,Visibility Requires Kunark,0
+209700,1,1,task,270090,Visit Kurn's Tower,0
+209780,0,0,achievement,700,Visibility Requires Kunark,0
+209780,1,1,task,2001143,Bargynn,0
+209780,2,7,task,2001144,undead crusader,0
+210200,0,0,achievement,700,Visibility Requires Kunark,0
+210200,1,1,task,270094,Visit Karnor's Castle,0
+210240,0,0,achievement,700,Visibility Requires Kunark,0
+210240,1,1,task,2001289,Drusella Sathir,0
+210280,0,0,achievement,700,Visibility Requires Kunark,0
+210280,1,1,task,2001154,caller of Sathir,0
+210280,10,10,task,2001161,skeletal caretaker,0
+210280,11,11,task,2001155,skeletal scryer,0
+210280,12,12,task,2001152,skeletal warlord,0
+210280,13,13,task,2001163,spectral turnkey,0
+210280,14,14,task,2001159,undead jailer,0
+210280,2,2,task,2001158,Construct of Sathir,0
+210280,3,3,task,2001151,a drolvarg captain,0
+210280,4,4,task,2001162,a drolvarg warlord,0
+210280,5,5,task,2001164,Hangnail,0
+210280,6,6,task,2001160,Knight of Sathir,0
+210280,7,7,task,2001153,sentry of Sathir,0
+210280,8,8,task,2001156,skeletal berserker,0
+210280,9,9,task,2001157,skeletal captain,0
+210300,0,0,achievement,700,Visibility Requires Kunark,0
+210300,1,1,task,270095,Visit Chardok,0
+210340,0,0,achievement,700,Visibility Requires Kunark,0
+210340,1,1,task,2001360,Overking Bathezid,0
+210340,2,2,task,2001362,Prince Selrach Di`Zok,0
+210340,3,3,task,2001361,Queen Velazu Di`Zok,0
+210380,0,0,achievement,700,Visibility Requires Kunark,0
+210380,1,1,task,2001189,an Alchemist`s Acolyte,0
+210380,10,10,task,2001188,Grand Herbalist Mak`ha,0
+210380,11,11,task,2001166,Grand Lorekeeper Kino Shai`din,0
+210380,12,12,task,2001176,Grave Master Zo`lun,0
+210380,13,13,task,2001180,An Iksar Trustee,0
+210380,14,14,task,2001175,an Imperial Gravemaster,0
+210380,15,15,task,2001173,Interrogator Gi`mok,0
+210380,16,16,task,2001187,Kennel Master Al`ele,0
+210380,17,17,task,2001174,Korucust`s Courier,0
+210380,18,18,task,2001165,Loremaster Piza`tak,0
+210380,19,19,task,2001171,Observer Aq`touz,0
+210380,2,2,task,2001172,Arch Inspector Nibi`zi,0
+210380,20,20,task,2001184,Overseer Dal`guur,0
+210380,21,21,task,2001182,Sarnak Collective Auditor,0
+210380,22,22,task,2001167,a Security Advisor,0
+210380,23,23,task,2001185,Underboss Myli`ki,0
+210380,24,24,task,2001178,Watch Captain Hir`roul,0
+210380,25,25,task,2001170,Watch Sergeant Riz`oul,0
+210380,26,26,task,2001190,a Wizened Herb Collector,0
+210380,3,3,task,2001177,Battle Master Ska`tu,0
+210380,4,4,task,2001168,The Bridge Keeper,0
+210380,5,5,task,2001169,Captain Di`ouz,0
+210380,6,6,task,2001186,Deathfang,0
+210380,7,7,task,2001181,Drill Master Dih`roul,0
+210380,8,8,task,2001183,Foreman Ku`lul,0
+210380,9,9,task,2001179,Foreman Mirt`akk,0
+210400,0,0,achievement,700,Visibility Requires Kunark,0
+210400,1,1,task,270096,Visit The Crypt of Dalnir,0
+210480,0,0,achievement,700,Visibility Requires Kunark,0
+210480,1,1,task,2001191,a coerced crusader,0
+210480,10,10,task,2001199,a wry kly imprecator,0
+210480,2,2,task,2001193,a coerced penkeeper,0
+210480,3,3,task,2001195,a coerced revenant,0
+210480,4,4,task,2001200,The Kly,0
+210480,5,5,task,2001192,lumpy goo,0
+210480,6,6,task,2001197,a shy kly imprecator,0
+210480,7,7,task,2001198,a sly kly imprecator,0
+210480,8,8,task,2001196,a spectral crusader,0
+210480,9,9,task,2001194,an undead blacksmith,0
+21050,0,0,achievement,1312,Meet or Exceed the Class Requirement (Shaman),0
+21050,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21050,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21050,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+210500,0,0,achievement,700,Visibility Requires Kunark,0
+210500,1,1,task,270097,Visit The Howling Stones,0
+210580,0,0,achievement,700,Visibility Requires Kunark,0
+210580,1,1,task,2001204,The Crypt Devourer,0
+210580,10,10,task,2001209,Reanimated Plaguebone,0
+210580,11,11,task,2001201,Sentient Bile,0
+210580,12,12,task,2001214,Skeletal Procurator,0
+210580,13,13,task,2001206,The Skeleton Sepulcher,0
+210580,14,14,task,2001202,The Spectre Sepulcher,0
+210580,15,15,task,2001216,The Spectre Spiritualist,0
+210580,16,16,task,2001215,The Undertaker Lord,0
+210580,2,2,task,2001211,The Crypt Excavator,0
+210580,3,3,task,2001208,The Crypt Feaster,0
+210580,4,4,task,2001213,The Crypt Keeper,0
+210580,5,5,task,2001207,The Crypt Spectre,0
+210580,6,6,task,2001205,Embalming Fluid,0
+210580,7,7,task,2001203,The Golem Master,0
+210580,8,8,task,2001210,Howling Spectre,0
+210580,9,9,task,2001212,Mortiferous Protector,0
+210600,0,0,achievement,700,Visibility Requires Kunark,0
+210600,1,1,task,270098,Visit Cabilis,0
+210700,0,0,achievement,700,Visibility Requires Kunark,0
+210700,1,1,task,270099,Visit The Mines of Nurga,0
+210800,0,0,achievement,700,Visibility Requires Kunark,0
+210800,1,1,task,270100,Visit Veeshan's Peak,0
+210840,0,0,achievement,700,Visibility Requires Kunark,0
+210840,1,1,task,2001291,Hoshkar,0
+210840,2,2,task,2001292,Nexona,0
+210840,3,3,task,2001293,Phara Dar,0
+210840,4,4,task,2001381,Commander Grimsnarl,0
+210840,5,5,task,2001382,Venril's Left Hand,0
+210840,6,6,task,2001383,Venril Sathir,0
+210840,7,7,task,2001384,Drolvarg Looters,0
+210880,0,0,achievement,700,Visibility Requires Kunark,0
+210880,1,1,task,2001242,an ancient racnar,0
+210880,10,10,task,2001241,a savage racnar,0
+210880,11,11,achievement,2001503,Veeshan's Peak - Availability,0
+210880,2,2,task,2001244,a cruel racnar,0
+210880,3,3,task,2001236,a dangerous lava drake,0
+210880,4,4,task,2001235,a deadly lava drake,0
+210880,5,5,task,2001239,an enraged guardian wurm,0
+210880,6,6,task,2001243,a feral racnar,0
+210880,7,7,task,2001240,a frenzied guardian wurm,0
+210880,8,8,task,2001238,a furious guardian wurm,0
+210880,9,9,task,2001237,a malicious lava drake,0
+210900,0,0,achievement,700,Visibility Requires Kunark,0
+210900,1,1,task,270101,Visit Veksar,0
+210980,0,0,achievement,700,Visibility Requires Kunark,0
+210980,1,1,achievement,2001502,Veksar - Availability,0
+210980,10,10,task,2001273,an Iksar behemoth,0
+210980,11,11,task,2001268,an Iksar highborn,0
+210980,12,12,task,2001265,a Kylong crusader,0
+210980,13,13,task,2001266,a Kylong lich,0
+210980,14,14,task,2001253,Lord Sasil,0
+210980,15,15,task,2001259,Luminary Salox,0
+210980,16,16,task,2001274,a plagued slave,0
+210980,17,17,task,2001267,remains of Sythrax,0
+210980,18,18,task,2001271,a rotting shopkeeper,0
+210980,19,19,task,2001263,a sad slave,0
+210980,2,2,task,2001270,a bloodgill soothsayer,0
+210980,20,20,task,2001261,Trooper Muruk,0
+210980,21,21,task,2001264,an undead chef,0
+210980,22,22,task,2001275,an undead thief,0
+210980,23,23,task,2001272,an undying blacksmith,0
+210980,24,24,task,2001256,Warlock Dirloz,0
+210980,25,25,task,2001258,Warlock Gurag,0
+210980,3,3,task,2001269,a bloodgill warlord,0
+210980,4,4,task,2001260,Brother Eruk,0
+210980,5,5,task,2001252,Champion Kamak,0
+210980,6,6,task,2001262,a decaying slavemaster,0
+210980,7,7,task,2001255,Feral Lord Gulok,0
+210980,8,8,task,2001254,Hierophant Ginai,0
+210980,9,9,task,2001257,Hierophant Vradik,0
+21150,0,0,achievement,1313,Meet or Exceed the Class Requirement (Necromancer),0
+21150,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21150,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21150,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21250,0,0,achievement,1314,Meet or Exceed the Class Requirement (Wizard),0
+21250,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21250,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21250,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21350,0,0,achievement,1315,Meet or Exceed the Class Requirement (Magician),0
+21350,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21350,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21350,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21450,0,0,achievement,1316,Meet or Exceed the Class Requirement (Enchanter),0
+21450,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21450,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21450,3,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21550,0,0,achievement,1317,Meet or Exceed the Class Requirement (Beastlord),0
+21550,1,1,task,151150,Reach the maximum skill in Block at level 50.,0
+21550,2,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21550,3,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21550,4,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+21550,5,5,task,152250,Reach the maximum skill in Dual Wield at level 50.,0
+21550,6,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21550,7,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+21650,0,0,achievement,1318,Meet or Exceed the Class Requirement (Berserker),0
+21650,1,2,task,151550,Reach the maximum skill in Defense at level 50.,0
+21650,2,3,task,151950,Reach the maximum skill in Dodge at level 50.,0
+21650,3,4,task,152050,Reach the maximum skill in Double Attack at level 50.,0
+21650,4,6,task,153350,Reach the maximum skill in Offense at level 50.,0
+21650,5,7,task,153450,Reach the maximum skill in Parry at level 50.,0
+21650,6,8,task,153750,Reach the maximum skill in Riposte at level 50.,0
+21650,7,9,task,157650,Reach the maximum skill in Triple Attack at level 50.,0
+227700,0,0,achievement,700,Visibility Requires Kunark,0
+227700,1,1,task,270230,Visit Chardok: The Halls of Betrayal,0
+227780,0,0,achievement,700,Visibility Requires Kunark,0
+227780,1,1,achievement,2001502,Chardok: Halls of Betrayal - Availability,0
+227780,10,10,task,2001356,Valinion Viz`Daron,0
+227780,2,2,task,2001357,Brodisek Ashkansek,0
+227780,3,3,task,2001355,Krizznot Bonewalker,0
+227780,4,4,task,2001276,a rabid chokidai biter,0
+227780,5,5,task,2001277,a rabid chokidai bleeder,0
+227780,6,6,task,2001278,a rabid chokidai ripper,0
+227780,7,7,task,2001279,Sarnak Armorer,0
+227780,8,8,task,2001281,Sarnak Champion,0
+227780,9,9,task,2001280,Sarnak Weaponsmith,0
+25,0,1,task,25,Reach Level 25,0
+25,1,2,achievement,1625,Meet or Exceed the Level Cap (25),0
+250880,0,0,achievement,700,Visibility Requires Kunark,0
+250880,1,1,achievement,2001504,Veeshan's Peak (Enhanced) - Availability,0
+250880,2,2,task,2001247,Blood-Thirsty Racnar,0
+250880,3,3,task,2001248,Elder Ekron,0
+250880,4,4,task,2001249,Kluzen the Protector,0
+250880,5,5,task,2001246,Magma Basilisk,0
+250880,6,6,task,2001250,Milyex Vioren,0
+250880,7,7,task,2001251,Qunard Ashenclaw,0
+250880,8,8,task,2001245,Travenro the Skygazer,0
+258180,0,0,achievement,700,Visibility Requires Kunark,0
+258180,1,1,achievement,2001502,The Temple of Droga (Enhanced) - Availability,0
+258180,10,10,task,2001061,Dirt Defender Gropp,0
+258180,11,11,task,2001057,Dust Hoodlum Heaprit,0
+258180,12,12,task,2001043,Earth Mystic Gedak,0
+258180,13,13,task,2001059,Earth Seer Gamolk,0
+258180,14,14,task,2001053,a fierce drogan spider,0
+258180,15,15,task,2001062,Flame Adept Verdalix,0
+258180,16,16,task,2001054,Flame Master Japal,0
+258180,17,17,task,2001048,Ice Adept Amozik,0
+258180,18,18,task,2001056,Ice Master Cialin,0
+258180,19,19,task,2001060,Jailor Maufan,0
+258180,2,2,task,2001064,Blood Ritualist Taprom,0
+258180,20,20,task,2001058,King Dronan,0
+258180,21,21,task,2001038,Magic Adept Xabok,0
+258180,22,22,task,2001063,Moss Knight Yortal,0
+258180,23,23,task,2001052,Rock Sneak Nrillip,0
+258180,24,24,task,2001046,a savage drogan spider,0
+258180,25,25,task,2001065,Slinker Ukul,0
+258180,26,26,task,2001050,Stalag Trooper Biamas,0
+258180,27,27,task,2001041,Stone Crook Piklo,0
+258180,28,28,task,2001049,Stone Seer Kaigek,0
+258180,29,29,task,2001042,Whip Cracker Krazzim,0
+258180,3,3,task,2001040,Bone Caller Nathid,0
+258180,4,4,task,2001055,Bone Caster Fizzik,0
+258180,5,5,task,2001044,Bone Knight Runri,0
+258180,6,6,task,2001039,Bone Trooper Grolin,0
+258180,7,7,task,2001047,Cave Guardian Prehtil,0
+258180,8,8,task,2001051,Death Ritualist Stromik,0
+258180,9,9,task,2001045,Dirt Criminal Vakov,0
+2600,0,0,achievement,260004,Display Taks - Must have completed an epic achievement.,0
+2600,1,1,task,260000,Lady Carolline of Thex in Felwithe - An Epic Request,0
+2600,2,2,item,260001,Earn the right to request ornamentations of your epic 1.0.,0
+2600,3,3,item,260002,Earn the right to request ornamentations of your epic 1.5 and 2.0.,0
+2601,0,0,achievement,1303,Display Class Requirement (Warrior),0
+2601,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2601,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2601,3,3,unknown,260003,Flawless Combatant,0
+2601,4,4,task,260003,Claim 'The Lion' as your own,0
+2602,0,0,achievement,1304,Display Class Requirement (Cleric),0
+2602,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2602,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2602,3,3,unknown,260003,Devout Empathy,0
+2602,4,4,task,260003,Claim 'Light' as your own,0
+2603,0,0,achievement,1305,Display Class Requirement (Paladin),0
+2603,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2603,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2603,3,3,unknown,260003,Holy Resourcefulness,0
+2603,4,4,task,260003,Claim 'Dawn' as your own,0
+2604,0,0,achievement,1306,Display Class Requirement (Ranger),0
+2604,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2604,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2604,3,3,unknown,260003,Studious Seeker,0
+2604,4,4,task,260003,Claim 'The Wind' as your own,0
+2605,0,0,achievement,1307,Display Class Requirement (Shadowknight),0
+2605,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2605,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2605,3,3,unknown,260003,Darkness' Paragon,0
+2605,4,4,task,260003,Claim 'Hatred' as your own,0
+2606,0,0,achievement,1308,Display Class Requirement (Druid),0
+2606,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2606,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2606,3,3,unknown,260003,Nature's Friend,0
+2606,4,4,task,260003,Claim 'The Unkempt' as your own,0
+2607,0,0,achievement,1309,Display Class Requirement (Monk),0
+2607,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2607,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2607,3,3,unknown,260003,Remain Calm,0
+2607,4,4,task,260003,Claim 'Tranquility' as your own,0
+260780,0,0,achievement,700,Visibility Requires Kunark,0
+260780,1,1,achievement,2001502,The Mines of Nurga - Availability,0
+260780,10,10,task,2001230,Overseer Henxsa,0
+260780,11,11,task,2001231,Overseer Malam,0
+260780,12,12,task,2001221,Slave Keeper Davirg,0
+260780,13,13,task,2001234,Spirit Chanter Bibodik,0
+260780,14,14,task,2001219,Spirit Weaver Tramix,0
+260780,15,15,task,2001224,Stabber Remmy,0
+260780,16,16,task,2001226,Taskmaster Crizz,0
+260780,17,17,task,2001227,Taskmaster Huflam,0
+260780,18,18,task,2001222,Traitor Efuin,0
+260780,19,19,task,2001217,Tribal Elder,0
+260780,2,2,task,2001229,Blackguard Thabis,0
+260780,3,3,task,2001225,a blood thirsty mine rat,0
+260780,4,4,task,2001228,Death Caller Joepla,0
+260780,5,5,task,2001233,Death Knight Donkot,0
+260780,6,6,task,2001232,Flame Chanter Breplish,0
+260780,7,7,task,2001223,Frost Caller Ollikaz,0
+260780,8,8,task,2001220,Life Drinker Krador,0
+260780,9,9,task,2001218,Miner Gribok,0
+2608,0,0,achievement,1310,Display Class Requirement (Bard),0
+2608,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2608,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2608,3,3,unknown,260003,Perfect Pitch,0
+2608,4,4,task,260003,Claim 'Song' as your own,0
+2609,0,0,achievement,1311,Display Class Requirement (Rogue),0
+2609,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2609,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2609,3,3,unknown,260003,Ridiculously Funny,0
+2609,4,4,task,260003,Claim 'Night' as your own,0
+2610,0,0,achievement,1312,Display Class Requirement (Shaman),0
+2610,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2610,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2610,3,3,unknown,260003,Take Flight,0
+2610,4,4,task,260003,Claim 'Destiny' as your own,0
+2611,0,0,achievement,1313,Display Class Requirement (Necromancer),0
+2611,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2611,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2611,3,3,unknown,260003,Flawless Runes,0
+2611,4,4,task,260003,Claim 'Blight' as your own,0
+2612,0,0,achievement,1314,Display Class Requirement (Wizard),0
+2612,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2612,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2612,3,3,unknown,260003,Interesting Guests,0
+2612,4,4,task,260003,Claim 'The Dragon' as your own,0
+2613,0,0,achievement,1315,Display Class Requirement (Magician),0
+2613,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2613,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2613,3,3,unknown,260003,Creative Conjurer,0
+2613,4,4,task,260003,Claim 'Confluence' as your own,0
+2614,0,0,achievement,1316,Display Class Requirement (Enchanter),0
+2614,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2614,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2614,3,3,unknown,260003,Returned Gift,0
+2614,4,4,task,260003,Claim 'Vision' as your own,0
+2615,0,0,achievement,1317,Display Class Requirement (Beastlord),0
+2615,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2615,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2615,3,3,unknown,260003,Ritual Remnants,0
+2615,4,4,task,260003,Claim 'The Warder' as your own,0
+2616,0,0,achievement,1318,Display Class Requirement (Berserker),0
+2616,1,1,achievement,260001,Display Requirement (Epic Request 1.0),0
+2616,2,2,achievement,260002,Display Requirement (Epic Request 1.5 / 2.0),0
+2616,3,3,unknown,260003,Undeterrable Wayfarer,0
+2616,4,4,task,260003,Claim 'The Fury' as your own,0
+30,0,1,task,30,Reach Level 30,0
+30,1,2,achievement,1630,Meet or Exceed the Level Cap (30),0
+300050,0,0,achievement,701,Visibility Requires Velious,0
+300050,1,1,task,270711,The Iceclad Ocean Traveler,0
+300050,10,10,task,270720,The Wakening Land Traveler,0
+300050,11,11,task,270721,Skyshrine Traveler,0
+300050,12,12,task,270722,Cobalt Scar Traveler,0
+300050,13,13,task,270723,Siren's Grotto Traveler,0
+300050,14,14,task,270724,The Western Wastes Traveler,0
+300050,15,15,task,270725,Dragon Necropolis Traveler,0
+300050,16,16,task,270726,The Temple of Veeshan Traveler,0
+300050,17,17,task,270727,The Plane of Mischief Traveler,0
+300050,18,18,task,270728,The Plane of Growth Traveler,0
+300050,19,19,task,270729,The Sleeper's Tomb Traveler,0
+300050,2,2,task,270712,The Tower of Frozen Shadow Traveler,0
+300050,3,3,task,270713,Eastern Wastes Traveler,0
+300050,4,4,task,270714,The Crystal Caverns Traveler,0
+300050,5,5,task,270715,The Great Divide Traveler,0
+300050,6,6,task,270716,The City of Thurgadin Traveler,0
+300050,7,7,task,270717,Icewell Keep Traveler,0
+300050,8,8,task,270718,Velketor's Labyrinth Traveler,0
+300050,9,9,task,270719,Kael Drakkel Traveler,0
+300080,0,0,achievement,701,Visibility Requires Velious,0
+300080,1,1,task,3000275,Hunter of Cobalt Scar,0
+300080,10,10,task,3000014,Hunter of Siren's Grotto,0
+300080,11,11,task,3000016,Hunter of Skyshrine,0
+300080,12,12,task,3000017,Hunter of The Sleeper's Tomb,0
+300080,13,13,task,3000005,Hunter of The Tower of Frozen Shadow,0
+300080,14,14,task,3000006,Hunter of Velketor's Labyrinth,0
+300080,15,15,task,3000010,Hunter of The Wakening Land,0
+300080,16,16,task,3000011,Hunter of The Western Wastes,0
+300080,2,2,task,3000012,Hunter of The Crystal Caverns,0
+300080,3,3,task,3000013,Hunter of Dragon Necropolis,0
+300080,4,4,task,3000008,Hunter of Eastern Wastes,0
+300080,5,5,task,3000009,Hunter of The Great Divide,0
+300080,6,6,task,3000004,Hunter of The Iceclad Ocean,0
+300080,7,7,task,3000015,Hunter of Icewell Keep,0
+300080,8,8,task,3000007,Hunter of Kael Drakkel,0
+300080,9,9,item,3000018,Hunter of The Plane of Mischief,0
+300084,0,0,achievement,701,Visibility Requires Velious,0
+300084,1,1,task,3000347,Conqueror of Cobalt Scar,0
+300084,10,10,task,3000255,Conqueror of The Temple of Veeshan,0
+300084,11,11,task,3000256,Conqueror of The Wakening Land,0
+300084,12,12,task,3000257,Conqueror of The Western Wastes,0
+300084,2,2,task,3000248,Conqueror of Dragon Necropolis,0
+300084,3,3,task,3000346,Conqueror of The Iceclad Ocean,0
+300084,4,4,task,3000249,Conqueror of Icewell Keep,0
+300084,5,5,task,3000250,Conqueror of Kael Drakkel,0
+300084,6,6,task,3000251,Conqueror of Skyshrine,0
+300084,7,7,task,3000252,Conqueror of The Great Divide,0
+300084,8,8,task,3000253,Conqueror of The Plane of Growth,0
+300084,9,9,task,3000254,Conqueror of The Sleeper's Tomb,0
+30850,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+30850,1,1,task,151250,Reach the maximum skill in Brass Instruments at level 50.,0
+30850,2,2,task,157050,Reach the maximum skill in Percussion Instruments at level 50.,0
+30850,3,3,task,154150,Reach the maximum skill in Singing at level 50.,0
+30850,4,4,task,154950,Reach the maximum skill in Stringed Instruments at level 50.,0
+30850,5,5,task,155450,Reach the maximum skill in Wind Instruments at level 50.,0
+311000,0,0,achievement,701,Visibility Requires Velious,0
+311000,1,1,task,270102,Visit The Iceclad Ocean,0
+311040,0,0,achievement,701,Visibility Requires Velious,0
+311040,1,1,task,3000319,Lodizal,0
+311080,0,0,achievement,701,Visibility Requires Velious,0
+311080,1,1,task,3000025,dire wolf stalker,0
+311080,2,2,task,3000026,elder spearguard,0
+311080,3,3,task,3000260,Midnight,0
+311080,4,4,task,3000024,pulsating icestorm,0
+311100,0,0,achievement,701,Visibility Requires Velious,0
+311100,1,1,task,270103,Visit The Tower of Frozen Shadow,0
+311180,0,0,achievement,701,Visibility Requires Velious,0
+311180,1,1,task,3000035,Amontehepna,0
+311180,10,10,task,3000033,Narmak Berreka,0
+311180,11,11,task,3000353,Tserrina Syl`Tor,0
+311180,12,12,task,3000355,Vhal Sera,0
+311180,13,13,task,3000027,Xalgoti,0
+311180,14,14,task,3000028,Zorglim the Dead,0
+311180,2,2,task,3000029,an angry chef,0
+311180,3,3,task,3000351,an angry librarian,0
+311180,4,4,task,3000349,Cara Omica,0
+311180,5,5,task,3000350,an enraged relative,0
+311180,6,6,task,3000352,an enraged shadow beast,0
+311180,7,7,task,3000030,The Head Usher,0
+311180,8,8,task,3000354,a large undead gnoll,0
+311180,9,9,task,3000034,maggot infested flesh,0
+311200,0,0,achievement,701,Visibility Requires Velious,0
+311200,1,1,task,270104,Visit Velketor's Labyrinth,0
+311240,0,0,achievement,701,Visibility Requires Velious,0
+311240,1,1,task,3000321,Crystal Guardian,0
+311240,2,2,task,3000320,Lord Doljonijiarnimorinar,0
+311240,3,3,task,3000215,Velketor the Sorcerer,0
+311280,0,0,achievement,701,Visibility Requires Velious,0
+311280,1,1,task,3000042,The Brood Master,0
+311280,10,10,task,3000060,a Frenzied Velium Broodling,0
+311280,11,11,task,3000059,a Frenzied Velium Stalker,0
+311280,12,12,task,3000068,a frosty gargoyle watcher,0
+311280,13,13,task,3000067,a frozen gargoyle master,0
+311280,14,14,task,3000044,Gregendek Icepaw,0
+311280,15,15,task,3000064,an Icepaw berserker,0
+311280,16,16,task,3000063,an Icepaw warlord,0
+311280,17,17,task,3000045,Jelek Icepaw,0
+311280,18,18,task,3000048,Kalik Icepaw,0
+311280,19,19,task,3000054,Keljemor,0
+311280,2,2,task,3000041,The Brood Mother,0
+311280,20,20,task,3000043,Khelkar Icepaw,0
+311280,21,21,task,3000052,Laryk Icepaw,0
+311280,22,22,task,3000055,Leljemor,0
+311280,23,23,task,3000049,Marlek Icepaw,0
+311280,24,24,task,3000056,Meljemor,0
+311280,25,25,task,3000039,Rijoely,0
+311280,26,26,task,3000053,Rowwek Icepaw,0
+311280,27,27,task,3000066,a terrible crystal shard,0
+311280,28,28,task,3000040,Tijoely,0
+311280,29,29,task,3000046,Tpos Icepaw,0
+311280,3,3,task,3000036,Crystal Eyes,0
+311280,30,30,task,3000051,Ular Icepaw,0
+311280,31,31,task,3000037,Velketor`s Experiment Lena,0
+311280,32,32,task,3000038,Velketor`s Experiment Uzah,0
+311280,33,33,task,3000050,Venar Icepaw,0
+311280,4,4,task,3000062,a deadly blizzard hunter,0
+311280,5,5,task,3000065,a deathly shard spectre,0
+311280,6,6,task,3000047,Errkak Icepaw,0
+311280,7,7,task,3000057,Failed Experiment Beza,0
+311280,8,8,task,3000058,Failed Experiment Izah,0
+311280,9,9,task,3000061,a fierce blizzard hunter,0
+311300,0,0,achievement,701,Visibility Requires Velious,0
+311300,1,1,task,270105,Visit Kael Drakkel,0
+311340,0,0,achievement,701,Visibility Requires Velious,0
+311340,1,1,task,3000201,The Avatar of War,0
+311340,2,2,task,3000204,Derakor the Vindicator,0
+311340,3,3,task,3000194,King Tormax,0
+311380,0,0,achievement,701,Visibility Requires Velious,0
+311380,1,1,task,3000084,Bjoskhua Blackfist,0
+311380,10,11,task,3000070,Kyenka,0
+311380,11,12,task,3000085,Nojas Blackfist,0
+311380,12,13,task,3000087,Reivaj the Battlerager,0
+311380,13,14,task,3000073,Semkak Prophet of Vallon,0
+311380,14,15,task,3000088,Slaggak the Trainer,0
+311380,15,16,task,3000080,a Storm Giant Warlord,0
+311380,16,17,task,3000086,Tuuak,0
+311380,17,18,task,3000075,Vealok the Angry,0
+311380,18,19,task,3000082,Vorken Iceshard,0
+311380,19,20,task,3000069,Yetarr,0
+311380,2,2,task,3000076,Bjrakor the Cold,0
+311380,3,3,task,3000071,Captain Bvellos,0
+311380,4,4,task,3000083,Clrakk Blackfist,0
+311380,5,5,task,3000079,Dlammaz Stormslayer,0
+311380,6,6,task,3000074,Gkrean Prophet of Tallon,0
+311380,7,7,task,3000078,Gleed Dragonhunter,0
+311380,8,9,task,3000081,Klaggan Iceshard,0
+311380,9,10,task,3000077,Korakaz,0
+311400,0,0,achievement,701,Visibility Requires Velious,0
+311400,1,1,task,270106,Visit Skyshrine,0
+311440,0,0,achievement,701,Visibility Requires Velious,0
+311440,1,1,task,3000343,Charayan the Crusader,0
+311440,2,2,task,3000341,Grendish the Crusader,0
+311440,3,3,task,3000340,Jortreva the Crusader,0
+311440,4,4,task,3000195,Lord Yelinak,0
+311440,5,5,task,3000342,Susarrak the Crusader,0
+311500,0,0,achievement,701,Visibility Requires Velious,0
+311500,1,1,task,270107,Visit The City of Thurgadin,0
+311600,0,0,achievement,701,Visibility Requires Velious,0
+311600,1,1,task,270108,Visit Eastern Wastes,0
+311680,0,0,achievement,701,Visibility Requires Velious,0
+311680,1,1,task,3000091,Chief Ry`Gorr,0
+311680,2,2,task,3000089,Firbrand the Black,0
+311680,3,3,task,3000090,a Ry`Gorr minstrel,0
+311680,4,4,task,3000092,Warden Bruke,0
+311700,0,0,achievement,701,Visibility Requires Velious,0
+311700,1,1,task,270109,Visit Cobalt Scar,0
+311740,0,0,achievement,701,Visibility Requires Velious,0
+311740,1,1,task,3000322,Kelorek`Dar,0
+311780,0,0,achievement,701,Visibility Requires Velious,0
+311780,1,1,task,3000261,Azureake,0
+311780,2,2,task,3000263,a bulthar herdleader,0
+311780,3,3,task,3000262,Yvolcarn,0
+311800,0,0,achievement,701,Visibility Requires Velious,0
+311800,1,1,task,270110,Visit The Great Divide,0
+311840,0,0,achievement,701,Visibility Requires Velious,0
+311840,1,1,task,3000203,Narandi the Wretched,0
+311840,2,2,task,3000323,Taskmaster Abyott,0
+311880,0,0,achievement,701,Visibility Requires Velious,0
+311880,1,1,task,3000096,Coldain War Wolf,0
+311880,2,2,task,3000095,Drakkel Blood Wolf,0
+311880,3,3,task,3000094,Gorul Longshanks,0
+311880,4,4,task,3000098,Icetooth,0
+311880,5,5,task,3000093,Shardtooth,0
+311880,6,6,task,3000097,Yaka Razorhoof,0
+311900,0,0,achievement,701,Visibility Requires Velious,0
+311900,1,1,task,270111,Visit The Wakening Land,0
+311940,0,0,achievement,701,Visibility Requires Velious,0
+311940,1,1,task,3000202,Wuoshi,0
+311980,0,0,achievement,701,Visibility Requires Velious,0
+311980,1,1,task,3000267,an elder holgresh,0
+311980,2,2,task,3000099,Grand Vizier Poolakacha`tei,0
+311980,3,3,task,3000100,a holgresh raider,0
+311980,4,4,task,3000266,Lord Gossimerwind,0
+311980,5,5,task,3000265,Lord Prismwing,0
+311980,6,6,task,3000264,Rapticor,0
+312000,0,0,achievement,701,Visibility Requires Velious,0
+312000,1,1,task,270112,Visit The Western Wastes,0
+312040,0,0,achievement,701,Visibility Requires Velious,0
+312040,1,1,task,3000276,Amcilla,0
+312040,10,10,task,3000285,Draazak,0
+312040,11,11,task,3000286,Entariz,0
+312040,12,12,task,3000287,Esorpa of the Ring,0
+312040,13,13,task,3000288,Gafala,0
+312040,14,14,task,3000289,Gangel,0
+312040,15,15,task,3000290,Glati,0
+312040,16,16,task,3000246,Harla Dar,0
+312040,17,17,task,3000291,Hechaeva,0
+312040,18,18,task,3000292,Honvar,0
+312040,19,19,task,3000293,Ionat,0
+312040,2,2,task,3000277,Atpaev,0
+312040,20,20,task,3000294,Jen Sapara,0
+312040,21,21,task,3000295,Jerigozia,0
+312040,22,22,task,3000296,Kar Sapara,0
+312040,23,23,task,3000297,Karkona,0
+312040,24,24,task,3000245,Klandicar,0
+312040,25,25,task,3000298,Linbrak,0
+312040,26,26,task,3000299,Makala,0
+312040,27,27,task,3000300,Mav Sapara,0
+312040,28,28,task,3000301,Mazi,0
+312040,29,30,task,3000104,Mraaka,0
+312040,3,3,task,3000278,Ayillish,0
+312040,30,31,task,3000303,Myga,0
+312040,31,32,task,3000304,Neordla,0
+312040,32,33,task,3000305,Nintal,0
+312040,33,34,task,3000306,Onava,0
+312040,34,35,task,3000307,Pantrilla,0
+312040,35,36,task,3000308,Quoza,0
+312040,36,37,task,3000309,Rak Sapara,0
+312040,37,38,task,3000310,Sivar,0
+312040,38,39,task,3000247,Sontalak,0
+312040,39,40,task,3000102,Tsiraka,0
+312040,4,4,task,3000279,Bratavar,0
+312040,40,41,task,3000311,Uiliak,0
+312040,41,42,task,3000312,Veredenia,0
+312040,42,43,task,3000313,Vitaela,0
+312040,43,44,task,3000314,Von,0
+312040,44,45,task,3000315,Vraptin,0
+312040,45,46,task,3000316,Yal,0
+312040,46,47,task,3000317,Yeldema,0
+312040,47,48,task,3000318,Zil Sapara,0
+312040,5,5,task,3000280,Bufa,0
+312040,6,6,task,3000281,Cargalia,0
+312040,7,7,task,3000282,Crial,0
+312040,8,8,task,3000283,Del Sapara,0
+312040,9,9,task,3000284,Derasinal,0
+312080,0,0,achievement,701,Visibility Requires Velious,0
+312080,1,1,task,3000101,Icehackle,0
+312080,2,2,task,3000274,Strong Horn,0
+312080,3,3,task,3000103,Tantor,0
+312100,0,0,achievement,701,Visibility Requires Velious,0
+312100,1,1,task,270113,Visit The Crystal Caverns,0
+312180,0,0,achievement,701,Visibility Requires Velious,0
+312180,1,1,task,3000106,a crystal lurker,0
+312180,2,2,task,3000105,a crystal purifier,0
+312180,3,3,task,3000269,a focus gem,0
+312180,4,4,task,3000268,a gem collector,0
+312180,5,5,task,3000107,a hollow crystal,0
+312180,6,6,task,3000108,a life leech,0
+312180,7,7,task,3000109,a terror carver,0
+312300,0,0,achievement,701,Visibility Requires Velious,0
+312300,1,1,task,270114,Visit Dragon Necropolis,0
+312340,0,0,achievement,701,Visibility Requires Velious,0
+312340,1,1,task,3000259,Zlandicar,0
+312380,0,0,achievement,701,Visibility Requires Velious,0
+312380,1,1,task,3000113,a bloodthirsty carrion bat,0
+312380,10,10,task,3000120,Pierre,0
+312380,11,11,task,3000117,Queen Raltaas,0
+312380,12,12,task,3000119,Slani Veekilaleeki,0
+312380,13,13,task,3000116,Vaniki,0
+312380,14,14,task,3000271,a venomous phase spider,0
+312380,2,2,task,3000115,a Chetari Darkling,0
+312380,3,3,task,3000114,a Chetari Warlord,0
+312380,4,4,task,3000112,a crazed Chelaki,0
+312380,5,5,task,3000270,a deadly phase spider,0
+312380,6,6,task,3000118,Dominator Yisaki,0
+312380,7,7,task,3000111,a fierce entropy serpent,0
+312380,8,8,task,3000110,a great green slime,0
+312380,9,9,task,3000272,a masterful dragon construct,0
+312400,0,0,achievement,701,Visibility Requires Velious,0
+312400,1,1,task,270115,Visit The Temple of Veeshan,0
+312440,0,0,achievement,701,Visibility Requires Velious,0
+312440,1,1,task,3000242,Casalen,0
+312440,10,10,task,3000221,Jorlleag,0
+312440,11,11,task,3000238,Krigara,0
+312440,12,12,task,3000222,Lady Mirenilla,0
+312440,13,13,task,3000223,Lady Nevederia,0
+312440,14,14,task,3000224,Lendiniara the Keeper,0
+312440,15,15,task,3000236,Lepethida,0
+312440,16,16,task,3000225,Lord Feshlak,0
+312440,17,17,task,3000228,Lord Vyemm,0
+312440,18,18,task,3000244,Midayor,0
+312440,19,19,task,3000229,Sevalak,0
+312440,2,2,task,3000218,Cekenar,0
+312440,20,20,task,3000237,Tavekalem,0
+312440,21,21,task,3000230,Telkorenar,0
+312440,22,22,task,3000196,Vulak`Aerr,0
+312440,23,23,task,3000243,Ymmeln,0
+312440,24,24,task,3000241,Zemm,0
+312440,3,3,task,3000219,Dagarn the Destroyer,0
+312440,4,4,task,3000220,Dozekar the Cursed,0
+312440,5,5,task,3000234,Eashen of the Sky,0
+312440,6,6,task,3000240,Essedera,0
+312440,7,7,task,3000233,Gozzrem,0
+312440,8,8,task,3000239,Grozzmel,0
+312440,9,9,task,3000235,Ikatiar the Venom,0
+312500,0,0,achievement,701,Visibility Requires Velious,0
+312500,1,1,task,270116,Visit Siren's Grotto,0
+312580,0,0,achievement,701,Visibility Requires Velious,0
+312580,1,1,task,3000127,an alluring siren,0
+312580,10,10,task,3000132,a rampaging ulthork,0
+312580,11,11,task,3000129,shimmering sea spirit,0
+312580,12,12,task,3000125,a siren coercer,0
+312580,13,13,task,3000123,a siren seductress,0
+312580,14,14,task,3000124,a siren temptress,0
+312580,2,2,task,3000126,a deadly siren,0
+312580,3,3,task,3000131,an enthralled ulthork,0
+312580,4,4,task,3000133,Fellspine,0
+312580,5,5,task,3000130,a giant walrus,0
+312580,6,6,task,3000122,a massive manatee,0
+312580,7,7,task,3000121,a massive walrus,0
+312580,8,8,task,3000128,a neriad sea princess,0
+312580,9,9,task,3000273,a neriad weaver,0
+312600,0,0,achievement,701,Visibility Requires Velious,0
+312600,1,1,task,270117,Visit The Plane of Mischief,0
+312700,0,0,achievement,701,Visibility Requires Velious,0
+312700,1,1,task,270118,Visit The Plane of Growth,0
+312740,0,0,achievement,701,Visibility Requires Velious,0
+312740,1,1,task,3000331,an abstruse phantasm,0
+312740,10,10,task,3000217,Prince Thirneg,0
+312740,11,11,task,3000329,Rumbleroot,0
+312740,12,12,task,3000325,Sarik the Fang,0
+312740,13,13,task,3000336,a thifling orator,0
+312740,14,14,task,3000327,Treah Greenroot,0
+312740,15,15,task,3000216,Tunare,0
+312740,16,16,task,3000333,Undogo Digolo,0
+312740,2,2,task,3000328,Ail the Elder,0
+312740,3,3,task,3000334,Ancient Totem,0
+312740,4,4,task,3000330,Fayl Everstrong,0
+312740,5,5,task,3000324,Galiel Spirithoof,0
+312740,6,6,task,3000335,a gleaming sphere of light,0
+312740,7,7,task,3000326,Grahl Strongback,0
+312740,8,8,task,3000332,keeper of the glades,0
+312740,9,9,task,3000337,Ordro,0
+312800,0,0,achievement,701,Visibility Requires Velious,0
+312800,1,1,task,270119,Visit The Sleeper's Tomb,0
+312900,0,0,achievement,701,Visibility Requires Velious,0
+312900,1,1,task,270120,Visit Icewell Keep,0
+312940,0,0,achievement,701,Visibility Requires Velious,0
+312940,1,1,task,3000344,Chamberlain Krystorf,0
+312940,2,2,task,3000193,Dain Frostreaver IV,0
+312940,3,3,task,3000345,Seneschal Aldikar,0
+312980,0,0,achievement,701,Visibility Requires Velious,0
+312980,1,1,task,3000135,Glucose,0
+312980,2,2,task,3000134,Grizznot,0
+35,0,1,task,35,Reach Level 35,0
+35,1,2,achievement,1635,Meet or Exceed the Level Cap (35),0
+352640,0,0,achievement,701,Visibility Requires Velious,0
+352640,1,1,task,3000339,Bristlebane King of Thieves,0
+352640,2,2,task,3000338,the Hidden Jester,0
+352680,0,0,achievement,701,Visibility Requires Velious,0
+352680,1,0,achievement,3000501,Plane of Mischief - Availability,0
+352680,10,9,task,3000145,a fraudulent chest,0
+352680,11,10,task,3000154,a frolicking performer,0
+352680,12,11,task,3000143,a funky skunk,0
+352680,13,12,task,3000146,a gifted sphinx,0
+352680,14,13,task,3000147,a gorilla prodigy,0
+352680,15,14,task,3000157,a gorilla professor,0
+352680,16,15,task,3000163,the Grand Gardener,0
+352680,17,16,task,3000162,a hedge magus,0
+352680,18,17,task,3000161,a hedge soldier,0
+352680,19,18,task,3000142,an irritating mushroom,0
+352680,2,1,task,3000165,an asinine ape,0
+352680,20,19,task,3000141,a maddened mushroom man,0
+352680,21,20,task,3000168,the Master of Mayhem,0
+352680,22,21,task,3000153,a method actor,0
+352680,23,22,task,3000152,an obsessed patron,0
+352680,24,23,task,3000166,a paradoxical sphinx,0
+352680,25,25,task,3000160,a savvy sphinx,0
+352680,26,26,task,3000156,a theatre fanatic,0
+352680,27,27,task,3000158,a troublesome charlatan,0
+352680,28,28,task,3000155,a wicked performer,0
+352680,29,29,task,3000151,a witty sphinx,0
+352680,3,2,task,3000148,an astray hand,0
+352680,4,3,task,3000164,a barmy burglar,0
+352680,5,4,task,3000150,a bogus treasure chest,0
+352680,6,5,task,3000167,a bouncing bunny,0
+352680,7,6,task,3000144,Bzzibuzzana,0
+352680,8,7,task,3000149,a craven rascal,0
+352680,9,8,task,3000159,a forsaken hand,0
+380240,0,0,achievement,701,Visibility Requires Velious,0
+380240,1,1,task,3000205,The Final Arbiter,0
+380240,2,3,task,3000214,Kildrukaun the Ancient,0
+380240,3,4,task,3000207,Master of the Guard,0
+380240,4,6,task,3000206,The Progenitor,0
+380240,5,7,task,3000211,Tjudawos the Ancient,0
+380240,6,10,task,3000212,Vyskudra the Ancient,0
+380240,7,11,task,3000213,Zeixshi-Kar the Ancient,0
+380280,0,0,achievement,701,Visibility Requires Velious,0
+380280,1,1,task,3000138,an Ancient Advocator,0
+380280,2,2,task,3000139,"Drakeen or Drakonine Caretaker, Champion, Defender, Guardian, Keeper, Sentinel, or Warden",0
+380380,0,0,achievement,701,Visibility Requires Velious,0
+380380,1,1,task,3000137,Kintaru of the Shrine,0
+380380,2,2,task,3000136,Marech of the Shrine,0
+40,0,1,task,40,Reach Level 40,0
+40,1,2,achievement,1640,Meet or Exceed the Level Cap (40),0
+40450,0,0,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+40450,1,12,task,154250,Reach the maximum skill in Sneak at level 50.,0
+40750,0,0,achievement,1309,Meet or Exceed the Class Requirement (Monk),0
+40750,1,3,task,152150,Reach the maximum skill in Dragon Punch at level 50.,0
+40750,2,4,task,152350,Reach the maximum skill in Eagle Strike at level 50.,0
+40750,3,5,task,152550,Reach the maximum skill in Feign Death at level 50.,0
+40750,4,6,task,152650,Reach the maximum skill in Flying Kick at level 50.,0
+40750,5,8,task,153250,Reach the maximum skill in Mend at level 50.,0
+40750,6,10,task,153850,Reach the maximum skill in Round Kick at level 50.,0
+40750,7,11,task,153950,Reach the maximum skill in Safe Fall at level 50.,0
+40750,8,12,task,154250,Reach the maximum skill in Sneak at level 50.,0
+40750,9,13,task,155250,Reach the maximum skill in Tiger Claw at level 50.,0
+40850,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+40850,1,11,task,153950,Reach the maximum skill in Safe Fall at level 50.,0
+40850,2,12,task,154250,Reach the maximum skill in Sneak at level 50.,0
+40950,0,0,achievement,1311,Meet or Exceed the Class Requirement (Rogue),0
+40950,1,1,task,150650,Reach the maximum skill in Apply Poison at level 50.,0
+40950,2,2,task,150850,Reach the maximum skill in Backstab at level 50.,0
+40950,3,9,task,154850,Reach the maximum skill in Pick Pockets at level 50.,0
+40950,4,11,task,153950,Reach the maximum skill in Safe Fall at level 50.,0
+40950,5,12,task,154250,Reach the maximum skill in Sneak at level 50.,0
+41650,0,0,achievement,1318,Meet or Exceed the Class Requirement (Berserker),0
+41650,1,7,task,157450,Reach the maximum skill in Frenzy at level 50.,0
+45,0,1,task,45,Reach Level 45,0
+45,1,2,achievement,1645,Meet or Exceed the Level Cap (45),0
+5,0,1,task,5,Reach Level 5,0
+5,1,2,achievement,1605,Meet or Exceed the Level Cap (5),0
+50,0,1,task,50,Reach Level 50,0
+50,1,2,achievement,1650,Meet or Exceed the Level Cap (50),0
+555050,0,1,task,555050,Reach 50 skill in Fishing,0
+555050,1,2,achievement,655050,Meet or Exceed the Fishing Skill Cap (50),0
+555100,0,1,task,555100,Reach 100 skill in Fishing,0
+555100,1,2,achievement,655100,Meet or Exceed the Fishing Skill Cap (100),0
+555150,0,1,task,555150,Reach 150 skill in Fishing,0
+555150,1,2,achievement,655150,Meet or Exceed the Fishing Skill Cap (150),0
+555200,0,1,task,555200,Reach 200 skill in Fishing,0
+555200,1,2,achievement,655200,Meet or Exceed the Fishing Skill Cap (200),0
+555210,0,1,task,555210,Reach 210 skill in Fishing,0
+555210,1,2,achievement,655210,Meet or Exceed the Fishing Skill Cap (210),0
+555220,0,1,task,555220,Reach 220 skill in Fishing,0
+555220,1,2,achievement,655220,Meet or Exceed the Fishing Skill Cap (220),0
+555230,0,1,task,555230,Reach 230 skill in Fishing,0
+555230,1,2,achievement,655230,Meet or Exceed the Fishing Skill Cap (230),0
+555240,0,1,task,555240,Reach 240 skill in Fishing,0
+555240,1,2,achievement,655240,Meet or Exceed the Fishing Skill Cap (240),0
+555250,0,1,task,555250,Reach 250 skill in Fishing,0
+555250,1,2,achievement,655250,Meet or Exceed the Fishing Skill Cap (250),0
+555500,0,1,task,555500,Reach 500 skill in Fishing,0
+555500,1,2,achievement,655500,Meet or Exceed the Fishing Skill Cap (500),0
+557050,0,1,task,557050,Reach 50 skill in Tinkering,0
+557050,1,2,achievement,657050,Meet or Exceed the Tinkering Skill Cap (50),0
+557050,2,3,achievement,9008,Real race is Gnome,0
+557100,0,1,task,557100,Reach 100 skill in Tinkering,0
+557100,1,2,achievement,657100,Meet or Exceed the Tinkering Skill Cap (100),0
+557100,2,3,achievement,9008,Real race is Gnome,0
+557150,0,1,task,557150,Reach 150 skill in Tinkering,0
+557150,1,2,achievement,657150,Meet or Exceed the Tinkering Skill Cap (150),0
+557150,2,3,achievement,9008,Real race is Gnome,0
+557200,0,1,task,557200,Reach 200 skill in Tinkering,0
+557200,1,2,achievement,657200,Meet or Exceed the Tinkering Skill Cap (200),0
+557200,2,3,achievement,9008,Real race is Gnome,0
+557250,0,1,task,557250,Reach 250 skill in Tinkering,0
+557250,1,2,achievement,657250,Meet or Exceed the Tinkering Skill Cap (250),0
+557250,2,3,achievement,9008,Real race is Gnome,0
+557300,0,1,task,557300,Reach 300 skill in Tinkering,0
+557300,1,2,achievement,657300,Meet or Exceed the Tinkering Skill Cap (300),0
+557300,2,3,achievement,9008,Real race is Gnome,0
+557310,0,1,task,557310,Reach 310 skill in Tinkering,0
+557310,1,2,achievement,657310,Meet or Exceed the Tinkering Skill Cap (310),0
+557310,2,3,achievement,9008,Real race is Gnome,0
+557320,0,1,task,557320,Reach 320 skill in Tinkering,0
+557320,1,2,achievement,657320,Meet or Exceed the Tinkering Skill Cap (320),0
+557320,2,3,achievement,9008,Real race is Gnome,0
+557330,0,1,task,557330,Reach 330 skill in Tinkering,0
+557330,1,2,achievement,657330,Meet or Exceed the Tinkering Skill Cap (330),0
+557330,2,3,achievement,9008,Real race is Gnome,0
+557340,0,1,task,557340,Reach 340 skill in Tinkering,0
+557340,1,2,achievement,657340,Meet or Exceed the Tinkering Skill Cap (340),0
+557340,2,3,achievement,9008,Real race is Gnome,0
+557350,0,1,task,557350,Reach 350 skill in Tinkering,0
+557350,1,2,achievement,657350,Meet or Exceed the Tinkering Skill Cap (350),0
+557350,2,3,achievement,9008,Real race is Gnome,0
+559050,0,1,task,559050,Reach 50 skill in Alchemy,0
+559050,1,2,achievement,659050,Meet or Exceed the Alchemy Skill Cap (50),0
+559100,0,1,task,559100,Reach 100 skill in Alchemy,0
+559100,1,2,achievement,659100,Meet or Exceed the Alchemy Skill Cap (100),0
+559150,0,1,task,559150,Reach 150 skill in Alchemy,0
+559150,1,2,achievement,659150,Meet or Exceed the Alchemy Skill Cap (150),0
+559200,0,1,task,559200,Reach 200 skill in Alchemy,0
+559200,1,2,achievement,659200,Meet or Exceed the Alchemy Skill Cap (200),0
+559250,0,1,task,559250,Reach 250 skill in Alchemy,0
+559250,1,2,achievement,659250,Meet or Exceed the Alchemy Skill Cap (250),0
+559300,0,1,task,559300,Reach 300 skill in Alchemy,0
+559300,1,2,achievement,659300,Meet or Exceed the Alchemy Skill Cap (300),0
+559310,0,1,task,559310,Reach 310 skill in Alchemy,0
+559310,1,2,achievement,659310,Meet or Exceed the Alchemy Skill Cap (310),0
+559320,0,1,task,559320,Reach 320 skill in Alchemy,0
+559320,1,2,achievement,659320,Meet or Exceed the Alchemy Skill Cap (320),0
+559330,0,1,task,559330,Reach 330 skill in Alchemy,0
+559330,1,2,achievement,659330,Meet or Exceed the Alchemy Skill Cap (330),0
+559340,0,1,task,559340,Reach 340 skill in Alchemy,0
+559340,1,2,achievement,659340,Meet or Exceed the Alchemy Skill Cap (340),0
+559350,0,1,task,559350,Reach 350 skill in Alchemy,0
+559350,1,2,achievement,659350,Meet or Exceed the Alchemy Skill Cap (350),0
+560050,0,1,task,560050,Reach 50 skill in Baking,0
+560050,1,2,achievement,660050,Meet or Exceed the Baking Skill Cap (50),0
+560100,0,1,task,560100,Reach 100 skill in Baking,0
+560100,1,2,achievement,660100,Meet or Exceed the Baking Skill Cap (100),0
+560150,0,1,task,560150,Reach 150 skill in Baking,0
+560150,1,2,achievement,660150,Meet or Exceed the Baking Skill Cap (150),0
+560200,0,1,task,560200,Reach 200 skill in Baking,0
+560200,1,2,achievement,660200,Meet or Exceed the Baking Skill Cap (200),0
+560250,0,1,task,560250,Reach 250 skill in Baking,0
+560250,1,2,achievement,660250,Meet or Exceed the Baking Skill Cap (250),0
+560300,0,1,task,560300,Reach 300 skill in Baking,0
+560300,1,2,achievement,660300,Meet or Exceed the Baking Skill Cap (300),0
+560310,0,1,task,560310,Reach 310 skill in Baking,0
+560310,1,2,achievement,660310,Meet or Exceed the Baking Skill Cap (310),0
+560320,0,1,task,560320,Reach 320 skill in Baking,0
+560320,1,2,achievement,660320,Meet or Exceed the Baking Skill Cap (320),0
+560330,0,1,task,560330,Reach 330 skill in Baking,0
+560330,1,2,achievement,660330,Meet or Exceed the Baking Skill Cap (330),0
+560340,0,1,task,560340,Reach 340 skill in Baking,0
+560340,1,2,achievement,660340,Meet or Exceed the Baking Skill Cap (340),0
+560350,0,1,task,560350,Reach 350 skill in Baking,0
+560350,1,2,achievement,660350,Meet or Exceed the Baking Skill Cap (350),0
+561050,0,1,task,561050,Reach 50 skill in Tailoring,0
+561050,1,2,achievement,661050,Meet or Exceed the Tailoring Skill Cap (50),0
+561100,0,1,task,561100,Reach 100 skill in Tailoring,0
+561100,1,2,achievement,661100,Meet or Exceed the Tailoring Skill Cap (100),0
+561150,0,1,task,561150,Reach 150 skill in Tailoring,0
+561150,1,2,achievement,661150,Meet or Exceed the Tailoring Skill Cap (150),0
+561200,0,1,task,561200,Reach 200 skill in Tailoring,0
+561200,1,2,achievement,661200,Meet or Exceed the Tailoring Skill Cap (200),0
+561250,0,1,task,561250,Reach 250 skill in Tailoring,0
+561250,1,2,achievement,661250,Meet or Exceed the Tailoring Skill Cap (250),0
+561300,0,1,task,561300,Reach 300 skill in Tailoring,0
+561300,1,2,achievement,661300,Meet or Exceed the Tailoring Skill Cap (300),0
+561310,0,1,task,561310,Reach 310 skill in Tailoring,0
+561310,1,2,achievement,661310,Meet or Exceed the Tailoring Skill Cap (310),0
+561320,0,1,task,561320,Reach 320 skill in Tailoring,0
+561320,1,2,achievement,661320,Meet or Exceed the Tailoring Skill Cap (320),0
+561330,0,1,task,561330,Reach 330 skill in Tailoring,0
+561330,1,2,achievement,661330,Meet or Exceed the Tailoring Skill Cap (330),0
+561340,0,1,task,561340,Reach 340 skill in Tailoring,0
+561340,1,2,achievement,661340,Meet or Exceed the Tailoring Skill Cap (340),0
+561350,0,1,task,561350,Reach 350 skill in Tailoring,0
+561350,1,2,achievement,661350,Meet or Exceed the Tailoring Skill Cap (350),0
+563050,0,1,task,563050,Reach 50 skill in Smithing,0
+563050,1,2,achievement,663050,Meet or Exceed the Smithing Skill Cap (50),0
+563100,0,1,task,563100,Reach 100 skill in Smithing,0
+563100,1,2,achievement,663100,Meet or Exceed the Smithing Skill Cap (100),0
+563150,0,1,task,563150,Reach 150 skill in Smithing,0
+563150,1,2,achievement,663150,Meet or Exceed the Smithing Skill Cap (150),0
+563200,0,1,task,563200,Reach 200 skill in Smithing,0
+563200,1,2,achievement,663200,Meet or Exceed the Smithing Skill Cap (200),0
+563250,0,1,task,563250,Reach 250 skill in Smithing,0
+563250,1,2,achievement,663250,Meet or Exceed the Smithing Skill Cap (250),0
+563300,0,1,task,563300,Reach 300 skill in Smithing,0
+563300,1,2,achievement,663300,Meet or Exceed the Smithing Skill Cap (300),0
+563310,0,1,task,563310,Reach 310 skill in Smithing,0
+563310,1,2,achievement,663310,Meet or Exceed the Smithing Skill Cap (310),0
+563320,0,1,task,563320,Reach 320 skill in Smithing,0
+563320,1,2,achievement,663320,Meet or Exceed the Smithing Skill Cap (320),0
+563330,0,1,task,563330,Reach 330 skill in Smithing,0
+563330,1,2,achievement,663330,Meet or Exceed the Smithing Skill Cap (330),0
+563340,0,1,task,563340,Reach 340 skill in Smithing,0
+563340,1,2,achievement,663340,Meet or Exceed the Smithing Skill Cap (340),0
+563350,0,1,task,563350,Reach 350 skill in Smithing,0
+563350,1,2,achievement,663350,Meet or Exceed the Smithing Skill Cap (350),0
+564050,0,1,task,564050,Reach 50 skill in Fletching,0
+564050,1,2,achievement,664050,Meet or Exceed the Fletching Skill Cap (50),0
+564100,0,1,task,564100,Reach 100 skill in Fletching,0
+564100,1,2,achievement,664100,Meet or Exceed the Fletching Skill Cap (100),0
+564150,0,1,task,564150,Reach 150 skill in Fletching,0
+564150,1,2,achievement,664150,Meet or Exceed the Fletching Skill Cap (150),0
+564200,0,1,task,564200,Reach 200 skill in Fletching,0
+564200,1,2,achievement,664200,Meet or Exceed the Fletching Skill Cap (200),0
+564250,0,1,task,564250,Reach 250 skill in Fletching,0
+564250,1,2,achievement,664250,Meet or Exceed the Fletching Skill Cap (250),0
+564300,0,1,task,564300,Reach 300 skill in Fletching,0
+564300,1,2,achievement,664300,Meet or Exceed the Fletching Skill Cap (300),0
+564310,0,1,task,564310,Reach 310 skill in Fletching,0
+564310,1,2,achievement,664310,Meet or Exceed the Fletching Skill Cap (310),0
+564320,0,1,task,564320,Reach 320 skill in Fletching,0
+564320,1,2,achievement,664320,Meet or Exceed the Fletching Skill Cap (320),0
+564330,0,1,task,564330,Reach 330 skill in Fletching,0
+564330,1,2,achievement,664330,Meet or Exceed the Fletching Skill Cap (330),0
+564340,0,1,task,564340,Reach 340 skill in Fletching,0
+564340,1,2,achievement,664340,Meet or Exceed the Fletching Skill Cap (340),0
+564350,0,1,task,564350,Reach 350 skill in Fletching,0
+564350,1,2,achievement,664350,Meet or Exceed the Fletching Skill Cap (350),0
+565050,0,1,task,565050,Reach 50 skill in Brewing,0
+565050,1,2,achievement,665050,Meet or Exceed the Brewing Skill Cap (50),0
+565100,0,1,task,565100,Reach 100 skill in Brewing,0
+565100,1,2,achievement,665100,Meet or Exceed the Brewing Skill Cap (100),0
+565150,0,1,task,565150,Reach 150 skill in Brewing,0
+565150,1,2,achievement,665150,Meet or Exceed the Brewing Skill Cap (150),0
+565200,0,1,task,565200,Reach 200 skill in Brewing,0
+565200,1,2,achievement,665200,Meet or Exceed the Brewing Skill Cap (200),0
+565250,0,1,task,565250,Reach 250 skill in Brewing,0
+565250,1,2,achievement,665250,Meet or Exceed the Brewing Skill Cap (250),0
+565300,0,1,task,565300,Reach 300 skill in Brewing,0
+565300,1,2,achievement,665300,Meet or Exceed the Brewing Skill Cap (300),0
+565310,0,1,task,565310,Reach 310 skill in Brewing,0
+565310,1,2,achievement,665310,Meet or Exceed the Brewing Skill Cap (310),0
+565320,0,1,task,565320,Reach 320 skill in Brewing,0
+565320,1,2,achievement,665320,Meet or Exceed the Brewing Skill Cap (320),0
+565330,0,1,task,565330,Reach 330 skill in Brewing,0
+565330,1,2,achievement,665330,Meet or Exceed the Brewing Skill Cap (330),0
+565340,0,1,task,565340,Reach 340 skill in Brewing,0
+565340,1,2,achievement,665340,Meet or Exceed the Brewing Skill Cap (340),0
+565350,0,1,task,565350,Reach 350 skill in Brewing,0
+565350,1,2,achievement,665350,Meet or Exceed the Brewing Skill Cap (350),0
+568050,0,1,task,568050,Reach 50 skill in Jewelcrafting,0
+568050,1,2,achievement,668050,Meet or Exceed the Jewelcrafting Skill Cap (50),0
+568100,0,1,task,568100,Reach 100 skill in Jewelcrafting,0
+568100,1,2,achievement,668100,Meet or Exceed the Jewelcrafting Skill Cap (100),0
+568150,0,1,task,568150,Reach 150 skill in Jewelcrafting,0
+568150,1,2,achievement,668150,Meet or Exceed the Jewelcrafting Skill Cap (150),0
+568200,0,1,task,568200,Reach 200 skill in Jewelcrafting,0
+568200,1,2,achievement,668200,Meet or Exceed the Jewelcrafting Skill Cap (200),0
+568250,0,1,task,568250,Reach 250 skill in Jewelcrafting,0
+568250,1,2,achievement,668250,Meet or Exceed the Jewelcrafting Skill Cap (250),0
+568300,0,1,task,568300,Reach 300 skill in Jewelcrafting,0
+568300,1,2,achievement,668300,Meet or Exceed the Jewelcrafting Skill Cap (300),0
+568310,0,1,task,568310,Reach 310 skill in Jewelcrafting,0
+568310,1,2,achievement,668310,Meet or Exceed the Jewelcrafting Skill Cap (310),0
+568320,0,1,task,568320,Reach 320 skill in Jewelcrafting,0
+568320,1,2,achievement,668320,Meet or Exceed the Jewelcrafting Skill Cap (320),0
+568330,0,1,task,568330,Reach 330 skill in Jewelcrafting,0
+568330,1,2,achievement,668330,Meet or Exceed the Jewelcrafting Skill Cap (330),0
+568340,0,1,task,568340,Reach 340 skill in Jewelcrafting,0
+568340,1,2,achievement,668340,Meet or Exceed the Jewelcrafting Skill Cap (340),0
+568350,0,1,task,568350,Reach 350 skill in Jewelcrafting,0
+568350,1,2,achievement,668350,Meet or Exceed the Jewelcrafting Skill Cap (350),0
+569050,0,1,task,569050,Reach 50 skill in Pottery,0
+569050,1,2,achievement,669050,Meet or Exceed the Pottery Skill Cap (50),0
+569100,0,1,task,569100,Reach 100 skill in Pottery,0
+569100,1,2,achievement,669100,Meet or Exceed the Pottery Skill Cap (100),0
+569150,0,1,task,569150,Reach 150 skill in Pottery,0
+569150,1,2,achievement,669150,Meet or Exceed the Pottery Skill Cap (150),0
+569200,0,1,task,569200,Reach 200 skill in Pottery,0
+569200,1,2,achievement,669200,Meet or Exceed the Pottery Skill Cap (200),0
+569250,0,1,task,569250,Reach 250 skill in Pottery,0
+569250,1,2,achievement,669250,Meet or Exceed the Pottery Skill Cap (250),0
+569300,0,1,task,569300,Reach 300 skill in Pottery,0
+569300,1,2,achievement,669300,Meet or Exceed the Pottery Skill Cap (300),0
+569310,0,1,task,569310,Reach 310 skill in Pottery,0
+569310,1,2,achievement,669310,Meet or Exceed the Pottery Skill Cap (310),0
+569320,0,1,task,569320,Reach 320 skill in Pottery,0
+569320,1,2,achievement,669320,Meet or Exceed the Pottery Skill Cap (320),0
+569330,0,1,task,569330,Reach 330 skill in Pottery,0
+569330,1,2,achievement,669330,Meet or Exceed the Pottery Skill Cap (330),0
+569340,0,1,task,569340,Reach 340 skill in Pottery,0
+569340,1,2,achievement,669340,Meet or Exceed the Pottery Skill Cap (340),0
+569350,0,1,task,569350,Reach 350 skill in Pottery,0
+569350,1,2,achievement,669350,Meet or Exceed the Pottery Skill Cap (350),0
+590100,0,0,unknown,590100,Find and aid the craftsman,0
+590100,1,1,task,590100,Intentionally impossible requirement set,0
+590100,2,2,achievement,590101,Visibility requirements: Complete AER Bonus and quest is unsolved,0
+590101,0,0,task,590103,Recover all 16 pieces of Lebounde's lost equipment:,0
+590101,1,1,item,590104,Deliver Outcast's Coal,0
+590101,10,10,item,590113,Deliver Irresistible Lure,0
+590101,11,11,item,590114,Deliver Blood Suspension,0
+590101,12,12,item,590115,Deliver Worn Chisel,0
+590101,13,13,item,590116,Deliver Cursed Arrowheads,0
+590101,14,14,item,590117,Deliver Sweat-Stained Headband,0
+590101,15,15,item,590118,Deliver Oily Gear,0
+590101,16,16,item,590119,Deliver Eerie Ore,0
+590101,17,17,achievement,590102,Visibility requirements: Quest has been solved on this server,0
+590101,2,2,item,590105,Deliver Timeless Oil,0
+590101,3,3,item,590106,Deliver Lava Gem,0
+590101,4,4,item,590107,Deliver Kuuan Light,0
+590101,5,5,item,590108,Deliver Blood Clay,0
+590101,6,6,item,590109,Deliver Iridescent Frond,0
+590101,7,7,item,590110,Deliver Questionable Cheese,0
+590101,8,8,item,590111,Deliver Icy Rune,0
+590101,9,9,item,590112,Deliver Royal Linens,0
+590110,0,0,unknown,590100,Aid Lebounde in his work,0
+590110,1,1,task,590100,Intentionally impossible requirement set,0
+590110,2,2,achievement,590120,Visibility requirements: Completed scavenger hunt and quest is unsolved,0
+590111,0,0,task,590126,Lebounde ab Dolmen - The Artisan's Prize,0
+590111,1,1,item,590124,Craft the Earring of the Solstice,0
+590111,2,2,item,590123,Craft the Signet of the Arcane (or Signet of Might),0
+590111,3,3,item,590125,Craft Eron's Jewelry,0
+590111,4,4,item,590122,Help Lebounde restock his supplies (Requires 300 skill and a level 7 Trophy),1
+590111,5,5,achievement,590121,Visibility requirements: Completed scavenger hunt and quest solved on this server,0
+60150,0,0,achievement,1303,Meet or Exceed the Class Requirement (Warrior),0
+60150,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60150,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60150,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60150,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60150,5,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60150,6,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60150,7,13,task,157350,Reach the maximum skill in Taunt at level 50.,0
+60250,0,0,achievement,1304,Meet or Exceed the Class Requirement (Cleric),0
+60250,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60250,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60250,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60250,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60250,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60350,0,0,achievement,1305,Meet or Exceed the Class Requirement (Paladin),0
+60350,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60350,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60350,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60350,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60350,5,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60350,6,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60350,7,13,task,157350,Reach the maximum skill in Taunt at level 50.,0
+60450,0,0,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+60450,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60450,10,14,task,155350,Reach the maximum skill in Tracking at level 50.,0
+60450,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60450,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60450,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60450,5,6,task,152750,Reach the maximum skill in Forage at level 50.,0
+60450,6,7,task,152950,Reach the maximum skill in Hide at level 50.,0
+60450,7,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60450,8,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60450,9,13,task,157350,Reach the maximum skill in Taunt at level 50.,0
+60550,0,0,achievement,1307,Meet or Exceed the Class Requirement (ShadowKnight),0
+60550,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60550,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60550,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60550,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60550,5,7,task,152950,Reach the maximum skill in Hide at level 50.,0
+60550,6,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60550,7,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60550,8,13,task,157350,Reach the maximum skill in Taunt at level 50.,0
+60650,0,0,achievement,1308,Meet or Exceed the Class Requirement (Druid),0
+60650,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60650,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60650,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60650,4,6,task,152750,Reach the maximum skill in Forage at level 50.,0
+60650,5,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60650,6,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60650,7,14,task,155350,Reach the maximum skill in Tracking at level 50.,0
+60750,0,0,achievement,1309,Meet or Exceed the Class Requirement (Monk),0
+60750,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60750,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60750,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60750,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60750,5,8,task,157150,Reach the maximum skill in Intimidation at level 50.,0
+60750,6,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60750,7,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60850,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+60850,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60850,10,11,item,156250,Reach the maximum skill in Sense Traps at level 50.,1
+60850,11,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60850,12,14,task,155350,Reach the maximum skill in Tracking at level 50.,0
+60850,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60850,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60850,4,5,task,151750,Reach the maximum skill in Disarm Traps at level 50.,0
+60850,5,6,task,152750,Reach the maximum skill in Forage at level 50.,0
+60850,6,7,task,152950,Reach the maximum skill in Hide at level 50.,0
+60850,7,8,task,157150,Reach the maximum skill in Intimidation at level 50.,0
+60850,8,9,task,153550,Reach the maximum skill in Pick Lock at level 50.,0
+60850,9,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+60950,0,0,achievement,1311,Meet or Exceed the Class Requirement (Rogue),0
+60950,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+60950,10,11,item,156250,Reach the maximum skill in Sense Traps at level 50.,1
+60950,11,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+60950,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+60950,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+60950,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+60950,5,5,task,151750,Reach the maximum skill in Disarm Traps at level 50.,0
+60950,6,7,task,152950,Reach the maximum skill in Hide at level 50.,0
+60950,7,8,task,157150,Reach the maximum skill in Intimidation at level 50.,0
+60950,8,9,task,153550,Reach the maximum skill in Pick Lock at level 50.,0
+60950,9,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61050,0,0,achievement,1312,Meet or Exceed the Class Requirement (Shaman),0
+61050,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61050,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61050,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61050,4,6,task,152750,Reach the maximum skill in Forage at level 50.,0
+61050,5,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61050,6,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61150,0,0,achievement,1313,Meet or Exceed the Class Requirement (Necromancer),0
+61150,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61150,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61150,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61150,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61150,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61250,0,0,achievement,1314,Meet or Exceed the Class Requirement (Wizard),0
+61250,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61250,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61250,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61250,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61250,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61350,0,0,achievement,1315,Meet or Exceed the Class Requirement (Magician),0
+61350,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61350,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61350,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61350,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61350,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61450,0,0,achievement,1316,Meet or Exceed the Class Requirement (Enchanter),0
+61450,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61450,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61450,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61450,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61450,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61550,0,0,achievement,1317,Meet or Exceed the Class Requirement (Beastlord),0
+61550,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61550,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61550,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61550,4,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61550,5,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+61650,0,0,achievement,1318,Meet or Exceed the Class Requirement (Berserker),0
+61650,1,1,task,156650,Reach the maximum skill in Alcohol Tolerance at level 50.,0
+61650,2,2,task,156750,Reach the maximum skill in Begging at level 50.,0
+61650,3,3,task,150950,Reach the maximum skill in Bind Wound at level 50.,0
+61650,4,4,task,151650,Reach the maximum skill in Disarm at level 50.,0
+61650,5,8,task,157150,Reach the maximum skill in Intimidation at level 50.,0
+61650,6,10,task,154050,Reach the maximum skill in Sense Heading at level 50.,0
+61650,7,12,task,155050,Reach the maximum skill in Swimming at level 50.,0
+701,0,1,achievement,801,Complete the Tutorial or obtain two pairs of Boots of the Long Road,0
+701,1,2,task,801,Complete the Tutorial,0
+70150,0,0,achievement,1303,Meet or Exceed the Class Requirement (Warrior),0
+70150,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70150,10,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+70150,11,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70150,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70150,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70150,4,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70150,5,5,task,157750,Reach the maximum skill in 2H Piercing at level 50.,0
+70150,6,6,task,150350,Reach the maximum skill in 2H Slashing at level 50.,0
+70150,7,7,task,150750,Reach the maximum skill in Archery at level 50.,0
+70150,8,8,task,151050,Reach the maximum skill in Bash at level 50.,0
+70150,9,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70250,0,0,achievement,1304,Meet or Exceed the Class Requirement (Cleric),0
+70250,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70250,2,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70250,3,8,task,151050,Reach the maximum skill in Bash at level 50.,0
+70250,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70250,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70350,0,0,achievement,1305,Meet or Exceed the Class Requirement (Paladin),0
+70350,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70350,10,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70350,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70350,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70350,4,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70350,5,5,task,157750,Reach the maximum skill in 2H Piercing at level 50.,0
+70350,6,6,task,150350,Reach the maximum skill in 2H Slashing at level 50.,0
+70350,7,7,task,150750,Reach the maximum skill in Archery at level 50.,0
+70350,8,8,task,151050,Reach the maximum skill in Bash at level 50.,0
+70350,9,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70450,0,0,achievement,1306,Meet or Exceed the Class Requirement (Ranger),0
+70450,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70450,10,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70450,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70450,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70450,4,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70450,5,5,task,157750,Reach the maximum skill in 2H Piercing at level 50.,0
+70450,6,6,task,150350,Reach the maximum skill in 2H Slashing at level 50.,0
+70450,7,7,task,150750,Reach the maximum skill in Archery at level 50.,0
+70450,8,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70450,9,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+70550,0,0,achievement,1307,Meet or Exceed the Class Requirement (ShadowKnight),0
+70550,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70550,10,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70550,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70550,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70550,4,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70550,5,5,task,157750,Reach the maximum skill in 2H Piercing at level 50.,0
+70550,6,6,task,150350,Reach the maximum skill in 2H Slashing at level 50.,0
+70550,7,7,task,150750,Reach the maximum skill in Archery at level 50.,0
+70550,8,8,task,151050,Reach the maximum skill in Bash at level 50.,0
+70550,9,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70650,0,0,achievement,1308,Meet or Exceed the Class Requirement (Druid),0
+70650,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70650,2,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70650,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70650,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70650,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70750,0,0,achievement,1309,Meet or Exceed the Class Requirement (Monk),0
+70750,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70750,2,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+70750,3,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70750,4,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+70750,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70850,0,0,achievement,1310,Meet or Exceed the Class Requirement (Bard),0
+70850,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70850,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70850,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70850,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70850,5,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+70850,6,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+70950,0,0,achievement,1311,Meet or Exceed the Class Requirement (Rogue),0
+70950,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+70950,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+70950,3,3,task,150150,Reach the maximum skill in 1H Slashing at level 50.,0
+70950,4,7,task,150750,Reach the maximum skill in Archery at level 50.,0
+70950,5,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+70950,6,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71050,0,0,achievement,1312,Meet or Exceed the Class Requirement (Shaman),0
+71050,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71050,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71050,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71050,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71050,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71150,0,0,achievement,1313,Meet or Exceed the Class Requirement (Necromancer),0
+71150,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71150,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71150,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71150,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71150,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71250,0,0,achievement,1314,Meet or Exceed the Class Requirement (Wizard),0
+71250,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71250,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71250,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71250,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71250,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71350,0,0,achievement,1315,Meet or Exceed the Class Requirement (Magician),0
+71350,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71350,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71350,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71350,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71350,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71450,0,0,achievement,1316,Meet or Exceed the Class Requirement (Enchanter),0
+71450,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71450,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71450,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71450,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71450,5,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71550,0,0,achievement,1317,Meet or Exceed the Class Requirement (Beastlord),0
+71550,1,1,task,150050,Reach the maximum skill in 1H Blunt at level 50.,0
+71550,2,2,task,153650,Reach the maximum skill in 1H Piercing at level 50.,0
+71550,3,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71550,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71550,5,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+71550,6,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+71650,0,0,achievement,1318,Meet or Exceed the Class Requirement (Berserker),0
+71650,1,4,task,150250,Reach the maximum skill in 2H Blunt at level 50.,0
+71650,2,5,task,157750,Reach the maximum skill in 2H Piercing at level 50.,0
+71650,3,6,task,150350,Reach the maximum skill in 2H Slashing at level 50.,0
+71650,4,9,task,152850,Reach the maximum skill in Hand To Hand at level 50.,0
+71650,5,10,task,153050,Reach the maximum skill in Kick at level 50.,0
+71650,6,11,task,155150,Reach the maximum skill in Throwing at level 50.,0
+80220,0,1,task,80220,Arcane Scientists,0
+80221,0,1,task,80221,Bloodsabers,0
+80223,0,1,task,80223,Circle of Unseen Hands,0
+80226,0,1,task,80226,Clerics of Tunare,0
+80227,0,1,task,80227,Clerics of Underfoot,0
+80228,0,1,task,80228,Clurg,0
+80229,0,1,task,80229,Coalition of Tradefolk,0
+80230,0,1,task,80230,Corrupt Qeynos Guards,0
+80231,0,1,task,80231,Craftkeepers,0
+80232,0,1,task,80232,Craknek Warriors,0
+80233,0,1,task,80233,Crimson Hands,0
+80235,0,1,task,80235,DaBashers,0
+80236,0,1,task,80236,Dark Bargainers,0
+80237,0,1,task,80237,Dark Ones,0
+80238,0,1,task,80238,Dark Reflection,0
+80239,0,1,task,80239,The Dead,0
+80240,0,1,task,80240,Deepmuses,0
+80241,0,1,task,80241,Deeppockets,0
+80242,0,1,task,80242,Deepwater Knights,0
+80244,0,1,task,80244,Ebon Mask,0
+80245,0,1,task,80245,Eldritch Collective,0
+80246,0,1,task,80246,Faydarks Champions,0
+80254,0,1,task,80254,Gate Callers,0
+80255,0,1,task,80255,Gem Choppers,0
+80261,0,1,task,80261,Green Blood Knights,0
+80262,0,1,task,80262,Guards of Qeynos,0
+80263,0,1,task,80263,Guardians of the Vale,0
+80265,0,1,task,80265,Heretics,0
+80266,0,1,task,80266,High Council of Erudin,0
+80267,0,1,task,80267,High Guard of Erudin,0
+80270,0,1,task,80270,Indigo Brotherhood,0
+80271,0,1,task,80271,Dismal Rage,0
+80274,0,1,task,80274,Kazon Stormhammer,0
+80275,0,1,task,80275,Keepers of the Art,0
+80276,0,1,task,80276,Kelethin Merchants,0
+80279,0,1,task,80279,King Tearis Thex,0
+80280,0,1,task,80280,Knights of Thunder,0
+80281,0,1,task,80281,Knights of Truth,0
+80288,0,1,task,80288,Merchants of Ak`Anon,0
+80289,0,1,task,80289,Merchants of Erudin,0
+80290,0,1,task,80290,Merchants of Kaladim,0
+80291,0,1,task,80291,Merchants of Qeynos,0
+80292,0,1,task,80292,Merchants of Rivervale,0
+80293,0,1,task,80293,Miners Guild 249,0
+80297,0,1,task,80297,Paladins of Underfoot,0
+80300,0,1,task,80300,Priests of Mischief,0
+80305,0,1,task,80305,Rogues of the White Rose,0
+80308,0,1,task,80308,Shadowknights of Night Keep,0
+80309,0,1,task,80309,Silent Fist,0
+80310,0,1,task,80310,Soldiers of Tunare,0
+80311,0,1,task,80311,Steel Warriors,0
+80312,0,1,task,80312,Storm Guard,0
+80316,0,1,task,80316,Tunare's Scouts,0
+80320,0,1,task,80320,Wolves of the North,0
+80322,0,1,task,80322,Miners Guild 628,0
+80325,0,1,task,80325,Merchants of Felwithe,0
+80326,0,1,task,80326,Emerald Warriors,0
+80327,0,1,task,80327,Shamen of Justice,0
+80328,0,1,task,80328,Merchants of Halas,0
+80329,0,1,task,80329,Carson McCabe,0
+80330,0,1,task,80330,The Freeport Militia,0
+80333,0,1,task,80333,King Ak`Anon,0
+80334,0,1,task,80334,Dreadguard Outer,0
+80336,0,1,task,80336,Coalition of Tradefolk Underground,0
+80337,0,1,task,80337,Oggok Guards,0
+80338,0,1,task,80338,Merchants of Oggok,0
+80340,0,1,task,80340,Priests of Innoruuk,0
+80341,0,1,task,80341,Priests of Life,0
+80355,0,1,task,80355,Storm Reapers,0
+80361,0,1,task,80361,Ashen Order,0
+80362,0,1,task,80362,Priests of Marr,0
+80363,0,1,task,80363,The Spurned,0
+80370,0,1,task,80370,Dreadguard Inner,0
+80376,0,1,task,80376,Grobb Merchants,0
+80382,0,1,task,80382,Kerra Isle,0
+80394,0,1,task,80394,Shamen of War,0
+80401,0,1,task,80401,Song Weavers,0
+80722,0,1,task,80722,New Sebilis Expedition,0
+81709,0,1,task,81709,Protectors of Gukta,0
+81716,0,1,task,81716,High Council of Gukta,0
+81717,0,1,task,81717,Lorekeepers of Gukta,0
+81718,0,1,task,81718,Guktan Elders,0
+81720,0,1,task,81720,Guktan Suppliers,0
+90000,0,0,task,3000,Bone Crafted Key,0
+90001,0,0,task,3001,Hole Key,0
+90002,0,0,task,3002,Key of Swords,0
+90002,1,1,task,3003,Key of the Misplaced,0
+90002,2,2,task,3004,Key of Misfortune,0
+90002,3,3,task,3005,Key of Beasts,0
+90002,4,4,task,3006,Avian Key,0
+90002,5,5,task,3007,Key of the Swarm,0
+90002,6,6,task,3008,Key of Scale,0
+90002,7,7,task,3009,Veeshan's Key,0
+90003,0,0,task,3010,Efreeti's Key,0
+90004,0,0,achievement,700,Visibility Requires Kunark,0
+90004,1,0,task,3011,Trakanon Idol,0
+90005,0,0,achievement,700,Visibility Requires Kunark,0
+90005,1,0,task,3012,Key to Charasis,0
+90006,0,0,achievement,700,Visibility Requires Kunark,0
+90006,1,0,task,3013,Hand of Glory,0
+90007,0,0,achievement,700,Visibility Requires Kunark,0
+90007,1,0,task,3014,A Stone Key,0
+90008,0,0,achievement,700,Visibility Requires Kunark,0
+90008,1,0,task,3015,Key of Veeshan or Cipher of Veeshan,0
+90009,0,0,achievement,700,Visibility Requires Kunark,0
+90009,1,0,achievement,701,Visibility Requires Velious,0
+90009,2,0,task,3016,Cipher of Veeshan,0
+90010,0,0,achievement,701,Visibility Requires Velious,0
+90010,1,0,task,3017,Crystal Key,0
+90010,2,1,task,3018,Three Toothed Key,0
+90010,3,2,task,3019,Frosty Key,0
+90010,4,3,task,3020,Small Rusty Key,0
+90010,5,4,task,3021,Bone Finger Key,0
+90010,6,5,task,3022,Large Metal Key,0
+90010,7,6,task,3023,Tserrina's Key,0
+90011,0,0,achievement,701,Visibility Requires Velious,0
+90011,1,0,task,3024,Shrine Key,0
+90012,0,0,achievement,701,Visibility Requires Velious,0
+90012,1,0,task,3025,Sleeper's Key,0
+90058,0,0,task,90058,"Complete the 'Hate, Betrayal, and Trust' task for Retainer Ozval.",0
+90059,0,0,task,90059,Complete the 'Tragic Tale of Everling' task.,0

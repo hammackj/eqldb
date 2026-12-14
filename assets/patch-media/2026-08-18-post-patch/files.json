@@ -1,0 +1,174 @@
+{
+ "old": "2026-08-16-pre-patch",
+ "new": "2026-08-18-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6173272,
+   "size_after": 6174808,
+   "said": []
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860120,
+   "size_after": 2860120,
+   "said": []
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20164,
+   "size_after": 20191,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9833836,
+   "size_after": 9834294,
+   "said": [
+    "6 database strings added"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15501912,
+   "size_after": 15514200,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1662552,
+   "size_after": 1675352,
+   "said": []
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 454039,
+   "size_after": 454972,
+   "said": []
+  },
+  {
+   "path": "soldungb_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2638322,
+   "size_after": 2681388,
+   "said": []
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38205280,
+   "size_after": 38209305,
+   "said": [
+    "8 spells added, 2 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5218227,
+   "size_after": 5218415,
+   "said": [
+    "messages written for Lifebite, Pet Illusion: Dark Elf, Pet Illusion: Skeleton"
+   ]
+  },
+  {
+   "path": "EverQuest Seeds Of Destruction Quick Start Guide.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 608724,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "darkhollow_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 442919,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "gates_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 2546902,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "omens_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 2092679,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "prophecy_of_ro.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 1267405,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "secrets_of_faydwer_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 1359550,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "the_buried_sea_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 501000,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "tss_manual.pdf",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 868752,
+   "size_after": null,
+   "said": []
+  }
+ ]
+}

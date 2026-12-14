@@ -1,0 +1,309 @@
+{
+ "shown_on": [
+  "2026-10-22-post-patch",
+  "2026-10-27-post-patch",
+  "2026-11-04-post-patch",
+  "2026-11-10-post-patch",
+  "2026-12-08-post-patch"
+ ],
+ "note": "The Class and Race Reincarnation AAs, read from dbstr_us.txt by tools/import-reincarnation.py. `#1` in a passive is a per-rank value the client does not carry.",
+ "requires": {
+  "expansion": "Rulers of Kunark",
+  "message": "You must own Rulers of Kunark to Reincarnate.",
+  "added": "2026-11-10-post-patch"
+ },
+ "classes": [
+  {
+   "class": "Warrior",
+   "aa": 26000,
+   "ability": "Thrash",
+   "spell": 74128,
+   "passive": "This passive ability reduces incoming melee damage by #1%.",
+   "activated": "This ability, when activated, performs four primary slot combat rounds on all creatures within a 40 foot radius.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Cleric",
+   "aa": 26004,
+   "ability": "Divine Wrath",
+   "spell": 74129,
+   "passive": "This passive ability reduces the mana cost of all healing spells by #1%.",
+   "activated": "This ability, when activated, increases the damage of any cleric or paladin usable direct damage spell by 50%, and reduces its cast time by 50%.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Paladin",
+   "aa": 26008,
+   "ability": "Healing Touch",
+   "spell": 74130,
+   "passive": "This passive ability increases the effectiveness of incoming instant duration healing spells by #1%.",
+   "activated": "This ability, when activated, instantly heals a friendly target or an unfriendly target's target for 50% of their total health.",
+   "released": "2026-10-27-post-patch"
+  },
+  {
+   "class": "Ranger",
+   "aa": 26012,
+   "ability": "Perfect Technique",
+   "spell": 74131,
+   "passive": "This passive ability increases your chance to hit by #1%.",
+   "activated": "This ability, when activated, will double your chance to hit and allow you to always strike through your opponent's defenses.",
+   "released": "2026-11-04-post-patch"
+  },
+  {
+   "class": "Shadow Knight",
+   "aa": 26016,
+   "ability": "Drain Touch",
+   "spell": 74132,
+   "passive": "This passive ability increases the damage of your casted instant duration lifetap spells by #1%.",
+   "activated": "This ability, when activated, consumes 50% of your current health and deals 100% of that health as direct damage, then heals you for the damage dealt.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Druid",
+   "aa": 26020,
+   "ability": "Nature's Revenge",
+   "spell": 74133,
+   "passive": "This passive ability reduces the cast time of all spells by #1%.",
+   "activated": "This ability, when activated, increases the damage dealt by all thorn-type damage shields on yourself by 100%.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Monk",
+   "aa": 26024,
+   "ability": "Perfect Self",
+   "spell": 74134,
+   "passive": "This passive ability increases your chance to dodge by #1%.",
+   "activated": "This ability, when activated, instantly cures you of all detrimental effects, and heals you for 50% of your maximum health.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Bard",
+   "aa": 26028,
+   "ability": "Fading Memories",
+   "spell": 74135,
+   "passive": "This passive ability increases your movement speed by #1%.",
+   "activated": "This ability, when activated, allows you to escape combat from NPCs that are 5 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers <c \"#66CCFF\">Evader's Invisibility</c>, which grants permanent standard invisibility.",
+   "released": "2026-11-04-post-patch"
+  },
+  {
+   "class": "Rogue",
+   "aa": 26032,
+   "ability": "Preparation",
+   "spell": 74136,
+   "passive": "This passive ability increases the damage of activated skill abilities by #1%. This applies to Backstab, Bash, Cleave, Dragon Punch, Eagle Strike, Flying Kick, Frenzy, Kick, Reave, Round Kick, Smite, and Tiger Claw.",
+   "activated": "This ability, when activated, instantly restores 20% of your hit points and endurance.",
+   "released": "2026-10-22-post-patch"
+  },
+  {
+   "class": "Shaman",
+   "aa": 26036,
+   "ability": "Judgement",
+   "spell": 74137,
+   "passive": "This passive ability reduces the mana cost of all beneficial spells that do not contain a heal component by #1%.",
+   "activated": "This ability, when activated, will immediately trigger all remaining damage over time effects that you have on the target, but only if that remaining damage exceeds the remaining hit points of the target.",
+   "released": "2026-10-27-post-patch"
+  },
+  {
+   "class": "Necromancer",
+   "aa": 26040,
+   "ability": "Defiled Rune",
+   "spell": 74138,
+   "passive": "This passive ability reduces the cost of damage over time spells by #1%.",
+   "activated": "This ability, when activated, will cause you to consume your spells' mana cost from your health rather than your mana for 30 seconds.",
+   "released": "2026-11-10-post-patch"
+  },
+  {
+   "class": "Wizard",
+   "aa": 26044,
+   "ability": "Rune of Twincast",
+   "spell": 74139,
+   "passive": "This passive ability reduces the mana cost of direct damage spells by #1%.",
+   "activated": "This ability, when activated, will allow you to twincast the next 2 direct damage spells.",
+   "released": "2026-10-27-post-patch"
+  },
+  {
+   "class": "Magician",
+   "aa": 26048,
+   "ability": "Summoner's Rune",
+   "spell": 74140,
+   "passive": "This passive ability increases the damage of your pet by #1%.",
+   "activated": "This ability, when activated, will completely restore your pet's hit points, mana, and endurance, and remove all detrimental effects.",
+   "released": "2026-11-04-post-patch"
+  },
+  {
+   "class": "Enchanter",
+   "aa": 26052,
+   "ability": "Rune of Acceleration",
+   "spell": 74141,
+   "passive": "This passive ability reduces the mana cost of any non-damaging detrimental spell by #1%.",
+   "activated": "This ability, when activated, will cause you to instantly cast your next 2 spells. Lasts for 2 Minutes.",
+   "released": "2026-10-27-post-patch"
+  },
+  {
+   "class": "Beastlord",
+   "aa": 26056,
+   "ability": "Bestial Fury",
+   "spell": 74142,
+   "passive": "This passive ability reduces your pet's attack delay by #1%.",
+   "activated": "This ability, when activated, will grant your pet a 100% increase to its ability to proc any effect for 30 seconds.",
+   "released": "2026-11-10-post-patch"
+  },
+  {
+   "class": "Berserker",
+   "aa": 26060,
+   "ability": "Blood Scar",
+   "spell": 74143,
+   "passive": "This passive ability reduces your endurance costs by #1%.",
+   "activated": "This ability, when activated, will grant you a Blood Rune equal to 66% of your missing hit points, replacing any existing Blood Rune. This will allow you to exceed your Blood Rune Cap, but you will not gain any further Blood Runes until you fall back below your cap.",
+   "released": "2026-11-04-post-patch"
+  }
+ ],
+ "others": [
+  {
+   "class": "Class Completionist",
+   "aa": 26200,
+   "ability": "Improved Ranger Gate",
+   "spell": 74147,
+   "passive": "This passive ability increases the damage of your melee by #1%. You can raise your rank in this ability by completing all Class Reincarnations.",
+   "activated": "This ability, when activated, will instantly return you to your bind point.... with a twist.",
+   "released": "2026-11-10-post-patch"
+  },
+  {
+   "class": "Race Completionist",
+   "aa": 26203,
+   "ability": null,
+   "spell": null,
+   "passive": "This passive ability increases your maximum hitpoints by #1%. You can raise your rank in this ability by completing all Race Reincarnations.",
+   "activated": "",
+   "released": "2026-12-08-post-patch"
+  }
+ ],
+ "races": [
+  {
+   "race": "Human",
+   "aa": 26100,
+   "passive": "This passive ability increases your base stat caps by #1.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Barbarian",
+   "aa": 26103,
+   "passive": "This passive ability reduces incoming cold damage by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Erudite",
+   "aa": 26106,
+   "passive": "This passive ability increases your mana regeneration by #1.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Wood Elf",
+   "aa": 26109,
+   "passive": "This passive ability will increase the range of your spells and ranged attacks by #1 units.",
+   "added": "2026-10-22-post-patch",
+   "changed": "2026-10-27-post-patch"
+  },
+  {
+   "race": "High Elf",
+   "aa": 26112,
+   "passive": "This passive ability reduces incoming magic damage by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Dark Elf",
+   "aa": 26115,
+   "passive": "This passive ability reduces incoming fire damage by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Half Elf",
+   "aa": 26118,
+   "passive": "This passive ability increases your base stat caps and all resists by #1.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Dwarf",
+   "aa": 26121,
+   "passive": "This passive ability increases your chance to resist fear spells by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Troll",
+   "aa": 26124,
+   "passive": "This passive ability increases your hitpoint regeneration by #1.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Ogre",
+   "aa": 26127,
+   "passive": "This passive ability increases your chance to resist any stun by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Halfling",
+   "aa": 26130,
+   "passive": "This passive ability will mitigate the effects of any negative movement speed effect by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": "2026-11-04-post-patch"
+  },
+  {
+   "race": "Gnome",
+   "aa": 26133,
+   "passive": "This passive ability grants you an additional #1% chance to resist charm and mesmerization spells.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Iksar",
+   "aa": 26136,
+   "passive": "This passive ability increases your hitpoint regeneration by #1 and your base armor class by #3.",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Kerran",
+   "aa": 26139,
+   "passive": "This passive ability will increase your endurance regeneration by #1 and grants an additional #2 points to your Safe Fall skill.",
+   "added": "2026-10-22-post-patch",
+   "changed": "2026-11-04-post-patch"
+  },
+  {
+   "race": "Froglok",
+   "aa": 26142,
+   "passive": "This passive ability will increase your jump power by #1% and your hitpoint regeneration by #2.",
+   "added": "2026-10-22-post-patch",
+   "changed": "2026-10-27-post-patch"
+  },
+  {
+   "race": "Drakkin",
+   "aa": 26145,
+   "passive": "",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  },
+  {
+   "race": "Half Dark Elf",
+   "aa": 26148,
+   "passive": "This passive ability will increase the range of your tracking and map awareness by #1%.",
+   "added": "2026-10-22-post-patch",
+   "changed": "2026-11-04-post-patch"
+  },
+  {
+   "race": "Race 18",
+   "aa": 26151,
+   "passive": "",
+   "added": "2026-10-22-post-patch",
+   "changed": null
+  }
+ ]
+}

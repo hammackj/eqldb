@@ -1,0 +1,34 @@
+[package]
+name = "eqldb-web"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "eqldb-web"
+path = "src/main.rs"
+
+[dependencies]
+eqldb-core = { path = "../eqldb-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+time = { workspace = true }
+tokio = { version = "1.53.1", features = ["rt-multi-thread", "macros", "signal", "sync", "fs", "io-util"] }
+axum = "0.8.9"
+maud = "0.27"
+urlencoding = "2"
+sha2 = { workspace = true }
+# Already in the tree under axum; named here because the upload endpoint polls
+# the request body as a stream rather than buffering 120 MB of it.
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+png = { workspace = true }
+
+[dev-dependencies]
+# The same crate axum parses a form with, at the same version, named here so a
+# test can put a real query string through `QuestForm`. Building the struct by
+# hand would test `into_quest` and skip the `serde(flatten)` that makes
+# `step1..step10` reachable at all -- which is the half that fails silently.
+# Dev-only: nothing here is in the deployed binary.
+serde_urlencoded = "0.7"

@@ -1,0 +1,159 @@
+{
+ "old": "2026-12-09-post-patch",
+ "new": "2026-12-10-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4380792,
+   "size_after": 4376184,
+   "said": [
+    "built Dec 9 2026 17:34:37 (was Dec 8 2026 22:03:10)",
+    "36 strings added, 26 removed"
+   ]
+  },
+  {
+   "path": "LaunchPad.exe",
+   "text_added": [
+    "_characters.csv",
+    "BuildCharacterListFilePath - pathOut is null.",
+    "BuildCharacterListScript - a required argument is null.",
+    "ExternalCommandProcessorPatcher - method=GetCharacterList.",
+    "G:\\Dev\\GameTechnologyDeploy\\LaunchPad\\Stage\\Code\\Output\\Win32\\Release\\GameLauncher\\GameLauncher.pdb",
+    "GetCharacterList - character list could not be read.",
+    "GetCharacterList - character list rejected, reason=%s, line=%d.",
+    "GetCharacterList - character list rejected, reason=%s.",
+    "GetCharacterList - rejected, invalid callback name.",
+    "https://submit.backtrace.io/dbg/%ls/minidump",
+    "OfflineCharacterList::BuildFileName - fileNameOut is null.",
+    "OfflineCharacterList::ParseFile - characterListJsonOut is null."
+   ],
+   "text_removed": [
+    "G:\\Dev\\GameTechnologyDeploy\\LaunchPad\\stage\\Code\\Output\\Win32\\Release\\GameLauncher\\GameLauncher.pdb",
+    "yhttps://submit.backtrace.io/dbg/%ls/minidump"
+   ],
+   "change": "changed",
+   "size_before": 1874040,
+   "size_after": 1883256,
+   "said": [
+    "signed 2026-11-24 22:00 UTC (was 2026-08-24 23:59 UTC)",
+    "1,497 strings added, 1,431 removed"
+   ]
+  },
+  {
+   "path": "LaunchPad.libs/GameLauncherCefChildProcess.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 405624,
+   "size_after": 405624,
+   "said": []
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-12-10 01:41 UTC (was 2026-12-09 06:10 UTC)",
+    "4 strings added, 2 removed"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 63536,
+   "size_after": 63526,
+   "said": [
+    "5 starting-standing modifiers changed, for Cabilis Residents (440), Crusaders of Greenmist (442), Brood of Kotiz (443), Swift Tails (444) and 1 more"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionBaseData.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5204,
+   "size_after": 5204,
+   "said": [
+    "1 faction' limits changed: Venril Sathir (318)"
+   ]
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9850821,
+   "size_after": 9850971,
+   "said": [
+    "1 database string added"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "Item Upgrade: +1 Tier Max Upgrade: %i Item Max Tier: %i",
+    "Max Tier:",
+    "Max Upgrade:"
+   ],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 16227960,
+   "size_after": 16230520,
+   "said": [
+    "built Dec 9 2026 17:30:49 (was Dec 8 2026 21:59:20)",
+    "165 strings added, 134 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1673336,
+   "size_after": 1672824,
+   "said": [
+    "signed 2026-12-10 01:42 UTC (was 2026-12-09 06:11 UTC)",
+    "21 strings added, 28 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 465667,
+   "size_after": 465575,
+   "said": [
+    "1 string changed, 1 removed"
+   ]
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40905002,
+   "size_after": 40905006,
+   "said": [
+    "2 spells changed"
+   ]
+  },
+  {
+   "path": "LaunchPad.exe.bak",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1874040,
+   "said": []
+  }
+ ]
+}

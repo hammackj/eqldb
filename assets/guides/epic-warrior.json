@@ -1,0 +1,472 @@
+{
+ "name": "Jagged Blade of War",
+ "published": true,
+ "series": "Warrior Epic",
+ "classes": [
+  "WAR"
+ ],
+ "reward": [
+  "Jagged Blade of War",
+  "Blade of Strategy",
+  "Blade of Tactics"
+ ],
+ "giver": "Kargek Redblade",
+ "zone": "East Freeport",
+ "level": "46+",
+ "story": "Kargek Redblade carries an empty red scabbard, a family heirloom said to be chosen by Rallos Zek, and his smith friend Wenden Blackhammer repairs ancient dragon-head hilts. You gather two hilts and two ancient blades, then earn the Red Scabbard by passing the trials Rallos Zek sets through Kargek's brother Tenal. Placing the four pieces in the scabbard forges the two-handed Jagged Blade of War, which the scabbard can also split into the paired one-handed Blade of Strategy and Blade of Tactics.",
+ "parts": [
+  {
+   "title": "Jeweled Dragon Head Hilt",
+   "story": "Wenden can set the three missing gems in a hilt lying at the bottom of Lake Rathetear.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Kargek Redblade and Wenden Blackhammer, who stand together under a gazebo.",
+     "zone": "East Freeport",
+     "npc": "Wenden Blackhammer",
+     "note": "Around -239, -566; enter from the North Ro gate and follow the left wall. Telling Wenden you have each hilt gets his explanation of what it needs."
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the Unjeweled Dragon Head Hilt from the lake floor under the aviak tower.",
+     "zone": "Lake Rathetear",
+     "get": [
+      "Unjeweled Dragon Head Hilt"
+     ],
+     "note": "Around +2513, +920."
+    },
+    {
+     "kind": "buy",
+     "do": "Get a Diamond.",
+     "zone": "East Commonlands",
+     "get": [
+      "Diamond"
+     ],
+     "note": "Drops in Sebilis and the planes among other places, but is usually bought from players, for example in East Commonlands."
+    },
+    {
+     "kind": "buy",
+     "do": "Get a Jacinth.",
+     "get": [
+      "Jacinth"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Get a Black Sapphire.",
+     "get": [
+      "Black Sapphire"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the hilt and the three gems to Wenden Blackhammer.",
+     "zone": "East Freeport",
+     "npc": "Wenden Blackhammer",
+     "give": [
+      "Unjeweled Dragon Head Hilt",
+      "Diamond",
+      "Jacinth",
+      "Black Sapphire"
+     ],
+     "get": [
+      "Jeweled Dragon Head Hilt"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finely Crafted Dragon Head Hilt",
+   "story": "A second, badly damaged hilt needs a golem's living core and rejesiam ore from the giants' mine in Kunark.",
+   "steps": [
+    {
+     "kind": "ground",
+     "do": "Pick up the Severely Damaged Dragon Head Hilt at the base of a piece on the chessboard.",
+     "zone": "Timorous Deep",
+     "get": [
+      "Severely Damaged Dragon Head Hilt"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: tell Wenden Blackhammer you have the hilt and ask about golems and rejesiam ore.",
+     "zone": "East Freeport",
+     "npc": "Wenden Blackhammer",
+     "say": [
+      "I have a Severely Damaged Dragon Head Hilt",
+      "What kind of golems",
+      "What is rejesiam ore"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a mountain giant patriarch and loot a Giant Sized Monocle.",
+     "zone": "The Dreadlands",
+     "kill": [
+      "a mountain giant patriarch"
+     ],
+     "get": [
+      "Giant Sized Monocle"
+     ],
+     "note": "In the giant fort just west of Karnor's Castle."
+    },
+    {
+     "kind": "talk",
+     "do": "Find Mentrax Mountainbone at the far end of the mine inside the giant fortress and tell him Wenden sent you.",
+     "zone": "Frontier Mountains",
+     "npc": "Mentrax Mountainbone",
+     "say": [
+      "Wenden sent me"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Giant Sized Monocle to Mentrax Mountainbone.",
+     "npc": "Mentrax Mountainbone",
+     "give": [
+      "Giant Sized Monocle"
+     ],
+     "get": [
+      "Rejesiam Ore"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Fright, Dread or Terror and loot a Ball of Everliving Golem.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Fright",
+      "Dread",
+      "Terror"
+     ],
+     "get": [
+      "Ball of Everliving Golem"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the damaged hilt, the ore and the golem ball to Wenden Blackhammer.",
+     "zone": "East Freeport",
+     "npc": "Wenden Blackhammer",
+     "give": [
+      "Severely Damaged Dragon Head Hilt",
+      "Rejesiam Ore",
+      "Ball of Everliving Golem"
+     ],
+     "get": [
+      "Finely Crafted Dragon Head Hilt"
+     ],
+     "note": "Can be done as a multi-quest hand-in."
+    }
+   ]
+  },
+  {
+   "title": "Ancient Sword Blade",
+   "story": "A stranded dwarf miner on Aviak Island will trade a rune-covered blade for supplies from the mainland.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Denken Strongpick and ask about the relics, his find, buying it, and what he could use.",
+     "zone": "The Ocean of Tears",
+     "npc": "Denken Strongpick",
+     "say": [
+      "What goblin relics",
+      "What did you find",
+      "I will buy it",
+      "What could you use"
+     ],
+     "note": "On Aviak Island."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Keg of Vox Tail Ale.",
+     "zone": "The Northern Desert of Ro",
+     "get": [
+      "Keg of Vox Tail Ale"
+     ],
+     "note": "Sold by many merchants; the sandfishers in North Ro and the Freeport Port Authority are convenient."
+    },
+    {
+     "kind": "buy",
+     "do": "Get two Rebreathers.",
+     "get": [
+      "Rebreather x2"
+     ],
+     "note": "Buy from players, or tinker them as a gnome (trivial 175)."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill ice giants until one drops a Block of Permafrost.",
+     "zone": "Permafrost Keep",
+     "kill": [
+      "an ice giant"
+     ],
+     "get": [
+      "Block of Permafrost"
+     ],
+     "note": "While here, also hunt goblin wizards for the Heart of Frost needed for the Red Scabbard."
+    },
+    {
+     "kind": "give",
+     "do": "Give the keg, the two rebreathers and the Block of Permafrost to Denken Strongpick.",
+     "zone": "The Ocean of Tears",
+     "npc": "Denken Strongpick",
+     "give": [
+      "Keg of Vox Tail Ale",
+      "Rebreather x2",
+      "Block of Permafrost"
+     ],
+     "get": [
+      "Ancient Sword Blade"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ancient Blade",
+   "story": "The second blade is carried by the sarnak queen of Chardok.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Queen Velazul Di`zok and loot the Ancient Blade.",
+     "zone": "Chardok",
+     "kill": [
+      "Queen Velazul Di`zok"
+     ],
+     "get": [
+      "Ancient Blade"
+     ],
+     "note": "Bring a raid."
+    }
+   ]
+  },
+  {
+   "title": "The Red Scabbard",
+   "story": "Kargek will only part with the heirloom after his brother Tenal, speaking with the voice of Rallos Zek, has tested you with a chain of trials.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Kargek Redblade about his scabbard and what favor he wants.",
+     "zone": "East Freeport",
+     "npc": "Kargek Redblade",
+     "say": [
+      "Tell me about that scabbard",
+      "What favor"
+     ],
+     "get": [
+      "Wax Sealed Note"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Wax Sealed Note to Oknoggin Stonesmacker.",
+     "zone": "The Feerrott",
+     "npc": "Oknoggin Stonesmacker",
+     "give": [
+      "Wax Sealed Note"
+     ],
+     "get": [
+      "Tiny Lute"
+     ],
+     "note": "He wanders between the stone bridge and the fallen totem, around +800, +1140."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Tiny Lute to Kargek Redblade.",
+     "zone": "East Freeport",
+     "npc": "Kargek Redblade",
+     "give": [
+      "Tiny Lute"
+     ],
+     "get": [
+      "Redblade's Legacy"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Redblade's Legacy to Tenal Redblade.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Tenal Redblade",
+     "give": [
+      "Redblade's Legacy"
+     ],
+     "get": [
+      "Totem of the Freezing War"
+     ],
+     "note": "At the end of the canyon by a tower on the ramp to Highpass, around -1765, -6000."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin wizards until one drops a Heart of Frost.",
+     "zone": "Permafrost Keep",
+     "kill": [
+      "a goblin wizard"
+     ],
+     "get": [
+      "Heart of Frost"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of the Freezing War and the Heart of Frost to Tenal Redblade.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Tenal Redblade",
+     "give": [
+      "Totem of the Freezing War",
+      "Heart of Frost"
+     ],
+     "get": [
+      "Totem of Fiery War"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lord Nagafen and loot Red Dragon Scales.",
+     "zone": "Nagafen's Lair",
+     "kill": [
+      "Lord Nagafen"
+     ],
+     "get": [
+      "Red Dragon Scales"
+     ],
+     "note": "Alternatives: Ragefire in Nagafen's Lair, Nortlav the Scalekeeper in The Hole, or Talendor in The Skyfire Mountains."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Severilous and loot Green Dragon Scales.",
+     "zone": "The Emerald Jungle",
+     "kill": [
+      "Severilous"
+     ],
+     "get": [
+      "Green Dragon Scales"
+     ],
+     "note": "Alternative: Hoshkar in Veeshan's Peak."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Totem of Fiery War and both sets of scales to Tenal Redblade.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Tenal Redblade",
+     "give": [
+      "Totem of Fiery War",
+      "Red Dragon Scales",
+      "Green Dragon Scales"
+     ],
+     "get": [
+      "Mark of the Sword"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Maestro of Rancor and loot the Hand of the Maestro.",
+     "zone": "The Plane of Hate",
+     "kill": [
+      "Maestro of Rancor"
+     ],
+     "get": [
+      "Hand of the Maestro"
+     ],
+     "note": "The hand is a rare drop."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Mark of the Sword and the Hand of the Maestro to Tenal Redblade.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Tenal Redblade",
+     "give": [
+      "Mark of the Sword",
+      "Hand of the Maestro"
+     ],
+     "get": [
+      "Tenal`s note to Kargek"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Spiroc Lord and loot the Spiroc Wingblade.",
+     "zone": "The Plane of Sky",
+     "kill": [
+      "The Spiroc Lord"
+     ],
+     "get": [
+      "Spiroc Wingblade"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Tenal's note and the Spiroc Wingblade to Kargek Redblade.",
+     "zone": "East Freeport",
+     "npc": "Kargek Redblade",
+     "give": [
+      "Tenal`s note to Kargek",
+      "Spiroc Wingblade"
+     ],
+     "get": [
+      "Red Scabbard"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forging the blade",
+   "story": "The scabbard joins the hilts and blades into the Jagged Blade of War, and can split or rejoin it.",
+   "steps": [
+    {
+     "kind": "craft",
+     "do": "Place both blades and both hilts in the Red Scabbard and combine.",
+     "give": [
+      "Ancient Sword Blade",
+      "Ancient Blade",
+      "Finely Crafted Dragon Head Hilt",
+      "Jeweled Dragon Head Hilt"
+     ],
+     "get": [
+      "Jagged Blade of War"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Optional: combine the Jagged Blade of War alone in the Red Scabbard to split it into two one-handed swords.",
+     "give": [
+      "Jagged Blade of War"
+     ],
+     "get": [
+      "Blade of Strategy",
+      "Blade of Tactics"
+     ],
+     "note": "Combining the Blade of Strategy and Blade of Tactics in the scabbard gives the two-handed Jagged Blade of War back. The wiki lists Blade of Tactics as the blue blade and Blade of Strategy as the red."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The eqlwiki page is tagged for the Epics and Kunark eras but records no EQL-specific changes; the walkthrough is classic EverQuest material.",
+  "Keep the Red Scabbard: it is the container for the final combine and for switching between the two-handed and paired one-handed forms.",
+  "A Permafrost trip can cover both the Block of Permafrost (ice giants) and the Heart of Frost (goblin wizards)."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Warrior Epic Quest",
+   "url": "https://eqlwiki.com/Warrior_Epic_Quest",
+   "revision": 202475,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Chessboard spot for the Severely Damaged Dragon Head Hilt: the short walkthrough says the base of the King piece, the dialogue section the Queen piece at -6450, 2835.",
+  "Spiroc Lord's zone: the quest checklist says Plane of Air, the walkthrough Plane of Sky, and the zone checklist insists it is a Plane of Air item and not a Plane of Sky one. eqldb knows The Spiroc Lord only in The Plane of Sky.",
+  "Queen's name: the quest page writes Velazul Di`zok, the zone checklist Di'zok.",
+  "'Ragefire' as a Red Dragon Scales source in Nagafen's Lair is unexplained; it may mean Zordakalicus Ragefire, which only appears through the Cleric epic.",
+  "Oknoggin's surname appears once as Stonesmaker; the checklist and other mentions use Stonesmacker.",
+  "Tenal's first totem is also called a Frozen War Totem in the walkthrough; the checklist name Totem of the Freezing War is used here.",
+  "The Hole is not a zone eqldb has."
+ ]
+}

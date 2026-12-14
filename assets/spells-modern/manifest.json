@@ -1,0 +1,18 @@
+{
+  "note": "Spell icon sheets re-encoded from the client's TGA atlases. Each sheet is a 6x6 grid of 40x40 icons; icon N is on sheet N // 36 + 1 at row (N % 36) // 6, column (N % 36) % 6. Images are the game's own and are not modified, only re-containered.",
+  "icon": 40,
+  "per_row": 6,
+  "per_sheet": 36,
+  "families": {
+    "spells": {
+      "sheets": 63,
+      "icons": 2268,
+      "source": "default_modern"
+    },
+    "gems": {
+      "sheets": 23,
+      "icons": 828,
+      "source": "default_modern"
+    }
+  }
+}

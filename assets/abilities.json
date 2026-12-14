@@ -1,0 +1,1318 @@
+{
+ "bundle_version": 1,
+ "generated_at": 1787875200,
+ "sources": [
+  "abilities"
+ ],
+ "generator": "Actions window screenshot pass",
+ "contributor": "hammackj",
+ "note": "Actions window, Abilities tab, read from screenshots. The descriptions also exist as plain strings in eqgame.exe and match these transcriptions word for word, but reuse timers and class lists do not — 'Reuse: %i sec' is a format string and the class masks are binary tables — so the tooltip is the only source for those two fields. One reading per ability, keyed on the row's Name text rather than its position. reuse_text is the tooltip string verbatim, reuse_seconds is derived from it, reuse_column is the table's own differently-formatted copy. The Autoskill checkbox is carried as label plus ticked state and is not interpreted. classes is the client's code list, split but neither expanded nor reordered. tooltip_title appears only where the tooltip header differs from the row name.",
+ "game": "everquest-legends",
+ "source": "screenshot",
+ "server": "freeport",
+ "builds_captured": [
+  "WAR/DRU/ENC",
+  "BER/MNK",
+  "SHD/WIZ/ENC"
+ ],
+ "builds_note": "Which rows appear depends on the character's class combination, so seen_on_builds records where each was observed. The classes list on each ability is the ability's own and is not filtered by the character.",
+ "validation": {
+  "descriptions_confirmed_against_eqgame_exe": 41,
+  "descriptions_total": 49,
+  "unconfirmed": [
+   "Harm Touch",
+   "Slam",
+   "Unholy Steed"
+  ],
+  "unconfirmed_note": "Eight descriptions are not in eqgame.exe. Five of the eight are confirmed against a different source instead -- Gather Party, Heroic Leap, Origin, Quick Buff and Exodus are Alt Adv abilities whose text lives with the AA data, and all five match the AA-window readings in aa_to_import.json word for word. That leaves three genuinely unconfirmed. Slam's tooltip text is a template expansion rather than written prose, so there is nothing to confirm it against. Unholy Steed and Harm Touch are Alt Adv abilities that ARE in the AA bundle -- both were added there from the Class table alone in batch 20 -- but neither was ever selected in the AA window, so that bundle holds no description for them and cannot corroborate these. One selected AA-window reading of each would close it.",
+  "stances": "9 of 9 in the client's roster captured",
+  "invocations": "9 of 9. Inviolable was the last, hovered in EQ003414 on a level-36 SHD/WIZ/ENC character: BRD WIZ, Reuse 6s. It had sat on file since EQ003288 as a table row with no description and no class list, because nobody had moused over it.",
+  "cross_build_conflicts": 0,
+  "cross_build_note": "Every ability seen on more than one build agrees on every field. One disagreement was found and it was not a cross-build one: Quick Buff carried a BRD in its class list that no window prints. Caught because EQ003419 reads eleven classes where the record held twelve, and settled by re-reading the ORIGINAL crop, which reads the same eleven. So the file was wrong and both windows agree -- an inserted class rather than a misread one, since the surrounding names are all correct and in order. Corrected at source in abilities.json.",
+  "coverage_note": "The Actions window lists what the character OWNS, not what the class can have. EQ003414-EQ003422 are the same SHD/WIZ/ENC character as batch 258, six levels later, and four abilities appear that its earlier window did not show -- Inviolable, Unholy Steed, Harm Touch and Exodus -- because they are granted by Alternate Advancement and had since been bought. So photographing all sixteen classes would still not guarantee a complete roster: an AA-granted ability stays invisible until somebody purchases it.",
+  "races_note": "Slam is the only ability carrying a races field, and it is not a tooltip reading — see races_source on that record. Every other field in this file comes from the window."
+ },
+ "abilities": [
+  {
+   "name": "Arcane Mastery",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Arcane Mastery Invocation",
+   "classes": [
+    "SHD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "description": [
+    "Spell cast and recovery times are reduced by 20% plus 10% per additional intelligence class. The mana cost of detrimental spells is reduced by 10% plus 5% per additional intelligence class."
+   ],
+   "macro": "/doability Arcane Mastery",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000905.jpg",
+   "crops": [
+    "eql_ability_arcane_mastery.png"
+   ]
+  },
+  {
+   "name": "Balanced Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "MNK",
+    "BRD",
+    "ROG",
+    "BST",
+    "BER"
+   ],
+   "description": [
+    "All incoming damage is reduced by 10% and your chance to hit is increased by 10%. Endurance regen excluding out of combat bonus regen is doubled.",
+    "While out of combat, the regeneration modifier of this stance is active even if this stance is not."
+   ],
+   "macro": "/doability Balanced Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000906.jpg",
+   "crops": [
+    "eql_ability_balanced_stance.png"
+   ]
+  },
+  {
+   "name": "Bash",
+   "category": "Bash",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": true,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "8s",
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD"
+   ],
+   "description": [
+    "This ability uses a shield to bash your current target, giving a chance to stun. The AC of the shield impacts the damage amount.",
+    "Bash will double and triple attack based on your skill."
+   ],
+   "macro": "/doability Bash",
+   "reuse_text": "Reuse: 8s",
+   "reuse_seconds": 8,
+   "evidence": "EQ000904.jpg, EQ003422.jpg",
+   "crops": [
+    "eql_ability_bash.png",
+    "eql_ability_bash_2.png"
+   ]
+  },
+  {
+   "name": "Begging",
+   "category": "General",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "10s",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability causes you to ask your current target for money. This can be seen as a threatening gesture."
+   ],
+   "macro": "/doability Begging",
+   "reuse_text": "Reuse: 10s",
+   "reuse_seconds": 10,
+   "evidence": "EQ000908.jpg",
+   "crops": [
+    "eql_ability_begging.png"
+   ]
+  },
+  {
+   "name": "Berserker Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "BER"
+   ],
+   "description": [
+    "Your attack speed and combat skill recharge rate is doubled and your chance to hit and combat skill damage is increased by 25%. Every point of damage dealt consumes half that amount in endurance, with a reduction based on your strategy skill.",
+    "You also take 8.3% of outgoing damage as damage to yourself.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "macro": "/doability Berserker Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000938.jpg",
+   "crops": [
+    "eql_ability_berserker_stance.png"
+   ]
+  },
+  {
+   "name": "Bind Wound",
+   "category": "Combat",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "11s",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability puts you on one knee to heal your target, bandaging their wounds up to 60% of health. Moving or being attacked can cancel this action."
+   ],
+   "macro": "/doability Bind Wound",
+   "reuse_text": "Reuse: 11s",
+   "reuse_seconds": 11,
+   "evidence": "EQ000909.jpg",
+   "crops": [
+    "eql_ability_bind_wound.png"
+   ]
+  },
+  {
+   "name": "Camp",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button will start the camp (exit) sequence."
+   ],
+   "evidence": "EQ000910.jpg",
+   "crops": [
+    "eql_ability_camp.png"
+   ]
+  },
+  {
+   "name": "Channeler Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "CLR",
+    "DRU",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "description": [
+    "All incoming damage is reduced by 40% and your chance to successfully channel is increased. Half of the mitigated damage is charged to both mana and endurance, with a reduction based on your strategy skill."
+   ],
+   "macro": "/doability Channeler Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000911.jpg, EQ003172.jpg",
+   "crops": [
+    "eql_ability_channeler_stance.png",
+    "eql_ability_channeler_stance_2.png"
+   ]
+  },
+  {
+   "name": "Cleave",
+   "category": "Cleave",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": true,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "12s",
+   "classes": [
+    "WAR"
+   ],
+   "description": [
+    "This ability cleaves your current target with your primary and optionally secondary weapon, then attacks to up to 3 additional enemies in front of you.",
+    "Cleave will double and triple attack based on your skill."
+   ],
+   "macro": "/doability Cleave",
+   "reuse_text": "Reuse: 12s",
+   "reuse_seconds": 12,
+   "evidence": "EQ000912.jpg",
+   "crops": [
+    "eql_ability_cleave.png"
+   ]
+  },
+  {
+   "name": "Defense Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Defensive Stance",
+   "classes": [
+    "WAR",
+    "PAL",
+    "SHD"
+   ],
+   "description": [
+    "All incoming physical damage is reduced by 50% and incoming magical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill."
+   ],
+   "macro": "/doability Defense Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000913.jpg",
+   "crops": [
+    "eql_ability_defense_stance.png"
+   ]
+  },
+  {
+   "name": "Disarm",
+   "category": "Combat",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "10s",
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "MNK",
+    "ROG",
+    "BER"
+   ],
+   "description": [
+    "This ability attempts to disarm your target, making them unequip their weapons."
+   ],
+   "macro": "/doability Disarm",
+   "reuse_text": "Reuse: 10s",
+   "reuse_seconds": 10,
+   "evidence": "EQ000914.jpg",
+   "crops": [
+    "eql_ability_disarm.png"
+   ]
+  },
+  {
+   "name": "Disband",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button will disband you from a group."
+   ],
+   "evidence": "EQ000941.jpg",
+   "crops": [
+    "eql_ability_disband.png"
+   ]
+  },
+  {
+   "name": "Divine",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Divine Invocation",
+   "classes": [
+    "CLR",
+    "PAL",
+    "RNG",
+    "DRU",
+    "SHM",
+    "BST"
+   ],
+   "description": [
+    "Spending mana will heal the group member with the lowest hp percentage by that amount.",
+    "For every additional wisdom class, this will repeat with a heal for 33% of the mana spent."
+   ],
+   "macro": "/doability Divine",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000915.jpg",
+   "crops": [
+    "eql_ability_divine.png"
+   ]
+  },
+  {
+   "name": "Empower",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Empowering Invocation",
+   "classes": [
+    "CLR",
+    "DRU",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "description": [
+    "Adds 20% plus 10% per additional non-hybrid casting class to Damage effects at the cost of 20% more mana.",
+    "Adds 10% plus 5% per additional non-hybrid casting class to Healing effects at the cost of 10% more mana."
+   ],
+   "macro": "/doability Empower",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000916.jpg",
+   "crops": [
+    "eql_ability_empower.png"
+   ]
+  },
+  {
+   "name": "Evasive Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "RNG",
+    "MNK",
+    "BRD",
+    "ROG",
+    "BST"
+   ],
+   "description": [
+    "You have a 95% chance to evade all incoming attacks. Every point of damage evaded consumes 2 endurance, with a reduction based on your strategy skill. Evasion will fail if you have insufficient endurance or while playing dead."
+   ],
+   "macro": "/doability Evasive Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000942.jpg",
+   "crops": [
+    "eql_ability_evasive_stance.png"
+   ]
+  },
+  {
+   "name": "Exodus",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [],
+   "classes": [
+    "DRU",
+    "WIZ"
+   ],
+   "description": [
+    "This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time."
+   ],
+   "note": "Word for word the description the AA window gives for Exodus in EQ003292, which is a second source agreeing rather than a second reading of the same one. Prints no macro line.",
+   "reuse_text": "Reuse: 1h 12m",
+   "reuse_seconds": 4320,
+   "evidence": "EQ003421.jpg",
+   "crops": [
+    "eql_ability_exodus.png"
+   ]
+  },
+  {
+   "name": "Find",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button handles toggling into and out of find mode."
+   ],
+   "evidence": "EQ000943.jpg",
+   "crops": [
+    "eql_ability_find.png"
+   ]
+  },
+  {
+   "name": "Fishing",
+   "category": "General",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "12s",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability when used near water allows you to fish. Requires a fishing rod and bait to be equipped."
+   ],
+   "macro": "/doability Fishing",
+   "reuse_text": "Reuse: 12s",
+   "reuse_seconds": 12,
+   "evidence": "EQ000917.jpg",
+   "crops": [
+    "eql_ability_fishing.png"
+   ]
+  },
+  {
+   "name": "Forage",
+   "category": "General",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "1m 0s",
+   "classes": [
+    "RNG",
+    "DRU",
+    "BRD",
+    "SHM"
+   ],
+   "description": [
+    "This ability causes you to forage nearby to find items."
+   ],
+   "macro": "/doability Forage",
+   "reuse_text": "Reuse: 1m",
+   "reuse_seconds": 60,
+   "evidence": "EQ000918.jpg",
+   "crops": [
+    "eql_ability_forage.png"
+   ]
+  },
+  {
+   "name": "Frenzy",
+   "category": "Frenzy",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "15s",
+   "classes": [
+    "BER"
+   ],
+   "description": [
+    "This ability frenzies your current target with your primary and optionally secondary weapon, then attacks an additional time with each weapon in a frenzy of attacks.",
+    "Frenzy will double and triple attack based on your skill."
+   ],
+   "macro": "/doability Frenzy",
+   "reuse_text": "Reuse: 15s",
+   "reuse_seconds": 15,
+   "evidence": "EQ000945.jpg",
+   "crops": [
+    "eql_ability_frenzy.png"
+   ]
+  },
+  {
+   "name": "Gather Party",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "6h 0m",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability, when activated, will give everyone in your party the option of teleporting directly to your location."
+   ],
+   "reuse_text": "Reuse: 6h",
+   "reuse_seconds": 21600,
+   "evidence": "EQ000919.jpg",
+   "crops": [
+    "eql_ability_gather_party.png"
+   ]
+  },
+  {
+   "name": "Harm Touch",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [],
+   "classes": [
+    "SHD"
+   ],
+   "description": [
+    "Harm Touch VIII, when activated, grips a non-player target with agony, instantly dealing up to 901 damage based on your current level."
+   ],
+   "note": "The description names its own rank -- 'Harm Touch VIII' -- so the text is per-rank rather than per-ability, and the damage figure is the character's current rank and level rather than the ability's. The AA window has it at 6/10 in EQ003368. Prints no macro line.",
+   "reuse_text": "Reuse: 20m",
+   "reuse_seconds": 1200,
+   "evidence": "EQ003420.jpg",
+   "crops": [
+    "eql_ability_harm_touch.png"
+   ]
+  },
+  {
+   "name": "Heroic Leap",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC"
+   ],
+   "reuse_column": "30s",
+   "classes": [
+    "WAR"
+   ],
+   "description": [
+    "Heroic Leap I, when activated, causes you to leap approximately 10 feet in front of your target, attracting the attention of up to 8 opponents within a 40 foot radius of your target, increasing their hatred for you by 1250 points."
+   ],
+   "reuse_text": "Reuse: 30s",
+   "reuse_seconds": 30,
+   "evidence": "EQ000920.jpg",
+   "crops": [
+    "eql_ability_heroic_leap.png"
+   ]
+  },
+  {
+   "name": "Intimidation",
+   "category": "Combat",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "30s",
+   "classes": [
+    "MNK",
+    "BRD",
+    "ROG",
+    "BER"
+   ],
+   "description": [
+    "This ability attempts to intimidate your current target, causing them to run away in fear if successful."
+   ],
+   "macro": "/doability Intimidation",
+   "reuse_text": "Reuse: 30s",
+   "reuse_seconds": 30,
+   "evidence": "EQ000947.jpg",
+   "crops": [
+    "eql_ability_intimidation.png"
+   ]
+  },
+  {
+   "name": "Inversion",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Inversion Invocation",
+   "classes": [
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "description": [
+    "Shifts two-thirds of spell cast time into the global recovery time and 20% of the mana cost into half as much in endurance cost."
+   ],
+   "macro": "/doability Inversion",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000921.jpg",
+   "crops": [
+    "eql_ability_inversion.png"
+   ]
+  },
+  {
+   "name": "Inviolable",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Inviolable Invocation",
+   "classes": [
+    "BRD",
+    "WIZ"
+   ],
+   "description": [
+    "Cast spells are uninterruptible at the cost of 100% more mana and the same amount as endurance."
+   ],
+   "macro": "/doability Inviolable",
+   "note": "The last of the client's nine invocations to be hovered. It had been on file since EQ003288 as a table row only -- Category Invocation, Reuse 6s, no description and no class list -- because nobody had moused over it.",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ003414.jpg",
+   "crops": [
+    "eql_ability_inviolable.png"
+   ]
+  },
+  {
+   "name": "Invite",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button will either invite others to your group or accept (follow) an invitation."
+   ],
+   "evidence": "EQ000948.jpg",
+   "crops": [
+    "eql_ability_invite.png"
+   ]
+  },
+  {
+   "name": "Kick",
+   "category": "Kick",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": true,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "8s",
+   "classes": [
+    "WAR",
+    "RNG",
+    "MNK",
+    "BRD",
+    "BST",
+    "BER"
+   ],
+   "description": [
+    "This ability kicks your current target, dealing damage.",
+    "Kick will double and triple attack based on your skill."
+   ],
+   "macro": "/doability Kick",
+   "reuse_text": "Reuse: 8s",
+   "reuse_seconds": 8,
+   "evidence": "EQ000923.jpg",
+   "crops": [
+    "eql_ability_kick.png"
+   ]
+  },
+  {
+   "name": "Mage Hunter",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Mage Hunter Stance",
+   "classes": [
+    "PAL",
+    "SHD",
+    "BER"
+   ],
+   "description": [
+    "All incoming magical damage is reduced by 50% and incoming physical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill."
+   ],
+   "macro": "/doability Mage Hunter",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000950.jpg, EQ003175.jpg, EQ003415.jpg",
+   "crops": [
+    "eql_ability_mage_hunter.png",
+    "eql_ability_mage_hunter_2.png",
+    "eql_ability_mage_hunter_3.png"
+   ]
+  },
+  {
+   "name": "Melee",
+   "category": "Attack",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "tooltip_title": "Attack",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This skill toggles your melee auto attacks (because you basically want to hit the monster until it dies)."
+   ],
+   "macro": "/attack",
+   "evidence": "EQ000924.jpg",
+   "crops": [
+    "eql_ability_melee.png"
+   ]
+  },
+  {
+   "name": "Mend",
+   "category": "Combat",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "1m 30s",
+   "classes": [
+    "MNK"
+   ],
+   "description": [
+    "This ability attempts to focus your will to heal your wounds."
+   ],
+   "macro": "/doability Mend",
+   "reuse_text": "Reuse: 1m 30s",
+   "reuse_seconds": 90,
+   "evidence": "EQ000952.jpg",
+   "crops": [
+    "eql_ability_mend.png"
+   ]
+  },
+  {
+   "name": "Offense Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Offensive Stance",
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "MNK",
+    "BRD",
+    "ROG",
+    "BST",
+    "BER"
+   ],
+   "description": [
+    "Outgoing melee damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.",
+    "When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "macro": "/doability Offense Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000925.jpg, EQ000926.jpg",
+   "crops": [
+    "eql_ability_offense_stance.png",
+    "eql_ability_offense_stance_2.png"
+   ]
+  },
+  {
+   "name": "Origin",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "18m 0s",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability, when activated, transports you back to your starting city.",
+    "You can check your origin location using the command /charinfo"
+   ],
+   "reuse_text": "Reuse: 18m",
+   "reuse_seconds": 1080,
+   "evidence": "EQ000927.jpg",
+   "crops": [
+    "eql_ability_origin.png"
+   ]
+  },
+  {
+   "name": "Over Channel",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "OverChannel Invocation",
+   "classes": [
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "description": [
+    "Cast spells have a -150 resist adjust plus another -15 for every non-hybrid caster class at a cost of 10% of the mana cost in endurance."
+   ],
+   "macro": "/doability Over Channel",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000928.jpg",
+   "crops": [
+    "eql_ability_over_channel.png"
+   ]
+  },
+  {
+   "name": "Quick Buff",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "10m 0s",
+   "classes": [
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "description": [
+    "This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost.",
+    "NOTE: This ability will continue casting spells even if you have no mana left"
+   ],
+   "note": "Class list corrected 2026-08-27: the reading on file carried a BRD the window does not print. The original crop eql_ability_quick_buff.png reads 'CLR PAL RNG SHD DRU SHM NEC WIZ MAG ENC BST' at 300%, and EQ003419 prints the identical eleven. Two windows, no BRD -- an inserted class rather than a misread one, since the surrounding names are all correct and in order.",
+   "reuse_text": "Reuse: 10m",
+   "reuse_seconds": 600,
+   "evidence": "EQ000929.jpg, EQ003419.jpg",
+   "crops": [
+    "eql_ability_quick_buff.png",
+    "eql_ability_quick_buff_2.png"
+   ]
+  },
+  {
+   "name": "Range",
+   "category": "Attack",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This skill activates your range attack."
+   ],
+   "macro": "/autofire",
+   "macro_note": "printed as 'Macro command for repeated attack: /autofire'",
+   "evidence": "EQ000956.jpg",
+   "crops": [
+    "eql_ability_range.png"
+   ]
+  },
+  {
+   "name": "Ranged Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "RNG",
+    "MNK",
+    "ROG",
+    "BER"
+   ],
+   "description": [
+    "Your range attack has no minimum distance, gains a 25% accuracy bonus, and can double and triple attack. Every point of damage consumes endurance, with a reduction based on your strategy skill."
+   ],
+   "macro": "/doability Ranged Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000957.jpg",
+   "crops": [
+    "eql_ability_ranged_stance.png"
+   ]
+  },
+  {
+   "name": "Reave",
+   "category": "Reave",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": true,
+   "seen_on_builds": [
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "15s",
+   "classes": [
+    "SHD"
+   ],
+   "description": [
+    "This ability reaves your current target, dealing physical damage as well as converting 3% of your maximum hitpoints into amplified magic damage.",
+    "Reave will also reduce the reuse cooldown of Harm Touch by 60 seconds every time it lands."
+   ],
+   "macro": "/doability Reave",
+   "reuse_text": "Reuse: 15s",
+   "reuse_seconds": 15,
+   "evidence": "EQ003170.jpg, EQ003418.jpg",
+   "crops": [
+    "eql_ability_reave.png",
+    "eql_ability_reave_2.png"
+   ]
+  },
+  {
+   "name": "Recover",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Recovery Invocation",
+   "classes": [
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "description": [
+    "You regenerate mana twice as fast and spells have a 5% reduced mana cost.",
+    "Out of combat regen is not affected.",
+    "While out of combat, the regeneration modifier of this invocation is active even if this invocation is not."
+   ],
+   "macro": "/doability Recover",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000930.jpg",
+   "crops": [
+    "eql_ability_recover.png"
+   ]
+  },
+  {
+   "name": "Sense Heading",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "2s",
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This ability reports which direction you are facing."
+   ],
+   "macro": "/doability Sense Heading",
+   "reuse_text": "Reuse: 2s",
+   "reuse_seconds": 2,
+   "evidence": "EQ000931.jpg",
+   "crops": [
+    "eql_ability_sense_heading.png"
+   ]
+  },
+  {
+   "name": "Sit",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK",
+    "SHD/WIZ/ENC"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button handles toggling between sit and stand."
+   ],
+   "evidence": "EQ000959.jpg",
+   "crops": [
+    "eql_ability_sit.png"
+   ]
+  },
+  {
+   "name": "Slam",
+   "category": "Bash",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": true,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "8s",
+   "classes": [],
+   "description": [
+    "This is your Slam skill."
+   ],
+   "macro": "/doability Slam",
+   "note": "the tooltip prints no class line at all; the restriction is by race, not class, and the client holds it as a single race string",
+   "reuse_text": "Reuse: 8s",
+   "reuse_seconds": 8,
+   "evidence": "EQ000960.jpg",
+   "crops": [
+    "eql_ability_slam.png"
+   ],
+   "races": [
+    "OGRE",
+    "TROLL",
+    "BARBARIAN"
+   ],
+   "races_source": "not from the tooltip — the window prints no class or race line for Slam. Taken from eqgame.exe, where the string 'OGRE TROLL BARBARIAN' sits immediately after the 'This is your %s skill.' template and its macro template, and confirmed in game by hammackj as large-races-only.",
+   "description_is_template": "the tooltip text is the generic 'This is your %s skill.' template with the name substituted, not a written description"
+  },
+  {
+   "name": "Spell Blade",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "SHD/WIZ/ENC"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "SpellBlade Invocation",
+   "classes": [
+    "PAL",
+    "RNG",
+    "SHD",
+    "BST"
+   ],
+   "description": [
+    "Treats the first spell-gem slot as a proc that consumes both mana and endurance on activation.",
+    "40% of the spells mana cost is paid as mana and 20% as endurance.",
+    "The spell must have a reuse time less than or equal to its cast time."
+   ],
+   "macro": "/doability Spell Blade",
+   "note": "The table row and the macro both write it as two words, 'Spell Blade'; the tooltip header writes it as one, 'SpellBlade Invocation'. The name is kept as the row prints it, which is what this file keys on, with the header carried in tooltip_title.",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ003171.jpg, EQ003416.jpg",
+   "crops": [
+    "eql_ability_spell_blade.png",
+    "eql_ability_spell_blade_2.png"
+   ]
+  },
+  {
+   "name": "Striker Stance",
+   "category": "Stance",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "WAR/DRU/ENC",
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "classes": [
+    "WAR",
+    "MNK",
+    "ROG",
+    "BER"
+   ],
+   "description": [
+    "Outgoing weapon skill abilities deal 3x damage and non-weapon skill abilities deal 5x damage, and your chance to hit is increased by 25%. Every point of damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill. When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "macro": "/doability Striker Stance",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000961.jpg",
+   "crops": [
+    "eql_ability_striker_stance.png"
+   ]
+  },
+  {
+   "name": "Unholy Steed",
+   "category": "Alt Adv",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [],
+   "classes": [
+    "SHD"
+   ],
+   "description": [
+    "This ability, when activated, summons the bridle of a very fast Unholy Steed."
+   ],
+   "note": "Prints no macro line, as the other Alt Adv abilities do not.",
+   "reuse_text": "Reuse: 1s",
+   "reuse_seconds": 1,
+   "evidence": "EQ003417.jpg",
+   "crops": [
+    "eql_ability_unholy_steed.png"
+   ]
+  },
+  {
+   "name": "Unyielding",
+   "category": "Invocation",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "reuse_column": "6s",
+   "tooltip_title": "Unyielding Invocation",
+   "classes": [
+    "WAR",
+    "MNK",
+    "ROG",
+    "BER"
+   ],
+   "description": [
+    "Health regen excluding out of combat bonus regen is doubled with a 25% resistance increase to loss of control from fear, mez, and charm.",
+    "While out of combat, the regeneration modifier of this invocation is active even if this invocation is not."
+   ],
+   "macro": "/doability Unyielding",
+   "reuse_text": "Reuse: 6s",
+   "reuse_seconds": 6,
+   "evidence": "EQ000962.jpg",
+   "crops": [
+    "eql_ability_unyielding.png"
+   ]
+  },
+  {
+   "name": "Walk",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button handles toggling between walk and run."
+   ],
+   "evidence": "EQ000963.jpg",
+   "crops": [
+    "eql_ability_walk.png"
+   ]
+  },
+  {
+   "name": "Who",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button triggers a zone /who query."
+   ],
+   "evidence": "EQ000964.jpg",
+   "crops": [
+    "eql_ability_who.png"
+   ]
+  },
+  {
+   "name": "Yell",
+   "category": "Basic",
+   "autoskill_label": "Autoskill",
+   "autoskill_ticked": false,
+   "seen_on_builds": [
+    "BER/MNK"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "description": [
+    "This button makes you yell taking you out of an encounter lock at the expense of experience and loot."
+   ],
+   "macro": "/yell",
+   "evidence": "EQ000965.jpg",
+   "crops": [
+    "eql_ability_yell.png"
+   ]
+  }
+ ]
+}

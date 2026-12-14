@@ -1,0 +1,102 @@
+{
+ "old": "2026-08-25-pre-patch",
+ "new": "2026-08-25-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6174808,
+   "size_after": 6175864,
+   "said": []
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860120,
+   "size_after": 2860152,
+   "said": []
+  },
+  {
+   "path": "Resources/GlobalLoad_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 886,
+   "size_after": 899,
+   "said": []
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20191,
+   "size_after": 20198,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9834294,
+   "size_after": 9834657,
+   "said": [
+    "6 database strings added"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15514200,
+   "size_after": 15523960,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1675352,
+   "size_after": 1675896,
+   "said": []
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 454972,
+   "size_after": 455526,
+   "said": []
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38209305,
+   "size_after": 38211219,
+   "said": [
+    "4 spells added"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5218415,
+   "size_after": 5218795,
+   "said": [
+    "messages written for State of Unrest, Pet Illusion: Murderbee, Summon Familiar: Murderbee, Strike As One"
+   ]
+  }
+ ]
+}

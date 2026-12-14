@@ -1,0 +1,1122 @@
+[
+ {
+  "name": "Darkforge Armor",
+  "giver": "An undead knight",
+  "zone": "The Castle of Mistmoore",
+  "classes": [],
+  "start": "Hail An undead knight in The Castle of Mistmoore, a rare creature, level 40 on the consider. It answers with a keyword and the chain runs four deep: “bound to this land”, then “shadowknight armor”, then “make you darkforge armor”, which is where it lists what each piece takes. “lower body” is a fifth branch off the second line and repeats which pieces it can still make.\n\nNo task is assigned: the client printed no task line at any point. The knight is a hand-in, not a task giver.",
+  "steps": [
+   "Say “bound to this land”, then “shadowknight armor”, then “make you darkforge armor”.",
+   "Four separate hand-ins, one per piece. Each is given on its own and returns its own armour; there is no single exchange that makes the set.",
+   "Darkforge Helm: hand in Decayed Helm, Decayed Visor and two Freeport Militia Helms.",
+   "Darkforge Breastplate: hand in Decayed Breastplate, Decayed Mail and two Enchanted Platinum Bars.",
+   "Darkforge Vambraces: hand in Decayed Vambraces and a Qeynos Guard Kite Shield.",
+   "Darkforge Bracer: hand in Decayed Bracers and a broken horn from a minotaur lord."
+  ],
+  "items": [
+   "Decayed Helm",
+   "Decayed Visor",
+   "Freeport Militia Helm ×2",
+   "Decayed Breastplate",
+   "Decayed Mail",
+   "Enchanted Platinum Bar ×2",
+   "Decayed Vambraces",
+   "Qeynos Guard Kite Shield",
+   "Decayed Bracers",
+   "Broken Horn"
+  ],
+  "reward": "Darkforge Helm, Darkforge Breastplate, Darkforge Vambraces or Darkforge Bracer",
+  "notes": "hammackj: four different turn-ins, one per piece. The knight lists all four in one breath, which reads as a single recipe and is not one.\n\nThe item names are the knight's own words. eqldb holds none of them yet, so none of them link. hammackj is collecting the real items for reference, and the names here will be corrected to the client's spelling when they arrive. The knight says its armour was carried “into the land of lizards by the lizardmen crusaders”, which is where the decayed pieces would have to be found; it names no zone.\n\nOne keyword was never said: the last line offers [create darkforge armor], and that branch is unexplored.",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1787084812,
+    "speaker": "You",
+    "text": "Hail, an undead knight"
+   },
+   {
+    "at": 1787084812,
+    "speaker": "An undead knight",
+    "text": "Leave this place or find yourself [bound to this land] as I am."
+   },
+   {
+    "at": 1787084822,
+    "speaker": "You",
+    "text": "bound to this land"
+   },
+   {
+    "at": 1787084823,
+    "speaker": "An undead knight",
+    "text": "I was torn to pieces for failure to complete a task for my master.  I lost my life, my precious [shadowknight armor] and most of all, my [lower body]!"
+   },
+   {
+    "at": 1787084830,
+    "speaker": "You",
+    "text": "shadowknight armor"
+   },
+   {
+    "at": 1787084830,
+    "speaker": "An undead knight",
+    "text": "My darkforge armor!  It was taken  into the land of lizards by the lizardmen crusaders!  It is worthless decayed armor now! I cannot even wear it any more, but perhaps you can!  Would you like me to [make you darkforge armor]?"
+   },
+   {
+    "at": 1787084843,
+    "speaker": "You",
+    "text": "make you darkforge armor"
+   },
+   {
+    "at": 1787084843,
+    "speaker": "An undead knight",
+    "text": "Darkforge helms require my decayed helm and visor as well as two Freeport militia helms.  The breastplate requires the decayed breastplate, decayed mail and two enchanted platinum bars. Vambraces need both decayed vambraces and a Qeynos Guard kite shield.  The bracers require both decayed bracers and a broken horn from a minotaur lord."
+   },
+   {
+    "at": 1787084869,
+    "speaker": "You",
+    "text": "lower body"
+   },
+   {
+    "at": 1787084869,
+    "speaker": "An undead knight",
+    "text": "My lower body was taken from me, along with my hands.  I was pieced together using portions of other failed champions.  Now I can only [create darkforge armor] in the form of helms, breastplates, vambraces and bracers."
+   }
+  ]
+ },
+ {
+  "name": "Iksar Race Unlock: Supplies for Crusader Iktra",
+  "giver": "Crusader Iktra",
+  "zone": "The Northern Desert of Ro",
+  "classes": [],
+  "start": "Hail Crusader Iktra, say \"supplies\", then \"better ore\"",
+  "steps": [
+   "Farm Metal Bits (blacksmithing combine) and Small Pieces of High Quality Ore",
+   "Hand Metal Bits to Crusader Iktra in batches of four",
+   "Hand in High Quality Ore for the larger faction gain"
+  ],
+  "items": [
+   "Metal Bits ×400",
+   "Small Piece of High Quality Ore ×200"
+  ],
+  "reward": "Unlocks the Iksar race",
+  "notes": "Handing in raises New Sebilisian Expedition faction, which is per item, so a stacked turn-in gives a lot at once.",
+  "dialogue": [
+   {
+    "at": 1785720074,
+    "speaker": "You",
+    "text": "Hail, Crusader Iktra"
+   },
+   {
+    "at": 1785720074,
+    "speaker": "Crusader Iktra",
+    "text": "Hail yourself, Ogre.  I've got multiple ships worth of people to watch over, and I could use some [supplies].  If you're not here to help, and you were going to make the mistake of attacking us, do it quickly."
+   },
+   {
+    "at": 1785720091,
+    "speaker": "You",
+    "text": "supplies"
+   },
+   {
+    "at": 1785720091,
+    "speaker": "Crusader Iktra",
+    "text": "If you want to help restock our supplies, we could use more bits of metal, in batches of four. They aren't worth a lot, but many of our ships were lost in the storm that landed us here, and we need nails if we're going to make new ships. Though, if you have [better ore] you'd be willing to part with, we can talk."
+   },
+   {
+    "at": 1785720118,
+    "speaker": "You",
+    "text": "better ore"
+   },
+   {
+    "at": 1785720118,
+    "speaker": "Crusader Iktra",
+    "text": "A lot of our weapons and armor went overboard in the storm, and our stock for repair and outfitting the growing recruits is getting...  Slim, to say the least. If you can bring me small pieces or small bricks of high quality ore, it'd go a long way to helping us keep our people safe. "
+   }
+  ],
+  "source": "manual",
+  "achievement": "Race Unlock - Iksar"
+ },
+ {
+  "name": "Paladin: Fiery Avenger",
+  "giver": "Inte Akera",
+  "zone": "The Plane of Sky",
+  "classes": [
+   "Paladin"
+  ],
+  "start": "Reached through Dason Goldblade on the first island: hail him, say \"pure of heart and soul\", then \"further test your purity\" -> \"true hero\" -> \"Inte Akera\" -> \"generosity\". Generosity is literal: hand Dason 500 platinum and he answers \"Thank you for your generosity! He's awaiting you up top!\".",
+  "steps": [
+   "Hail Inte Akera, then say \"what toil\", \"I seek your blessing\" and \"why were you unable to kill miragul?\". He asks for the head and the robe of Miragul, and for the two blessings back.",
+   "Hand him Soulfire. He returns Inte's First Blessing.",
+   "Hand him Ghoulbane. He returns Inte's Second Blessing.",
+   "Kill *Miragul in Everfrost Peaks and loot Miragul's Head and Miragul's Robe from the corpse.",
+   "Hand Inte Akera all four together: Inte's First Blessing, Inte's Second Blessing, Miragul's Robe and Miragul's Head."
+  ],
+  "items": [
+   "Soulfire",
+   "Ghoulbane",
+   "Inte's First Blessing",
+   "Inte's Second Blessing",
+   "Miragul's Head",
+   "Miragul's Robe"
+  ],
+  "reward": "Fiery Avenger",
+  "notes": "Drafted from Nomeregard's test-server log, 2026-06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nThe swords go in and come back as blessings, which is the part that confuses people: general chat has a player asking why Inte Akera \"just keeps giving it back to me even though it says trade completed\". He is not refusing them; the blessing is the receipt, and both go back to him at the end along with the head and the robe.\n\nMiragul is in Everfrost Peaks, not in Guk. The Lich of Miragul conned there at level 45 in this log, and both quest pieces were looted from *Miragul's corpse in that zone.\n\nThe 500 platinum to Dason Goldblade is the whole of \"generosity\". There is no item and no kill behind that keyword.\n\nFaction moves on the hand-in: Deepwater Knights (already maxed here), High Council of Erudin +30, Heretics -30.\n\nSoulfire is its own quest, from Brother Hayle. Ghoulbane is not written up yet.",
+  "source": "manual"
+ },
+ {
+  "name": "Paladin: Soulfire",
+  "giver": "Brother Hayle",
+  "zone": "The Lair of the Splitpaw",
+  "classes": [
+   "Paladin"
+  ],
+  "start": "Hail Brother Hayle, then say \"proof of nobility\". He names what he wants and points at [Xicotl] for the hilt.",
+  "steps": [
+   "Become a Knight of Truth first. Brother Hayle wants the Testimony and the Sword of Faith, and both are earned in the Hall of Truth. See the notes for that chain.",
+   "Kill Xicotl in The Castle of Mistmoore for the Glowing Sword Hilt. Brother Hayle: \"a troll shadowknight ... frequently seen among the Indigo Brotherhood in Castle Mistmoore\".",
+   "Hand Brother Hayle the Glowing Sword Hilt, the Testimony, the Brilliant Sword of Faith and the Note he gave you back."
+  ],
+  "items": [
+   "Glowing Sword Hilt",
+   "Testimony",
+   "Brilliant Sword of Faith",
+   "Note"
+  ],
+  "reward": "Soulfire",
+  "notes": "Drafted from Nomeregard's test-server log, 2026-06-21 to 06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nEvery step here is a line in that log rather than a reading of the wiki: the four hand-ins are \"You offered 1 <item> to Brother Hayle\" lines, and the completion is his own \"You have proven yourself worthy to hold Soulfire\".\n\nThe Knights of Truth chain that supplies the Testimony and the Sword of Faith runs through Merko Quetalis in the Hall of Truth: hail him, say \"summoned to the Hall of Truth\", take the small task to Altunic Jartin in East Commonlands, kill the rogue Narls for a Human Head, fetch Altunic a Cloth Shirt for the Token of Generosity, tell Merko \"earned the Token of Generosity\", collect a Spider Venom Sac from the desert tarantulas of North Ro, and win the Token of Truth from the opponent in the structure he sends you to. Merko: \"hand the tokens of bravery and generosity to me\" for the ordeal that ends in the Testimony of Truth.\n\nThat sub-chain is not written up as its own quest yet; it is a Knights of Truth line rather than a Paladin-only one, and it wants its own page.\n\nBrother Hayle is in The Lair of the Splitpaw in this log, which is where the hand-in happened.",
+  "source": "manual"
+ },
+ {
+  "name": "Potential of the Void - Cazic Thule - Weekly",
+  "giver": "Voidling",
+  "zone": "The Feerrott",
+  "classes": [],
+  "start": "Zone into The Plane of Fear. The task is assigned on entering, with no hail and no keyword, one second after the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying \"danger\" is no longer what assigns it. Watched for the Innoruuk weekly on 18 August 2026; the six behave alike, with only the boss and its zone changing.",
+  "steps": [
+   "Kill Cazic-Thule.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1786106515,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1786106515,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1786106524,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1786106524,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Potential of the Void - Innoruuk - Weekly",
+  "giver": "Voidling",
+  "zone": "The Oasis of Marr",
+  "classes": [],
+  "start": "Zone into The Plane of Hate. The task is assigned on entering, with no hail and no keyword, one second after the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying \"danger\" is no longer what assigns it. Watched for the Innoruuk weekly on 18 August 2026; the six behave alike, with only the boss and its zone changing.",
+  "steps": [
+   "Kill Innoruuk.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1786448326,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1786448326,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1786448329,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1786448329,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Potential of the Void - Lady Vox - Weekly",
+  "giver": "Voidling",
+  "zone": "Permafrost Keep",
+  "classes": [],
+  "start": "Zone into The Permafrost Caverns. The task is assigned on entering, with no hail and no keyword, one second after the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying \"danger\" is no longer what assigns it. Watched for the Innoruuk weekly on 18 August 2026; the six behave alike, with only the boss and its zone changing.",
+  "steps": [
+   "Kill Lady Vox.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1785448167,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1785448167,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1785448168,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1785448168,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Potential of the Void - Lord Nagafen - Weekly",
+  "giver": "Voidling",
+  "zone": "Nagafen's Lair",
+  "classes": [],
+  "start": "Zone into Nagafen's Lair. The task is assigned on entering, with no hail and no keyword, one second after the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying \"danger\" is no longer what assigns it. Watched for the Innoruuk weekly on 18 August 2026; the six behave alike, with only the boss and its zone changing.",
+  "steps": [
+   "Kill Lord Nagafen.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1785445132,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1785445132,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1785445134,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1785445134,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Potential of the Void - Master Yael - Weekly",
+  "giver": "Voidling",
+  "zone": "Paineel",
+  "classes": [],
+  "start": "Zone into The Ruins of Old Paineel. The task is assigned on entering, with no hail and no keyword, one second after the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying \"danger\" is no longer what assigns it. Watched for the Innoruuk weekly on 18 August 2026; the six behave alike, with only the boss and its zone changing.",
+  "steps": [
+   "Kill Master Yael.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1785424447,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1785424447,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1785424450,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1785424451,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Potential of the Void - Phinigel Autropos - Weekly",
+  "giver": "Voidling",
+  "zone": "Kedge Keep",
+  "classes": [],
+  "start": "Zone into Kedge Keep. The task is assigned on entering, with no hail and no keyword, the same second as the zone line. It was the Solo instance that was watched; whether the difficulty matters has not been established.\n\nIt used to be given by the Voidling, who still stands at the way in and still says the same thing; that exchange is below. Saying “danger” is no longer what assigns it. Watched on 19 August 2026, start to finish.\n\nUnlike the other five, the Voidling here stands in the boss's own zone rather than an outer one: hail it in Kedge Keep, then zone into Kedge Keep - Solo.",
+  "steps": [
+   "Kill Phinigel Autropos.",
+   "The task updates on the killing blow and the reward is handed over on the spot. The client prints \"You have been given: Void-Touched Potential\". There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void-Touched Potential",
+  "notes": "The Voidling here stands in the boss's own zone rather than an outer one, which is what the last paragraph above is about. Every other weekly has the giver a zone away.",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1787131848,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1787131848,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]..."
+   },
+   {
+    "at": 1787131850,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1787131850,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Renouncing Your Faith",
+  "giver": "Emissary of Zebuxoruk",
+  "zone": "The Oasis of Marr",
+  "classes": [],
+  "start": "Hail the Emissary, then say the bracketed keywords in order: 'voices diminished' -> 'faint of heart' -> 'follow this path'. The last one assigns the task. You must already have a deity for the dialogue to offer the chain.",
+  "steps": [
+   "Kill Cazic-Thule in The Plane of Fear.",
+   "Kill Innoruuk, the Prince of Hate in The Plane of Hate.",
+   "Task auto-completes, giving the reward."
+  ],
+  "items": [],
+  "reward": "Deity unlock: Agnostic",
+  "achievement": "Deity Unlock - Agnostic",
+  "notes": "",
+  "dialogue": [
+   {
+    "at": 1785535901,
+    "speaker": "<player>",
+    "text": "Hail, Emissary of Zebuxoruk"
+   },
+   {
+    "at": 1785535902,
+    "speaker": "Emissary of Zebuxoruk",
+    "text": "Hello again, <player>.  How goes your journey so far?  Have you spoken to your Gods lately, or have their [voices diminished] in your ears?"
+   },
+   {
+    "at": 1785535904,
+    "speaker": "<player>",
+    "text": "voices diminished"
+   },
+   {
+    "at": 1785535904,
+    "speaker": "Emissary of Zebuxoruk",
+    "text": "Ahh, a loss of faith, not unheard of amongst followers of the Gods, but not common either. If you truly wish to renounce your faith, know that it is not for the [faint of heart]."
+   },
+   {
+    "at": 1785535905,
+    "speaker": "<player>",
+    "text": "faint of heart"
+   },
+   {
+    "at": 1785535905,
+    "speaker": "Emissary of Zebuxoruk",
+    "text": "If you wish to [follow this path], you will have to face the gods themselves, and overcome them. After you do so, you will be able to walk free of the shadow of the Gods. Such is the will of Zebuxoruk, that all mortals forge their own path."
+   },
+   {
+    "at": 1785535977,
+    "speaker": "<player>",
+    "text": "follow this path"
+   }
+  ],
+  "source": "manual"
+ },
+ {
+  "name": "White Dragonscale Cloak",
+  "giver": "Karam Dragonforge",
+  "zone": "The Rathe Mountains",
+  "classes": [],
+  "start": "Hail Karam Dragonforge in The Rathe Mountains, then say “smith” and “white dragonscale cloak”.",
+  "steps": [
+   "Say “smith”, then “white dragonscale cloak”.",
+   "He asks for three things and names two of them only if you ask. Say “wedding ring” for the first and “present” for the second; “fiancee” is flavour and asks for nothing.",
+   "Hand in a White Dragon Hide, a Platinum Diamond Wedding Ring and a Black Sapphire Platinum Necklace."
+  ],
+  "items": [
+   "White Dragon Hide",
+   "Platinum Diamond Wedding Ring",
+   "Black Sapphire Platinum Necklace"
+  ],
+  "reward": "White Dragonscale Cloak",
+  "notes": "",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1787213088,
+    "speaker": "You",
+    "text": "Hail, Karam Dragonforge"
+   },
+   {
+    "at": 1787213089,
+    "speaker": "Karam Dragonforge",
+    "text": "Welcome, <player>.  I have a number of platemail items, if you are interested.  I am also a master [smith] of exotic materials such as dragon scales."
+   },
+   {
+    "at": 1787213090,
+    "speaker": "You",
+    "text": "smith"
+   },
+   {
+    "at": 1787213091,
+    "speaker": "Karam Dragonforge",
+    "text": "Dragon scales make terrfic armor.  I can make a [white dragonscale cloak] and [red dragonscale armor].  I have not seen any other colored dragon variants around.  But if you see any, be sure to let me know.  I would be interested in what can be made from their scales."
+   },
+   {
+    "at": 1787213094,
+    "speaker": "You",
+    "text": "white dragonscale cloak"
+   },
+   {
+    "at": 1787213095,
+    "speaker": "Karam Dragonforge",
+    "text": "Hrmmm.  A white dragonscale cloak eh?  Hrmmm.  Well, I will make you a deal.  You can save me some footwork and I will craft your cloak.  I want to propose to my [fiancee] but I have neither a wedding ring nor a present for her.  So, return with a White Dragon Hide, parts for a [wedding ring], and a [present] for my fiancee, and I will fashion your cloak for you."
+   },
+   {
+    "at": 1787213097,
+    "speaker": "You",
+    "text": "fiancee"
+   },
+   {
+    "at": 1787213097,
+    "speaker": "Karam Dragonforge",
+    "text": "My fiancee... AHHHH...  The love of my life.  My purpose for existing.  She is a real woman.  Long, golden blonde hair with a similarly colored full beard.  A stout broad she is,  kind and warm at heart.  She knows every nook of my essence.  But do not let that fool you.  She is as strong as many dwarven men.  Between you and me, she has even beaten me once or twice armwrestling over who gets the last ale and who has to go to the market."
+   },
+   {
+    "at": 1787213098,
+    "speaker": "You",
+    "text": "wedding ring"
+   },
+   {
+    "at": 1787213098,
+    "speaker": "Karam Dragonforge",
+    "text": "Only the best will do.  I want to make it myself, but I will need you to get some parts as I do not have time.  I need a Platinum Diamond Wedding Ring.  The ring will go very well with her calluses."
+   },
+   {
+    "at": 1787213100,
+    "speaker": "You",
+    "text": "present"
+   },
+   {
+    "at": 1787213100,
+    "speaker": "Karam Dragonforge",
+    "text": "Well, she is quite fond of jewelry.  I think a Black Sapphire Platinum Necklace would do the trick.  The black sapphire would complement her eyes and beard so exquisitely."
+   }
+  ]
+ },
+ {
+  "name": "Red Dragonscale Armor",
+  "giver": "Karam Dragonforge",
+  "zone": "The Rathe Mountains",
+  "classes": [],
+  "start": "Hail Karam Dragonforge in The Rathe Mountains, then say “smith” and “red dragonscale armor”.\n\nNo task is assigned: the client printed no task line at any point.",
+  "steps": [
+   "Say “smith”, then “red dragonscale armor”.",
+   "Hand in a red dragon scale, a vial of swirling smoke and 1000 platinum."
+  ],
+  "items": [
+   "Red Dragon Scale",
+   "Vial of Swirling Smoke",
+   "1000 platinum"
+  ],
+  "reward": "Red Dragonscale Armor",
+  "notes": "Not completed by anybody on file, so this is what Karam says he wants rather than what the turn-in was seen to take.\n\nHis answer opens “So you have a red dragon scale, eh?” whether or not you are carrying one — it was said to a character who had none. So the line is his script, not the game checking an inventory, and it does not establish that the scale is a prerequisite for the keyword.\n\nThe three item names are his own words and are not capitalised as item names in the log. Whether “a vial of swirling smoke” is the item Vial of Swirling Smoke has not been checked against a tooltip.\n\nWhich pieces “armor” means is not established. He says “the armor” in the singular where the white chain names one cloak, and nothing on file says whether that is one piece or a set.",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1787213088,
+    "speaker": "You",
+    "text": "Hail, Karam Dragonforge"
+   },
+   {
+    "at": 1787213089,
+    "speaker": "Karam Dragonforge",
+    "text": "Welcome, <player>.  I have a number of platemail items, if you are interested.  I am also a master [smith] of exotic materials such as dragon scales."
+   },
+   {
+    "at": 1787213090,
+    "speaker": "You",
+    "text": "smith"
+   },
+   {
+    "at": 1787213091,
+    "speaker": "Karam Dragonforge",
+    "text": "Dragon scales make terrfic armor.  I can make a [white dragonscale cloak] and [red dragonscale armor].  I have not seen any other colored dragon variants around.  But if you see any, be sure to let me know.  I would be interested in what can be made from their scales."
+   },
+   {
+    "at": 1787213115,
+    "speaker": "You",
+    "text": "red dragonscale armor"
+   },
+   {
+    "at": 1787213115,
+    "speaker": "Karam Dragonforge",
+    "text": "So you have a red dragon scale, eh?  Well, I am wanting very much to return to my fiancee and propose to her.  If you could aid me in quickly returning to her with a bit of spare change, we could have a deal.  Heck, for the armor, a vial of swirling smoke and 1000 platinum coins is a bargain!"
+   }
+  ]
+ },
+ {
+  "name": "Danger To Rivervale",
+  "giver": "Sheriff Roglio",
+  "zone": "Rivervale",
+  "classes": [],
+  "start": "Hail Sheriff Roglio in Rivervale, then ask \"what danger does Rivervale face?\"",
+  "steps": [
+   "Kill Clan Runnyeye goblins and loot Runnyeye Warbeads",
+   "Hand Sheriff Roglio four warbeads in one trade"
+  ],
+  "items": [
+   "Runnyeye Warbeads ×4"
+  ],
+  "reward": "8 silver, plus faction across the Rivervale lines and a little experience",
+  "notes": "",
+  "dialogue": [
+   {
+    "at": 1788057491,
+    "speaker": "You",
+    "text": "Hail, Sheriff Roglio"
+   },
+   {
+    "at": 1788057491,
+    "speaker": "Sheriff Roglio",
+    "text": "Hail, <player>!  Stand tall whenever you are speaking to the Sheriff of Rivervale.  I command the warriors of this vale.  You must be new to the ranks of the Guardians of the Vale, so be sure to report to your squad at once.  We must protect our people.  The [danger] has come closer to home.  If you are not a deputy, then please leave these halls."
+   },
+   {
+    "at": 1788057503,
+    "speaker": "You",
+    "text": "what danger does Rivervale face?"
+   },
+   {
+    "at": 1788057503,
+    "speaker": "Sheriff Roglio",
+    "text": "What danger?!  You must be new to the community.  The goblins of Clan Runnyeye have been scaling our wall somehow.  You must join our forces in exterminating every one of those beasts.  Your wages are earned with every four bloody goblin warbead necklaces you return to me.  Now be off and fight the good fight."
+   },
+   {
+    "at": 1788057520,
+    "speaker": "Sheriff Roglio",
+    "text": "Good work, Deputy <player>!  We shall soon rid our countryside of the goblin threat.  Here are your wages.  Eat well tonight!"
+   }
+  ],
+  "source": "manual",
+  "verified": true
+ },
+ {
+  "name": "Joogl Honeybugger's Bandage",
+  "giver": "Joogl Honeybugger",
+  "zone": "Misty Thicket",
+  "classes": [],
+  "start": "Hail Joogl Honeybugger in Misty Thicket, then say \"hurt\"",
+  "steps": [
+   "Buy or loot Bandages",
+   "Hand Joogl Honeybugger one or more Bandages",
+   "Repeat for more faction"
+  ],
+  "items": [
+   "Bandages ×1"
+  ],
+  "reward": "Faction",
+  "notes": "",
+  "dialogue": [
+   {
+    "at": 1788059109,
+    "speaker": "You",
+    "text": "Hail, Joogl Honeybugger"
+   },
+   {
+    "at": 1788059109,
+    "speaker": "Joogl Honeybugger",
+    "text": "Hello.  I would shake your hand, but it would [hurt].  Ooooh! Owwy!"
+   },
+   {
+    "at": 1788059115,
+    "speaker": "You",
+    "text": "hurt"
+   },
+   {
+    "at": 1788059115,
+    "speaker": "Joogl Honeybugger",
+    "text": "I was attacked by the bixies.  They swarmed on me!  I think I got too near their queen.  I need that honey to make a living!  Get me a bandage and I will tell you where all their worker bees buzz around."
+   },
+   {
+    "at": 1788059153,
+    "speaker": "Joogl Honeybugger",
+    "text": "Oh thank you, <player>.  If you are ever going to gather bixie honeycombs pray you do not run into the queen.  The only way I know of collecting the honey is by intercepting the drones and taking the honeycombs they sometimes carry.  Good luck !"
+   }
+  ],
+  "source": "manual",
+  "verified": false,
+  "achievement": "Race Unlock - Halfling"
+ },
+ {
+  "name": "Come To Serve Our Lord",
+  "giver": "Tiam Khonsir",
+  "zone": "Erudin",
+  "classes": [],
+  "start": "Hail Tiam Khonsir in Erudin, answer “Yes”, then say “I have come to serve our Lord”",
+  "steps": [
+   "Kill kobolds in their lair and loot Kobold Molar",
+   "Hand Tiam Khonsir one or more Kobold Molar",
+   "Repeat for more faction"
+  ],
+  "items": [
+   "Kobold Molar ×1"
+  ],
+  "reward": "Coin, four faction lines, and one piece of armour",
+  "reward_coin": {
+   "low": 152,
+   "high": 662,
+   "seen": 5
+  },
+  "reward_one_of": [
+   "Iron Visor",
+   "Ringmail Sleeves",
+   "Ringmail Bracelet",
+   "Ringmail Skirt",
+   "Ringmail Neckguard",
+   "Ringmail Coif",
+   "Ringmail Gloves"
+  ],
+  "achievement": "Race Unlock - Erudite",
+  "notes": "",
+  "dialogue": [
+   {
+    "at": 1788184624,
+    "speaker": "You",
+    "text": "Hail, Tiam Khonsir"
+   },
+   {
+    "at": 1788184625,
+    "speaker": "Tiam Khonsir",
+    "text": "Greetings, <player>. Are you a follower of our order, the Deepwater Knights, servants of the Ocean Lord, Prexus?"
+   },
+   {
+    "at": 1788184640,
+    "speaker": "You",
+    "text": "Yes."
+   },
+   {
+    "at": 1788184640,
+    "speaker": "Tiam Khonsir",
+    "text": "That is good, <player>. Our followers are few but our faith is strong. With the efforts of those few, our destiny may be reached in time. We must walk with perseverence and devotion, much like the tides that, over time, can destroy a mighty stone cliff. Have you [come to serve our Lord], <player>?"
+   },
+   {
+    "at": 1788184654,
+    "speaker": "You",
+    "text": "I have come to serve our Lord."
+   },
+   {
+    "at": 1788184655,
+    "speaker": "Tiam Khonsir",
+    "text": "Then I shall send you on a quest to prove your devotion. No doubt you have seen the vermin kobolds scuttling about the land as fleas upon a mangy dog. The kobolds have a lair on our continent from which they launch their wantonly destructive raids. You are to enter that lair and destroy as many of these dogs as you can. For each molar you bring me, you will receive praise, admiration, and perhaps some coin."
+   },
+   {
+    "at": 1788184888,
+    "speaker": "Tiam Khonsir",
+    "text": "Wonderful work, friend <player>. One less land dwelling, flea ridden, primitive for our wondrous lord to sweep aside when the apocalypse is upon us. Here is your reward. Perhaps if you gather enough molars, we can offer you a [quest of greater importance]."
+   }
+  ],
+  "source": "manual",
+  "verified": false
+ },
+ {
+  "name": "A Minor Dilemma",
+  "giver": "Palatos Kynarn",
+  "zone": "East Freeport",
+  "classes": [],
+  "start": "Hail Palatos Kynarn in East Freeport, then say “captain”",
+  "steps": [
+   "Buy Capt. Orlin's Spiced Ale -- vendors sell it at about 52 copper",
+   "Hand Palatos Kynarn one or more Capt. Orlin's Spiced Ale",
+   "Repeat for more faction"
+  ],
+  "items": [
+   "Capt. Orlin's Spiced Ale ×1"
+  ],
+  "reward": "Faction",
+  "notes": "**DRAFT, and known to be incomplete rather than merely unchecked.** The ale turn-in below is one part of a longer chain and hammackj says there is more to it; what is written here is only the part that has been watched.\n\n**What is established.** Say [captain] and he takes Capt. Orlin's Spiced Ale, one at a time, for faction and nothing else -- 125 completions on file and not one “You receive” line among them, which is what separates this from the Kobold Molar turn-in in Erudin:\n  Craftkeepers             +5\n  High Council of Erudin   +5\n  Heretics                 -1\n  High Guard of Erudin     already capped throughout\nA stack offered whole is consumed one at a time; seventeen hundreds went over in one sitting, bought from Nesin Tapper at about 52 copper each.\n\n**What is open, and where the log stops.**\n\n  * **The boat beacon.** Hailed while drunk he hands over a Beacon Mount and says “Go build... boat beacon. Ask gnomes about... boat beacon. They know how... Then bring back”. **No gnome has been asked**: Palatos is the only speaker in the entire log who says the word beacon. 398 Beacon Mounts were destroyed and 24 offered to a vendor, who bids “absolutely nothing” for one -- so what the Mount is for is unrecorded.\n  * **The [captain] keyword itself.** It was said twice and Palatos answered neither time; his three distinct lines on file are the brush-off, the Danaria refusal and the drunk one. Whether it opens anything is unknown.\n  * **Danaria.** Named once in the whole log, by Palatos, in a refusal: “If you are working for Danaria, you have been misguided. You will go back to her empty handed.” She has never been met, so whether there is a version of this that starts with her is untested. Saying “danaria sent me” here is a dead end and is recorded so nobody tries it twice.\n\nFinishing this needs a gnome asked about the beacon and Danaria found, not a second run of the ale.",
+  "dialogue": [
+   {
+    "at": 1788188305,
+    "speaker": "You",
+    "text": "Hail, Palatos Kynarn"
+   },
+   {
+    "at": 1788188305,
+    "speaker": "Palatos Kynarn",
+    "text": "What do you want?  Can't you see that I wish to be alone?!  I have no need nor desire to speak with anyone.  I have a minor dilemma to ponder and the only person I wish to speak with is the [captain]."
+   },
+   {
+    "at": 1788188327,
+    "speaker": "You",
+    "text": "danaria sent me"
+   },
+   {
+    "at": 1788188328,
+    "speaker": "Palatos Kynarn",
+    "text": "If you are working for Danaria, you have been misguided.  You will go back to her empty handed.  Now leave.  The [captain] and I have some business to discuss."
+   },
+   {
+    "at": 1788188333,
+    "speaker": "You",
+    "text": "captain"
+   }
+  ],
+  "source": "manual",
+  "verified": false
+ },
+ {
+  "name": "Key to Charasis",
+  "giver": "Dugroz",
+  "zone": "The Swamp of No Hope",
+  "classes": [],
+  "start": "Hail Dugroz in The Swamp of No Hope, then say “work for them”, “escape”, “keys” and “small favor”",
+  "steps": [
+   "Kill Xalgoz in Kaesora and loot the Xalgozian Fang",
+   "Kill Chancellor of Di`Zok, the leader of the sarnak outpost in Lake of Ill Omen, and loot the Green Jade Chokidai Prod",
+   "Hand Dugroz the Green Jade Chokidai Prod and the Xalgozian Fang",
+   "The Key to Charasis goes on your key ring and opens Howling Stones"
+  ],
+  "items": [
+   "Green Jade Chokidai Prod",
+   "Xalgozian Fang"
+  ],
+  "reward": "Key to Charasis, on your key ring, which opens Howling Stones; and experience",
+  "reward_coin": null,
+  "reward_one_of": [],
+  "achievement": "Key to Charasis",
+  "notes": "Done on 8 Dec 2026 in the Awakened instances: Xalgoz in Kaesora 1 (Awakened), guarded by minions and guardians of Xalgoz; Chancellor of Di`Zok in Lake of Ill Omen 1 (Awakened), with sarnak adherents healing him. Both items dropped as +1 copies and Dugroz took them. He closes with: \"Now if I can just find that necklace of power that I took from my master's lair!\"",
+  "dialogue": [
+   {
+    "at": 1796764022,
+    "speaker": "You",
+    "text": "Hail, Dugroz"
+   },
+   {
+    "at": 1796764022,
+    "speaker": "Dugroz",
+    "text": "Fffrroaaak!  Go away!  I don't want to [work for them] anymore!  Go find another slave!"
+   },
+   {
+    "at": 1796764029,
+    "speaker": "You",
+    "text": "work for them"
+   },
+   {
+    "at": 1796764029,
+    "speaker": "Dugroz",
+    "text": "looks relieved and eyes you, considering. Finally,  he begins to recant his tale.  'I was once the slave of an important Iksar necromancer.  I was his Dugroz, his head slave.  One night, I heard two other slaves talking about me. I could barely hear them but what I did hear frightened me.  My master was going to use me one last time.  He was going to sacrifice me to craft a spell component for one of his most powerful spells.  Hearing this, I used my privileges as his head slave and made my [escape].'"
+   },
+   {
+    "at": 1796764063,
+    "speaker": "You",
+    "text": "escape"
+   },
+   {
+    "at": 1796764064,
+    "speaker": "Dugroz",
+    "text": "As the head slave, I was allowed to move freely throughout my master's compound.  I came across one of the slavemasters asleep in his chair and carefully relieved him of his [keys].  Then, quietly, I made my escape."
+   },
+   {
+    "at": 1796764076,
+    "speaker": "You",
+    "text": "keys"
+   },
+   {
+    "at": 1796764076,
+    "speaker": "Dugroz",
+    "text": "After I escaped, I lost myself in the depths of the swamp.  I discarded all the keys but one.  I will gladly give it to you if you can do me a [small favor]."
+   },
+   {
+    "at": 1796764090,
+    "speaker": "You",
+    "text": "small favor"
+   },
+   {
+    "at": 1796764090,
+    "speaker": "Dugroz",
+    "text": "blinks his eyes and leans forward. He whispers so quietly you must strain to hear him,  'I have taken up the same magics as my master.  I require two components to complete a spell I have been researching for quite some time.  The first is a vampire's fang.  I have heard tales of a vampire who haunts the ruins of Kaesora.  I also need a jade weapon stained by the blood of a chokidai.  Look in the Lake of Ill Omen at the sarnak outpost. The leader used to herd chokidai, or so I am told.'"
+   },
+   {
+    "at": 1796764127,
+    "speaker": "Dugroz",
+    "text": "My thanks to you, <player>. Take this key, though I know not what door it opens. Now if I can just find that necklace of power that I took from my master's lair!"
+   }
+  ],
+  "source": "manual",
+  "verified": false
+ },
+ {
+  "name": "Trakanon Idol",
+  "giver": "Emperor Ganak",
+  "zone": "Trakanon's Teeth",
+  "classes": [],
+  "start": "Find Emperor Ganak in Trakanon's Teeth",
+  "steps": [
+   "Kill froglok foragers in Trakanon's Teeth and loot Medallion of the Kunzar",
+   "Kill froglok hunters in Trakanon's Teeth and loot Medallion of the Nathsar",
+   "Hand Emperor Ganak Medallion of the Kunzar and Medallion of the Nathsar"
+  ],
+  "items": [
+   "Medallion of the Kunzar",
+   "Medallion of the Nathsar"
+  ],
+  "reward": "Trakanon Idol, on your key ring, which opens The Ruins of Sebilis",
+  "reward_coin": null,
+  "reward_one_of": [],
+  "achievement": "Trakanon Idol",
+  "notes": "",
+  "dialogue": [
+   {
+    "at": 1796764762,
+    "speaker": "Emperor Ganak",
+    "text": "You have returned to me two medallions of my people.  In return, I give you this key to enter the ruins of Sebilis.  Be wary though, for Trakanon, Scourge of the Sebilisian empire, resides within."
+   }
+  ],
+  "source": "manual",
+  "verified": false
+ },
+ {
+  "name": "Key of Veeshan",
+  "giver": "Empress Lystra Sathir",
+  "zone": "Cabilis",
+  "classes": [],
+  "start": "Hail Empress Lystra Sathir in Cabilis, then ask about “busy”, “other forces”, “ancestor”, “citadel of the dragons” and “nearly a thousand years”",
+  "steps": [
+   "Hear Empress Lystra Sathir out: Venril Sathir's army is moving on Veeshan's Peak, and its ward has stopped the Iksar for nearly a thousand years",
+   "Kill Trakanon in The Ruins of Sebilis and loot Trakanon's Tooth.",
+   "Hand the tooth to Emperor Ganak in Trakanon's Teeth; no keyword is needed. He gives you the key, and says it and your disguise must be attuned to something of Venril's from Karnor's Castle.",
+   "In Karnor's Castle, loot the Head of Troveg from Watch Captain Troveg, the Runic Golem Core from the chest after the Atrox Protector, and the Blackened Crystal Heart from Drusella Sathir.",
+   "Hand all three to Packleader Tomar in Tomar's Terrorfields. He is hostile; he was charmed for the hand-in. He keeps the head and the core and hands one item back.",
+   "Combine in the key from Ganak. The combine makes the Defiled Key to the Peak and a Drolvarg Disguise.",
+   "The Defiled Key to the Peak goes on your key ring and opens Veeshan's Peak."
+  ],
+  "items": [
+   "Trakanon's Tooth",
+   "Head of Troveg",
+   "Runic Golem Core",
+   "Blackened Crystal Heart"
+  ],
+  "reward": "Defiled Key to the Peak, on your key ring, which opens Veeshan's Peak; a Drolvarg Disguise; and experience",
+  "reward_coin": null,
+  "reward_one_of": [],
+  "achievement": "Key of Veeshan",
+  "notes": "Done on 10 Dec 2026: Trakanon in The Ruins of Sebilis - Solo, the three Karnor's Castle items in Karnor's Castle - Solo, Tomar in Tomar's Terrorfields 2 (Adaptive). The Drolvarg Disguise is what gets you past Veeshan's Peak; since the 10 Dec patch it also works against the skeletons there.",
+  "dialogue": [
+   {
+    "at": 1796767555,
+    "speaker": "You",
+    "text": "Hail, Empress Lystra Sathir"
+   },
+   {
+    "at": 1796767556,
+    "speaker": "Empress Lystra Sathir",
+    "text": "Greetings, <player>. I am quite [busy], but it is always a pleasure when citizens visit. Please feel free to peruse the libraries we have recently rebuilt."
+   },
+   {
+    "at": 1796767561,
+    "speaker": "You",
+    "text": "What are you busy with?"
+   },
+   {
+    "at": 1796767561,
+    "speaker": "Empress Lystra Sathir",
+    "text": "To keep things simple, running an empire!  But aside from that, trying to keep eyes on [other forces] moving about the continent."
+   },
+   {
+    "at": 1796767564,
+    "speaker": "You",
+    "text": "What other forces?"
+   },
+   {
+    "at": 1796767565,
+    "speaker": "Empress Lystra Sathir",
+    "text": "To keep things simple, there's the dragons, the sarnak of Chardok, the goblin pests, the giants, and of course, my \"dear\" [ancestor] has been far more active lately."
+   },
+   {
+    "at": 1796767566,
+    "speaker": "You",
+    "text": "Who is your ancestor?"
+   },
+   {
+    "at": 1796767567,
+    "speaker": "Empress Lystra Sathir",
+    "text": "Have you not learned the history of the continent on which you stand?! Venril Sathir, the undying lich-lord of Karnor's Castle, once Emperor of the Sebilisian Empire, and mortal enemy to all living beings. Our spies have reported his army moving across the burnt woods, towards the [citadel of the dragons]."
+   },
+   {
+    "at": 1796767568,
+    "speaker": "You",
+    "text": "What dragon citadel?"
+   },
+   {
+    "at": 1796767568,
+    "speaker": "Empress Lystra Sathir",
+    "text": "Veeshan's Peak, home of the Ring of Scale. Buried in the Skyfire Mountains, the way is blocked by an impregnable ward that none of our kind have been able to bypass for [nearly a thousand years]"
+   },
+   {
+    "at": 1796767570,
+    "speaker": "You",
+    "text": "Who was able to bypass it?"
+   },
+   {
+    "at": 1796767570,
+    "speaker": "Empress Lystra Sathir",
+    "text": "As I've heard it told, Emperor Ganak was the only one who found a way past the wards. If you could find a way to talk to him, he may be able to help, but he was incinerated above the fields of bone while fighting Jaled Dar. Say you were able to do that, and find a key, with Venril assaulting the place, you'd likely want to find some way to disguise yourself. We don't know exact numbers, but our spies said the amassed was unlike any they had seen before."
+   },
+   {
+    "at": 1796937508,
+    "speaker": "You",
+    "text": "Hail, Emperor Ganak"
+   },
+   {
+    "at": 1796937508,
+    "speaker": "Emperor Ganak",
+    "text": "Greetings. It has been long since I was aware on this plane.  Who are you and what do you want of me, Ganak, wyrm scourge and slayer of Jaled-Dar?"
+   },
+   {
+    "at": 1796937528,
+    "speaker": "Emperor Ganak",
+    "text": "I must say, I thought your flesh would be rotting from your bones alongside the remains of the ancient Sebilisians. I commend you on your victory over the poison dragon and thank you for avenging the memories of my people. I reward you with the key you seek, but know that Venril has corrupted the wards around the Peak. You will need to attune both this key, and whatever disguise you hope to carry you through this folly, with some source of power that's attuned to Venril. He likely has left something secreted away in his castle, called Karnor's.  Do this, and the defiled key should allow entry to the peak."
+   },
+   {
+    "at": 1796939269,
+    "speaker": "You",
+    "text": "Hail, Packleader Tomar"
+   },
+   {
+    "at": 1796939269,
+    "speaker": "Packleader Tomar",
+    "text": "Hail. What brings you here?"
+   },
+   {
+    "at": 1796939280,
+    "speaker": "Packleader Tomar",
+    "text": "These should work. Give me a moment.'  Tomar turns to a pile of green armor, and assembles a rough stand of it, shoves the head into the helmet, placing it on top. As a finishing touch, he takes the runic golem core, and places it inside of the mouth before standing back.  'That should work. Put on the armor, and hold the helmet, and the head, above your own for a moment, and then everything should snap into place!"
+   },
+   {
+    "at": 1796939280,
+    "speaker": "Packleader Tomar",
+    "text": "I have no need for this, Voxl. You can have it back."
+   }
+  ],
+  "source": "manual",
+  "verified": false
+ },
+ {
+  "name": "Fragment of the Void - Trakanon - Weekly",
+  "giver": "Voidling",
+  "zone": "The Ruins of Sebilis",
+  "classes": [],
+  "start": "Hail the Voidling in The Ruins of Sebilis and say “danger”, then zone into The Ruins of Sebilis - Solo. The task is assigned one second after you enter the instance.",
+  "steps": [
+   "Kill Trakanon.",
+   "The task updates on the killing blow. There is no turn-in and nobody to return to."
+  ],
+  "items": [],
+  "reward": "Void Fragment of the Beyond",
+  "reward_coin": null,
+  "reward_one_of": [],
+  "achievement": "Conqueror of The Ruins of Sebilis",
+  "notes": "One of the Kunark raid weeklies, which pay Void Fragment of the Beyond, two a week. The fragment breaks the +11 barrier and otherwise works like Void-Touched Potential. Unlike the Potential of the Void weeklies, the client prints no “You have been given” line for it. Done on 10 Dec 2026.",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1796933183,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1796933183,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]... Or are you here to [procure a reward]?"
+   },
+   {
+    "at": 1796933184,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1796933185,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ },
+ {
+  "name": "Fragment of the Void - Guardians of the Peak - Weekly",
+  "giver": "Voidling",
+  "zone": "The Skyfire Mountains",
+  "classes": [],
+  "start": "Hail the Voidling in The Skyfire Mountains and say “danger”, then zone into The Skyfire Mountains - Solo. The task is assigned one second after you enter the instance.",
+  "steps": [
+   "Kill the three dragons: Severilous, Talendor and Gorenaire.",
+   "The task updates a few seconds after the last of them dies. There is no turn-in and nobody to return to.",
+   "The loot is in a Chest that appears after the fight, not on the corpses."
+  ],
+  "items": [],
+  "reward": "Void Fragment of the Beyond",
+  "reward_coin": null,
+  "reward_one_of": [],
+  "achievement": "Conqueror of The Skyfire Mountains",
+  "notes": "One of the Kunark raid weeklies, which pay Void Fragment of the Beyond, two a week. The client prints no “You have been given” line for it. Done on 10 Dec 2026, the three dragons in that order over about two minutes; the Chest held dragon scales and hide, Dragon Bone Bracelet, Selo`s Drums of the March, McVaxius` Horn of War, Orb of Tishan, Kavruul`s Mystic Pouch, Dragon Hero Bracer, Shield of the White Dragon and four spells.",
+  "source": "manual",
+  "dialogue": [
+   {
+    "at": 1796934732,
+    "speaker": "You",
+    "text": "Hail, voidling"
+   },
+   {
+    "at": 1796934732,
+    "speaker": "Voidling",
+    "text": "Ah, another who thinks themselves a Legend. Do you truly believe you are immune to the possibility of fracturing space and time and unleashing the Void? Only you can accept the risk and the [danger]... Or are you here to [procure a reward]?"
+   },
+   {
+    "at": 1796934735,
+    "speaker": "You",
+    "text": "danger"
+   },
+   {
+    "at": 1796934735,
+    "speaker": "Voidling",
+    "text": "Your hubris risks our very reality itself."
+   }
+  ]
+ }
+]

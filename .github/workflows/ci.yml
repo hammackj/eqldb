@@ -1,0 +1,51 @@
+# Build, lint and test a fresh clone, the way tools/test.sh runs locally.
+#
+# The suite runs on PostgreSQL (there is no SQLite site database), so the job
+# brings its own: each test makes a scratch schema of its own on it and drops
+# it after. Version 16, as production runs.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: eqldb
+          POSTGRES_PASSWORD: eqldb
+          POSTGRES_DB: eqldb_test
+          # The collation production uses; name-ordered lists depend on it.
+          POSTGRES_INITDB_ARGS: --locale=C.UTF-8
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U eqldb"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # A throwaway database in the job's own container, not a secret.
+      EQLDB_PG_TEST: postgresql://eqldb:eqldb@127.0.0.1:5432/eqldb_test
+      CARGO_TERM_COLOR: always
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      # The schema's spell-name index uses pg_trgm, which a stock image has
+      # but does not enable; the job's user is the container's superuser.
+      - name: Enable pg_trgm
+        run: psql "$EQLDB_PG_TEST" -c 'CREATE EXTENSION IF NOT EXISTS pg_trgm SCHEMA public'
+      - name: Build (locked)
+        run: cargo build --workspace --locked
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      # Tests, rustfmt per crate, and the deploy-script checks.
+      - name: Test
+        run: tools/test.sh

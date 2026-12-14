@@ -1,0 +1,140 @@
+contributor,name,name_key,tooltip_title,category,classes,reuse_seconds,reuse_text,reuse_column,description,macro_command,note
+client,Apply Poison,apply poison,,,,\N,,,This ability allows a Rogue to make a poison.,,
+client,Arcane Mastery,arcane mastery,Arcane Mastery Invocation,Invocation,,\N,,,Spell cast and recovery times are reduced by 20% plus 10% per additional intelligence class. The mana cost of detrimental spells is reduced by 10% plus 5% per additional intelligence class.,,
+client,Balanced Stance,balanced stance,Balanced Stance,Stance,,\N,,,"All incoming damage is reduced by 10% and your chance to hit is increased by 10%. Endurance regen excluding out of combat bonus regen is doubled.
+While out of combat, the regeneration modifier of this stance is active even if this stance is not.",,
+client,Berserker Stance,berserker stance,Berserker Stance,Stance,,\N,,,"Your attack speed and combat skill recharge rate is doubled and your chance to hit and combat skill damage is increased by 25%. Every point of damage dealt consumes half that amount in endurance, with a reduction based on your strategy skill.
+You also take 8.3% of outgoing damage as damage to yourself.
+Bonus damage from critical hits and similar effects do not cost endurance.",,
+client,Bind Wound,bind wound,,,,\N,,,"This ability puts you on one knee to heal your target, bandaging their wounds up to 60% of health. Moving or being attacked can cancel this action.",,
+client,Channeler Stance,channeler stance,Channeler Stance,Stance,,\N,,,"All incoming damage is reduced by 40% and your chance to successfully channel is increased. Half of the mitigated damage is charged to both mana and endurance, with a reduction based on your strategy skill.",,
+client,Defense Stance,defense stance,Defensive Stance,Stance,,\N,,,"All incoming physical damage is reduced by 50% and incoming magical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill.",,
+client,Disarm Trap,disarm trap,,,,\N,,,This ability attempts to disarm a nearby trap.,,
+client,Dragon Punch,dragon punch,,,,\N,,,"This ability dragon punches your current target, dealing damage.
+Dragon Punch will double and triple attack based on your skill.",,
+client,Eagle Strike,eagle strike,,,,\N,,,"This ability eagle strikes your current target, dealing damage.
+Eagle Strike will double and triple attack based on your skill.",,
+client,Evasive Stance,evasive stance,Evasive Stance,Stance,,\N,,,"You have a 95% chance to evade all incoming attacks. Every point of damage evaded consumes 2 endurance, with a reduction based on your strategy skill. Evasion will fail if you have insufficient endurance or while playing dead.",,
+client,Feign Death,feign death,,,,\N,,,This ability causes you to fake your death.,,
+client,Flying Kick,flying kick,,,,\N,,,"This ability flying kicks your current target, dealing damage with a chance to stun similar to bash.
+Flying Kick will double and triple attack based on your skill.",,
+client,Mage Hunter Stance,mage hunter stance,Mage Hunter Stance,Stance,,\N,,,"All incoming magical damage is reduced by 50% and incoming physical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill.",,
+client,Offense Stance,offense stance,Offensive Stance,Stance,,\N,,,"Outgoing melee damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.
+When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.
+Bonus damage from critical hits and similar effects do not cost endurance.",,
+client,Over Channel,over channel,OverChannel Invocation,Invocation,,\N,,,Cast spells have a -150 resist adjust plus another -15 for every non-hybrid caster class at a cost of 10% of the mana cost in endurance.,,
+client,Pick Lock,pick lock,,,,\N,,,This ability attempts to picklock a nearby locked device.,,
+client,Ranged Stance,ranged stance,Ranged Stance,Stance,,\N,,,"Outgoing ranged damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.
+When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.
+Bonus damage from critical hits and similar effects do not cost endurance.",,
+client,Remove Trap,remove trap,,,,\N,,,This ability attempts to remove a nearby trap.,,
+client,Round Kick,round kick,,,,\N,,,"This ability round kicks your current target, then attacks to up to 3 additional enemies in front of you.
+Round Kick will double and triple attack based on your skill.",,
+client,Sense Heading,sense heading,,,,\N,,,This ability reports which direction you are facing.,,
+client,Sense Trap,sense trap,,,,\N,,,This ability attempts to discover a nearby trap.,,
+client,Striker Stance,striker stance,Striker Stance,Stance,,\N,,,"Outgoing weapon skill abilities deal 3x damage and non-weapon skill abilities deal 5x damage, and your chance to hit is increased by 25%. Every point of damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill. When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.
+Bonus damage from critical hits and similar effects do not cost endurance.",,
+client,Tiger Claw,tiger claw,,,,\N,,,"This ability tiger claws your current target, dealing damage.
+Tiger Claw will double and triple attack based on your skill.",,
+client,Backstab,backstab,,,,\N,,,"This ability stabs your current target in the back with your primary dagger weapon, dealing significantly more damage. If you have the Chaotic Stab AA, you can also attack enemies while they face you.
+Backstab will double and triple attack based on your skill.",,
+client,Bash,bash,,,,\N,,,"This ability uses a shield to bash your current target, giving a chance to stun. The AC of the shield impacts the damage amount.
+Bash will double and triple attack based on your skill.",,
+client,Begging,begging,,,,\N,,,This ability causes you to ask your current target for money. This can be seen as a threatening gesture.,,
+client,Cleave,cleave,,,,\N,,,"This ability cleaves your current target with your primary and optionally secondary weapon, then attacks to up to 3 additional enemies in front of you.
+Cleave will double and triple attack based on your skill.",,
+client,Disarm,disarm,,,,\N,,,"This ability attempts to disarm your target, making them unequip their weapons.",,
+client,Divine,divine,Divine Invocation,Invocation,,\N,,,"Spending mana will heal the group member with the lowest hp percentage by that amount.
+For every additional wisdom class, this will repeat with a heal for 33% of the mana spent.",,
+client,Empower,empower,Empowering Invocation,Invocation,,\N,,,"Adds 20% plus 10% per additional non-hybrid casting class to Damage effects at the cost of 20% more mana.
+Adds 10% plus 5% per additional non-hybrid casting class to Healing effects at the cost of 10% more mana.",,
+client,Fishing,fishing,,,,\N,,,This ability when used near water allows you to fish. Requires a fishing rod and bait to be equipped.,,
+client,Forage,forage,,,,\N,,,This ability causes you to forage nearby to find items.,,
+client,Frenzy,frenzy,,,,\N,,,"This ability frenzies your current target with your primary and optionally secondary weapon, then attacks an additional time with each weapon in a frenzy of attacks.
+Frenzy will double and triple attack based on your skill.",,
+client,Hide,hide,,,,\N,,,"This ability causes you to attempt to look for cover nearby, making you invisible to enemies. Moving breaks your hide, unless a Rogue.",,
+client,Intimidation,intimidation,,,,\N,,,"This ability attempts to intimidate your current target, causing them to run away in fear if successful.",,
+client,Inversion,inversion,Inversion Invocation,Invocation,,\N,,,Shifts two-thirds of spell cast time into the global recovery time and 20% of the mana cost into half as much in endurance cost.,,
+client,Inviolable,inviolable,Inviolable Invocation,Invocation,,\N,,,Cast spells are uninterruptible at the cost of 100% more mana and the same amount as endurance.,,
+client,Kick,kick,,,,\N,,,"This ability kicks your current target, dealing damage.
+Kick will double and triple attack based on your skill.",,
+client,Melee,melee,Attack,,,\N,,,This skill toggles your melee auto attacks (because you basically want to hit the monster until it dies).,/attack,
+client,Mend,mend,,,,\N,,,This ability attempts to focus your will to heal your wounds.,,
+client,Range,range,,,,\N,,,This skill activates your range attack.,/autofire,
+client,Reave,reave,,,,\N,,,"This ability reaves your current target, dealing physical damage as well as converting 3% of your maximum hitpoints into amplified magic damage.
+Reave will also reduce the reuse cooldown of Harm Touch by 60 seconds every time it lands.",,
+client,Recover,recover,Recovery Invocation,Invocation,,\N,,,"You regenerate mana twice as fast and spells have a 5% reduced mana cost.
+Out of combat regen is not affected.
+While out of combat, the regeneration modifier of this invocation is active even if this invocation is not.",,
+client,Smite,smite,,,,\N,,,"This ability smites your current target, dealing physical damage as well as converting 3% of your maximum mana into amplified magic damage.
+Smite will also reduce the reuse cooldown of Lay on Hands by 60 seconds every time it lands.",,
+client,Sneak,sneak,,,,\N,,,"This ability causes you to attempt to sneak, making you invisible from behind an enemy. While active, you move slower.",,
+client,SpellBlade,spellblade,SpellBlade Invocation,Invocation,,\N,,,"Treats the first spell-gem slot as a proc that consumes both mana and endurance on activation.
+40% of the spells mana cost is paid as mana and 20% as endurance.
+The spell must have a reuse time less than or equal to its cast time.",,
+client,Steal,steal,,,,\N,,,"This ability causes you to attempt to steal from your current target, taking non-magical items in their pockets.",,
+client,Throwing,throwing,,,,\N,,,This ability causes you to throw an item in your ranged or ammo slot.,,
+client,Track,track,,,,\N,,,"This ability causes you to track nearby enemies, allowing you to hunt down prey. It also impacts the distance of enemies seen on your map.",,
+client,Unyielding,unyielding,Unyielding Invocation,Invocation,,\N,,,"Health regen excluding out of combat bonus regen is doubled with a 25% resistance increase to loss of control from fear, mez, and charm.
+While out of combat, the regeneration modifier of this invocation is active even if this invocation is not.",,
+hammackj,Arcane Mastery,arcane mastery,Arcane Mastery Invocation,Invocation,SHD|NEC|WIZ|MAG|ENC,6,Reuse: 6s,6s,Spell cast and recovery times are reduced by 20% plus 10% per additional intelligence class. The mana cost of detrimental spells is reduced by 10% plus 5% per additional intelligence class.,/doability Arcane Mastery,
+hammackj,Balanced Stance,balanced stance,,Stance,WAR|PAL|RNG|SHD|MNK|BRD|ROG|BST|BER,6,Reuse: 6s,6s,"All incoming damage is reduced by 10% and your chance to hit is increased by 10%. Endurance regen excluding out of combat bonus regen is doubled.
+While out of combat, the regeneration modifier of this stance is active even if this stance is not.",/doability Balanced Stance,
+hammackj,Berserker Stance,berserker stance,,Stance,BER,6,Reuse: 6s,6s,"Your attack speed and combat skill recharge rate is doubled and your chance to hit and combat skill damage is increased by 25%. Every point of damage dealt consumes half that amount in endurance, with a reduction based on your strategy skill.
+You also take 8.3% of outgoing damage as damage to yourself.
+Bonus damage from critical hits and similar effects do not cost endurance.",/doability Berserker Stance,
+hammackj,Bind Wound,bind wound,,Combat,ALL,11,Reuse: 11s,11s,"This ability puts you on one knee to heal your target, bandaging their wounds up to 60% of health. Moving or being attacked can cancel this action.",/doability Bind Wound,
+hammackj,Channeler Stance,channeler stance,,Stance,CLR|DRU|SHM|NEC|WIZ|MAG|ENC,6,Reuse: 6s,6s,"All incoming damage is reduced by 40% and your chance to successfully channel is increased. Half of the mitigated damage is charged to both mana and endurance, with a reduction based on your strategy skill.",/doability Channeler Stance,
+hammackj,Defense Stance,defense stance,Defensive Stance,Stance,WAR|PAL|SHD,6,Reuse: 6s,6s,"All incoming physical damage is reduced by 50% and incoming magical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill.",/doability Defense Stance,
+hammackj,Evasive Stance,evasive stance,,Stance,RNG|MNK|BRD|ROG|BST,6,Reuse: 6s,6s,"You have a 95% chance to evade all incoming attacks. Every point of damage evaded consumes 2 endurance, with a reduction based on your strategy skill. Evasion will fail if you have insufficient endurance or while playing dead.",/doability Evasive Stance,
+hammackj,Gather Party,gather party,,Alt Adv,ALL,21600,Reuse: 6h,6h 0m,"This ability, when activated, will give everyone in your party the option of teleporting directly to your location.",,
+hammackj,Harm Touch,harm touch,,Alt Adv,SHD,1200,Reuse: 20m,,"Harm Touch VIII, when activated, grips a non-player target with agony, instantly dealing up to 901 damage based on your current level.",,"The description names its own rank -- 'Harm Touch VIII' -- so the text is per-rank rather than per-ability, and the damage figure is the character's current rank and level rather than the ability's. The AA window has it at 6/10 in EQ003368. Prints no macro line."
+hammackj,Heroic Leap,heroic leap,,Alt Adv,WAR,30,Reuse: 30s,30s,"Heroic Leap I, when activated, causes you to leap approximately 10 feet in front of your target, attracting the attention of up to 8 opponents within a 40 foot radius of your target, increasing their hatred for you by 1250 points.",,
+hammackj,Mage Hunter,mage hunter,Mage Hunter Stance,Stance,PAL|SHD|BER,6,Reuse: 6s,6s,"All incoming magical damage is reduced by 50% and incoming physical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill.",/doability Mage Hunter,
+hammackj,Offense Stance,offense stance,Offensive Stance,Stance,WAR|PAL|RNG|SHD|MNK|BRD|ROG|BST|BER,6,Reuse: 6s,6s,"Outgoing melee damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.
+When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.
+Bonus damage from critical hits and similar effects do not cost endurance.",/doability Offense Stance,
+hammackj,Over Channel,over channel,OverChannel Invocation,Invocation,CLR|PAL|RNG|SHD|DRU|BRD|SHM|NEC|WIZ|MAG|ENC|BST,6,Reuse: 6s,6s,Cast spells have a -150 resist adjust plus another -15 for every non-hybrid caster class at a cost of 10% of the mana cost in endurance.,/doability Over Channel,
+hammackj,Quick Buff,quick buff,,Alt Adv,CLR|PAL|RNG|SHD|DRU|SHM|NEC|WIZ|MAG|ENC|BST,600,Reuse: 10m,10m 0s,"This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost.
+NOTE: This ability will continue casting spells even if you have no mana left",,"Class list corrected 2026-08-27: the reading on file carried a BRD the window does not print. The original crop eql_ability_quick_buff.png reads 'CLR PAL RNG SHD DRU SHM NEC WIZ MAG ENC BST' at 300%, and EQ003419 prints the identical eleven. Two windows, no BRD -- an inserted class rather than a misread one, since the surrounding names are all correct and in order."
+hammackj,Ranged Stance,ranged stance,,Stance,RNG|MNK|ROG|BER,6,Reuse: 6s,6s,"Your range attack has no minimum distance, gains a 25% accuracy bonus, and can double and triple attack. Every point of damage consumes endurance, with a reduction based on your strategy skill.",/doability Ranged Stance,
+hammackj,Sense Heading,sense heading,,Basic,ALL,2,Reuse: 2s,2s,This ability reports which direction you are facing.,/doability Sense Heading,
+hammackj,Spell Blade,spell blade,SpellBlade Invocation,Invocation,PAL|RNG|SHD|BST,6,Reuse: 6s,6s,"Treats the first spell-gem slot as a proc that consumes both mana and endurance on activation.
+40% of the spells mana cost is paid as mana and 20% as endurance.
+The spell must have a reuse time less than or equal to its cast time.",/doability Spell Blade,"The table row and the macro both write it as two words, 'Spell Blade'; the tooltip header writes it as one, 'SpellBlade Invocation'. The name is kept as the row prints it, which is what this file keys on, with the header carried in tooltip_title."
+hammackj,Striker Stance,striker stance,,Stance,WAR|MNK|ROG|BER,6,Reuse: 6s,6s,"Outgoing weapon skill abilities deal 3x damage and non-weapon skill abilities deal 5x damage, and your chance to hit is increased by 25%. Every point of damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill. When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.
+Bonus damage from critical hits and similar effects do not cost endurance.",/doability Striker Stance,
+hammackj,Unholy Steed,unholy steed,,Alt Adv,SHD,1,Reuse: 1s,,"This ability, when activated, summons the bridle of a very fast Unholy Steed.",,"Prints no macro line, as the other Alt Adv abilities do not."
+hammackj,Bash,bash,,Bash,WAR|CLR|PAL|SHD,8,Reuse: 8s,8s,"This ability uses a shield to bash your current target, giving a chance to stun. The AC of the shield impacts the damage amount.
+Bash will double and triple attack based on your skill.",/doability Bash,
+hammackj,Begging,begging,,General,ALL,10,Reuse: 10s,10s,This ability causes you to ask your current target for money. This can be seen as a threatening gesture.,/doability Begging,
+hammackj,Cleave,cleave,,Cleave,WAR,12,Reuse: 12s,12s,"This ability cleaves your current target with your primary and optionally secondary weapon, then attacks to up to 3 additional enemies in front of you.
+Cleave will double and triple attack based on your skill.",/doability Cleave,
+hammackj,Disarm,disarm,,Combat,WAR|PAL|RNG|SHD|MNK|ROG|BER,10,Reuse: 10s,10s,"This ability attempts to disarm your target, making them unequip their weapons.",/doability Disarm,
+hammackj,Divine,divine,Divine Invocation,Invocation,CLR|PAL|RNG|DRU|SHM|BST,6,Reuse: 6s,6s,"Spending mana will heal the group member with the lowest hp percentage by that amount.
+For every additional wisdom class, this will repeat with a heal for 33% of the mana spent.",/doability Divine,
+hammackj,Empower,empower,Empowering Invocation,Invocation,CLR|DRU|SHM|NEC|WIZ|MAG|ENC,6,Reuse: 6s,6s,"Adds 20% plus 10% per additional non-hybrid casting class to Damage effects at the cost of 20% more mana.
+Adds 10% plus 5% per additional non-hybrid casting class to Healing effects at the cost of 10% more mana.",/doability Empower,
+hammackj,Exodus,exodus,,Alt Adv,DRU|WIZ,4320,Reuse: 1h 12m,,"This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time.",,"Word for word the description the AA window gives for Exodus in EQ003292, which is a second source agreeing rather than a second reading of the same one. Prints no macro line."
+hammackj,Fishing,fishing,,General,ALL,12,Reuse: 12s,12s,This ability when used near water allows you to fish. Requires a fishing rod and bait to be equipped.,/doability Fishing,
+hammackj,Forage,forage,,General,RNG|DRU|BRD|SHM,60,Reuse: 1m,1m 0s,This ability causes you to forage nearby to find items.,/doability Forage,
+hammackj,Frenzy,frenzy,,Frenzy,BER,15,Reuse: 15s,15s,"This ability frenzies your current target with your primary and optionally secondary weapon, then attacks an additional time with each weapon in a frenzy of attacks.
+Frenzy will double and triple attack based on your skill.",/doability Frenzy,
+hammackj,Intimidation,intimidation,,Combat,MNK|BRD|ROG|BER,30,Reuse: 30s,30s,"This ability attempts to intimidate your current target, causing them to run away in fear if successful.",/doability Intimidation,
+hammackj,Inversion,inversion,Inversion Invocation,Invocation,CLR|PAL|RNG|SHD|DRU|BRD|SHM|NEC|WIZ|MAG|ENC|BST,6,Reuse: 6s,6s,Shifts two-thirds of spell cast time into the global recovery time and 20% of the mana cost into half as much in endurance cost.,/doability Inversion,
+hammackj,Inviolable,inviolable,Inviolable Invocation,Invocation,BRD|WIZ,6,Reuse: 6s,6s,Cast spells are uninterruptible at the cost of 100% more mana and the same amount as endurance.,/doability Inviolable,"The last of the client's nine invocations to be hovered. It had been on file since EQ003288 as a table row only -- Category Invocation, Reuse 6s, no description and no class list -- because nobody had moused over it."
+hammackj,Kick,kick,,Kick,WAR|RNG|MNK|BRD|BST|BER,8,Reuse: 8s,8s,"This ability kicks your current target, dealing damage.
+Kick will double and triple attack based on your skill.",/doability Kick,
+hammackj,Melee,melee,Attack,Attack,ALL,\N,,,This skill toggles your melee auto attacks (because you basically want to hit the monster until it dies).,/attack,
+hammackj,Mend,mend,,Combat,MNK,90,Reuse: 1m 30s,1m 30s,This ability attempts to focus your will to heal your wounds.,/doability Mend,
+hammackj,Origin,origin,,Alt Adv,ALL,1080,Reuse: 18m,18m 0s,"This ability, when activated, transports you back to your starting city.
+You can check your origin location using the command /charinfo",,
+hammackj,Range,range,,Attack,ALL,\N,,,This skill activates your range attack.,/autofire,
+hammackj,Reave,reave,,Reave,SHD,15,Reuse: 15s,15s,"This ability reaves your current target, dealing physical damage as well as converting 3% of your maximum hitpoints into amplified magic damage.
+Reave will also reduce the reuse cooldown of Harm Touch by 60 seconds every time it lands.",/doability Reave,
+hammackj,Recover,recover,Recovery Invocation,Invocation,CLR|PAL|RNG|SHD|DRU|BRD|SHM|NEC|WIZ|MAG|ENC|BST,6,Reuse: 6s,6s,"You regenerate mana twice as fast and spells have a 5% reduced mana cost.
+Out of combat regen is not affected.
+While out of combat, the regeneration modifier of this invocation is active even if this invocation is not.",/doability Recover,
+hammackj,Slam,slam,,Bash,,8,Reuse: 8s,8s,This is your Slam skill.,/doability Slam,"the tooltip prints no class line at all; the restriction is by race, not class, and the client holds it as a single race string"
+hammackj,Unyielding,unyielding,Unyielding Invocation,Invocation,WAR|MNK|ROG|BER,6,Reuse: 6s,6s,"Health regen excluding out of combat bonus regen is doubled with a 25% resistance increase to loss of control from fear, mez, and charm.
+While out of combat, the regeneration modifier of this invocation is active even if this invocation is not.",/doability Unyielding,

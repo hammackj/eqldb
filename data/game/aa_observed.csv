@@ -1,0 +1,1242 @@
+contributor,ability,name_key,rank,invested,observations
+Aldren,Chaotic Stab,chaotic stab,1,0,1
+Aldren,Combat Agility,combat agility,1,2,1
+Aldren,Combat Agility,combat agility,2,6,1
+Aldren,Combat Agility,combat agility,3,12,1
+Aldren,Combat Fury,combat fury,1,1,1
+Aldren,Combat Fury,combat fury,2,3,1
+Aldren,Combat Stability,combat stability,1,2,1
+Aldren,Combat Stability,combat stability,2,6,1
+Aldren,Combat Stability,combat stability,3,12,1
+Aldren,Companion's Discipline,companions discipline,1,2,1
+Aldren,Critical Affliction,critical affliction,1,3,1
+Aldren,Critical Affliction,critical affliction,2,9,1
+Aldren,Critical Affliction,critical affliction,3,18,1
+Aldren,Destructive Cascade,destructive cascade,1,2,1
+Aldren,Destructive Cascade,destructive cascade,2,6,1
+Aldren,Destructive Cascade,destructive cascade,3,12,1
+Aldren,Destructive Fury,destructive fury,1,2,1
+Aldren,Destructive Fury,destructive fury,2,6,1
+Aldren,Destructive Fury,destructive fury,3,12,1
+Aldren,Fear Resistance,fear resistance,1,2,1
+Aldren,Fear Resistance,fear resistance,2,6,1
+Aldren,Finishing Blow,finishing blow,1,2,1
+Aldren,Full Potential,full potential,1,0,1
+Aldren,Fury of Magic,fury of magic,1,1,1
+Aldren,Fury of Magic,fury of magic,2,3,1
+Aldren,Fury of Magic,fury of magic,3,6,1
+Aldren,Fury of Magic,fury of magic,4,10,1
+Aldren,Harm Touch,harm touch,10,0,1
+Aldren,Harm Touch,harm touch,2,0,1
+Aldren,Harm Touch,harm touch,3,0,1
+Aldren,Harm Touch,harm touch,4,0,1
+Aldren,Harm Touch,harm touch,5,0,1
+Aldren,Harm Touch,harm touch,6,0,1
+Aldren,Harm Touch,harm touch,7,0,1
+Aldren,Harm Touch,harm touch,8,0,1
+Aldren,Harm Touch,harm touch,9,0,1
+Aldren,Healing Adept,healing adept,1,2,1
+Aldren,Healing Boon,healing boon,1,3,1
+Aldren,Healing Gift,healing gift,1,2,1
+Aldren,Hunter's Attack Power,hunters attack power,1,0,1
+Aldren,Hunter's Attack Power,hunters attack power,2,0,1
+Aldren,Hunter's Attack Power,hunters attack power,3,0,1
+Aldren,Hunter's Attack Power,hunters attack power,4,0,1
+Aldren,Hunter's Attack Power,hunters attack power,5,0,1
+Aldren,Hunter's Attack Power,hunters attack power,6,0,1
+Aldren,Improved Bash,improved bash,1,6,1
+Aldren,Innate Called Shot,innate called shot,1,0,1
+Aldren,Innate Divine Healing,innate divine healing,1,0,1
+Aldren,Innate Power Strike,innate power strike,1,0,1
+Aldren,Innate Regeneration,innate regeneration,1,1,1
+Aldren,Innate Regeneration,innate regeneration,2,2,1
+Aldren,Innate Regeneration,innate regeneration,3,3,1
+Aldren,Innate Sneakiness,innate sneakiness,1,0,1
+Aldren,Jam Fest,jam fest,1,3,1
+Aldren,Lay on Hands,lay on hands,1,0,1
+Aldren,Lay on Hands,lay on hands,2,0,1
+Aldren,Lay on Hands,lay on hands,3,0,1
+Aldren,Leech Touch,leech touch,1,6,1
+Aldren,Mastery of the Past,mastery of the past,1,2,1
+Aldren,Mental Clarity,mental clarity,1,2,1
+Aldren,Mnemonic Retention,mnemonic retention,1,1,1
+Aldren,Mnemonic Retention,mnemonic retention,2,2,1
+Aldren,Mnemonic Retention,mnemonic retention,3,4,1
+Aldren,Mnemonic Retention,mnemonic retention,4,6,1
+Aldren,Mnemonic Retention,mnemonic retention,5,9,1
+Aldren,Mnemonic Retention,mnemonic retention,6,12,1
+Aldren,Natural Durability,natural durability,1,2,1
+Aldren,Permanent Illusion,permanent illusion,1,5,1
+Aldren,Persistent Casting,persistent casting,1,1,1
+Aldren,Persistent Casting,persistent casting,2,3,1
+Aldren,Persistent Casting,persistent casting,3,6,1
+Aldren,Persistent Casting,persistent casting,4,10,1
+Aldren,Persistent Casting,persistent casting,5,15,1
+Aldren,Pet Affinity,pet affinity,1,2,1
+Aldren,Physical Enhancement,physical enhancement,1,3,1
+Aldren,Quick Buff,quick buff,1,5,1
+Aldren,Soul Abrasion,soul abrasion,1,3,1
+Aldren,Spell Casting Mastery,spell casting mastery,1,2,1
+Aldren,Spell Casting Mastery,spell casting mastery,2,6,1
+Aldren,Spell Casting Mastery,spell casting mastery,3,12,1
+Aldren,Spell Casting Reinforcement,spell casting reinforcement,1,2,1
+Aldren,Spell Casting Reinforcement,spell casting reinforcement,2,6,1
+Aldren,Symphonic Aura,symphonic aura,1,0,1
+Aldren,Symphonic Aura,symphonic aura,10,12,1
+Aldren,Symphonic Aura,symphonic aura,2,0,1
+Aldren,Symphonic Aura,symphonic aura,3,3,1
+Aldren,Symphonic Aura,symphonic aura,4,3,1
+Aldren,Symphonic Aura,symphonic aura,5,6,1
+Aldren,Symphonic Aura,symphonic aura,6,6,1
+Aldren,Symphonic Aura,symphonic aura,7,9,1
+Aldren,Symphonic Aura,symphonic aura,8,9,1
+Aldren,Symphonic Aura,symphonic aura,9,12,1
+Aldren,Unbound Cascade,unbound cascade,1,0,1
+Aldren,Unbound Clarity,unbound clarity,1,0,1
+Aldren,Unbound Clarity,unbound clarity,2,0,1
+Aldren,Unbound Clarity,unbound clarity,3,0,1
+Aldren,Unbound Destruction,unbound destruction,1,0,1
+Aldren,Unbound Drain,unbound drain,1,0,1
+Aldren,Unbound Drain,unbound drain,2,0,1
+Aldren,Unbound Drain,unbound drain,3,0,1
+Aldren,Unbound Nature,unbound nature,1,0,1
+Aldren,Unbound Nature,unbound nature,2,0,1
+Aldren,Unbound Nature,unbound nature,3,0,1
+Aldren,Unbound Versatility,unbound versatility,1,0,1
+Aldren,Unholy Steed,unholy steed,1,5,1
+Aldren,Banestrike,banestrike,1,0,1
+Aldren,Intimidation,intimidation,1,0,1
+Ashby,Blood Rune,blood rune,1,1,1
+Ashby,Blood Rune,blood rune,2,3,1
+Ashby,Blood Rune,blood rune,3,6,1
+Ashby,Circular Breathing,circular breathing,1,2,1
+Ashby,Circular Breathing,circular breathing,2,5,1
+Ashby,Circular Breathing,circular breathing,3,9,1
+Ashby,Circular Breathing,circular breathing,4,14,1
+Ashby,Combat Agility,combat agility,1,2,1
+Ashby,Combat Agility,combat agility,2,6,1
+Ashby,Combat Agility,combat agility,3,12,1
+Ashby,Combat Fury,combat fury,2,2,1
+Ashby,Combat Fury,combat fury,3,5,1
+Ashby,Combat Fury,combat fury,4,9,1
+Ashby,Combat Stability,combat stability,1,2,1
+Ashby,Combat Stability,combat stability,2,6,1
+Ashby,Combat Stability,combat stability,3,12,1
+Ashby,Critical Affliction,critical affliction,1,3,1
+Ashby,Critical Affliction,critical affliction,2,9,1
+Ashby,Critical Affliction,critical affliction,3,18,1
+Ashby,Destructive Cascade,destructive cascade,1,2,1
+Ashby,Destructive Cascade,destructive cascade,2,6,1
+Ashby,Destructive Cascade,destructive cascade,3,12,1
+Ashby,Destructive Fury,destructive fury,1,2,1
+Ashby,Destructive Fury,destructive fury,2,6,1
+Ashby,Destructive Fury,destructive fury,3,12,1
+Ashby,Finishing Blow,finishing blow,1,2,1
+Ashby,Finishing Blow,finishing blow,2,6,1
+Ashby,Finishing Blow,finishing blow,3,12,1
+Ashby,First Aid,first aid,1,1,1
+Ashby,First Aid,first aid,2,2,1
+Ashby,First Aid,first aid,3,3,1
+Ashby,Full Potential,full potential,1,0,1
+Ashby,Fury of Magic,fury of magic,1,1,1
+Ashby,Fury of Magic,fury of magic,2,3,1
+Ashby,Fury of Magic,fury of magic,3,6,1
+Ashby,Fury of Magic,fury of magic,4,10,1
+Ashby,Harm Touch,harm touch,1,0,1
+Ashby,Harm Touch,harm touch,10,0,1
+Ashby,Harm Touch,harm touch,2,0,1
+Ashby,Harm Touch,harm touch,3,0,1
+Ashby,Harm Touch,harm touch,4,0,1
+Ashby,Harm Touch,harm touch,5,0,1
+Ashby,Harm Touch,harm touch,6,0,1
+Ashby,Harm Touch,harm touch,7,0,1
+Ashby,Harm Touch,harm touch,8,0,1
+Ashby,Harm Touch,harm touch,9,0,1
+Ashby,Healing Adept,healing adept,1,2,1
+Ashby,Healing Adept,healing adept,2,6,1
+Ashby,Healing Adept,healing adept,3,12,1
+Ashby,Healing Boon,healing boon,1,3,1
+Ashby,Healing Boon,healing boon,2,9,1
+Ashby,Healing Boon,healing boon,3,18,1
+Ashby,Healing Gift,healing gift,1,2,1
+Ashby,Improved Bash,improved bash,1,6,1
+Ashby,Improved Mend,improved mend,1,3,1
+Ashby,Improved Mend,improved mend,2,9,1
+Ashby,Improved Mend,improved mend,3,18,1
+Ashby,Innate Eminence,innate eminence,1,3,1
+Ashby,Innate Eminence,innate eminence,2,6,1
+Ashby,Innate Eminence,innate eminence,3,9,1
+Ashby,Innate Eminence,innate eminence,4,12,1
+Ashby,Innate Eminence,innate eminence,5,15,1
+Ashby,Innate Power Strike,innate power strike,1,0,1
+Ashby,Instrument Mastery,instrument mastery,1,3,1
+Ashby,Instrument Mastery,instrument mastery,2,9,1
+Ashby,Instrument Mastery,instrument mastery,3,18,1
+Ashby,Jam Fest,jam fest,1,3,1
+Ashby,Jam Fest,jam fest,2,9,1
+Ashby,Jam Fest,jam fest,3,18,1
+Ashby,Lay on Hands,lay on hands,1,0,1
+Ashby,Lay on Hands,lay on hands,10,0,1
+Ashby,Lay on Hands,lay on hands,2,0,1
+Ashby,Lay on Hands,lay on hands,3,0,1
+Ashby,Lay on Hands,lay on hands,4,0,1
+Ashby,Lay on Hands,lay on hands,5,0,1
+Ashby,Lay on Hands,lay on hands,6,0,1
+Ashby,Lay on Hands,lay on hands,7,0,1
+Ashby,Lay on Hands,lay on hands,8,0,1
+Ashby,Lay on Hands,lay on hands,9,0,1
+Ashby,Leech Touch,leech touch,1,6,1
+Ashby,Master of All,master of all,1,5,1
+Ashby,Master of All,master of all,2,10,1
+Ashby,Master of All,master of all,3,15,1
+Ashby,Master of All,master of all,4,20,1
+Ashby,Mental Clarity,mental clarity,1,2,1
+Ashby,Mental Clarity,mental clarity,2,5,1
+Ashby,Mental Clarity,mental clarity,3,9,1
+Ashby,Mental Clarity,mental clarity,4,14,1
+Ashby,Natural Durability,natural durability,1,2,1
+Ashby,Natural Durability,natural durability,2,6,1
+Ashby,Natural Durability,natural durability,3,12,1
+Ashby,Natural Durability,natural durability,4,14,1
+Ashby,Permanent Illusion,permanent illusion,1,5,1
+Ashby,Pet Affinity,pet affinity,1,2,1
+Ashby,Physical Enhancement,physical enhancement,1,3,1
+Ashby,Quick Damage,quick damage,1,3,1
+Ashby,Quick Damage,quick damage,2,9,1
+Ashby,Quick Damage,quick damage,3,18,1
+Ashby,Singing Mastery,singing mastery,1,3,1
+Ashby,Singing Mastery,singing mastery,2,9,1
+Ashby,Singing Mastery,singing mastery,3,18,1
+Ashby,Slay Undead,slay undead,1,3,1
+Ashby,Slay Undead,slay undead,2,9,1
+Ashby,Slay Undead,slay undead,3,18,1
+Ashby,Soul Abrasion,soul abrasion,1,3,1
+Ashby,Soul Abrasion,soul abrasion,2,9,1
+Ashby,Soul Abrasion,soul abrasion,3,18,1
+Ashby,Spell Casting Mastery,spell casting mastery,1,2,1
+Ashby,Spell Casting Mastery,spell casting mastery,2,6,1
+Ashby,Spell Casting Mastery,spell casting mastery,3,12,1
+Ashby,Spell Casting Reinforcement,spell casting reinforcement,1,2,1
+Ashby,Spell Casting Reinforcement,spell casting reinforcement,2,6,1
+Ashby,Spell Casting Reinforcement,spell casting reinforcement,3,12,1
+Ashby,Spell Casting Reinforcement,spell casting reinforcement,4,20,1
+Ashby,Steadfast Will,steadfast will,6,3,1
+Ashby,Steadfast Will,steadfast will,7,9,1
+Ashby,Steadfast Will,steadfast will,8,21,1
+Ashby,Symphonic Aura,symphonic aura,10,0,1
+Ashby,Unbound Alacrity,unbound alacrity,1,0,1
+Ashby,Unbound Alacrity,unbound alacrity,2,0,1
+Ashby,Unbound Alacrity,unbound alacrity,3,0,1
+Ashby,Unbound Boon,unbound boon,2,0,1
+Ashby,Unbound Boon,unbound boon,3,0,1
+Ashby,Unbound Cascade,unbound cascade,1,0,1
+Ashby,Unbound Cascade,unbound cascade,2,0,1
+Ashby,Unbound Cascade,unbound cascade,3,0,1
+Ashby,Unbound Clarity,unbound clarity,1,0,1
+Ashby,Unbound Clarity,unbound clarity,2,0,1
+Ashby,Unbound Clarity,unbound clarity,3,0,1
+Ashby,Unbound Destruction,unbound destruction,2,0,1
+Ashby,Unbound Destruction,unbound destruction,3,0,1
+Ashby,Unbound Drain,unbound drain,1,0,1
+Ashby,Unbound Drain,unbound drain,2,0,1
+Ashby,Unbound Drain,unbound drain,3,0,1
+Ashby,Unbound Fury,unbound fury,1,0,1
+Ashby,Unbound Lethality,unbound lethality,1,0,1
+Ashby,Unbound Life,unbound life,1,0,1
+Ashby,Unbound Life,unbound life,2,0,1
+Ashby,Unbound Life,unbound life,3,0,1
+Ashby,Unbound Nature,unbound nature,2,0,1
+Ashby,Unbound Nature,unbound nature,3,0,1
+Ashby,Unbound Versatility,unbound versatility,2,0,1
+Ashby,Unbound Versatility,unbound versatility,3,0,1
+Ashby,Unbound Wrath,unbound wrath,2,0,1
+Ashby,Unbound Wrath,unbound wrath,3,0,1
+Ashby,Warriors Endurance,warriors endurance,1,6,1
+Ashby,Ambidexterity,ambidexterity,1,9,1
+Ashby,Cannibalization,cannibalization,1,5,1
+Ashby,Packrat,packrat,1,1,1
+Ashby,Packrat,packrat,10,10,1
+Ashby,Packrat,packrat,2,2,1
+Ashby,Packrat,packrat,3,3,1
+Ashby,Packrat,packrat,4,4,1
+Ashby,Packrat,packrat,5,5,1
+Ashby,Packrat,packrat,6,6,1
+Ashby,Packrat,packrat,7,7,1
+Ashby,Packrat,packrat,8,8,1
+Ashby,Packrat,packrat,9,9,1
+Ashby,Rampage,rampage,1,5,1
+Ashby,Stoicism,stoicism,1,2,1
+Ashby,Stoicism,stoicism,2,4,1
+Ashby,Stoicism,stoicism,3,6,1
+Ashby,Stoicism,stoicism,4,8,1
+Ashby,Stoicism,stoicism,5,10,1
+Brannoc,Act of Valor,act of valor,1,3,1
+Brannoc,Adamant Will,adamant will,1,2,1
+Brannoc,Adamant Will,adamant will,2,6,1
+Brannoc,Adamant Will,adamant will,3,12,1
+Brannoc,Adamant Will,adamant will,4,21,1
+Brannoc,Alchemy Mastery,alchemy mastery,1,3,1
+Brannoc,Alchemy Mastery,alchemy mastery,2,9,1
+Brannoc,Alchemy Mastery,alchemy mastery,3,18,1
+Brannoc,Area Taunt,area taunt,1,5,1
+Brannoc,Baking Mastery,baking mastery,1,2,1
+Brannoc,Baking Mastery,baking mastery,2,6,1
+Brannoc,Baking Mastery,baking mastery,3,12,1
+Brannoc,Bestow Divine Aura,bestow divine aura,1,3,1
+Brannoc,Blacksmithing Mastery,blacksmithing mastery,1,2,1
+Brannoc,Blacksmithing Mastery,blacksmithing mastery,2,6,1
+Brannoc,Blacksmithing Mastery,blacksmithing mastery,3,12,1
+Brannoc,Blood Rune,blood rune,1,1,1
+Brannoc,Blood Rune,blood rune,2,3,1
+Brannoc,Blood Rune,blood rune,3,6,1
+Brannoc,Brewing Mastery,brewing mastery,1,2,1
+Brannoc,Brewing Mastery,brewing mastery,2,6,1
+Brannoc,Brewing Mastery,brewing mastery,3,12,1
+Brannoc,Burst of Power,burst of power,1,3,1
+Brannoc,Burst of Power,burst of power,2,9,1
+Brannoc,Burst of Power,burst of power,3,18,1
+Brannoc,Circular Breathing,circular breathing,1,2,1
+Brannoc,Circular Breathing,circular breathing,2,5,1
+Brannoc,Circular Breathing,circular breathing,3,9,1
+Brannoc,Circular Breathing,circular breathing,4,14,1
+Brannoc,Combat Agility,combat agility,1,2,1
+Brannoc,Combat Agility,combat agility,2,6,1
+Brannoc,Combat Agility,combat agility,3,12,1
+Brannoc,Combat Fury,combat fury,4,4,1
+Brannoc,Combat Stability,combat stability,1,2,1
+Brannoc,Combat Stability,combat stability,2,6,1
+Brannoc,Combat Stability,combat stability,3,12,1
+Brannoc,Companion's Discipline,companions discipline,1,2,1
+Brannoc,Companion's Fury,companions fury,1,6,1
+Brannoc,Conjurer's Efficiency,conjurers efficiency,1,3,1
+Brannoc,Conjurer's Efficiency,conjurers efficiency,2,8,1
+Brannoc,Conjurer's Efficiency,conjurers efficiency,3,14,1
+Brannoc,Conjurer's Efficiency,conjurers efficiency,4,20,1
+Brannoc,Conjurer's Efficiency,conjurers efficiency,5,26,1
+Brannoc,Crafting Mastery,crafting mastery,1,3,1
+Brannoc,Crafting Mastery,crafting mastery,2,6,1
+Brannoc,Crafting Mastery,crafting mastery,3,9,1
+Brannoc,Crafting Mastery,crafting mastery,4,12,1
+Brannoc,Crafting Mastery,crafting mastery,5,15,1
+Brannoc,Crafting Mastery,crafting mastery,6,18,1
+Brannoc,Critical Affliction,critical affliction,1,3,1
+Brannoc,Critical Affliction,critical affliction,2,9,1
+Brannoc,Critical Affliction,critical affliction,3,18,1
+Brannoc,Dead Mesmerization,dead mesmerization,1,3,1
+Brannoc,Destructive Cascade,destructive cascade,1,2,1
+Brannoc,Destructive Cascade,destructive cascade,2,6,1
+Brannoc,Destructive Cascade,destructive cascade,3,12,1
+Brannoc,Destructive Fury,destructive fury,1,2,1
+Brannoc,Destructive Fury,destructive fury,2,6,1
+Brannoc,Destructive Fury,destructive fury,3,12,1
+Brannoc,Divine Aura,divine aura,1,6,1
+Brannoc,Divine Stun,divine stun,1,9,1
+Brannoc,Double Riposte,double riposte,1,3,1
+Brannoc,Double Riposte,double riposte,2,9,1
+Brannoc,Double Riposte,double riposte,3,18,1
+Brannoc,Dragon Force,dragon force,1,5,1
+Brannoc,Elemental Form,elemental form,1,3,1
+Brannoc,Enhanced Root,enhanced root,1,5,1
+Brannoc,Fear Resistance,fear resistance,1,2,1
+Brannoc,Fear Resistance,fear resistance,2,6,1
+Brannoc,Fear Resistance,fear resistance,3,12,1
+Brannoc,Fear Resistance,fear resistance,4,21,1
+Brannoc,Fear Storm,fear storm,1,5,1
+Brannoc,Finishing Blow,finishing blow,1,2,1
+Brannoc,Finishing Blow,finishing blow,2,6,1
+Brannoc,Finishing Blow,finishing blow,3,12,1
+Brannoc,First Aid,first aid,1,1,1
+Brannoc,First Aid,first aid,2,2,1
+Brannoc,First Aid,first aid,3,3,1
+Brannoc,First Aid,first aid,4,6,1
+Brannoc,First Aid,first aid,5,12,1
+Brannoc,First Aid,first aid,6,21,1
+Brannoc,Flesh to Bone,flesh to bone,1,3,1
+Brannoc,Fletching Mastery,fletching mastery,1,2,1
+Brannoc,Fletching Mastery,fletching mastery,2,6,1
+Brannoc,Fletching Mastery,fletching mastery,3,12,1
+Brannoc,Frenzy of Spirit,frenzy of spirit,1,4,1
+Brannoc,Full Potential,full potential,1,0,1
+Brannoc,Fury of Magic,fury of magic,1,1,1
+Brannoc,Fury of Magic,fury of magic,2,3,1
+Brannoc,Fury of Magic,fury of magic,3,6,1
+Brannoc,Fury of Magic,fury of magic,4,10,1
+Brannoc,Harm Touch,harm touch,10,0,1
+Brannoc,Harm Touch,harm touch,3,0,1
+Brannoc,Harm Touch,harm touch,4,0,1
+Brannoc,Harm Touch,harm touch,5,0,1
+Brannoc,Harm Touch,harm touch,6,0,1
+Brannoc,Harm Touch,harm touch,7,0,1
+Brannoc,Harm Touch,harm touch,8,0,1
+Brannoc,Harm Touch,harm touch,9,0,1
+Brannoc,Healing Adept,healing adept,1,2,1
+Brannoc,Healing Adept,healing adept,2,6,1
+Brannoc,Healing Adept,healing adept,3,12,1
+Brannoc,Healing Boon,healing boon,1,3,1
+Brannoc,Healing Boon,healing boon,2,9,1
+Brannoc,Healing Boon,healing boon,3,18,1
+Brannoc,Healing Gift,healing gift,1,2,1
+Brannoc,Healing Gift,healing gift,2,6,1
+Brannoc,Healing Gift,healing gift,3,12,1
+Brannoc,Heroic Leap,heroic leap,1,0,1
+Brannoc,Hobble of Spirits,hobble of spirits,1,5,1
+Brannoc,Holy Steed,holy steed,1,5,1
+Brannoc,Hunter's Attack Power,hunters attack power,10,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,11,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,12,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,13,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,14,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,15,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,16,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,17,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,18,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,19,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,20,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,21,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,22,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,23,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,24,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,25,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,26,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,7,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,8,0,1
+Brannoc,Hunter's Attack Power,hunters attack power,9,0,1
+Brannoc,Improved Bash,improved bash,1,6,1
+Brannoc,Improved Familiar,improved familiar,1,6,1
+Brannoc,Improved Mend,improved mend,1,3,1
+Brannoc,Improved Mend,improved mend,2,9,1
+Brannoc,Improved Mend,improved mend,3,18,1
+Brannoc,Innate Camouflage,innate camouflage,1,5,1
+Brannoc,Innate Eminence,innate eminence,1,3,1
+Brannoc,Innate Eminence,innate eminence,2,6,1
+Brannoc,Innate Eminence,innate eminence,3,9,1
+Brannoc,Innate Eminence,innate eminence,4,12,1
+Brannoc,Innate Eminence,innate eminence,5,15,1
+Brannoc,Innate Invis to Undead,innate invis to undead,1,3,1
+Brannoc,Innate Lung Capacity,innate lung capacity,1,1,1
+Brannoc,Innate Lung Capacity,innate lung capacity,2,2,1
+Brannoc,Innate Lung Capacity,innate lung capacity,3,3,1
+Brannoc,Innate Metabolism,innate metabolism,1,1,1
+Brannoc,Innate Metabolism,innate metabolism,2,2,1
+Brannoc,Innate Metabolism,innate metabolism,3,3,1
+Brannoc,Innate Power Strike,innate power strike,1,0,1
+Brannoc,Innate Regeneration,innate regeneration,1,1,1
+Brannoc,Innate Regeneration,innate regeneration,2,2,1
+Brannoc,Innate Regeneration,innate regeneration,3,3,1
+Brannoc,Innate Regeneration,innate regeneration,4,5,1
+Brannoc,Innate Regeneration,innate regeneration,5,8,1
+Brannoc,Innate Regeneration,innate regeneration,6,13,1
+Brannoc,Innate Regeneration,innate regeneration,7,18,1
+Brannoc,Innate Spell Resistance,innate spell resistance,1,2,1
+Brannoc,Innate Spell Resistance,innate spell resistance,2,4,1
+Brannoc,Innate Spell Resistance,innate spell resistance,3,6,1
+Brannoc,Innate Spell Resistance,innate spell resistance,4,8,1
+Brannoc,Innate Spell Resistance,innate spell resistance,5,10,1
+Brannoc,Instrument Mastery,instrument mastery,1,3,1
+Brannoc,Instrument Mastery,instrument mastery,2,9,1
+Brannoc,Instrument Mastery,instrument mastery,3,18,1
+Brannoc,Jam Fest,jam fest,1,3,1
+Brannoc,Jam Fest,jam fest,2,9,1
+Brannoc,Jam Fest,jam fest,3,18,1
+Brannoc,Jewel Craft Mastery,jewel craft mastery,1,2,1
+Brannoc,Jewel Craft Mastery,jewel craft mastery,2,6,1
+Brannoc,Jewel Craft Mastery,jewel craft mastery,3,12,1
+Brannoc,Lay on Hands,lay on hands,10,0,1
+Brannoc,Lay on Hands,lay on hands,6,0,1
+Brannoc,Lay on Hands,lay on hands,7,0,1
+Brannoc,Lay on Hands,lay on hands,8,0,1
+Brannoc,Lay on Hands,lay on hands,9,0,1
+Brannoc,Leech Touch,leech touch,1,6,1
+Brannoc,Life Burn,life burn,1,9,1
+Brannoc,Mana Burn,mana burn,1,5,1
+Brannoc,Mass Group Buff,mass group buff,1,9,1
+Brannoc,Master of All,master of all,1,5,1
+Brannoc,Master of All,master of all,2,10,1
+Brannoc,Master of All,master of all,3,15,1
+Brannoc,Master of All,master of all,4,20,1
+Brannoc,Mastery of the Past,mastery of the past,1,2,1
+Brannoc,Mastery of the Past,mastery of the past,2,6,1
+Brannoc,Mastery of the Past,mastery of the past,3,12,1
+Brannoc,Mend Companion,mend companion,1,5,1
+Brannoc,Mental Clarity,mental clarity,4,5,1
+Brannoc,Mnemonic Retention,mnemonic retention,3,2,1
+Brannoc,Mnemonic Retention,mnemonic retention,4,4,1
+Brannoc,Mnemonic Retention,mnemonic retention,5,7,1
+Brannoc,Mnemonic Retention,mnemonic retention,6,10,1
+Brannoc,Natural Durability,natural durability,1,2,1
+Brannoc,Natural Durability,natural durability,2,6,1
+Brannoc,Natural Durability,natural durability,3,12,1
+Brannoc,Natural Durability,natural durability,4,14,1
+Brannoc,Permanent Illusion,permanent illusion,1,5,1
+Brannoc,Persistent Casting,persistent casting,1,1,1
+Brannoc,Persistent Casting,persistent casting,2,3,1
+Brannoc,Persistent Casting,persistent casting,3,6,1
+Brannoc,Persistent Casting,persistent casting,4,10,1
+Brannoc,Persistent Casting,persistent casting,5,15,1
+Brannoc,Persistent Casting,persistent casting,6,21,1
+Brannoc,Pet Affinity,pet affinity,1,2,1
+Brannoc,Physical Enhancement,physical enhancement,1,3,1
+Brannoc,Playing Possum,playing possum,1,6,1
+Brannoc,Pottery Mastery,pottery mastery,1,2,1
+Brannoc,Pottery Mastery,pottery mastery,2,6,1
+Brannoc,Pottery Mastery,pottery mastery,3,12,1
+Brannoc,Purge Poison,purge poison,1,5,1
+Brannoc,Purify Body,purify body,1,9,1
+Brannoc,Purify Soul,purify soul,1,5,1
+Brannoc,Quick Buff,quick buff,1,5,1
+Brannoc,Quick Damage,quick damage,1,3,1
+Brannoc,Quick Damage,quick damage,2,9,1
+Brannoc,Quick Damage,quick damage,3,18,1
+Brannoc,Quick Evacuation,quick evacuation,1,3,1
+Brannoc,Quick Evacuation,quick evacuation,2,9,1
+Brannoc,Quick Evacuation,quick evacuation,3,18,1
+Brannoc,Rapid Feign,rapid feign,1,3,1
+Brannoc,Rapid Feign,rapid feign,2,9,1
+Brannoc,Rapid Feign,rapid feign,3,18,1
+Brannoc,Reaching Notes,reaching notes,1,2,1
+Brannoc,Reaching Notes,reaching notes,2,2,1
+Brannoc,Reaching Notes,reaching notes,3,6,1
+Brannoc,Reaching Notes,reaching notes,4,6,1
+Brannoc,Reaching Notes,reaching notes,5,12,1
+Brannoc,Reaching Notes,reaching notes,6,12,1
+Brannoc,Scribble Notes,scribble notes,1,3,1
+Brannoc,Shroud of Stealth,shroud of stealth,1,5,1
+Brannoc,Singing Mastery,singing mastery,1,3,1
+Brannoc,Singing Mastery,singing mastery,2,9,1
+Brannoc,Singing Mastery,singing mastery,3,18,1
+Brannoc,Slay Undead,slay undead,2,6,1
+Brannoc,Slay Undead,slay undead,3,15,1
+Brannoc,Soul Abrasion,soul abrasion,1,3,1
+Brannoc,Soul Abrasion,soul abrasion,2,9,1
+Brannoc,Soul Abrasion,soul abrasion,3,18,1
+Brannoc,Spell Casting Deftness,spell casting deftness,1,2,1
+Brannoc,Spell Casting Deftness,spell casting deftness,2,6,1
+Brannoc,Spell Casting Deftness,spell casting deftness,3,12,1
+Brannoc,Spell Casting Mastery,spell casting mastery,2,4,1
+Brannoc,Spell Casting Mastery,spell casting mastery,3,10,1
+Brannoc,Spell Casting Reinforcement,spell casting reinforcement,1,2,1
+Brannoc,Spell Casting Reinforcement,spell casting reinforcement,2,6,1
+Brannoc,Spell Casting Reinforcement,spell casting reinforcement,3,12,1
+Brannoc,Spell Casting Reinforcement,spell casting reinforcement,4,20,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,1,2,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,2,2,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,3,6,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,4,6,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,5,12,1
+Brannoc,Spell Casting Subtlety,spell casting subtlety,6,12,1
+Brannoc,Steadfast Will,steadfast will,7,6,1
+Brannoc,Steadfast Will,steadfast will,8,18,1
+Brannoc,Strike As One,strike as one,1,6,1
+Brannoc,Strong Root,strong root,1,5,1
+Brannoc,Symphonic Aura,symphonic aura,10,12,1
+Brannoc,Symphonic Aura,symphonic aura,2,0,1
+Brannoc,Symphonic Aura,symphonic aura,3,3,1
+Brannoc,Symphonic Aura,symphonic aura,4,3,1
+Brannoc,Symphonic Aura,symphonic aura,5,6,1
+Brannoc,Symphonic Aura,symphonic aura,6,6,1
+Brannoc,Symphonic Aura,symphonic aura,7,9,1
+Brannoc,Symphonic Aura,symphonic aura,8,9,1
+Brannoc,Symphonic Aura,symphonic aura,9,12,1
+Brannoc,Tailoring Mastery,tailoring mastery,1,2,1
+Brannoc,Tailoring Mastery,tailoring mastery,2,6,1
+Brannoc,Tailoring Mastery,tailoring mastery,3,12,1
+Brannoc,Thief's Intuition,thiefs intuition,1,3,1
+Brannoc,Thief's Intuition,thiefs intuition,2,9,1
+Brannoc,Thief's Intuition,thiefs intuition,3,18,1
+Brannoc,Thief's Intuition,thiefs intuition,4,33,1
+Brannoc,Tireless Sprint,tireless sprint,1,3,1
+Brannoc,Turn Summoned,turn summoned,1,3,1
+Brannoc,Turn Undead,turn undead,1,3,1
+Brannoc,Unbound Affliction,unbound affliction,1,0,1
+Brannoc,Unbound Affliction,unbound affliction,2,0,1
+Brannoc,Unbound Alacrity,unbound alacrity,2,0,1
+Brannoc,Unbound Alacrity,unbound alacrity,3,0,1
+Brannoc,Unbound Boon,unbound boon,1,0,1
+Brannoc,Unbound Boon,unbound boon,2,0,1
+Brannoc,Unbound Boon,unbound boon,3,0,1
+Brannoc,Unbound Cascade,unbound cascade,1,0,1
+Brannoc,Unbound Cascade,unbound cascade,2,0,1
+Brannoc,Unbound Cascade,unbound cascade,3,0,1
+Brannoc,Unbound Clarity,unbound clarity,1,0,1
+Brannoc,Unbound Clarity,unbound clarity,2,0,1
+Brannoc,Unbound Clarity,unbound clarity,3,0,1
+Brannoc,Unbound Companion,unbound companion,1,0,1
+Brannoc,Unbound Companion,unbound companion,2,0,1
+Brannoc,Unbound Destruction,unbound destruction,2,0,1
+Brannoc,Unbound Destruction,unbound destruction,3,0,1
+Brannoc,Unbound Drain,unbound drain,1,0,1
+Brannoc,Unbound Drain,unbound drain,2,0,1
+Brannoc,Unbound Drain,unbound drain,3,0,1
+Brannoc,Unbound Ferocity,unbound ferocity,1,0,1
+Brannoc,Unbound Ferocity,unbound ferocity,2,0,1
+Brannoc,Unbound Fury,unbound fury,1,0,1
+Brannoc,Unbound Fury,unbound fury,2,0,1
+Brannoc,Unbound Fury,unbound fury,3,0,1
+Brannoc,Unbound Lethality,unbound lethality,1,0,1
+Brannoc,Unbound Lethality,unbound lethality,2,0,1
+Brannoc,Unbound Lethality,unbound lethality,3,0,1
+Brannoc,Unbound Life,unbound life,2,0,1
+Brannoc,Unbound Life,unbound life,3,0,1
+Brannoc,Unbound Nature,unbound nature,2,0,1
+Brannoc,Unbound Nature,unbound nature,3,0,1
+Brannoc,Unbound Strikethrough,unbound strikethrough,1,0,1
+Brannoc,Unbound Strikethrough,unbound strikethrough,2,0,1
+Brannoc,Unbound Strikethrough,unbound strikethrough,3,0,1
+Brannoc,Unbound Versatility,unbound versatility,1,0,1
+Brannoc,Unbound Versatility,unbound versatility,2,0,1
+Brannoc,Unbound Versatility,unbound versatility,3,0,1
+Brannoc,Unbound Wrath,unbound wrath,1,0,1
+Brannoc,Unbound Wrath,unbound wrath,2,0,1
+Brannoc,Unbound Wrath,unbound wrath,3,0,1
+Brannoc,Unholy Steed,unholy steed,1,5,1
+Brannoc,War Cry,war cry,1,3,1
+Brannoc,Warriors Endurance,warriors endurance,1,6,1
+Brannoc,Weapon Mastery of the Scout,weapon mastery of the scout,1,3,1
+Brannoc,Weapon Mastery of the Scout,weapon mastery of the scout,2,9,1
+Brannoc,Weapon Mastery of the Scout,weapon mastery of the scout,3,18,1
+Brannoc,Acrobatics,acrobatics,1,3,1
+Brannoc,Acrobatics,acrobatics,2,9,1
+Brannoc,Acrobatics,acrobatics,3,18,1
+Brannoc,Ambidexterity,ambidexterity,1,9,1
+Brannoc,Cannibalization,cannibalization,1,5,1
+Brannoc,Escape,escape,1,9,1
+Brannoc,Exodus,exodus,1,6,1
+Brannoc,Foraging,foraging,1,3,1
+Brannoc,Rampage,rampage,1,5,1
+Brannoc,Stoicism,stoicism,1,2,1
+Brannoc,Stoicism,stoicism,2,4,1
+Brannoc,Stoicism,stoicism,3,6,1
+Brannoc,Stoicism,stoicism,4,8,1
+Brannoc,Stoicism,stoicism,5,10,1
+Fennick,Adamant Will,adamant will,1,2,1
+Fennick,Adamant Will,adamant will,2,6,1
+Fennick,Adamant Will,adamant will,3,6,1
+Fennick,Adamant Will,adamant will,4,15,1
+Fennick,Chaotic Stab,chaotic stab,1,0,1
+Fennick,Circular Breathing,circular breathing,1,2,1
+Fennick,Circular Breathing,circular breathing,2,5,1
+Fennick,Circular Breathing,circular breathing,3,4,1
+Fennick,Circular Breathing,circular breathing,4,9,1
+Fennick,Combat Agility,combat agility,1,2,1
+Fennick,Combat Agility,combat agility,2,6,1
+Fennick,Combat Agility,combat agility,3,12,1
+Fennick,Combat Fury,combat fury,1,1,1
+Fennick,Combat Fury,combat fury,2,3,1
+Fennick,Combat Fury,combat fury,3,6,1
+Fennick,Combat Fury,combat fury,4,10,1
+Fennick,Combat Stability,combat stability,1,2,1
+Fennick,Combat Stability,combat stability,2,6,1
+Fennick,Combat Stability,combat stability,3,12,1
+Fennick,Critical Affliction,critical affliction,1,3,1
+Fennick,Critical Affliction,critical affliction,2,9,1
+Fennick,Critical Affliction,critical affliction,3,18,1
+Fennick,Destructive Cascade,destructive cascade,1,2,1
+Fennick,Destructive Cascade,destructive cascade,2,6,1
+Fennick,Destructive Cascade,destructive cascade,3,12,1
+Fennick,Destructive Fury,destructive fury,1,2,1
+Fennick,Destructive Fury,destructive fury,2,6,1
+Fennick,Destructive Fury,destructive fury,3,6,1
+Fennick,Double Riposte,double riposte,1,3,1
+Fennick,Double Riposte,double riposte,2,9,1
+Fennick,Double Riposte,double riposte,3,18,1
+Fennick,Fear Resistance,fear resistance,1,2,1
+Fennick,Fear Resistance,fear resistance,2,6,1
+Fennick,Fear Resistance,fear resistance,3,6,1
+Fennick,Finishing Blow,finishing blow,1,2,1
+Fennick,Finishing Blow,finishing blow,2,6,1
+Fennick,Finishing Blow,finishing blow,3,12,1
+Fennick,Full Potential,full potential,1,0,1
+Fennick,Fury of Magic,fury of magic,1,1,1
+Fennick,Fury of Magic,fury of magic,2,3,1
+Fennick,Fury of Magic,fury of magic,3,3,1
+Fennick,Fury of Magic,fury of magic,4,7,1
+Fennick,Gather Party,gather party,1,0,1
+Fennick,Harm Touch,harm touch,1,0,1
+Fennick,Harm Touch,harm touch,2,0,1
+Fennick,Harm Touch,harm touch,3,0,1
+Fennick,Heroic Leap,heroic leap,1,0,1
+Fennick,Hunter's Attack Power,hunters attack power,1,0,1
+Fennick,Hunter's Attack Power,hunters attack power,2,0,1
+Fennick,Hunter's Attack Power,hunters attack power,3,0,1
+Fennick,Hunter's Attack Power,hunters attack power,4,0,1
+Fennick,Hunter's Attack Power,hunters attack power,5,0,1
+Fennick,Hunter's Attack Power,hunters attack power,6,0,1
+Fennick,Hunter's Attack Power,hunters attack power,7,0,1
+Fennick,Hunter's Attack Power,hunters attack power,8,0,1
+Fennick,Hunter's Attack Power,hunters attack power,9,0,1
+Fennick,Innate Called Shot,innate called shot,1,0,1
+Fennick,Innate Divine Healing,innate divine healing,1,0,1
+Fennick,Innate Fighters Tenacity,innate fighters tenacity,1,0,1
+Fennick,Innate Power Strike,innate power strike,1,0,1
+Fennick,Innate Sneakiness,innate sneakiness,1,0,1
+Fennick,Instrument Mastery,instrument mastery,1,3,1
+Fennick,Instrument Mastery,instrument mastery,2,9,1
+Fennick,Instrument Mastery,instrument mastery,3,18,1
+Fennick,Jam Fest,jam fest,1,3,1
+Fennick,Jam Fest,jam fest,2,9,1
+Fennick,Jam Fest,jam fest,3,18,1
+Fennick,Lay on Hands,lay on hands,1,0,1
+Fennick,Lay on Hands,lay on hands,10,0,1
+Fennick,Lay on Hands,lay on hands,2,0,1
+Fennick,Lay on Hands,lay on hands,3,0,1
+Fennick,Lay on Hands,lay on hands,4,0,1
+Fennick,Lay on Hands,lay on hands,5,0,1
+Fennick,Lay on Hands,lay on hands,6,0,1
+Fennick,Lay on Hands,lay on hands,7,0,1
+Fennick,Lay on Hands,lay on hands,8,0,1
+Fennick,Lay on Hands,lay on hands,9,0,1
+Fennick,Mastery of the Past,mastery of the past,1,2,1
+Fennick,Mental Clarity,mental clarity,1,2,1
+Fennick,Mnemonic Retention,mnemonic retention,1,1,1
+Fennick,Mnemonic Retention,mnemonic retention,2,2,1
+Fennick,Mnemonic Retention,mnemonic retention,3,4,1
+Fennick,Mnemonic Retention,mnemonic retention,4,6,1
+Fennick,Mnemonic Retention,mnemonic retention,5,9,1
+Fennick,Mnemonic Retention,mnemonic retention,6,12,1
+Fennick,Natural Durability,natural durability,1,2,1
+Fennick,Natural Durability,natural durability,2,6,1
+Fennick,Natural Durability,natural durability,3,12,1
+Fennick,Natural Durability,natural durability,4,14,1
+Fennick,Permanent Illusion,permanent illusion,1,5,1
+Fennick,Persistent Casting,persistent casting,1,1,1
+Fennick,Persistent Casting,persistent casting,2,3,1
+Fennick,Persistent Casting,persistent casting,3,6,1
+Fennick,Persistent Casting,persistent casting,4,10,1
+Fennick,Persistent Casting,persistent casting,5,15,1
+Fennick,Persistent Casting,persistent casting,6,21,1
+Fennick,Pet Affinity,pet affinity,1,2,1
+Fennick,Physical Enhancement,physical enhancement,1,3,1
+Fennick,Singing Mastery,singing mastery,1,3,1
+Fennick,Singing Mastery,singing mastery,2,9,1
+Fennick,Singing Mastery,singing mastery,3,18,1
+Fennick,Slay Undead,slay undead,1,3,1
+Fennick,Slay Undead,slay undead,2,9,1
+Fennick,Slay Undead,slay undead,3,18,1
+Fennick,Steadfast Will,steadfast will,1,2,1
+Fennick,Steadfast Will,steadfast will,2,4,1
+Fennick,Steadfast Will,steadfast will,3,7,1
+Fennick,Steadfast Will,steadfast will,4,3,1
+Fennick,Steadfast Will,steadfast will,5,6,1
+Fennick,Steadfast Will,steadfast will,6,9,1
+Fennick,Symphonic Aura,symphonic aura,1,0,1
+Fennick,Symphonic Aura,symphonic aura,10,0,2
+Fennick,Symphonic Aura,symphonic aura,10,12,1
+Fennick,Symphonic Aura,symphonic aura,2,0,1
+Fennick,Symphonic Aura,symphonic aura,3,3,1
+Fennick,Symphonic Aura,symphonic aura,4,3,1
+Fennick,Symphonic Aura,symphonic aura,5,6,1
+Fennick,Symphonic Aura,symphonic aura,6,6,1
+Fennick,Symphonic Aura,symphonic aura,7,9,1
+Fennick,Symphonic Aura,symphonic aura,8,9,1
+Fennick,Symphonic Aura,symphonic aura,9,12,1
+Fennick,Unbound Affliction,unbound affliction,1,0,1
+Fennick,Unbound Alacrity,unbound alacrity,1,0,1
+Fennick,Unbound Alacrity,unbound alacrity,2,0,1
+Fennick,Unbound Alacrity,unbound alacrity,3,0,1
+Fennick,Unbound Boon,unbound boon,1,0,1
+Fennick,Unbound Cascade,unbound cascade,1,0,1
+Fennick,Unbound Clarity,unbound clarity,1,0,1
+Fennick,Unbound Companion,unbound companion,1,0,1
+Fennick,Unbound Destruction,unbound destruction,1,0,1
+Fennick,Unbound Drain,unbound drain,1,0,1
+Fennick,Unbound Ferocity,unbound ferocity,1,0,1
+Fennick,Unbound Fury,unbound fury,1,0,1
+Fennick,Unbound Lethality,unbound lethality,1,0,1
+Fennick,Unbound Life,unbound life,1,0,1
+Fennick,Unbound Life,unbound life,2,0,1
+Fennick,Unbound Life,unbound life,3,0,1
+Fennick,Unbound Nature,unbound nature,1,0,1
+Fennick,Unbound Strikethrough,unbound strikethrough,1,0,1
+Fennick,Unbound Versatility,unbound versatility,1,0,1
+Fennick,Unbound Versatility,unbound versatility,2,0,1
+Fennick,Unbound Versatility,unbound versatility,3,0,1
+Fennick,Unbound Wrath,unbound wrath,1,0,1
+Fennick,Ambidexterity,ambidexterity,1,9,1
+Fennick,Banestrike,banestrike,1,0,1
+Fennick,Intimidation,intimidation,1,0,1
+Fennick,Origin,origin,1,0,1
+Fennick,Packrat,packrat,1,1,1
+Fennick,Packrat,packrat,2,2,1
+Fennick,Packrat,packrat,3,3,1
+Fennick,Packrat,packrat,4,4,1
+Fennick,Packrat,packrat,5,5,1
+Fennick,Stoicism,stoicism,1,2,1
+Fennick,Stoicism,stoicism,2,4,1
+Fennick,Stoicism,stoicism,3,6,1
+Fennick,Stoicism,stoicism,4,8,1
+Fennick,Stoicism,stoicism,5,10,1
+Rowan,Circular Breathing,circular breathing,3,4,1
+Rowan,Circular Breathing,circular breathing,4,9,1
+Rowan,Combat Stability,combat stability,1,2,1
+Rowan,Combat Stability,combat stability,2,6,1
+Rowan,Combat Stability,combat stability,3,12,1
+Rowan,Critical Affliction,critical affliction,3,9,1
+Rowan,Destructive Cascade,destructive cascade,2,4,1
+Rowan,Destructive Cascade,destructive cascade,3,10,1
+Rowan,Destructive Fury,destructive fury,1,2,1
+Rowan,Destructive Fury,destructive fury,2,6,1
+Rowan,Destructive Fury,destructive fury,3,12,1
+Rowan,Fury of Magic,fury of magic,3,3,1
+Rowan,Fury of Magic,fury of magic,4,7,1
+Rowan,Healing Adept,healing adept,1,2,1
+Rowan,Healing Adept,healing adept,2,6,1
+Rowan,Healing Adept,healing adept,3,12,1
+Rowan,Healing Boon,healing boon,1,3,1
+Rowan,Healing Boon,healing boon,2,9,1
+Rowan,Healing Boon,healing boon,3,18,1
+Rowan,Healing Gift,healing gift,1,2,1
+Rowan,Healing Gift,healing gift,2,6,1
+Rowan,Healing Gift,healing gift,3,12,1
+Rowan,Holy Steed,holy steed,1,5,1
+Rowan,Hunter's Attack Power,hunters attack power,7,0,1
+Rowan,Innate Regeneration,innate regeneration,5,3,1
+Rowan,Innate Regeneration,innate regeneration,6,8,1
+Rowan,Innate Regeneration,innate regeneration,7,13,1
+Rowan,Mental Clarity,mental clarity,4,5,1
+Rowan,Natural Durability,natural durability,1,2,1
+Rowan,Natural Durability,natural durability,2,6,1
+Rowan,Natural Durability,natural durability,3,12,1
+Rowan,Natural Durability,natural durability,4,14,1
+Rowan,Spell Casting Mastery,spell casting mastery,2,4,1
+Rowan,Spell Casting Mastery,spell casting mastery,3,10,1
+Rowan,Spell Casting Reinforcement,spell casting reinforcement,2,4,1
+Rowan,Spell Casting Reinforcement,spell casting reinforcement,3,10,1
+Rowan,Spell Casting Reinforcement,spell casting reinforcement,4,18,1
+Rowan,Steadfast Will,steadfast will,1,2,1
+Rowan,Steadfast Will,steadfast will,2,4,1
+Rowan,Steadfast Will,steadfast will,3,7,1
+Rowan,Symphonic Aura,symphonic aura,2,0,1
+Rowan,Unbound Clarity,unbound clarity,1,0,1
+Rowan,Unbound Clarity,unbound clarity,2,0,1
+Rowan,Unbound Strikethrough,unbound strikethrough,1,0,1
+Rowan,Unbound Versatility,unbound versatility,1,0,1
+Rowan,Ambidexterity,ambidexterity,1,9,1
+Sterling,Burst of Power,burst of power,3,9,1
+Sterling,Combat Fury,combat fury,2,2,1
+Sterling,Combat Fury,combat fury,3,5,1
+Sterling,Combat Fury,combat fury,4,9,1
+Sterling,Critical Affliction,critical affliction,2,6,1
+Sterling,Critical Affliction,critical affliction,3,15,1
+Sterling,Destructive Cascade,destructive cascade,2,4,1
+Sterling,Destructive Cascade,destructive cascade,3,10,1
+Sterling,Destructive Fury,destructive fury,1,2,1
+Sterling,Destructive Fury,destructive fury,2,6,1
+Sterling,Destructive Fury,destructive fury,3,12,1
+Sterling,Finishing Blow,finishing blow,3,6,1
+Sterling,Fury of Magic,fury of magic,1,1,1
+Sterling,Fury of Magic,fury of magic,2,3,1
+Sterling,Fury of Magic,fury of magic,3,6,1
+Sterling,Fury of Magic,fury of magic,4,10,1
+Sterling,Healing Adept,healing adept,1,2,1
+Sterling,Healing Adept,healing adept,2,6,1
+Sterling,Healing Adept,healing adept,3,12,1
+Sterling,Healing Boon,healing boon,1,3,1
+Sterling,Healing Boon,healing boon,2,9,1
+Sterling,Healing Boon,healing boon,3,18,1
+Sterling,Healing Gift,healing gift,1,2,1
+Sterling,Healing Gift,healing gift,2,6,1
+Sterling,Healing Gift,healing gift,3,12,1
+Sterling,Innate Camouflage,innate camouflage,1,5,1
+Sterling,Persistent Casting,persistent casting,1,1,1
+Sterling,Persistent Casting,persistent casting,2,3,1
+Sterling,Persistent Casting,persistent casting,3,6,1
+Sterling,Persistent Casting,persistent casting,4,10,1
+Sterling,Persistent Casting,persistent casting,5,15,1
+Sterling,Persistent Casting,persistent casting,6,21,1
+Sterling,Spell Casting Mastery,spell casting mastery,1,2,1
+Sterling,Spell Casting Mastery,spell casting mastery,2,6,1
+Sterling,Spell Casting Mastery,spell casting mastery,3,12,1
+Sterling,Stoicism,stoicism,1,2,1
+Sterling,Stoicism,stoicism,2,4,1
+Sterling,Stoicism,stoicism,3,6,1
+Sterling,Stoicism,stoicism,4,8,1
+Sterling,Stoicism,stoicism,5,10,1
+Vance,Destructive Cascade,destructive cascade,1,2,1
+Vance,Destructive Fury,destructive fury,3,6,1
+Vance,Double Riposte,double riposte,1,3,1
+Vance,Fear Resistance,fear resistance,1,2,1
+Vance,Fear Resistance,fear resistance,2,6,1
+Vance,Fear Resistance,fear resistance,4,15,1
+Vance,Finishing Blow,finishing blow,1,2,1
+Vance,Harm Touch,harm touch,3,0,1
+Vance,Harm Touch,harm touch,4,0,1
+Vance,Healing Boon,healing boon,1,3,1
+Vance,Healing Boon,healing boon,2,9,1
+Vance,Innate Spell Resistance,innate spell resistance,5,2,1
+Vance,Instrument Mastery,instrument mastery,1,3,1
+Vance,Instrument Mastery,instrument mastery,2,9,1
+Vance,Instrument Mastery,instrument mastery,3,18,1
+Vance,Jam Fest,jam fest,1,3,1
+Vance,Jam Fest,jam fest,2,9,1
+Vance,Jam Fest,jam fest,3,18,1
+Vance,Mastery of the Past,mastery of the past,3,6,1
+Vance,Natural Durability,natural durability,1,2,1
+Vance,Natural Durability,natural durability,2,6,1
+Vance,Natural Durability,natural durability,3,12,1
+Vance,Natural Durability,natural durability,4,14,1
+Vance,Scribble Notes,scribble notes,1,3,1
+Vance,Singing Mastery,singing mastery,1,3,1
+Vance,Singing Mastery,singing mastery,2,9,1
+Vance,Spell Casting Deftness,spell casting deftness,1,2,1
+Vance,Spell Casting Deftness,spell casting deftness,2,6,1
+Vance,Symphonic Aura,symphonic aura,10,3,1
+Vance,Symphonic Aura,symphonic aura,9,3,1
+Vance,Unbound Cascade,unbound cascade,1,0,1
+Vance,Unbound Drain,unbound drain,1,0,1
+Vance,Unbound Versatility,unbound versatility,1,0,1
+Vance,Packrat,packrat,3,1,1
+Vance,Packrat,packrat,4,2,1
+hammackj,Adamant Will,adamant will,1,2,1
+hammackj,Adamant Will,adamant will,2,6,1
+hammackj,Adamant Will,adamant will,3,12,1
+hammackj,Adamant Will,adamant will,4,21,1
+hammackj,Alchemy Mastery,alchemy mastery,1,3,1
+hammackj,Alchemy Mastery,alchemy mastery,2,9,1
+hammackj,Area Taunt,area taunt,1,5,1
+hammackj,Baking Mastery,baking mastery,1,2,1
+hammackj,Baking Mastery,baking mastery,2,6,1
+hammackj,Baking Mastery,baking mastery,3,12,1
+hammackj,Blacksmithing Mastery,blacksmithing mastery,1,2,1
+hammackj,Blacksmithing Mastery,blacksmithing mastery,2,6,1
+hammackj,Blacksmithing Mastery,blacksmithing mastery,3,12,1
+hammackj,Blood Rune,blood rune,1,1,1
+hammackj,Blood Rune,blood rune,2,3,1
+hammackj,Blood Rune,blood rune,3,6,1
+hammackj,Brewing Mastery,brewing mastery,1,2,1
+hammackj,Brewing Mastery,brewing mastery,2,6,1
+hammackj,Brewing Mastery,brewing mastery,3,12,1
+hammackj,Burst of Power,burst of power,1,3,1
+hammackj,Burst of Power,burst of power,2,9,1
+hammackj,Burst of Power,burst of power,3,18,1
+hammackj,Circular Breathing,circular breathing,1,2,1
+hammackj,Circular Breathing,circular breathing,2,5,1
+hammackj,Circular Breathing,circular breathing,3,9,1
+hammackj,Circular Breathing,circular breathing,4,14,1
+hammackj,Class Reincarnation: Bard,class reincarnation bard,1,0,1
+hammackj,Class Reincarnation: Cleric,class reincarnation cleric,1,0,1
+hammackj,Class Reincarnation: Druid,class reincarnation druid,1,0,1
+hammackj,Class Reincarnation: Enchanter,class reincarnation enchanter,1,0,1
+hammackj,Class Reincarnation: Monk,class reincarnation monk,1,0,1
+hammackj,Class Reincarnation: Shadow Knight,class reincarnation shadow knight,1,0,1
+hammackj,Class Reincarnation: Shaman,class reincarnation shaman,1,0,1
+hammackj,Class Reincarnation: Warrior,class reincarnation warrior,1,0,1
+hammackj,Class Reincarnation: Wizard,class reincarnation wizard,1,0,1
+hammackj,Combat Agility,combat agility,1,2,1
+hammackj,Combat Agility,combat agility,2,6,1
+hammackj,Combat Agility,combat agility,3,12,1
+hammackj,Combat Agility,combat agility,4,20,1
+hammackj,Combat Fury,combat fury,2,2,1
+hammackj,Combat Fury,combat fury,3,5,1
+hammackj,Combat Fury,combat fury,4,9,1
+hammackj,Combat Fury,combat fury,5,15,1
+hammackj,Combat Stability,combat stability,1,2,1
+hammackj,Combat Stability,combat stability,2,6,1
+hammackj,Combat Stability,combat stability,3,12,1
+hammackj,Companion's Discipline,companions discipline,1,2,1
+hammackj,Crafting Mastery,crafting mastery,1,3,1
+hammackj,Crafting Mastery,crafting mastery,2,6,1
+hammackj,Crafting Mastery,crafting mastery,3,9,1
+hammackj,Crafting Mastery,crafting mastery,4,12,1
+hammackj,Crafting Mastery,crafting mastery,5,15,1
+hammackj,Crafting Mastery,crafting mastery,6,18,1
+hammackj,Critical Affliction,critical affliction,1,3,1
+hammackj,Critical Affliction,critical affliction,2,9,1
+hammackj,Critical Affliction,critical affliction,3,18,1
+hammackj,Destructive Cascade,destructive cascade,1,2,1
+hammackj,Destructive Cascade,destructive cascade,2,6,1
+hammackj,Destructive Cascade,destructive cascade,3,12,1
+hammackj,Destructive Fury,destructive fury,1,2,2
+hammackj,Destructive Fury,destructive fury,2,6,1
+hammackj,Destructive Fury,destructive fury,3,12,1
+hammackj,Distant Strike,distant strike,1,2,1
+hammackj,Double Riposte,double riposte,1,3,1
+hammackj,Double Riposte,double riposte,2,9,1
+hammackj,Double Riposte,double riposte,3,18,1
+hammackj,Dragon Force,dragon force,1,5,1
+hammackj,Fear Resistance,fear resistance,1,2,1
+hammackj,Fear Resistance,fear resistance,2,6,1
+hammackj,Fear Resistance,fear resistance,3,12,1
+hammackj,Fear Resistance,fear resistance,4,21,1
+hammackj,Finishing Blow,finishing blow,1,2,1
+hammackj,Finishing Blow,finishing blow,2,6,1
+hammackj,Finishing Blow,finishing blow,3,12,1
+hammackj,First Aid,first aid,1,1,1
+hammackj,First Aid,first aid,2,2,1
+hammackj,First Aid,first aid,3,3,1
+hammackj,First Aid,first aid,4,6,1
+hammackj,Flesh to Bone,flesh to bone,1,3,1
+hammackj,Fletching Mastery,fletching mastery,1,2,1
+hammackj,Fletching Mastery,fletching mastery,2,6,1
+hammackj,Fletching Mastery,fletching mastery,3,12,1
+hammackj,Full Potential,full potential,1,0,1
+hammackj,Fury of Magic,fury of magic,1,1,2
+hammackj,Fury of Magic,fury of magic,2,3,2
+hammackj,Fury of Magic,fury of magic,3,6,2
+hammackj,Fury of Magic,fury of magic,4,10,1
+hammackj,Fury of Magic,fury of magic,5,16,1
+hammackj,Fury of Magic,fury of magic,6,25,1
+hammackj,Gather Party,gather party,1,0,3
+hammackj,Harm Touch,harm touch,1,0,2
+hammackj,Harm Touch,harm touch,10,0,1
+hammackj,Harm Touch,harm touch,11,3,1
+hammackj,Harm Touch,harm touch,2,0,2
+hammackj,Harm Touch,harm touch,3,0,2
+hammackj,Harm Touch,harm touch,4,0,2
+hammackj,Harm Touch,harm touch,5,0,2
+hammackj,Harm Touch,harm touch,6,0,2
+hammackj,Harm Touch,harm touch,7,0,1
+hammackj,Harm Touch,harm touch,8,0,1
+hammackj,Harm Touch,harm touch,9,0,1
+hammackj,Healing Adept,healing adept,1,2,1
+hammackj,Healing Adept,healing adept,2,6,1
+hammackj,Healing Adept,healing adept,3,12,1
+hammackj,Healing Boon,healing boon,1,3,1
+hammackj,Healing Boon,healing boon,2,9,1
+hammackj,Healing Boon,healing boon,3,18,1
+hammackj,Healing Gift,healing gift,1,2,1
+hammackj,Healing Gift,healing gift,2,6,1
+hammackj,Healing Gift,healing gift,3,12,1
+hammackj,Heroic Leap,heroic leap,1,0,1
+hammackj,Hunter's Attack Power,hunters attack power,1,0,2
+hammackj,Hunter's Attack Power,hunters attack power,10,0,1
+hammackj,Hunter's Attack Power,hunters attack power,11,0,1
+hammackj,Hunter's Attack Power,hunters attack power,12,0,1
+hammackj,Hunter's Attack Power,hunters attack power,13,0,1
+hammackj,Hunter's Attack Power,hunters attack power,14,0,1
+hammackj,Hunter's Attack Power,hunters attack power,15,0,1
+hammackj,Hunter's Attack Power,hunters attack power,16,0,1
+hammackj,Hunter's Attack Power,hunters attack power,17,0,1
+hammackj,Hunter's Attack Power,hunters attack power,18,0,1
+hammackj,Hunter's Attack Power,hunters attack power,19,0,1
+hammackj,Hunter's Attack Power,hunters attack power,2,0,2
+hammackj,Hunter's Attack Power,hunters attack power,20,0,1
+hammackj,Hunter's Attack Power,hunters attack power,21,0,1
+hammackj,Hunter's Attack Power,hunters attack power,22,0,1
+hammackj,Hunter's Attack Power,hunters attack power,23,0,1
+hammackj,Hunter's Attack Power,hunters attack power,24,0,1
+hammackj,Hunter's Attack Power,hunters attack power,3,0,1
+hammackj,Hunter's Attack Power,hunters attack power,4,0,1
+hammackj,Hunter's Attack Power,hunters attack power,5,0,1
+hammackj,Hunter's Attack Power,hunters attack power,6,0,1
+hammackj,Hunter's Attack Power,hunters attack power,7,0,1
+hammackj,Hunter's Attack Power,hunters attack power,8,0,1
+hammackj,Hunter's Attack Power,hunters attack power,9,0,1
+hammackj,Improved Bash,improved bash,1,6,1
+hammackj,Improved Familiar,improved familiar,1,6,1
+hammackj,Improved Mend,improved mend,1,3,1
+hammackj,Improved Mend,improved mend,2,9,1
+hammackj,Improved Mend,improved mend,3,18,1
+hammackj,Improved Mend,improved mend,4,27,1
+hammackj,Innate Called Shot,innate called shot,1,0,2
+hammackj,Innate Camouflage,innate camouflage,1,5,1
+hammackj,Innate Divine Healing,innate divine healing,1,0,1
+hammackj,Innate Eminence,innate eminence,1,3,1
+hammackj,Innate Eminence,innate eminence,2,6,1
+hammackj,Innate Eminence,innate eminence,3,9,1
+hammackj,Innate Eminence,innate eminence,4,12,1
+hammackj,Innate Eminence,innate eminence,5,15,1
+hammackj,Innate Invis to Undead,innate invis to undead,1,3,1
+hammackj,Innate Lung Capacity,innate lung capacity,1,1,1
+hammackj,Innate Lung Capacity,innate lung capacity,2,2,1
+hammackj,Innate Lung Capacity,innate lung capacity,3,3,1
+hammackj,Innate Metabolism,innate metabolism,1,1,1
+hammackj,Innate Metabolism,innate metabolism,2,2,1
+hammackj,Innate Metabolism,innate metabolism,3,3,1
+hammackj,Innate Power Strike,innate power strike,1,0,2
+hammackj,Innate Regeneration,innate regeneration,1,1,1
+hammackj,Innate Regeneration,innate regeneration,2,2,1
+hammackj,Innate Regeneration,innate regeneration,3,3,1
+hammackj,Innate Regeneration,innate regeneration,4,5,1
+hammackj,Innate Regeneration,innate regeneration,5,8,1
+hammackj,Innate Regeneration,innate regeneration,6,13,1
+hammackj,Innate Regeneration,innate regeneration,7,18,1
+hammackj,Innate Spell Resistance,innate spell resistance,1,2,1
+hammackj,Innate Spell Resistance,innate spell resistance,2,4,1
+hammackj,Innate Spell Resistance,innate spell resistance,3,6,1
+hammackj,Innate Spell Resistance,innate spell resistance,4,8,1
+hammackj,Innate Spell Resistance,innate spell resistance,5,10,1
+hammackj,Instrument Mastery,instrument mastery,1,3,1
+hammackj,Instrument Mastery,instrument mastery,2,9,1
+hammackj,Instrument Mastery,instrument mastery,3,18,1
+hammackj,Jam Fest,jam fest,1,3,1
+hammackj,Jam Fest,jam fest,2,9,1
+hammackj,Jam Fest,jam fest,3,18,1
+hammackj,Jewel Craft Mastery,jewel craft mastery,1,2,1
+hammackj,Jewel Craft Mastery,jewel craft mastery,2,6,1
+hammackj,Jewel Craft Mastery,jewel craft mastery,3,12,1
+hammackj,Leech Touch,leech touch,1,6,1
+hammackj,Master of All,master of all,1,30,1
+hammackj,Master of All,master of all,2,10,1
+hammackj,Master of All,master of all,3,15,1
+hammackj,Master of All,master of all,4,20,1
+hammackj,Mastery of the Past,mastery of the past,1,2,1
+hammackj,Mastery of the Past,mastery of the past,2,6,1
+hammackj,Mastery of the Past,mastery of the past,3,12,1
+hammackj,Mental Clarity,mental clarity,1,2,1
+hammackj,Mental Clarity,mental clarity,2,5,1
+hammackj,Mental Clarity,mental clarity,3,9,1
+hammackj,Mental Clarity,mental clarity,4,14,1
+hammackj,Mnemonic Retention,mnemonic retention,1,1,1
+hammackj,Mnemonic Retention,mnemonic retention,2,1,1
+hammackj,Mnemonic Retention,mnemonic retention,2,2,1
+hammackj,Mnemonic Retention,mnemonic retention,3,3,1
+hammackj,Mnemonic Retention,mnemonic retention,3,4,1
+hammackj,Mnemonic Retention,mnemonic retention,4,5,1
+hammackj,Mnemonic Retention,mnemonic retention,5,8,1
+hammackj,Mnemonic Retention,mnemonic retention,6,11,1
+hammackj,Natural Durability,natural durability,1,2,1
+hammackj,Natural Durability,natural durability,2,6,1
+hammackj,Natural Durability,natural durability,3,12,1
+hammackj,Natural Durability,natural durability,4,14,1
+hammackj,Natural Durability,natural durability,5,18,1
+hammackj,Natural Durability,natural durability,6,24,1
+hammackj,Permanent Illusion,permanent illusion,1,5,1
+hammackj,Persistent Casting,persistent casting,1,1,1
+hammackj,Persistent Casting,persistent casting,2,3,1
+hammackj,Persistent Casting,persistent casting,3,6,1
+hammackj,Persistent Casting,persistent casting,4,10,1
+hammackj,Persistent Casting,persistent casting,5,15,1
+hammackj,Persistent Casting,persistent casting,6,21,1
+hammackj,Pet Affinity,pet affinity,1,2,1
+hammackj,Physical Enhancement,physical enhancement,1,3,1
+hammackj,Point Blank Fire,point blank fire,1,0,1
+hammackj,Pottery Mastery,pottery mastery,1,2,1
+hammackj,Pottery Mastery,pottery mastery,2,6,1
+hammackj,Purge Poison,purge poison,1,5,1
+hammackj,Purify Body,purify body,1,9,1
+hammackj,Purify Body,purify body,2,18,1
+hammackj,Quick Buff,quick buff,1,5,1
+hammackj,Quick Damage,quick damage,1,3,1
+hammackj,Quick Damage,quick damage,2,9,1
+hammackj,Quick Damage,quick damage,3,18,1
+hammackj,Quick Evacuation,quick evacuation,1,3,1
+hammackj,Quick Evacuation,quick evacuation,2,9,1
+hammackj,Quick Evacuation,quick evacuation,3,18,1
+hammackj,Rabid Bear,rabid bear,1,5,1
+hammackj,Race Reincarnation: Erudite,race reincarnation erudite,1,0,1
+hammackj,Race Reincarnation: Iksar,race reincarnation iksar,1,0,1
+hammackj,Race Reincarnation: Ogre,race reincarnation ogre,1,0,1
+hammackj,Rapid Feign,rapid feign,1,3,1
+hammackj,Rapid Feign,rapid feign,2,9,1
+hammackj,Rapid Feign,rapid feign,3,18,1
+hammackj,Scribble Notes,scribble notes,1,3,1
+hammackj,Singing Mastery,singing mastery,1,3,1
+hammackj,Singing Mastery,singing mastery,2,9,1
+hammackj,Singing Mastery,singing mastery,3,18,1
+hammackj,Soul Abrasion,soul abrasion,1,3,1
+hammackj,Soul Abrasion,soul abrasion,2,9,1
+hammackj,Soul Abrasion,soul abrasion,3,18,1
+hammackj,Spell Casting Deftness,spell casting deftness,1,2,1
+hammackj,Spell Casting Deftness,spell casting deftness,2,6,1
+hammackj,Spell Casting Deftness,spell casting deftness,3,12,1
+hammackj,Spell Casting Mastery,spell casting mastery,1,2,2
+hammackj,Spell Casting Mastery,spell casting mastery,2,6,1
+hammackj,Spell Casting Mastery,spell casting mastery,3,12,1
+hammackj,Spell Casting Reinforcement,spell casting reinforcement,1,2,1
+hammackj,Spell Casting Reinforcement,spell casting reinforcement,2,6,1
+hammackj,Spell Casting Reinforcement,spell casting reinforcement,3,12,1
+hammackj,Spell Casting Reinforcement,spell casting reinforcement,4,20,1
+hammackj,Spell Casting Subtlety,spell casting subtlety,1,8,1
+hammackj,Spell Casting Subtlety,spell casting subtlety,2,12,1
+hammackj,Spell Casting Subtlety,spell casting subtlety,3,6,1
+hammackj,Spell Casting Subtlety,spell casting subtlety,4,6,1
+hammackj,Steadfast Will,steadfast will,1,2,1
+hammackj,Steadfast Will,steadfast will,2,4,1
+hammackj,Steadfast Will,steadfast will,3,7,1
+hammackj,Steadfast Will,steadfast will,4,10,1
+hammackj,Steadfast Will,steadfast will,5,13,1
+hammackj,Steadfast Will,steadfast will,6,16,1
+hammackj,Steadfast Will,steadfast will,7,22,1
+hammackj,Steadfast Will,steadfast will,8,34,1
+hammackj,Strong Root,strong root,1,5,1
+hammackj,Symphonic Aura,symphonic aura,1,0,2
+hammackj,Symphonic Aura,symphonic aura,10,12,2
+hammackj,Symphonic Aura,symphonic aura,2,0,2
+hammackj,Symphonic Aura,symphonic aura,3,3,2
+hammackj,Symphonic Aura,symphonic aura,4,3,2
+hammackj,Symphonic Aura,symphonic aura,5,6,2
+hammackj,Symphonic Aura,symphonic aura,6,6,2
+hammackj,Symphonic Aura,symphonic aura,7,9,2
+hammackj,Symphonic Aura,symphonic aura,8,9,2
+hammackj,Symphonic Aura,symphonic aura,9,12,2
+hammackj,Tailoring Mastery,tailoring mastery,1,2,1
+hammackj,Tailoring Mastery,tailoring mastery,2,6,1
+hammackj,Tailoring Mastery,tailoring mastery,3,12,1
+hammackj,Technique of Master Wu,technique of master wu,1,2,1
+hammackj,Technique of Master Wu,technique of master wu,2,6,1
+hammackj,Technique of Master Wu,technique of master wu,3,12,1
+hammackj,Technique of Master Wu,technique of master wu,4,20,1
+hammackj,Technique of Master Wu,technique of master wu,5,30,1
+hammackj,Theft of Life,theft of life,1,3,1
+hammackj,Turn Undead,turn undead,1,3,1
+hammackj,Unbound Affliction,unbound affliction,1,0,1
+hammackj,Unbound Affliction,unbound affliction,2,0,1
+hammackj,Unbound Alacrity,unbound alacrity,1,0,1
+hammackj,Unbound Alacrity,unbound alacrity,2,0,1
+hammackj,Unbound Alacrity,unbound alacrity,3,0,1
+hammackj,Unbound Alacrity,unbound alacrity,4,0,1
+hammackj,Unbound Boon,unbound boon,1,0,1
+hammackj,Unbound Boon,unbound boon,2,0,1
+hammackj,Unbound Boon,unbound boon,3,0,1
+hammackj,Unbound Cascade,unbound cascade,1,0,1
+hammackj,Unbound Cascade,unbound cascade,2,0,1
+hammackj,Unbound Cascade,unbound cascade,3,0,1
+hammackj,Unbound Cascade,unbound cascade,4,0,1
+hammackj,Unbound Clarity,unbound clarity,1,0,1
+hammackj,Unbound Clarity,unbound clarity,2,0,1
+hammackj,Unbound Clarity,unbound clarity,3,0,1
+hammackj,Unbound Destruction,unbound destruction,1,0,2
+hammackj,Unbound Destruction,unbound destruction,2,0,1
+hammackj,Unbound Destruction,unbound destruction,3,0,1
+hammackj,Unbound Drain,unbound drain,1,0,2
+hammackj,Unbound Drain,unbound drain,2,0,1
+hammackj,Unbound Drain,unbound drain,3,0,1
+hammackj,Unbound Drain,unbound drain,4,0,1
+hammackj,Unbound Fury,unbound fury,1,0,1
+hammackj,Unbound Lethality,unbound lethality,1,0,1
+hammackj,Unbound Lethality,unbound lethality,2,0,1
+hammackj,Unbound Nature,unbound nature,1,0,1
+hammackj,Unbound Nature,unbound nature,2,0,1
+hammackj,Unbound Nature,unbound nature,3,0,1
+hammackj,Unbound Strikethrough,unbound strikethrough,1,0,1
+hammackj,Unbound Strikethrough,unbound strikethrough,2,0,1
+hammackj,Unbound Versatility,unbound versatility,1,0,2
+hammackj,Unbound Versatility,unbound versatility,2,0,1
+hammackj,Unbound Versatility,unbound versatility,3,0,1
+hammackj,Unbound Wrath,unbound wrath,1,0,1
+hammackj,Unbound Wrath,unbound wrath,2,0,1
+hammackj,Unbound Wrath,unbound wrath,3,0,1
+hammackj,Unholy Steed,unholy steed,1,5,1
+hammackj,Virulent Paralysis,virulent paralysis,1,3,1
+hammackj,Warriors Endurance,warriors endurance,1,6,1
+hammackj,Weapon Mastery of the Scout,weapon mastery of the scout,1,3,1
+hammackj,Weapon Mastery of the Scout,weapon mastery of the scout,2,9,1
+hammackj,Weapon Mastery of the Scout,weapon mastery of the scout,3,18,1
+hammackj,Widened Perception,widened perception,1,12,1
+hammackj,Acrobatics,acrobatics,1,3,1
+hammackj,Acrobatics,acrobatics,2,9,1
+hammackj,Acrobatics,acrobatics,3,18,1
+hammackj,Ambidexterity,ambidexterity,1,9,1
+hammackj,Banestrike,banestrike,1,0,2
+hammackj,Cannibalization,cannibalization,1,5,1
+hammackj,Escape,escape,1,9,1
+hammackj,Exodus,exodus,1,6,1
+hammackj,Foraging,foraging,1,3,1
+hammackj,Intimidation,intimidation,1,0,2
+hammackj,Origin,origin,1,0,3
+hammackj,Packrat,packrat,1,1,1
+hammackj,Packrat,packrat,10,10,1
+hammackj,Packrat,packrat,2,2,1
+hammackj,Packrat,packrat,3,3,1
+hammackj,Packrat,packrat,4,4,1
+hammackj,Packrat,packrat,5,5,1
+hammackj,Packrat,packrat,6,6,1
+hammackj,Packrat,packrat,7,7,1
+hammackj,Packrat,packrat,8,8,1
+hammackj,Packrat,packrat,9,9,1
+hammackj,Rampage,rampage,1,5,1
+hammackj,Stoicism,stoicism,1,2,1
+hammackj,Stoicism,stoicism,2,4,1
+hammackj,Stoicism,stoicism,3,6,1
+hammackj,Stoicism,stoicism,4,8,1
+hammackj,Stoicism,stoicism,5,10,1

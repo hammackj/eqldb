@@ -1,0 +1,592 @@
+{
+ "name": "Spear of Fate",
+ "published": true,
+ "series": "Shaman Epic",
+ "classes": [
+  "SHM"
+ ],
+ "reward": [
+  "Spear of Fate"
+ ],
+ "giver": "a lesser spirit",
+ "zone": "The Ocean of Tears",
+ "level": "46+",
+ "story": "The True Spirits test whether a shaman is worthy to be one of the Heyokah, their mortal partners. You walk the paths of trust, patience, wisdom and might, earning the Shield of Falsehood and Black Fur Boots on the way. The spirits then send you into the cursed Iksar city of Torsis (City of Mist) to learn why a shroud of faithlessness hangs over it, a trail that leads through a queen's disappearance, a disgraced High Scale and a lost child in the Plane of Fear. The spirits reward the final answer with the Spear of Fate.",
+ "parts": [
+  {
+   "title": "A Lesser Spirit",
+   "story": "Kill one of a few specific NPCs so that a lesser spirit appears, and answer it correctly to receive a gem.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Capt Surestout near +800, -5400 to make a lesser spirit appear where he dies.",
+     "zone": "The Ocean of Tears",
+     "kill": [
+      "Capt Surestout"
+     ],
+     "note": "Any one of these also works: Blinde the Cutpurse on cyclops hill in The Rathe Mountains (+3087, +1302), Peg Leg in Butcherblock Mountains (+260, +1650), or an iksar manslayer in the marauder cave in The Field of Bone. Do not kill the spirit."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail a lesser spirit and answer its questions in order: [Yes], [He threatened my life], [Who are you?], [I wish to know more].",
+     "npc": "a lesser spirit",
+     "say": [
+      "Yes",
+      "He threatened my life",
+      "Who are you?",
+      "I wish to know more"
+     ],
+     "get": [
+      "Tiny Gem"
+     ],
+     "note": "On EverQuest Legends a wrong answer (for example saying you disliked him) ends the conversation and you need a fresh spirit. The spirit stays up about five minutes."
+    }
+   ]
+  },
+  {
+   "title": "The Drunken Shaman",
+   "story": "Deliver the gem to a drunk in Freeport who turns out to be a Heyokah, and be led to the greater spirits.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Find Bondl Felligan inside a collapsed wall in the northwest sewers (river toward West Freeport, about +304, +431) and give him the Tiny Gem.",
+     "zone": "North Freeport",
+     "npc": "Bondl Felligan",
+     "give": [
+      "Tiny Gem"
+     ],
+     "note": "Raises True Spirit faction; this hand-in can be repeated to build faction."
+    },
+    {
+     "kind": "talk",
+     "do": "Follow Bondl out of the sewers and, when he stops to challenge you, tell him he [can buy booze].",
+     "npc": "Bondl Felligan",
+     "say": [
+      "You can buy booze"
+     ]
+    },
+    {
+     "kind": "travel",
+     "do": "Follow Bondl to the Jade Tiger's Den and go into the middle room on the second floor."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail a greater spirit and name your god's path: Barbarian [Justice], Ogre [War], Iksar [Fear], Troll [Hate].",
+     "npc": "a greater spirit",
+     "say": [
+      "Justice",
+      "War",
+      "Fear",
+      "Hate"
+     ],
+     "note": "Pick the single answer for your race; the spirit sends you to its brother in the neighbouring room."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail the greater spirit in the next room and ask about [trust], [true spirits], [very few], [wisps of consciousness] and [Heyokah] until it hands you a gem.",
+     "npc": "a greater spirit",
+     "say": [
+      "trust",
+      "true spirits",
+      "very few",
+      "wisps of consciousness",
+      "Heyokah"
+     ],
+     "get": [
+      "Opaque Gem"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Only after you hold the Opaque Gem, say [I will walk the path of the Heyokah].",
+     "npc": "a greater spirit",
+     "say": [
+      "I will walk the path of the Heyokah"
+     ],
+     "note": "The spirit vanishes as soon as you say this, so take the gem first."
+    }
+   ]
+  },
+  {
+   "title": "The Test of Patience",
+   "story": "Wait on the sea floor off Erud's Crossing while drowned spirits try to lure you away.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Find Ooglyn on the island (about -900, +1600) and give her the Opaque Gem.",
+     "zone": "Erud's Crossing",
+     "npc": "Ooglyn",
+     "give": [
+      "Opaque Gem"
+     ],
+     "note": "She respawns every two hours. Bring Enduring Breath, Spirit of Wolf and Levitate; invisibility helps against sharks."
+    },
+    {
+     "kind": "travel",
+     "do": "Follow Ooglyn underwater past a wrecked boat to the sea floor at -1600, +4200, and stay on the bottom there.",
+     "note": "A killer shark that sees invisibility, cannot be rooted and dispels paths nearby; staying on the floor usually avoids it."
+    },
+    {
+     "kind": "wait",
+     "do": "Stay on the spot while Srafen the Soaked, Dillon the Drowned and Froham the Forgotten appear, talk and leave; never follow any of them.",
+     "npc": "Srafen the Soaked",
+     "note": "Talking to them is optional. Each NPC invites you to follow; moving off the spot resets the test. Listed timings run about 40 minutes in total, often shorter."
+    },
+    {
+     "kind": "talk",
+     "do": "When Abe the Abandoned appears, ask him about [a broken arrow] and agree to [give them the arrow].",
+     "npc": "Abe the Abandoned",
+     "say": [
+      "a broken arrow",
+      "I will give them the arrow"
+     ],
+     "get": [
+      "Broken Arrow"
+     ],
+     "note": "Do not follow Abe when he leaves."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail the greater spirit that appears a few minutes later and ask about the [next path].",
+     "npc": "a greater spirit",
+     "say": [
+      "next path"
+     ],
+     "get": [
+      "Small Gem"
+     ],
+     "note": "Only one shaman can complete the test per cycle."
+    }
+   ]
+  },
+  {
+   "title": "The Test of Wisdom",
+   "story": "Find a drifting spirit on the plains, then settle a feud between two corrupted paragons in the Rathe Mountains.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Find a wandering spirit (a large bright wisp), hail it to stop it, and give it the Small Gem.",
+     "zone": "The Western Plains of Karana",
+     "npc": "a wandering spirit",
+     "give": [
+      "Small Gem"
+     ],
+     "note": "It roams between The Qeynos Hills and the bandit camp; waiting at -500, -5300 can take up to 30 minutes. A tracker helps."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Tabien the Goodly (level 32, about +6300, +1550).",
+     "zone": "The Rathe Mountains",
+     "kill": [
+      "Tabien the Goodly"
+     ],
+     "get": [
+      "Marr's Promise"
+     ],
+     "note": "Hailing him and asking about his [task] is optional."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Glaron the Wicked (level 32, about +2900, -1900).",
+     "kill": [
+      "Glaron the Wicked"
+     ],
+     "get": [
+      "Envy",
+      "Woe"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Envy, Woe and Marr's Promise to a wandering spirit, then ask about the [last path].",
+     "zone": "The Western Plains of Karana",
+     "npc": "a wandering spirit",
+     "give": [
+      "Envy",
+      "Woe",
+      "Marr's Promise"
+     ],
+     "say": [
+      "last path"
+     ],
+     "get": [
+      "Shield of Falsehood",
+      "Sparkling Gem"
+     ],
+     "note": "Repeatable for True Spirit faction."
+    }
+   ]
+  },
+  {
+   "title": "The Test of Might",
+   "story": "Track down and kill the spirits' fallen brother, the Black Dire, now serving Mayong Mistmoore.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Sparkling Gem to the Spirit Sentinel in the round building at +1250, +300.",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Sparkling Gem"
+     ],
+     "note": "Hailing first gets a brush-off; hand the gem in anyway. Some players report Amiable faction may be needed here (unconfirmed)."
+    },
+    {
+     "kind": "talk",
+     "do": "Say [I will continue what I have started], then [I am prepared to walk the path of might], and ask [How like the wasichu?], [How do I find him?] and [What dark point ear?].",
+     "npc": "Spirit Sentinel",
+     "say": [
+      "I will continue what I have started",
+      "I am prepared to walk the path of might",
+      "How like the wasichu",
+      "How do I find him",
+      "What dark point ear"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an advisor in the room off the castle library (room 19a) to trigger Black Dire.",
+     "zone": "The Castle of Mistmoore",
+     "kill": [
+      "an advisor"
+     ],
+     "note": "An advisor respawns every four hours. Clear the four blood hounds in the canyon first if they are not green to the group."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Black Dire, who appears at the back of the blood hound canyon with four wolf guards.",
+     "kill": [
+      "Black Dire"
+     ],
+     "get": [
+      "Black Dire Pelt"
+     ],
+     "note": "He casts Shadow Knight spells; engage quickly before he buffs. Do not hail him, or his wolves join the fight. Several 55+ players, or a strong tank and healer pair, are advised."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Black Dire Pelt to the Spirit Sentinel at +1250, +300.",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Black Dire Pelt"
+     ],
+     "get": [
+      "Black Fur Boots"
+     ],
+     "note": "Needs True Spirit faction."
+    },
+    {
+     "kind": "talk",
+     "do": "Say [I am Heyokah], then ask [How can we rub it out?], [What about the city's demise?] and say [I will find how it all began].",
+     "npc": "Spirit Sentinel",
+     "say": [
+      "I am Heyokah",
+      "How can we rub it out",
+      "What about the city's demise",
+      "I will find how it all began"
+     ],
+     "get": [
+      "Booklet"
+     ],
+     "note": "The booklet is a six-slot container. It is handed out before your faction is high enough to take the finished report back."
+    }
+   ]
+  },
+  {
+   "title": "The City of Mist Reports",
+   "story": "Gather six documents from the ghosts of Torsis and assemble them into a report.",
+   "steps": [
+    {
+     "kind": "loot",
+     "do": "Loot the Personal Diary Page (Report Information 1 of 6).",
+     "zone": "The City of Mist",
+     "get": [
+      "Personal Diary Page"
+     ],
+     "note": "Drops from the skeletons, golems and goos near the zone-in."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Crier's Scroll (Report Information 2 of 6).",
+     "get": [
+      "Crier's Scroll"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Merchant's Letter (Report Information 3 of 6).",
+     "get": [
+      "Merchant's Letter"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Written Announcement (Report Information 4 of 6).",
+     "get": [
+      "Written Announcement"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Priest's Diary Page (Report Information 5 of 6).",
+     "get": [
+      "Priest's Diary Page"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a Spectral Courier, a rare level 34 spawn in the western half of the stables, for the Student's Log.",
+     "kill": [
+      "a Spectral Courier"
+     ],
+     "get": [
+      "Student's Log"
+     ],
+     "note": "Report 6 of 6. Clear the stables repeatedly until it appears."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine all six pages in the Booklet.",
+     "give": [
+      "Personal Diary Page",
+      "Crier's Scroll",
+      "Merchant's Letter",
+      "Written Announcement",
+      "Priest's Diary Page",
+      "Student's Log"
+     ],
+     "get": [
+      "Completed Report"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the completed report to the Spirit Sentinel at +1250, +300.",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Completed Report"
+     ],
+     "note": "Needs Kindly or better; at Amiable the report is eaten and the Sentinel says you have failed."
+    }
+   ]
+  },
+  {
+   "title": "The Books of Lord Ghiosk",
+   "story": "The last lord of Torsis kept a history; take his books to the spirit beneath the jungle pond.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Lord Ghiosk inside the castle.",
+     "zone": "The City of Mist",
+     "kill": [
+      "Lord Ghiosk"
+     ],
+     "get": [
+      "Historic Article",
+      "Head Housekeeper's Log",
+      "Crusades of the High Scale"
+     ],
+     "note": "A rogue is needed to pick the castle door. Sources suggest one competent group in the 50s."
+    },
+    {
+     "kind": "give",
+     "do": "Give the three books to the Spirit Sentinel at the bottom of the pond at +3685, -640.",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Historic Article",
+      "Head Housekeeper's Log",
+      "Crusades of the High Scale"
+     ],
+     "note": "This is a different Spirit Sentinel from the one in the round building near the City of Mist; that one will not take the books."
+    }
+   ]
+  },
+  {
+   "title": "The Icon of the High Scale",
+   "story": "Recover the High Scale's icon, hidden in the old temple.",
+   "steps": [
+    {
+     "kind": "ground",
+     "do": "Cross the bridge, go through the gate, turn right through two arches to the waterfall temple, enter its base door, clear the skeletons and phantoms, and click the small bag in the room through the left-hand door.",
+     "zone": "The City of Mist",
+     "get": [
+      "Icon of the High Scale"
+     ],
+     "note": "Invisibility versus Undead gets past the skeletons and phantoms, but golems on the way see through it. No locked doors on this route."
+    }
+   ]
+  },
+  {
+   "title": "High Scale Kirn",
+   "story": "Show the icon to the High Scale who betrayed his king, and take the queen's ring from him.",
+   "steps": [
+    {
+     "kind": "travel",
+     "do": "Reach the revenant tower beyond the city, either by dropping from Paineel into Yael's pit or by fighting through the city.",
+     "zone": "The Hole",
+     "note": "Invisibility versus Undead works inside the tower. Avoid the Keeper of the Tomb in the left courtyard. Area respawns run about six minutes."
+    },
+    {
+     "kind": "give",
+     "do": "Clear the revenants near Kirn at the top of the tower, then give High Scale Kirn the Icon of the High Scale.",
+     "npc": "High Scale Kirn",
+     "give": [
+      "Icon of the High Scale"
+     ],
+     "note": "He is indifferent until the hand-in, so do not use area spells. Needs True Spirit faction; another player cannot do it for you. Respawn four hours."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill High Scale Kirn, who attacks at once.",
+     "kill": [
+      "High Scale Kirn"
+     ],
+     "get": [
+      "Engraved Ring"
+     ],
+     "note": "The ring identifies as Promise Ring of Neh`Ashiir."
+    }
+   ]
+  },
+  {
+   "title": "The Queen, the Child and the King",
+   "story": "Confront the vanished queen, find the dead child in the Plane of Fear, and bring proof to the cursed king.",
+   "steps": [
+    {
+     "kind": "spawn",
+     "do": "Climb to the final platform and kill Black Reavers until Neh`Ashiir appears.",
+     "zone": "The City of Mist",
+     "kill": [
+      "a Black Reaver"
+     ],
+     "note": "Black Reavers are fully immune to magic and can chain-spawn many times before the cycle ends."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Engraved Ring to Neh`Ashiir.",
+     "npc": "Neh`Ashiir",
+     "give": [
+      "Engraved Ring"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Neh`Ashiir, who attacks immediately.",
+     "kill": [
+      "Neh`Ashiir"
+     ],
+     "get": [
+      "Neh`Ashiir's Diary"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Neh`Ashiir's Diary to the Spirit Sentinel under the pond at +3685, -640.",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Neh`Ashiir's Diary"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "With a raid, kill Dread, Fright or Terror to make an Iksar Broodling spawn by the corpse.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Dread",
+      "Fright",
+      "Terror"
+     ],
+     "note": "Level 46 is needed to enter. Ask other raids if anyone else wants the tear."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the level 1 Iksar Broodling.",
+     "kill": [
+      "Iksar Broodling"
+     ],
+     "get": [
+      "Child's Tear"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Find Lord Rak`Ashiir at the end of a Black Reaver cycle.",
+     "zone": "The City of Mist",
+     "npc": "Lord Rak`Ashiir",
+     "note": "Raiders often leave him standing after a reaver cycle; a tracker may find him without clearing reavers."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Child's Tear to Lord Rak`Ashiir.",
+     "npc": "Lord Rak`Ashiir",
+     "give": [
+      "Child's Tear"
+     ],
+     "note": "Needs Ally with True Spirit."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lord Rak`Ashiir, who attacks at once.",
+     "kill": [
+      "Lord Rak`Ashiir"
+     ],
+     "get": [
+      "Iksar Scale"
+     ],
+     "note": "Suggested minimum: rogue, puller, cleric, a second healer or Torpor shaman, and a tank."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Iksar Scale to the Spirit Sentinel under the pond at +3685, -640, then ask about the [Spear of Fate].",
+     "zone": "The Emerald Jungle",
+     "npc": "Spirit Sentinel",
+     "give": [
+      "Iksar Scale"
+     ],
+     "say": [
+      "What is lost",
+      "Spear of Fate"
+     ],
+     "get": [
+      "Spear of Fate"
+     ],
+     "note": "Requires maximum Ally: wait until you see that your True Spirit faction cannot get any better, or the scale is eaten. The Sentinel near the City of Mist is the wrong NPC."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The whole quest is gated on True Spirit faction. Repeating early hand-ins (Tiny Gem to Bondl, Envy/Woe/Marr's Promise to the wandering spirit, the report booklet) raises it; with max faction you can skip straight to the Child's Tear and Lord Rak`Ashiir. Players report anywhere from about 13 to 76 Tiny Gem hand-ins to max, depending on race and starting standing.",
+  "Faction checkpoints: Kindly or better for the completed report, Ally for the Child's Tear to Lord Rak`Ashiir, maximum Ally for the final Iksar Scale hand-in.",
+  "Do not do turn-ins while in a bear form or other illusion; it can make the spirits misread your faction.",
+  "There is no level requirement to start, but the Plane of Fear needs level 46 and the Spear of Fate cannot be equipped before 46.",
+  "Two different Spirit Sentinels: the one in the round building at +1250, +300 takes the Sparkling Gem, pelt and report; the one at the bottom of the pond at +3685, -640 takes the books, diary and Iksar Scale.",
+  "EverQuest Legends: the eqlwiki page notes that a wrong answer to the lesser spirit ends the conversation and you need a new spirit. Everything else on the page matches classic EverQuest.",
+  "Shortcut used by some: bind beside Bondl, keep a corpse by a lesser-spirit trigger mob, and alternate gate and resurrection to repeat the Tiny Gem hand-in quickly."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Shaman Epic Quest",
+   "url": "https://eqlwiki.com/Shaman_Epic_Quest",
+   "revision": 202354,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Names of the quest-only items Tiny Gem, Opaque Gem, Small Gem, Sparkling Gem, Broken Arrow, Booklet and Completed Report come from walkthrough prose; eqldb has none of them, and the combined report's real item name is not given.",
+  "Whether the Sparkling Gem hand-in needs Amiable faction (the wiki says testing suggests it, unconfirmed).",
+  "Test of Patience timings: the wiki says its listed waits are often longer than what actually happens.",
+  "Group sizes for Lord Ghiosk and High Scale Kirn: the wiki gives classic raid estimates and contradicting one-group reports.",
+  "The Broken Arrow is never used again in the walkthrough."
+ ]
+}

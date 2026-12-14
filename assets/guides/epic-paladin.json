@@ -1,0 +1,294 @@
+{
+ "name": "Fiery Defender",
+ "published": true,
+ "series": "Paladin Epic",
+ "classes": [
+  "PAL"
+ ],
+ "reward": [
+  "Fiery Defender"
+ ],
+ "giver": "Irak Altil",
+ "zone": "The Plane of Fear",
+ "level": "46+",
+ "story": "Irak Altil was a paladin of Quellious who was lured from his post, cast out, and now wanders the Plane of Fear as a skeleton. His sword, shield and breastplate were twisted to Innoruuk's will; you recover each one, have it cleansed, and earn the temple's Mark of Atonement. Sacrificing that mark together with your Fiery Avenger frees his soul and transforms the blade into the Fiery Defender.",
+ "parts": [
+  {
+   "title": "Prerequisite: Fiery Avenger",
+   "story": "The final hand-in consumes a Fiery Avenger, which is its own quest line built on the SoulFire and Ghoulbane.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Complete the separate SoulFire quest.",
+     "get": [
+      "SoulFire"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the froglok shin lord and loot Ghoulbane, or obtain it by quest.",
+     "zone": "The City of Guk",
+     "kill": [
+      "the froglok shin lord"
+     ],
+     "get": [
+      "Ghoulbane"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Complete the separate Fiery Avenger quest.",
+     "get": [
+      "Fiery Avenger"
+     ],
+     "note": "Recommended before starting the rest of this quest; see the Fiery Avenger quest page."
+    }
+   ]
+  },
+  {
+   "title": "Irak's Story",
+   "story": "Optional dialogue that explains what to fetch and how each piece is cleansed.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: find the wandering skeleton Irak Altil and ask what he is [mumbling about], then about his [duties] and how the arms [can be cleansed].",
+     "zone": "The Plane of Fear",
+     "npc": "Irak Altil",
+     "say": [
+      "What are you mumbling about?",
+      "What duties?",
+      "How can they be cleansed?"
+     ],
+     "note": "He cons indifferent."
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: hail Reklon Gnallen in the Temple of Quellious and say you [seek atonement].",
+     "zone": "Erudin",
+     "npc": "Reklon Gnallen",
+     "say": [
+      "I seek atonement"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gleaming Crested Breastplate",
+   "story": "The breastplate is cleansed with a gem of clarity a Kaladim miner digs up.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill the thought destroyer and loot the Tainted Darksteel Breastplate.",
+     "zone": "The Plane of Hate",
+     "kill": [
+      "thought destroyer"
+     ],
+     "get": [
+      "Tainted Darksteel Breastplate"
+     ],
+     "note": "A level 55 hag that randomly spawns from the corpse of a scorn banshee."
+    },
+    {
+     "kind": "talk",
+     "do": "Find Jark in the mines (right at the entrance, across a bridge), ask if he [found something], and say [I will get your dinner].",
+     "zone": "North Kaladim",
+     "npc": "Jark",
+     "say": [
+      "Did you find something?",
+      "I will get your dinner"
+     ],
+     "note": "He does not answer hails. Talking to him spawns Nella."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Nella Stonebraids by the small pool across from the cleric guild door (about +675, +115) [Do you have Jark's dinner?].",
+     "npc": "Nella Stonebraids",
+     "say": [
+      "Do you have Jark's dinner?"
+     ],
+     "get": [
+      "Cold Plate of Beef and Bread"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Jark the Cold Plate of Beef and Bread.",
+     "npc": "Jark",
+     "give": [
+      "Cold Plate of Beef and Bread"
+     ],
+     "get": [
+      "Pure Crystal"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Reklon Gnallen the Tainted Darksteel Breastplate and the Pure Crystal.",
+     "zone": "Erudin",
+     "npc": "Reklon Gnallen",
+     "give": [
+      "Tainted Darksteel Breastplate",
+      "Pure Crystal"
+     ],
+     "get": [
+      "Gleaming Crested Breastplate"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gleaming Crested Sword",
+   "story": "The sword is washed in water blessed by a sick woman's sacrifice.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill the Keeper of the Tombs and loot the Tainted Darksteel Sword.",
+     "zone": "The Ruins of Old Paineel",
+     "kill": [
+      "Keeper of the Tombs"
+     ],
+     "get": [
+      "Tainted Darksteel Sword"
+     ],
+     "note": "Level 55; the spawn can take 7 to 10 days."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the peasant woman near the monk guild (about -190, -725) [What water?], then say you will [take this water to him].",
+     "zone": "West Freeport",
+     "npc": "peasant woman",
+     "say": [
+      "What water?",
+      "I will take this water to him"
+     ],
+     "get": [
+      "Bucket of Water"
+     ],
+     "note": "She does not answer hails."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Bucket of Water to her brother Joshua near the bakery and the sewer entrance (about -250, -700).",
+     "npc": "Joshua",
+     "give": [
+      "Bucket of Water"
+     ],
+     "get": [
+      "Bucket of Pure Water"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Reklon Gnallen the Tainted Darksteel Sword and the Bucket of Pure Water.",
+     "zone": "Erudin",
+     "npc": "Reklon Gnallen",
+     "give": [
+      "Tainted Darksteel Sword",
+      "Bucket of Pure Water"
+     ],
+     "get": [
+      "Gleaming Crested Sword"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gleaming Crested Shield",
+   "story": "The shield is cleansed by the spirit of a scribe of Tunare in Felwithe.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Kirak Vil and loot the Tainted Darksteel Shield.",
+     "zone": "The Nektulos Forest",
+     "kill": [
+      "Kirak Vil"
+     ],
+     "get": [
+      "Tainted Darksteel Shield"
+     ],
+     "note": "Say [I am a Paladin] to make him attack. Level 55-56, a 7 to 10 day spawn, and immune to spells: bring many tanks and clerics."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Tainted Darksteel Shield to Elia the Pure by the water just before the inner city.",
+     "zone": "Northern Felwithe",
+     "npc": "Elia the Pure",
+     "give": [
+      "Tainted Darksteel Shield"
+     ],
+     "get": [
+      "Gleaming Crested Shield"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mark of Atonement",
+   "story": "The temple accepts the three cleansed relics on Irak's behalf.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Reklon Gnallen the Gleaming Crested Breastplate, Gleaming Crested Sword and Gleaming Crested Shield.",
+     "zone": "Erudin",
+     "npc": "Reklon Gnallen",
+     "give": [
+      "Gleaming Crested Breastplate",
+      "Gleaming Crested Sword",
+      "Gleaming Crested Shield"
+     ],
+     "get": [
+      "Mark of Atonement"
+     ],
+     "note": "Ask [What sacrifice?] afterwards: he means your Fiery Avenger."
+    }
+   ]
+  },
+  {
+   "title": "Fiery Defender",
+   "story": "Irak is freed by the mark and the sacrifice of your holy sword.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Find Irak Altil and give him the Mark of Atonement and the Fiery Avenger together.",
+     "zone": "The Plane of Fear",
+     "npc": "Irak Altil",
+     "give": [
+      "Mark of Atonement",
+      "Fiery Avenger"
+     ],
+     "get": [
+      "Fiery Defender"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "No EQL-specific changes are described on the eqlwiki page; it follows the classic quest. Joshua's location reflects the post-revamp West Freeport.",
+  "The Fiery Avenger (SoulFire plus Ghoulbane) is a separate quest and should be finished first; it is consumed by the final hand-in.",
+  "The quest has no fixed order apart from the end: the three relics can be gathered in any order, but all three must be cleansed before the Mark of Atonement."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Paladin Epic Quest",
+   "url": "https://eqlwiki.com/Paladin_Epic_Quest",
+   "revision": 202385,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Thought destroyer's zone: the quest page says Plane of Hate (spawning from a scorn banshee, which eqldb has there); the checklist lists it under Plane of Fear.",
+  "The checklist says the final encounter is in the Plane of Hate; the quest page puts Irak Altil in the Plane of Fear.",
+  "Elia the Pure's zone half: placed in Northern Felwithe from 'by the water before the inner city'; not confirmed.",
+  "Jark's dialogue trigger: the short walkthrough says [some], the long one [Did you find something?].",
+  "Peasant woman and Joshua locations differ slightly between checklist (-190, -725 / -245, -710) and walkthrough (-200, -730 / -250, -700).",
+  "The SoulFire and Fiery Avenger quests are not detailed in these sources; the Ghoulbane source (the froglok shin lord) comes from the checklist only."
+ ]
+}

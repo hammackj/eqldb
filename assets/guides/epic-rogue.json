@@ -1,0 +1,444 @@
+{
+ "name": "Ragebringer",
+ "published": true,
+ "series": "Rogue Epic",
+ "classes": [
+  "ROG"
+ ],
+ "reward": [
+  "Ragebringer"
+ ],
+ "giver": "Malka Rale",
+ "zone": "The Qeynos Aqueduct System",
+ "level": "46+",
+ "story": "Stanos Herkanor, the exiled former second of Qeynos' Circle of Unseen Hands, wants to prove to Hanns Krieghor that he killed Hanns' father to stop a Teir'Dal assassination plot. You steal the two halves of a coded letter, have it translated by a chain of scholars, and learn that a dark elf general was behind the plot. Killing his agents and the General himself gives Stanos his evidence, and he hands over the cursed blade made for the assassination.",
+ "parts": [
+  {
+   "title": "Stanos' Pouch",
+   "story": "A rogue hiding in the Qeynos sewers gives you the pouch that gets you an audience with Stanos.",
+   "steps": [
+    {
+     "kind": "camp",
+     "do": "Find Malka Rale in the smugglers' area of the aqueducts near +380, -210.",
+     "zone": "The Qeynos Aqueduct System",
+     "npc": "Malka Rale",
+     "note": "Her placeholder is a courier, which need not be killed; it despawns in the game evening and Malka appears later that night. The checklist gives 8 PM, the walkthrough 10 PM."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Malka Rale and tell her [I can help].",
+     "npc": "Malka Rale",
+     "say": [
+      "I can help"
+     ],
+     "get": [
+      "Stanos' Pouch"
+     ],
+     "note": "Level 50 required; a lower rogue needs a level 50+ rogue to do this for them. The whole part is optional if your faction with Anson McBale is high enough to ask for Stanos directly."
+    }
+   ]
+  },
+  {
+   "title": "The Stained Parchment",
+   "story": "Stanos wants the two halves of a letter he took from a dead Teir'Dal agent, now carried by two rogue guildmasters.",
+   "steps": [
+    {
+     "kind": "loot",
+     "do": "Pickpocket the Stained Parchment Top from Founy Jestands near the bank.",
+     "zone": "North Kaladim",
+     "npc": "Founy Jestands",
+     "get": [
+      "Stained Parchment Top"
+     ],
+     "note": "About +520, +307. He does not always carry it; if not, wait a full game day for him to respawn (around 10 AM). If caught, run to the zone line."
+    },
+    {
+     "kind": "loot",
+     "do": "Pickpocket the Stained Parchment Bottom from Tani N`Mar in the Hall of the Ebon Mask.",
+     "zone": "Neriak - Third Gate",
+     "npc": "Tani N`Mar",
+     "get": [
+      "Stained Parchment Bottom"
+     ],
+     "note": "About +650, -1300. He does not always carry it; he despawns at 7 PM and returns minutes later. A failed attempt brings the whole room down on you."
+    },
+    {
+     "kind": "travel",
+     "do": "Go to the smugglers' cave in Highpass Hold: enter the water by the inn with the deck, swim to about +10, +325 and follow the narrow passage up.",
+     "zone": "Highpass Hold"
+    },
+    {
+     "kind": "spawn",
+     "do": "Give Stanos' Pouch to Anson McBale to make Stanos Herkanor appear.",
+     "npc": "Anson McBale",
+     "give": [
+      "Stanos' Pouch"
+     ],
+     "note": "Stand behind Anson so you are not on Stanos' spawn point. With high faction you can instead say [I need to see Stanos]. If Anson is absent, clear the smugglers (his placeholder); they backstab hard."
+    },
+    {
+     "kind": "give",
+     "do": "Give both parchment halves to Stanos Herkanor.",
+     "npc": "Stanos Herkanor",
+     "give": [
+      "Stained Parchment Top",
+      "Stained Parchment Bottom"
+     ],
+     "get": [
+      "Combined Parchment"
+     ],
+     "note": "If your faction with Stanos is poor, a sneaking turn-in works; Anson and Stanos face slightly different directions."
+    }
+   ]
+  },
+  {
+   "title": "The Translation",
+   "story": "The joined letter is in code, so it passes through two translators.",
+   "steps": [
+    {
+     "kind": "buy",
+     "do": "Buy two Bottles of Milk and keep them unstacked, and bring 100 platinum.",
+     "zone": "Lake Rathetear",
+     "get": [
+      "Bottle of Milk x2"
+     ],
+     "note": "The ogre merchants in the zone sell milk."
+    },
+    {
+     "kind": "camp",
+     "do": "Wait for Eldreth at the bookcase in the tower he shares with Cyanelle, near +2600, -550.",
+     "npc": "Eldreth",
+     "note": "A rare spawn: he may take hours or days to appear, and up to eight real hours to return after a hand-in."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Eldreth and tell him [Stanos sent me], then that [he wants you to translate a note].",
+     "npc": "Eldreth",
+     "say": [
+      "Stanos sent me",
+      "He wants you to translate a note"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Eldreth the Combined Parchment, two unstacked Bottles of Milk and 100 platinum.",
+     "npc": "Eldreth",
+     "give": [
+      "Combined Parchment",
+      "Bottle of Milk x2"
+     ],
+     "get": [
+      "Scribbled Parchment"
+     ],
+     "note": "Needs indifferent faction or better, though one player reports it working at dubious; otherwise turn in while sneaking."
+    },
+    {
+     "kind": "camp",
+     "do": "Find Yendar Starpyre on his loop between the druid ring, the kobold tents and the road toward Watchman Halv, and say [book] to stop him.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Yendar Starpyre",
+     "say": [
+      "book"
+     ],
+     "note": "He respawns every few hours and is easy to spot in a robe. The dialogue route is [Eldreth sent me] then [He needs you to translate a note]."
+    },
+    {
+     "kind": "give",
+     "do": "Give Yendar Starpyre the Scribbled Parchment.",
+     "npc": "Yendar Starpyre",
+     "give": [
+      "Scribbled Parchment"
+     ],
+     "get": [
+      "Tattered Parchment"
+     ],
+     "note": "He despawns afterwards. Ask [What is the key?] to hear about the Book of Souls."
+    }
+   ]
+  },
+  {
+   "title": "The Book of Souls",
+   "story": "Yendar needs a tome from Innoruuk's realm as a key to the language.",
+   "steps": [
+    {
+     "kind": "travel",
+     "do": "Get a wizard teleport to the Plane of Hate.",
+     "zone": "The Plane of Hate"
+    },
+    {
+     "kind": "ground",
+     "do": "Pick up the Book of Souls from the nightstand on the top floor of the Maestro of Rancor's house.",
+     "get": [
+      "Book of Souls"
+     ],
+     "note": "Ten-hour ground spawn, about -60, +325, 56. Wandering creatures pick it up if no player does, and undead there see through sneak, hide and normal invisibility; camp it with a raid."
+    }
+   ]
+  },
+  {
+   "title": "Renux",
+   "story": "Yendar finishes the translation, and Stanos' daughter, sent by Hanns, snatches it.",
+   "steps": [
+    {
+     "kind": "wait",
+     "do": "Wait for Yendar Starpyre to respawn.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Yendar Starpyre"
+    },
+    {
+     "kind": "spawn",
+     "do": "Give Yendar Starpyre the Tattered Parchment and the Book of Souls.",
+     "npc": "Yendar Starpyre",
+     "give": [
+      "Tattered Parchment",
+      "Book of Souls"
+     ],
+     "note": "Yendar despawns and Renux Herkanor appears; she does not attack until provoked."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Renux Herkanor and loot the Translated Parchment and, if present, the Jagged Diamond Dagger.",
+     "npc": "Renux Herkanor",
+     "kill": [
+      "Renux Herkanor"
+     ],
+     "get": [
+      "Translated Parchment",
+      "Jagged Diamond Dagger"
+     ],
+     "note": "Level 50 rogue: quad hits, hard backstab, a spinning stun. She ignores pets and can be feared and snared, so pet-kite her and melee only while she is feared."
+    }
+   ]
+  },
+  {
+   "title": "General V`ghera",
+   "story": "The letter names the dark elf General behind the plot; Stanos sends you to lure him out.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Stanos Herkanor the Translated Parchment.",
+     "zone": "Highpass Hold",
+     "npc": "Stanos Herkanor",
+     "give": [
+      "Translated Parchment"
+     ],
+     "get": [
+      "Sealed Box"
+     ],
+     "note": "Spawn him through Anson McBale again if he is not up."
+    },
+    {
+     "kind": "travel",
+     "do": "Go to the burned-out dark elf cabin near +800, +2400 at night.",
+     "zone": "Kithicor Forest",
+     "note": "The dark elf contingent is a night spawn; watch for undead wanderers on the way."
+    },
+    {
+     "kind": "spawn",
+     "do": "Sneaking but not hidden or invisible, give the Sealed Box to any of the dark elves in the cabin.",
+     "npc": "Adjutant D`kan",
+     "give": [
+      "Sealed Box"
+     ],
+     "note": "Any dark elf works, not just Adjutant D`kan; do not hand it to a pet. Check they con indifferent first. Hide or any invisibility (including to undead or animals) during the turn-in can cost you the box."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill General V`ghera and loot General's Pouch and, if it drops, the Cazic Quill.",
+     "npc": "General V`ghera",
+     "kill": [
+      "General V`ghera"
+     ],
+     "get": [
+      "General's Pouch",
+      "Cazic Quill"
+     ],
+     "note": "A raid fight: level 60, quad attacks, a large harm touch, and he calls zone mobs to help. Weak to lure, poison and fire; highly resistant to magic. The Cazic Quill is a rare drop."
+    }
+   ]
+  },
+  {
+   "title": "Backup: Jagged Diamond Dagger and Cazic Quill",
+   "story": "Only if Renux or the General did not drop the dagger or the quill: Vilnius the Small trades them for sets of rare weapons and robes.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Optional: kill the Solusek kobold king and loot Fleshripper.",
+     "zone": "Nagafen's Lair",
+     "kill": [
+      "Solusek kobold king"
+     ],
+     "get": [
+      "Fleshripper"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill a kobold champion and loot Painbringer.",
+     "kill": [
+      "a kobold champion"
+     ],
+     "get": [
+      "Painbringer"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill the froglok king on the live side and loot the Mithril Two-Handed Sword.",
+     "zone": "The Ruins of Old Guk",
+     "kill": [
+      "the froglok king"
+     ],
+     "get": [
+      "Mithril Two-Handed Sword"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill Karg Icebear and loot the Gigantic Zweihander.",
+     "zone": "Everfrost Peaks",
+     "kill": [
+      "Karg Icebear"
+     ],
+     "get": [
+      "Gigantic Zweihander"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill Phinigel Autropos and loot the Robe of the Kedge.",
+     "zone": "Kedge Keep",
+     "kill": [
+      "Phinigel Autropos"
+     ],
+     "get": [
+      "Robe of the Kedge"
+     ],
+     "note": "Very rare drop. Also a rare drop from Coercer Q`ioul in Kithicor Forest."
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill The Ishva Mal and loot the Robe of the Ishva.",
+     "zone": "The Lair of the Splitpaw",
+     "kill": [
+      "The Ishva Mal"
+     ],
+     "get": [
+      "Robe of the Ishva"
+     ],
+     "note": "28-minute spawn behind placeholders. Not no-drop, so it can be bought; also a rare drop from Coercer Q`ioul or Advisor C`zatl in Kithicor Forest."
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill the ghoul arch magus on the dead side and loot Shining Metallic Robes.",
+     "zone": "The Ruins of Old Guk",
+     "kill": [
+      "the ghoul arch magus"
+     ],
+     "get": [
+      "Shining Metallic Robes"
+     ],
+     "note": "30-minute spawn in the magi room. Rare drop, not no-drop, so it can be bought; Yendar Starpyre also drops it."
+    },
+    {
+     "kind": "kill",
+     "do": "Optional: kill the Oracle of K`Arnon on the Sister Isle and loot the Robe of the Oracle.",
+     "zone": "The Ocean of Tears",
+     "kill": [
+      "Oracle of K`Arnon"
+     ],
+     "get": [
+      "Robe of the Oracle"
+     ],
+     "note": "A weak level 40 wizard with a paladin guardian; root the guardian away first. The robe is also cheap from players."
+    },
+    {
+     "kind": "camp",
+     "do": "Optional: spawn Vilnius the Small at the western bandit camp by killing the bandit who runs to the hilltop until a brigand appears, then leave the brigand alone until 11 PM.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Vilnius the Small",
+     "note": "About +340, -6700 (the dialogue walkthrough says +180, -6715). Do not reply to his rump-bouncing taunt: he attacks."
+    },
+    {
+     "kind": "give",
+     "do": "Optional: give Vilnius the Small the four blades.",
+     "npc": "Vilnius the Small",
+     "give": [
+      "Fleshripper",
+      "Painbringer",
+      "Mithril Two-Handed Sword",
+      "Gigantic Zweihander"
+     ],
+     "get": [
+      "Jagged Diamond Dagger"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: give Vilnius the Small the four robes.",
+     "npc": "Vilnius the Small",
+     "give": [
+      "Robe of the Kedge",
+      "Robe of the Ishva",
+      "Shining Metallic Robes",
+      "Robe of the Oracle"
+     ],
+     "get": [
+      "Cazic Quill"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ragebringer",
+   "story": "Stanos takes the evidence to Hanns and gives you the assassin's blade.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Stanos Herkanor the General's Pouch, the Jagged Diamond Dagger and the Cazic Quill together.",
+     "zone": "Highpass Hold",
+     "npc": "Stanos Herkanor",
+     "give": [
+      "General's Pouch",
+      "Jagged Diamond Dagger",
+      "Cazic Quill"
+     ],
+     "get": [
+      "Ragebringer"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "No EQL-specific changes are described on the eqlwiki page; it is the classic quest.",
+  "Faction: turn-ins to Stanos and Anson raise Highpass and Corrupt Qeynos Guards faction; Eldreth's hand-in lowers Bloodsabers and Opal Dark Briar; killing Renux lowers Circle of Unseen Hands and Kane Bayle; killing the General lowers Fallen of Bloody Kithicor.",
+  "The dialogue walkthrough describes the full classic Vilnius chain: give him Stanos' Pouch, say [I want the job], then blades for the dagger, robes for the quill, and four rapiers (Eyerazzia, Martune Rapier, Burning Rapier, Well-Balanced Rapier) to get the pouch back for Anson. The checklist skips this and hands the pouch to Anson directly.",
+  "Bring a raid for Renux and especially General V`ghera; the Book of Souls camp pairs well with a Plane of Hate raid."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Rogue Epic Quest",
+   "url": "https://eqlwiki.com/Rogue_Epic_Quest",
+   "revision": 162928,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Malka Rale's spawn time: the checklist says 8 PM game time, the walkthrough says the courier leaves at 8 PM and Malka appears at 10 PM.",
+  "Whether Malka still requires level 50 in EQL, and whether a high-faction [I need to see Stanos] replaces the pouch entirely.",
+  "Book of Souls location: checklist and short walkthrough give -60, +325; the dialogue walkthrough gives +178, -320.",
+  "Whether Renux always drops the Jagged Diamond Dagger (dialogue walkthrough) or only sometimes (checklist).",
+  "Whether Vilnius accepts the blades and robes without first being given Stanos' Pouch, and whether the rapier step is needed in EQL.",
+  "Solusek kobold king is the wiki's name; eqldb lists only 'a kobold king' in Nagafen's Lair, which may be the same mob.",
+  "Eldreth's faction requirement: indifferent per the walkthrough, dubious worked for one player.",
+  "Tani N`Mar's room assisting on a failed pickpocket rests on one unsigned wiki edit contradicting the original text."
+ ]
+}

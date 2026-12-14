@@ -1,0 +1,532 @@
+{
+ "name": "Kerasian Axe of Ire",
+ "published": true,
+ "series": "Berserker Epic",
+ "classes": [
+  "BER"
+ ],
+ "reward": [
+  "Kerasian Axe of Ire"
+ ],
+ "giver": "Keras McArik",
+ "zone": "Lake of Ill Omen",
+ "level": "46+",
+ "story": "Keras McArik, an old berserker in the Lake of Ill Omen, offers to teach you to master your rage through a series of trials, each marked by a medal you carry back to him. You will protect a restless spirit from a bloodbeast, duel a mirage of a berserker alone, help an ogre strategist kill a cunning beast, hunt down a blindly enraged imp, gather reagents for Keras's mirage, and survive a goblin madman's timed gauntlet. Finish them all and Keras hands you the axe he made himself.",
+ "parts": [
+  {
+   "title": "A Great Stride",
+   "story": "Convince Keras McArik you are ready to begin.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Keras McArik and agree to master the fires and take the great stride.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "say": [
+      "master the fires",
+      "great stride"
+     ],
+     "get": [
+      "Throwing Axe of the Spirit",
+      "Medal of Blood"
+     ],
+     "note": "He stands near -110, -3400, +235."
+    }
+   ]
+  },
+  {
+   "title": "Trial of Blood",
+   "story": "Protect the spirit Lingering Axefall from the beast that killed him and bring back its tooth.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Throwing Axe of the Spirit to Lingering Axefall.",
+     "npc": "Lingering Axefall",
+     "give": [
+      "Throwing Axe of the Spirit"
+     ],
+     "get": [
+      "Bore Axe of the Spirit x3"
+     ],
+     "note": "Near +65, +2490, +210; he does not answer hails. The bore axes are temporary."
+    },
+    {
+     "kind": "spawn",
+     "do": "Ask Lingering Axefall what he was sent to defeat, so the Impervious Bloodbeast appears to the north.",
+     "npc": "Lingering Axefall",
+     "say": [
+      "defeat"
+     ],
+     "note": "Axefall follows you like a pet. The beast spawns near +635, +2455, +260."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Impervious Bloodbeast, mostly by throwing the Bore Axes of the Spirit from range.",
+     "kill": [
+      "Impervious Bloodbeast"
+     ],
+     "note": "Hail Axefall for three more axes when you run out. The beast does not aggro or summon."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Bloodbeast Tooth.",
+     "get": [
+      "Bloodbeast Tooth"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Bloodbeast Tooth and the Medal of Blood.",
+     "npc": "Keras McArik",
+     "give": [
+      "Bloodbeast Tooth",
+      "Medal of Blood"
+     ],
+     "get": [
+      "McArik-Crafted Bandage x3",
+      "Medal of Mirages"
+     ],
+     "note": "The bandage has three charges of a Greater Healing effect; save it for the next trial."
+    }
+   ]
+  },
+  {
+   "title": "Trial of the Mirages",
+   "story": "Duel a magical mirage of a berserker, entirely alone.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Keras McArik you are ready for this challenge.",
+     "npc": "Keras McArik",
+     "say": [
+      "ready for this challenge"
+     ],
+     "get": [
+      "Sealed Note for Mardic"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Mardic Crimsonsteel in the Field of Bone.",
+     "zone": "The Field of Bone",
+     "npc": "Mardic Crimsonsteel",
+     "note": "Near +2115, +3625, -145."
+    },
+    {
+     "kind": "give",
+     "do": "Give Mardic the sealed note to be sent to a sealed training room.",
+     "npc": "Mardic Crimsonsteel",
+     "give": [
+      "Sealed Note for Mardic"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Berserker's Image one on one.",
+     "kill": [
+      "Berserker's Image"
+     ],
+     "note": "A Vah Shir berserker that cons dark blue at 46. Any help fails the trial. It pauses at set health marks so you can heal and bandage."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Axe of Lost Souls from the image.",
+     "get": [
+      "Axe of Lost Souls"
+     ]
+    },
+    {
+     "kind": "travel",
+     "do": "Say return to be sent back to Mardic.",
+     "say": [
+      "Return"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Mardic Crimsonsteel again.",
+     "npc": "Mardic Crimsonsteel",
+     "get": [
+      "Image Essence"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Image Essence and the Medal of Mirages.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "give": [
+      "Image Essence",
+      "Medal of Mirages"
+     ],
+     "get": [
+      "Medal of Strategy"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trial of Strategy",
+   "story": "Lead a group against Praklion of the Cauldron and return the axe it took from Treanik Ireblade.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Keras McArik you will strategize in battle.",
+     "npc": "Keras McArik",
+     "say": [
+      "strategize in battle"
+     ],
+     "get": [
+      "Note for Treanik"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Treanik Ireblade, then ask about how the beast fights and its sense of strategy.",
+     "zone": "Dagnor's Cauldron",
+     "npc": "Treanik Ireblade",
+     "give": [
+      "Note for Treanik"
+     ],
+     "say": [
+      "beast fights",
+      "sense of strategy"
+     ],
+     "note": "Near -1585, +210, +180; hailing her does little."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Praklion of the Cauldron.",
+     "kill": [
+      "Praklion of the Cauldron"
+     ],
+     "note": "Found near -525, -1400; Treanik warns of a long swim, so bring water breathing. It comes out to feed, usually at night, and uses spells as well as melee."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot Treanik's Tarnished Axe.",
+     "get": [
+      "Treanik's Tarnished Axe"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Return the axe to Treanik Ireblade.",
+     "npc": "Treanik Ireblade",
+     "give": [
+      "Treanik's Tarnished Axe"
+     ],
+     "get": [
+      "Bone Trinket"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Bone Trinket and the Medal of Strategy.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "give": [
+      "Bone Trinket",
+      "Medal of Strategy"
+     ],
+     "get": [
+      "Medal of Fervid Rage"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trial of Fervid Rage",
+   "story": "Find a creature whose rage burns out of control and take the essence inside it.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Keras McArik you are ready, and ask about those who never control the rage, facing one, and the enraged essence.",
+     "npc": "Keras McArik",
+     "say": [
+      "ready",
+      "never control the rage",
+      "face one",
+      "enraged essence"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill scarelings in the Plane of Fear until an Enraged Imp spawns.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "a scareling"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Kill the Enraged Imp to make the Ireblind Imp appear.",
+     "kill": [
+      "Enraged Imp"
+     ],
+     "note": "The Enraged Imp cons indifferent until attacked."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Ireblind Imp.",
+     "kill": [
+      "Ireblind Imp"
+     ],
+     "note": "Aggroes from across most of the zone and has a nasty area mez."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Burning Essence of Rage.",
+     "get": [
+      "Burning Essence of Rage"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Burning Essence of Rage and the Medal of Fervid Rage.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "give": [
+      "Burning Essence of Rage",
+      "Medal of Fervid Rage"
+     ],
+     "get": [
+      "Medal of Hunting"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trial of Hunting",
+   "story": "Collect three animal reagents and a gate potion so Keras can keep his mirage alive.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Keras McArik what you must do, and accept the bag he offers.",
+     "npc": "Keras McArik",
+     "say": [
+      "must do"
+     ],
+     "get": [
+      "McArik Reagent Bag"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Disease-Ridden Gorilla in the Emerald Jungle.",
+     "zone": "The Emerald Jungle",
+     "kill": [
+      "Disease-Ridden Gorilla"
+     ],
+     "note": "Its placeholder is one particular tottering ape that spawns around -1525, -90 and wanders. Pure melee, immune to snare, root and slow."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Decaying Liver.",
+     "get": [
+      "Decaying Liver"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Gnashing Kobold in the Stonebrunt Mountains.",
+     "zone": "The Stonebrunt Mountains",
+     "kill": [
+      "Gnashing Kobold"
+     ],
+     "note": "Placeholder is a kobold at a static spawn near +1885, +2340. Pure melee, immune to snare, root and slow."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Gnashing Kobold Paw.",
+     "get": [
+      "Gnashing Kobold Paw"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Reeking Skunk in Toxxulia Forest.",
+     "zone": "Toxxulia Forest",
+     "kill": [
+      "Reeking Skunk"
+     ],
+     "note": "Keras describes a spider's poison sac, but the item comes from this skunk."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Scent Gland.",
+     "get": [
+      "Scent Gland"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Make or buy a Gate Potion with Alchemy.",
+     "get": [
+      "Gate Potion"
+     ],
+     "note": "The wiki checklist names Philter of Major Translocation here instead."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the liver, paw, gland and potion in the McArik Reagent Bag.",
+     "give": [
+      "Decaying Liver",
+      "Gnashing Kobold Paw",
+      "Scent Gland",
+      "Gate Potion"
+     ],
+     "get": [
+      "Bag of Image Essence Dust"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Bag of Image Essence Dust and the Medal of Hunting.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "give": [
+      "Bag of Image Essence Dust",
+      "Medal of Hunting"
+     ],
+     "get": [
+      "Medal of Mastery"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trial of Mastery",
+   "story": "Pay a troll berserker to lead you to the Raving Goblinmaster in Warsliks Woods, survive his timed waves of goblins, then kill him.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Keras McArik about the next challenge and the next test.",
+     "npc": "Keras McArik",
+     "say": [
+      "next challenge",
+      "next test"
+     ]
+    },
+    {
+     "kind": "wait",
+     "do": "Wait for Lurking Hopeful to spawn just north of where the river splits.",
+     "zone": "The Warsliks Woods",
+     "npc": "Lurking Hopeful",
+     "note": "A troll near +175, +630, up from about 11 PM to 7 AM game time."
+    },
+    {
+     "kind": "give",
+     "do": "Hail Lurking Hopeful and pay her 1000 platinum.",
+     "npc": "Lurking Hopeful",
+     "note": "She despawns and the Raving Goblinmaster appears on the shore to the north, where the river widens between the cliffs."
+    },
+    {
+     "kind": "talk",
+     "do": "Buff the group, put on levitation, target the Raving Goblinmaster and tell him you are a berserker and ready.",
+     "npc": "Raving Goblinmaster",
+     "say": [
+      "I am a berserker and I am ready"
+     ],
+     "note": "He cons up to level 65 but does not attack yet. This trial needs a group."
+    },
+    {
+     "kind": "kill",
+     "do": "Follow him north and kill the first wave of goblins within 60 seconds.",
+     "kill": [
+      "a frantic goblin"
+     ],
+     "note": "Each wave has one minute; the goblins are highly magic resistant, so bring melee."
+    },
+    {
+     "kind": "kill",
+     "do": "Move north and kill the second wave within 60 seconds.",
+     "kill": [
+      "a frantic goblin"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Move north and kill the third wave within 60 seconds.",
+     "kill": [
+      "a frantic goblin"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Move north and kill the fourth wave, three larger goblins, within 60 seconds.",
+     "kill": [
+      "Ferocious Goblin"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Keep north along the left-hand wall to the Raving Goblinmaster and hail him to start the final fight.",
+     "npc": "Raving Goblinmaster"
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Raving Goblinmaster.",
+     "kill": [
+      "Raving Goblinmaster"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Loot Maniac's Garbled Tome.",
+     "get": [
+      "Maniac's Garbled Tome"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kerasian Axe of Ire",
+   "story": "Return to Keras a true berserker.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Keras McArik the Maniac's Garbled Tome and the Medal of Mastery.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Keras McArik",
+     "give": [
+      "Maniac's Garbled Tome",
+      "Medal of Mastery"
+     ],
+     "get": [
+      "Kerasian Axe of Ire"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The Berserker epic is EQL's own class epic; its trials cross Kunark (Lake of Ill Omen, Field of Bone, Emerald Jungle, Warsliks Woods), Odus, Faydwer and the Plane of Fear.",
+  "Before Rulers of Kunark launched on 8 Dec 2026 the wiki advised pre-looting Decaying Liver, Gnashing Kobold Paw, Scent Gland, Gate Potion and Burning Essence of Rage; it now says that is likely no longer needed.",
+  "The Trial of the Mirages must be fought alone; any outside help fails it. The Trial of Mastery needs a group.",
+  "Each trial ends by handing Keras its medal together with the trial's proof item."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Berserker Epic Quest",
+   "url": "https://eqlwiki.com/Berserker_Epic_Quest",
+   "revision": 202545,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": true,
+ "unverified": [
+  "The potion for the Bag of Image Essence Dust: the quest page says Gate Potion, the zone checklist says Philter of Major Translocation. Both are in eqldb.",
+  "The reagent container is called McArik Reagent Bag in the checklist and McArik Reagent Satchel in the walkthrough; neither is in eqldb.",
+  "Scent Gland is not in eqldb; eqldb does have Skunk Scent Gland, which may or may not be the same item.",
+  "Number of goblin waves: the walkthrough describes three waves of five frantic goblins plus one of three Ferocious Goblins; the checklist lists four waves without naming them.",
+  "Whether pre-looting the trial items still works, or is still needed, after the Kunark launch.",
+  "Exact keyword for Lingering Axefall's spawn and Keras's bag offer; the source shows only the question asked."
+ ]
+}

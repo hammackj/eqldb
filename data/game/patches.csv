@@ -1,0 +1,1553 @@
+label,date,previous,files_changed,files_added,files_removed,files_local,name,notes
+2026-07-28,2026-07-28,,0,0,0,0,EverQuest Legends Launch Day Patch - 7/28/2026,"General
+
+- Kerran is` now available as a player character race. Kerran primary race unlocks are achievable by exploring Kerra Isle.
+
+- The Troopers have removed the barricades in the New Sebilisian Expedition, allowing for adventurers to venture forth, and discover what lies beyond, and maybe figure out just what this place is....
+
+- Introducing Void-touched Potential, a new token that can be earned up to 3 times per week from raid activities through voidlings. A Void-Touched Potential can be merged like motes to increase an item or spell's rank by +1.
+
+- Auto attack will no longer persist if your target's death causes their owned pet to subsequentially despawn.
+
+- Fixed NPC spell casting logic so that it respects spell reuse and recovery times and prioritizes damage over harmful spells.
+
+- Stunned players now receive a short-term immunity from additional stuns that lasts beyond the duration of the current stun. This will prevent chain stunning. However players beware, NPCs also learned the basics of this skill.
+
+- Loss of player control spells (such as NPC charm) are now capped to 30 seconds duration.
+
+- Improved casting behavior of multi-class bards to better prevent stuck-states between songs and casting spells.
+
+AAs / Skills / Disciplines
+
+- Added the Unbound Alacrity AA, a new autogranted class AA for Monk Gives a passive 3/6/10% increase in your current and maximum haste value.
+
+- Added the Unbound Life AA, a new autogranted class AA for Paladin Gives a passive 2/4/6% increase to your direct healing spells.
+
+- Added the Unbound Ferocity AA, a new autogranted class AA for Beastlord Gives a passive 3/6/9% chance for your pet to flurry.
+
+- Added the Unbound Versatility AA, a new autogranted class AA for Bard Gives a passive 5/10/15% chance for you to continue casting through a stun.
+
+- Added the Unbound Drain AA, a new autogranted class AA for Shadow Knight Gives a passive 2/4/6% increase in damage for lifetap spells.
+
+- Added the Unbound Lethality AA, a new autogranted class AA for Rogue Gives a passive 10/15/20% bonus to the duration of all poisons. Additionally lowers the resist value of all poisons by 25/50/75.
+
+- Added the Tricksters Misdirection AA, a new class AA for Enchanters. When used, the AA applies a buff with a 1 minute duration. That buff is a defensive proc with 1 charge, and a 100% trigger chance. When triggered, a simulacrum of the player is summoned, and the player is teleported backwards, out of harms way. The simulacrum spawns with all of the players aggro from the target, and then the players aggro is reduced drastically. The simulacrum will live for up to 15 seconds.
+
+- Ranks 9 and 10 of Harm Touch will now add a Damage Over Time effect to their target.
+
+- The Leech Touch AA is now a passive ability. Once purchased, it gives Harm Touch a permanent, passive lifetap component to both instant and damage over time components.
+
+- Flesh To Bone will now create NODROP Bone Chips, that can still be used for summoning spells.
+
+- Activating skills Cleave or Frenzy will reduce the cooldown time of the Rampage AA
+
+- The Improved Bash AA can now utilize the best item (weapon or shield) from the primary, secondary, or Any slots. If no valid item is in any of those slots, it will still activate for minimal damage but with the interrupt potential.
+
+- Quickbuff now excludes lull / pacify spells.
+
+- Alternate Ability Timers should no longer have collisions, such as Cannibalize triggering Harm Touch or vice-versa.
+
+Audio
+
+- Frogloks now use Classic appropriate sounds!
+
+Gameplay
+
+- Removed placeholders from and lowered maximum respawn times in several dungeons:
+The Hole
+Nagafen's Lair
+Lower Guk
+Lair of the Splitpaw
+The Warrens
+Castle Mistmoore
+More dungeon treatments will take place over time.
+
+- Rare monsters in Crushbone flagged as rare monsters
+
+- Crushbone's Orc Scoutsman and Orc Warden respawn timers substantially reduced
+
+- Chokehold in Crushbone is now susceptible to melee attacks.
+
+- Reduced the kicking vigor of low level NPC monks.
+
+- Players will no longer receive motes while at the class lock cap.
+
+- Motes will no longer drop for players unless they were eligible to gain exp from the kill.
+
+- All races are now eligible to equip items, such as for charm pets.
+
+- One of the bees in Plane of Sky should no longer become a murder bee upon being charmed.
+
+- Guild Masters should no longer point new characters towards NPC that don't exist, to complete quests that don't exist.
+
+Instances
+
+- All methods of quitting an instance will now also cause you to leave that zone.
+
+- Killing a raid boss while you have a loot lockout will now give one guaranteed drop from that boss’s unique treasure tables, along with possible drops from its standard loot pool.
+
+Items
+
+- Shield of the Immaculate now requires being equipped to use the activated effect, and has a 6 second recast time.
+
+- Headsplitter Axe no longer sillily usable by Monks, Rogues, or Beastlords.
+
+- Slave Trammels now properly reflect being leg irons.
+
+- Spiky Splintmail now has a worn graphic and its clicky has been shifted to Bramblecoat
+
+- Ornamentation slots added to new model-visible items from Crushbone
+
+- Several Crushbone items have received worn graphics.
+
+- Rib-bone Stiletto graphics have been updated.
+
+Spells
+
+- Improved Beastlord Warder mana regeneration values.
+
+- Pets can now be summoned with a permanent illusion using illusion items in activated item storage.
+
+- Upgraded pet spell level base damage bonus now applies to some pet skill attacks and will more reliably increase base melee damage.
+
+- The Shaman spells Tortoises Healing, Slugs Healing, and Snails Healing are now all tied to the correct spell scroll.
+
+- Familiars will no longer show pet statistics.
+
+Tradeskills
+
+- Disabled the remaining throwable Concoctions made by Alchemy.
+
+UI
+
+- UI Scaling and text filtering have been added to options window. Text filtering can change the way text appears on screen making it sharper or a little more blurry depending on the setting you prefer. Scaling options are 1, 2, 3 ,4 ,5
+
+- Updated the Help options in game to remove incorrect information and remove the out of date tips.
+
+- Tinted the pet inventory slot border red if you have an active pet and the item is not equip-able due to class or level.
+
+- Windows size is no longer saved if the window is in the minimized state allowing you to restore properly on next game open.
+
+- Auto Add Hater Targets has been changed to Auto Add Hate Targets.
+
+Kerra Isle
+
+Kerra Isle has been redesigned as a home for new Kerran characters in Norrath. Visitors to the Isle will find Guildmasters, Spell Merchants, a Banker, Constructed Potential, an Adventuring Supplies merchant, and a number of friendly felines with quests to complete!
+
+Newly created Kerran characters will receive a ""note"" item that can be traded directly to their Guild Master for a small amount of experience and faction. Don't forget to hail your Guild Master afterwards, as they will provide an important task for an achievement on the Isle
+
+Quests on Kerra Isle have been altered to take place on the continent of Odus, including Kerra Isle itself as well as Toxxulia Forest Some familiar quest rewards have been updated to fit the level range of the new area and the design of EverQuest Legends
+
+These quests are also built using the ""Task"" system for easy tracking of your progress. You can always press [Alt+Q] (default) to open the Quest Journal where you can check how your quests are going
+
+Non-Kerran visitors to the region should also consider hailing a Guild Master to receive the task for the achievement (because they just might decide they'd like to try the cat lifestyle in a future loadout)"
+2026-07-29,2026-07-29,,0,0,0,0,EverQuest Legends Launch Day Patch - 7/29/2026,"General
+
+- Buff charge counters should be properly displayed (e.g., ""17"" will be displayed instead of ""1"").
+
+- Original Kerra Isle music should play more frequently.
+
+- Original Plane of Sky music should play more frequently.
+
+- Loot drops will correspond to the difficulty tier you’re in, plus a diminishing chance to roll higher tiers. For example, in D1, you will roll +1 or higher. In D4, you will roll +4 or higher.
+
+- Implemented improved backend stability for instances."
+2026-08-04,2026-08-04,,0,0,0,0,EverQuest Legends Update - 2026/8/4,"General
+
+- Buff charge counters should be properly displayed (e.g., ""17"" will be displayed instead of ""1"").
+
+- Fixed an issue that was causing instances to close prematurely.
+
+- Fixed an issue where changing loadout to Kerran for the first time resulted in no textures being displayed.
+
+- Fixed an issue that prevented Armor Ornamentations from being inserted into certain item types, such as chain arms on monk arms, or robes on chestplates.
+
+- Updated the grave marker for Aradune in East Karana.
+
+- Fixed an issue preventing autoinventory from working in certain circumstances.
+
+Alternate Advancement
+
+- Using Harm Touch IX will no longer unintentionally damage the player.
+
+- The Full Potential AA should now remain effective after swapping to a loadout that is not level 50.
+
+Gameplay
+
+- The inhabitants of Kerra Isle will now consider players slaying Erudites favorably. They will also celebrate in the slaying of local kobolds in the Warrens.
+
+- Shanis MacDarren should no longer tell new Barbarian Berserkers to talk to Haladorf.
+
+- Fixed a bug where cleave wasn't working with 1HB weapons.
+
+- Kerran Beastlords should now be using the proper summoned Tiger model.
+
+- Guild Masters in the New Sebilisian Expedition should now train all of the appropriate skills.
+
+- The Froglok Monk Guildmaster in the Rathe Mountains will now properly train Monk skills such as Feign Death and Mend.
+
+- The orc appentice in Crushbone has finished his training, and become a fullblown apprentice!
+
+- Some misbehaving quest NPCs in Kerra Isle can no longer be inadvertently lured into combat
+
+- It is now possible to read a specific ""note"" type item used in a Kerra Isle quest by right-clicking on it.
+
+- Upper Guk will no longer have placeholders for named creatures, such as the froglok gaz squire and the froglok shin lord.
+
+- The Ishva Mal will no longer proc Harm Touch.
+
+- The Gloomwater Arrow will now drop one at a time in Kedge.
+
+Spells
+
+- Damage spells that have a stun component should now properly apply the stun (subject to stun immunities from recent stuns)
+
+- The Shaman spells Tortoises Healing, and Slugs Healing, have had their prices adjusted to be in the correct order.
+
+- Necromancer NPCs and pets should no longer cast Dark Empathy, Shadow Compact, Corporeal Empathy, or Pact of Shadow."
+2026-08-18-post-patch,2026-08-18,2026-08-16-pre-patch,10,0,8,0,EverQuest Legends Update - 2026/8/18,"UPDATE NOTIFICATION: Servers will come down on Tuesday, August 18th, 2026, 06:00 AM PDT. Estimated downtime is 3 hours.
+
+Mistmoore Castle Revamped
+
+- Mistmoore Castle has received a major upgrade!
+
+- In addition to named NPCs being guaranteed spawns, they now all have a guaranteed loot drop of a common or rare item with stat bonuses. While some of these items are familiar to explorers of the castle in years past, many are brand new. Some include exciting new effects ready for you to enjoy as they are or turn into exaltations.
+
+- All named enemies in the zone have now also been designated as rare creatures, vastly increasing their chances of dropping motes of potential.
+
+- Additionally, the residents of the main castle are now somewhat less aggressive and will not react to your presence from extreme ranges... during the daytime. Exploring the castle at night, however, will still be a harrowing affair once the castle denizens have shown their true forms.
+
+Fractional UI Scaling & Cursor Scaling
+
+- The UI Scaling system now supports fractional UI scaling in .25 increments, ranging from 0.75x to 4.00x.
+
+- The Cursor now has its own scaling factor in the in-game Options (O).
+
+- A toggle now exists in the in-game Options (O) to use the Operating System cursor, rather than the in-game cursor.
+
+Group Experience Bonus
+
+- Grouping will now give a small experience bonus as intended.
+
+Gameplay
+
+- Increased the melee combat potential of Beastlord Warders substantially.
+
+- Fixed an issue where raid invites would fail in certain circumstances.
+
+- Non-attackable NPCs can no longer multiclass.
+
+- Address an issue where NPC corpses could continue walking even after they have died.
+
+- Restored the original, Classic two-handed blunt animations to the game.
+
+- You will no longer gain skillups from skills you haven't used when riposting.
+
+- Creatures in the Plane of Fear and beyond should no longer fear or charm you so hard that you're unable to approach the game again for 24 hours.
+
+- Fix for players getting charmed, and then shrunk by the pet scaling option in game.
+
+- Addressed an issue where NPCs would continue attacking each other after charm fades.
+
+- Fixed a bug where cleave wasn't working with 1HB weapons.
+
+- Updated the messages that appear while being stunned to clarify that you are now immune and that you are currently immune on subsequent hits.
+
+- Fixed an issue where zone-specific music tracks would skip over music tracks if environmental sounds were disabled.
+
+- Fixed an issue where music would need to completely come to a stop before being able to resume the same track. The same track will now be able to resume the same sequence without having to fully have the track come to a stop.
+
+Spells & AAs
+
+- Targeted area effect lull spells, such as Harmony, can now take effect on NPCs you have not engaged in combat.
+
+- Mounts that are obtained from AAs will now only grant the Mount speed when you are a valid class for using that AA.
+
+- Fixed an issue where a long (5-10 sec) recovery cooldown would fire if you used the Stop Action keybind with a Bard as one of your classes.
+
+- Fixed an issue where range checks on contact procs like Vampiric Embrace would not work properly on NPCs with large hit boxes.
+
+- The Lifespike spell has been moved from level 8 to level 5 for Shadowknights.
+
+- A new lifetap spell, Lifebite, has been added at level 10 for Shadowknights, and level 8 for Necromancers. This new spell has been added to the autogrant list for both classes, and to the appropriate spell vendors.
+
+Zones & Population
+
+- The Wasps/Bees of Plane of Sky have seen had their stingers filed down while charmed.
+
+- The Wasp/Bee in Plane of Sky known as 'Murderbee' should be a bit easier to exterminate in solo instances.
+
+- Shimmering Meteors have also had their damage tuned downwards while charmed.
+
+- Snow no longer overwrites the zone's precipitation type, preventing rain from falling. Praise Karana.
+
+- Rain is no longer too small to see.
+
+- Many wild animals should now be friendly towards Kerran, similar to how they react to Rangers & Druids.
+
+- Monsters should no longer try to patrol through walls in Runnyeye.
+
+- Seplawishinl Bladeblight in the Ocean of Tears now has a considerably shorter respawn timer.
+
+- Fixed an issue where high level named monsters in Kedge Keep were taking an excessively long time to respawn.
+
+- Non-raid boss NPCs are now restricted from casting charm if they already have a pet.
+
+Quests
+
+- The Soldier's Brooch quest in Rathe Mountains will now allow the player to choose their reward.
+
+- Updated the Torrid Corruptor final turn-in to properly grant the quest completion title to some players that do not meet the 'lore' requirements of the quest.
+
+- Players are now given the corresponding Potential of the Void task when they enter a raid instance.
+
+- Upon entering a raid instance, all other Potential of the Void tasks are removed from the task list.
+
+Items
+
+- Corrected an issue that allowed Player Illusions to be used as Pet Illusions.
+
+- As a result of this change, we have added a Conversion button to Guise of the Deceiver and Amulet of Necropotence that allows these items to be turned into a Pet Illusion version.
+
+- Bloodmoon now has the Focus Effect Improved Vampirism III.
+
+- Fixed an issue preventing Armor Ornamentation Tokens from working when created from Cloth armor.
+
+- Copper Band now has +1 AC.
+
+- The Unholy Steed, Holy Steed, Abyssal Steed, and Valiant Steed AAs will now summon bridles, which can be used to summon the mount, instead of directly summoning the mount.
+
+- Fix an issue where various item animations (such as whips and bows) were not animating on attack.
+
+- Player pets are now prevented from equipping secondary-only items when they utilize a two-hander in their primary hand.
+
+UI
+
+- The search feature for spell inside the actions window has had its data expanded to be able to search many more fields.
+
+- Added UI Scaling to the server selection screen.
+
+- Fix an observed issue with spacing and scaling.
+
+- Fix an observed issue where windows would not keep relative position and not keep on screen when resizing or rescaling.
+
+- Adjusted inventory AC and weight labels to not include erroneous spacing.
+
+- Scaling now applies before character select so that the loading screen also scales properly.
+
+- Fixed a Layout calculation bug that was causing the Actions window to produce graphical artifacts when shrinking the window vertically.
+
+- On fresh installations of EverQuest Legends, a value for UI Scaling is now automatically detected and used.
+
+- Changed UI Font Scaling to use dynamic re-rasterization.
+
+- The map window should now be more compatible with UI Scaling.
+
+- All context menus will now be fully kept on screen. This includes the spell list when you right click an empty gem.
+
+- The Personal Instance window now properly shows respawning/non-respawning selections correctly.
+
+- Fixed a display issue with the item inspection window that occurs after viewing an item that is convertible, such as the Gnoll Slayer item.
+
+- A batch of new maps have arrived for the Maps window.
+
+- Fixed a bug causing the Control Option 'momentary duck toggle' to not load its saved state.
+
+- Added a new Options toggle in Interface->general to use the Actions/Spells window instead of the spellbook for the ""Open Spellbook"" keybind, and the Book Button on your spell bar.
+
+- Added a button in the Spellbook to open the actions window to the Spells tab. Added that same toggle option from Options in the Spellbook for visibility."
+2026-08-25-post-patch,2026-08-25,2026-08-25-pre-patch,10,0,0,0,EverQuest Legends Update - 2026/8/25,"UPDATE NOTIFICATION: Servers will come down on Tuesday, August 25th, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+The Estate of Unrest Revamp
+
+- Added new items to most rare creatures within the zone.
+
+- Improved some existing items within the zone.
+
+- Undead monsters commonly seen on the first floor of the estate interior now occasionally drop Fine Steel weaponry.
+
+- Rare monsters are now guaranteed to spawn with no placeholders.
+
+- Several additional monsters recognizable as named are now flagged as rare creatures, and will benefit from increased mote drop rates.
+
+Solusek's Eye
+
+- Rare creatures in Solusek's Eye are now guaranteed spawns with no placeholders.
+
+- Several additional monsters recognizable as named are now flagged as rare creatures, and will benefit from increased mote drop rates.
+
+Gameplay
+
+- Decreased the amount of hitpoints that raid bosses have in multiplayer play within raid (voidling) zones.
+
+- Fixed an issue where receiving an instance charge reset the timer to 1 hour when it should have been a remainder.
+
+- Pets will no longer have their own faction and will no longer have their own aggro range.
+
+Zones & Population
+
+- Killing Pickclaw Goblins will now raise faction with Priests of Mischief.
+
+- NPC pets should no longer be capable of summoning a pet.
+
+Quests
+
+[EDIT: We had to revert the following through two hotfixes on 08-25-2026. Please stay tuned for further updates.]
+
+- Experience, faction, coin, items, and stats are now bulk calculated.
+
+Bulk quest item and coin turn-ins now pre-calculate results and display clearly in chat (max 4 'chat' blocks). Bulk quest turn-ins prevent FPS drops and resolve instantly. Coin quest NPCs now accept bulk quest turn-ins and will refund overage in the highest denomination.
+
+- Quest NPCs will now accept coin in any denomination.
+
+- Receiving multiple item rewards will display how many rewards you received.
+
+Items
+
+- Increased the runspeed of the Bristly Boar Reins by one speed tier.
+
+- Players who have acquired the Torrid Corruptor can now retroactively grant themselves the quest title by right-clicking the item while it is equipped. Title may require zoning before it propagates.
+
+- Increased the AC value of armor drops from Warlord Skarlon.
+
+- Added endurance to the Verishe Mal Greataxe.
+
+- Corrected tint on the Dark Mail items from Najena.
+
+AAs
+
+- Fixed an issue where Full Potential would not be granted in some cases. Affected players can swap loadouts once to receive this AA if they are missing the AA and their highest loadout is level 50.
+
+- Added a new Beastlord AA Ability: Strike As One. This passive AA can be trained at level 35 or above for a cost of 6 AA points.
+
+Once trained, the Beastlord will have a chance on hit to proc the Strike As One buff, granting their Warder a 30% increased flurry chance for 12 seconds.
+
+Spells
+
+- Pets can now gain benefits from pet proc spell upgrades (damage, resists).
+
+- Fixed an issue where summoning a familiar was interfering with pets properly re-leveling to their upgraded state after zoning.
+
+- Fixed F1 (Target myself) targeting to always select the pet if both a pet and familiar are present.
+
+- Added preview of updated spell effects when motes are added to the merge slot in the spell display window.
+
+- Fixed a bug that can cause erratic spell cooldowns for instant-cast spells.
+
+UI
+
+- Fixed a bug where the instance menu could become unresponsive when editing keybinds.
+
+- Right-clicking on the spell gem in the actions window will now operate the same as right clicking else where in the list. Added an upgrade hint to the description section.
+
+- Added the next charge time to the instance menu.
+
+- Prevented tooltips from going off-screen while using window scaling.
+
+- Fixed map centering when using scaling options.
+
+- Fixed UI window scaling issues in modern UI where ""keep on screen"" settings were not being properly applied on full UI reload.
+
+- Fixed UI reloading when not using ""keep my settings.""
+
+- Fixed quantity drawing on the tradeskill window.
+
+- Increased the maximum draw range of nameplate scaling in Options.
+
+- Removed nameplate fonts from UI scaling to maintain readability.
+
+- Resolved an issue with fonts that was contributing to issues with line breaks occuring too soon.
+
+- Added modern input fields to the Social Hotkeys edit window (cut, copy, paste, cursor movement without shift, etc).
+
+- Added 2 new nameplate options for aggro indicators:
+Mode 1 - Aggro mode. Nameplates will now have an outline and pulse their outline shadow in if the NPC has you targeted. This also applies a red, pulsing 'lasso' on the Extended Target window.
+Mode 2 - No-aggro mode. Applies the same styles, but only when the NPC is targeting a member of your group, or a group member's pet."
+2026-08-25-post-patch-2,2026-08-25,2026-08-25-pre-patch-2,5,0,0,0,,
+2026-09-01-post-patch,2026-09-01,2026-09-01-pre-patch,10,0,0,0,EverQuest Legends Update - 09/01/2026,"UPDATE NOTIFICATION: Servers will come down on Tuesday, Sept 1, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+Plane of Sky Changes
+
+- Players can now receive bonus quest loot drops in the Plane of Sky for the classes in their current loadout. The drops will go into your Personal Loot pool and are affected by your loot filters such as auto-store and auto-destroy.
+
+- These bonus drops extend to all enemies that drop items used in Plane of Sky class quests except for the lettered ""Wind Rune"" items. That means main bosses, Efreeti, and even regular enemies that are needed for specific drops like many of the enemies on Islands 6 and 7.
+
+- The bonus drops are not guaranteed but there are separate chances for all of the classes in your loadout - meaning that on occasion you can have three additional items added to your personal loot for a single kill!
+
+Loadout Improvements
+
+- You can now change your gender as part of configuring a loadout.
+
+- Your currently selected face and eyes now save and can be stored as part of Loadouts.
+
+General
+
+- Levitation spells have had their descent rate adjusted to be consistent when slowly floating down.
+
+Achievements
+
+- Kerran now count for the ""Not a Kerran the World!"" Achievement.
+- Various Achievements are now marked optional that are not completable in the current expansion.
+- The achievements relating to zones Freeport Sewers, Jaggedpine Forest, Caverns of Exile, and Nedaria's Landing are no longer active as they are inaccessible.
+- The achievement Hunter of Toxxulia Forest is no longer active as it no longer has any valid targets.
+
+AAs
+
+- Full Potential will now autogrant at level 50. If you previously did not receive this AA, swap to any level 50 Loadout and zone.
+- The Valiant Steed and Abyssal Steed AA abilities have been removed and the points refunded to all players who had these abilities.
+Existing Valiant Steed and Abyssal Steed items have been converted into Holy Steed and Unholy Steed items, respectively.
+
+Zones & Population
+
+- Fixed an issue where 3 NPCs in North Ro were flagged as named, despite the fact that they are obviously just Troopers.
+- Malloy the Songbird in West Freeport no longer is tagged as a rare creature.
+- Clockwork XIVB in Akanon should no longer show up as a humanoid.
+
+Items
+
+- Enchanted Fine Steel Morning Star is now usable by Beastlords
+- Added a missing ornamentation socket to Ancient Spurned Waistcoat.
+- The various Brooch rewards from the Rathe Mountains Froglok quest lines no longer have a level requirement.
+
+Spells
+
+- Improved spell stacking to prevent detrimental spells overwriting beneficial buffs when they impact, such as Hastes vs Slows, Movement Speed Buffs vs Snares, and Heal-Over-Time vs Damage-Over-Time spells. In addition, detrimental spells will no longer strip beneficial spells from players when they contain the same effect type.
+- Dispel spells are treated as detrimental for targeting in Spellblade procs.
+
+Stances & Invocations
+
+The SpellBlade Invocation has been updated to work within a 2 second margin.
+e.g. If a spell's cast time is 4 seconds and its re-use time is 6 seconds, this is a valid spell for SpellBlade.
+
+UI
+
+- Fixed an issue where some checkboxes and labels were word wrapping too soon when using fractional scaling.
+- Right clicking on the spell gem in the actions window will now operate the same as right clicking else where in the list. Added an upgrade hint to the description section.
+- Added a toggle to smooth out camera motion while in first person mode.
+- Fixed an issue where an improper message would appear when trying to leave an instance in combat."
+2026-09-02-post-patch,2026-09-02,2026-09-02-pre-patch,4,0,0,0,Hotfix 09/02/2026,
+2026-09-09-post-patch,2026-09-09,2026-09-09-pre-patch,34,0,0,0,EverQuest Legends Update - 09/09/2026,"UPDATE NOTIFICATION: Servers will come down on Wednesday, Sept 9, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+Dungeon Crawls
+
+Non-Respawning Zones are now known as Dungeon Crawls!
+
+- Dungeon Crawls are active in indoor Dungeons. They function similarly to the old Non-Respawning Zones, but with special rewards for clearing the Dungeon Crawl.
+
+- To finish, slay every rare creature and enough of the zone's original population. Nothing you kill will respawn naturally.
+
+- You'll earn motes and experience upon completion, and anything you killed may add its loot and coin to the Bonus Chest on completion.
+
+- The easier the zone is for you, the smaller the payout.
+
+- Finish the Dungeon Crawl, and you get your instance charge back.
+
+- Rare creatures will appear on your map while in a Dungeon Crawl.
+
+Alternate Advancement (AAs)
+
+- Spell Casting Subtlety, Symphonic Aura, and Reaching Notes are now toggleable without the rank of the AA changing.
+
+- The 'Disabled' Ranks of AAs have been removed, and 'Enabled' removed from the names of the AAs.
+
+- There should be no change in the amount of AAs spent or assigned.
+
+- When these AAs are purchased, and a hotkey is created, the player may press the hotkey to enable the AA, which will be indicated by a green ring around the hotkey. Pressing the button again will disable the ability.
+
+- Fixed a bug where Blood Rune's cap was 5/8/10 instead of 5%/8%/10% of player's maximum HP.
+
+- Symphonic Aura now suppresses spell instrument animations and sounds.
+NOTE: Spell particle effects remain controlled by the existing Beneficial Songs option.
+
+Achievements
+
+- The ""You're Faunny!"" and ""It's Plane to See"" achievements should now be properly labeled as optional.
+
+Gameplay
+
+- Fixed the running animation acting strange when using instruments or attacking.
+
+- Bosses in the Plane of Sky are now all flagged as rare creatures.
+
+- Fixed an issue that made pets not able to proc AOE spells.
+
+- The levitation fall rate has been normalized for smoother falling experiences.
+
+Items
+
+- Spider Silk Cap can now once again be upgraded.
+
+Spells
+
+- Further prevented detrimental spells from stripping beneficial spells when their effects collide.
+
+UI
+
+- Fixed an erroneous string when attempting to leave an instance while in combat.
+
+- Added a message about the failure to earn an instance recharge if a dungeon crawl is too easy.
+
+- The non-existent zone line from Mistmoore Castle to The Bloodfalls no longer appears in the Find window."
+2026-09-15-post-patch,2026-09-15,2026-09-09-post-patch,11,5,0,0,EverQuest Legends Update - 09/15/2026,"UPDATE NOTIFICATION: Servers will come down on Tueesday, Sept 15, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+AA (Alternate Advancement)
+
+- The ""Quick Buff"" Alternate Ability Timer will now reset upon player death.
+
+- Weapon Procs that normally work with the AA 'Symphonic Aura' will no longer be prevented from firing while Symphonic Aura is active.
+
+- Symphonic Aura spell sounds should now be silenced while grouped, not just while solo.
+
+- The AA ""Master of All"" is now one rank, with a cost of 10 AAs. The one rank allows you to increase all of your specialization skills beyond the limit.
+NOTE: Those who have previously had ranks beyond Rank 1 in this spell have been refunded the cost of those AAs.
+
+Achievements
+
+- ""I'm Boared"", ""Herbicide"" and ""Living Stone, I presume?"" are now marked as optional achievements for completing the meta achievement ""Highly Decorated.""
+
+- Guild Halls, Housing, and Special Events are now marked as optional achievements for completing the meta achievement ""Norrathian Explorer"".
+
+Items
+
+- The description of the spell effect of Greater Potion of Antibody (Aura of Antibody) now reports that it increases Charisma as well as Disease Resistance.
+
+Gameplay
+
+- Player pets now respect lore equipped restrictions when transferring items from the player pet inventory.
+
+- Fixed an issue where group members while charmed or feared may not receive loot.
+
+UI
+
+- Spell upgrade suffixes will now also appear correctly in chat for status updates such as interrupts, fizzles, missed notes, wore-off, and damage.
+
+- The Magician AA Ability Turn Summoned should no longer show unobtainable ranks.
+
+- Maps have been added for the Plane of Hate, The Hole, Rathe Mountains, and Runnyeye."
+2026-09-22-post-patch,2026-09-22,2026-09-15-post-patch,33,12,0,0,EverQuest Legends Update - 09/22/2026,"UPDATE NOTIFICATION: Servers will come down on Tuesday, Sept 22, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+General
+
+- Falling damage and knockback effects are no longer affected by the game's performance on your machine.
+
+- Knockbacks are now capped on damage for pressure based on the distance that could actually have been traveled, and falls are now capped at a reasonably high amount of damage.
+
+Melee Combat Improvements
+
+- The formula for strategy skill was modified, and the endurance reduction curve is now less rough. Endurance costs are much lower at lower levels compared to before, and they are slightly lower by level 50.
+
+- Modified Offensive, Ranged and Striker Stance endurance costs. They now use the endurance costs before all item upgrades.
+
+- Added accuracy bonuses to upgraded weapons. This is additive with Stance Bonuses. Both melee and ranged weapons gain additional accuracy bonus.
+
+- Backstab damage on items now scales with weapon upgrades.
+
+AAs
+
+- Added a new AA, Widened Perception, that increases the amount of loadouts available to your character by 1.
+
+- A new toggleable AA called 'Point Blank Fire' has been added for Rangers, Rogues, Monks and Berserkers.
+
+- The new, auto-granted Point Blank Fire AA ( Rangers, Monks, Rogues, Berserkers) provides always-active passive benefits (no minimum ranged distance & grants the ability to double and triple attack ranged attacks). This ability can also be toggled on to always prioritize ranged attacks over melee attacks when autoattack is activated.
+
+- The Weapon Mastery of the Scout AA has had it's damage percentages lowered to 20/40/60%.
+
+Stances
+
+- Ranged Stance has been revamped. Ranged Stance will now parallel Offensive Stance:
+
+- ""Outgoing ranged damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.""
+
+Spells
+
+- Cancel magic will now dispel detrimental buffs on allies and beneficial buffs on hostiles.
+
+- If a hostile cast (PC/pet on NPC or NPC on PC/pet), then only strip beneficial buffs
+
+- If a friendly cast (PC/pet on PC/pet ), then only strip detrimental buffs.
+
+- If NPC on NPC or any information can't be found, use legacy strip first buff logic.
+
+- This does not impact the behavior of cures for buffs not removable by cancel magic.
+
+- The spells Alter Plane: Hate and Alter Plane: Sky now benefit from the reagent cost reduction granted by spell ranks. At rank 10, it is not required for the player to possess the reagent at all.
+
+- Heart Harpies in the Plane of Sky will proc their AoE mesmerization much less frequently.
+
+Loadouts
+
+- Swapping Loadouts with an item equipped that is not Keyring Compatible (ie; stackables like Fishing Grubs) will now send the item into the Inventory.
+
+Achievements
+
+- The achievement ""Drawing Life from a Stone"" is now marked as optional for the achievement ""Highly Decorated.""
+
+Zone Population
+
+- Hand of the Maestro will no longer spawn in non-raid Plane of Hate.
+
+- The following NPCs are no longer required for Dungeon Crawls.
+
+- Crushbone:
+
+- Ambassador D`Vinn
+
+- Retlon Brenclog
+
+- Befallen:
+
+- Boondin Babbinsbort
+
+-
+
+- Castle Mistmoore:
+
+- Ssynthi
+
+- Plane of Hate:
+
+- Corrupter of Life
+
+- Najena:
+
+- Linara Parlone
+
+- Splitpaw:
+
+- Brother Hayle
+
+- Brother Gruff
+
+- Kedge Keep:
+
+- Auraline
+
+- The Warrens:
+
+- Aderius Rhenar"
+2026-09-24,2026-09-24,,0,0,0,0,EverQuest Legends Hotfix - 09/24/2026,"UPDATE NOTIFICATION: Servers will come down on Thursday, Sept 24, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+General
+
+- Fixed an issue where flying creatures in the Plane of Sky could aggro erroneously.
+
+- Fixed an issue where the toggled portion of Point Blank Fire would impact melee auto attacks upon swapping to a Loadout that is unable to utilize Point Blank Fire.
+
+- Thornstinger is now Secondary equippable."
+2026-09-25-post-patch,2026-09-25,2026-09-22-post-patch,5,1,0,0,EverQuest Legends Hotfix - 09/24/2026,"UPDATE NOTIFICATION: Servers will come down on Thursday, Sept 24, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+General
+
+- Fixed an issue where flying creatures in the Plane of Sky could aggro erroneously.
+
+- Fixed an issue where the toggled portion of Point Blank Fire would impact melee auto attacks upon swapping to a Loadout that is unable to utilize Point Blank Fire.
+
+- Thornstinger is now Secondary equippable."
+2026-09-29,2026-09-29,,0,0,0,0,EverQuest Legends Update - 09/29/2026,"UPDATE NOTIFICATION: Servers will come down on Tuesday, Sept 29, 2026, 06:00 AM PDT.
+Estimated downtime is 3 hours.
+
+General
+
+- Fixed an issue where Languages were not set on character creation correctly for Half Elves.
+
+- Common Tongue for Iksars, Ogres and Trolls now defaults to 100.
+Existing characters have been updated to this value."
+2026-10-13,2026-10-13,,0,0,0,0,EverQuest Legends Update - 10/13/2026,"General
+
+- Fixed an issue where attempting to save Barbarian face customizations would fail.
+
+Raid Resuming
+
+- Each boss in a raid with a lockout timer is now a checkpoint and once killed. Any spawn point tied to this boss's timer will not spawn when you resume the raid. While this is not particularly useful in today's content, this will be useful in later content.
+
+- The replay timer requirement for joining a group member's raid has also been removed. However, you will not receive loot from bosses if you have already killed that boss today.
+
+NOTE: If a player joins another player's resumed raid and has a boss you shouldn't get loot on yet due to lockouts you will be able to kill the boss but will receive no loot for that boss. You will receive the same total possible loot per day/week as before, but there are now more options to assist your friends. AAs
+
+- Widened Perceptions now works correctly after you switch to a low-level loadout.
+
+- Unbound Cascade now adds to your base critical damage. Before this fix, it actually lowered your crit damage.
+
+Pets
+
+- Pets with equipped items now use new and improved damage and delay calculations. When picking a pet weapon, its ratio now matters much more than its base damage.
+
+- Player pet damage no longer applies weapon damage bonus to items that no longer exist.
+
+- Increased the level cap for upgraded player pets from player level - 1 to player level.
+
+Achievements
+
+- The Kobold-slaying achievement now names the continent of Odus instead of Gloomingdeep.
+
+Spells
+
+- Magical Monologue no longer appears in the Bard song list."
+2026-10-22-post-patch,2026-10-22,2026-09-25-post-patch,77,22,0,0,EverQuest Legends Update - 10/22/2026,"General
+
+- Vlad Sterovich at the Lake Nerius Trading Center needs a few ingredients for a 'healing potion'. His idea of healing, of course, is soothing the soul with the macabre.
+
+- The Petamorph Wand: Werewolf item is available for FREE through the in-game Marketplace for a limited time.
+
+AA
+
+- Rank 2 of Rampage is now available at level 40 for Warriors and Berserkers.
+
+Gameplay
+
+- Increased the base damage of Frenzy based on the primary weapon ratio.
+
+- NPCs (including pets) that can backstab are now also able to kick and bash.
+
+Spells & Pets
+
+- Pet commands like Attack, Back off, etc. will put a temporary hold on the pet, preventing it from reacting to other hostile actions for 6 seconds.
+
+- Turning on pet taunt will now increase the pet's threat generation by 75%.
+
+- Turning off pet taunt will now decrease the pet's threat generation by 50%.
+
+- NPCs who were immune to pet taunt will no longer have this immunity in public zones or solo instances.
+
+- The taunt toggle is now enabled for use with charmed pets, however it will only provide the increase or decrease in aggro generation, and not enable the taunt action.
+
+- Fixed an issue with damage bonus when pets equipped a weapon with exactly 28 delay.
+
+- Fixed pet weapon choice preferences to better follow the new pet weapon bonus system.
+
+- Fixed an issue where several pet toggles (like Pet Taunt) would not retain its previous state on spawn.
+
+- Pets summoned via Monster Summoning will now be Warrior/Berserker.
+
+- Summoned pets will now gain additional mana from Wisdom and Intelligence.
+
+- Summoned pet HP calculations now include a stamina dependence.
+
+Stances & Invocations
+
+- Berserker Stance has had its swing speed modifier increased slightly, its self-damage removed, and its bonuses to avoidance and mitigation removed.
+
+- Stances that reduce spell damage will now include damage over time effects.
+
+UI
+
+- Spell window and tooltip descriptions have been adjusted to provide more specific and accurate information about their various effects. More effects will be implemented over time.
+
+- Fixed a typo on Slugs Healing 'Cast on you' message.
+
+- Fixed a client hang in specific scenarios related to the UI."
+2026-10-23-post-patch,2026-10-23,2026-10-23-pre-hotfix,6,0,0,0,EverQuest Legends Hotfix - 10/23/2026,"Hotfix - 10/23/2026
+
+- The Nektropos Head Librarian, Lady Everling, Alexa's Handmaiden and Plimptos are more likely to talk to castle visitors, even if they dislike them.
+
+- The Handmaiden's Handwrap is now useful as a weapon with the correct skill.
+
+- The 'Bloodsoaked Gauntlets' are now spelled correctly.
+
+- Schemer's Guise now properly applies the intended illusion, and the effect now works from your inventory.
+
+- Torturer's Signature now properly displays as a weapon when wielded.
+
+- Undead creatures in Nektropos Castle are now properly marked as undead.
+
+- Fixed an issue where C'Rate in Nektropos Castle would not fire its intended ability.
+
+- Addressed a few misaligned doors in Nektropos Castle.
+
+- Fixed an issue where a door in Nektropos Castle could be unlocked from one side, preventing players from exiting the room.
+
+- Dorian should now properly state that he ran 'westward' from the Freeport Militia building, not 'eastward' with regards to the scroll crate he lost.
+
+- In the Holiday event text, Vlad will now correctly specify a hint about a creature that **slithers**, correcting a typo.
+
+- The Zombie Petamoprh wand should now show up correctly instead of displaying a human."
+2026-10-27-post-patch,2026-10-27,2026-10-27-pre-patch,7,0,0,0,EverQuest Legends Patch Notes- 10/27/2026,"Gameplay
+
+- Nektropos Crypt Guardian is now properly marked as undead.
+
+- Killing enemies on the Host of Nektropos faction now increases faction with the Everling Dynasty.
+
+- Quest-related NPCs in Nektropos Castle will no longer refuse to talk to you due to perceived faction issues.
+
+- Killing certain NPCs in Nektropos Castle will no longer display confusing faction loss messages.
+
+Items
+
+- Added a missing ornamentation socket to Cryptguard.
+
+- Checkmate is now No Trade and Lore Equipped.
+
+Instances
+
+- The High Priestess of Ullkorruuk step of the quest Hate, Betrayal, and Trust should now be completable in solo or multiplayer personal (non-raid) instances.
+
+Loadouts
+
+- Players should no longer lose certain skills like Hide, Sneak, and Foraging when swapping to a Level 1 loadout."
+2026-10-29,2026-10-29,,0,0,0,0,EverQuest Legends Hotfix Notes- 10/29/2026,"General
+
+- Quests and dialogue in Nektropos Castle have been reworked for clarity and to protect players from being unable to progress.
+
+- Reduced the respawn timers of Plimptos and Lady Sileniu Everling.
+
+- The debuffs applied by Alexa Everling during her encounter are now removed from players upon her death.
+
+- Quests in Nektropos Castle that require you to have an item to progress can now find items that are in Equipment Storage."
+2026-11-03,2026-11-03,,0,0,0,0,EverQuest Legends Hotfix Notes- 11/3/2026,"AA
+
+- Fixed an issue with various alternate ability activation requirements when deleveled."
+2026-11-04-post-patch,2026-11-04,2026-11-04-pre-patch,41,0,0,0,EverQuest Legends Hotfix Notes- 11/4/2026,"Gameplay
+
+- Fixed an issue where cooldowns for Lay on Hands and Harm Touch would trigger but not fire their ability.
+
+- Hailing Ollix Everling in Nektropos Castle so that you can restart The Tragic Tale of House Everling will no longer remove your access to the castle towers if you had already earned it. This fix is not retroactive, so if you have previously had access and lost it, you will need to regain that access one more time but will keep it in the future.
+
+- Undead NPCs in Nektropos Castle now see through normal invisibility but do not see through invisibility vs undead.
+
+- Living NPCs in Nektropos Castle now see through invisibility vs undead but do not see through normal invisibility.
+
+- Mimics in Nektropos Castle see food.
+
+- Shroud of Stealth is generally effective in Nektropos Castle.
+
+- Some rare/named creatures in Nektropos Castle are capable of seeing through all types of invisibility."
+2026-11-10-post-patch,2026-11-10,2026-11-04-post-patch,12,0,0,0,EverQuest Legends Patch Notes- 11/10/2026,"Reincarnation Early Access Period
+
+The reincarnation system is available today with purchase of the Premium or Deluxe Editions of Rulers of Kunark!
+
+- The Standard Edition will gain access to the reincarnation with the launch of Rulers of Kunark on December 8
+
+- To reincarnate, you must be in a three-class loadout at max level and have a Token of Reincarnation
+
+- A Token of Reincarnation can be acquired from any Voidling (but not while in an instance)
+
+- When you reincarnate, the level for each of the three classes and the race in your loadout are reset to level 1
+
+- Upon reincarnation, you immediately gain a rank in the associated reincarnation AA for each class and race in your loadout
+
+- The reincarnation AAs each have 3 ranks, each rank grants an escalating passive, and the third class rank for class AAs additionally adds an activated ability
+
+- All reincarnation activated abilities share a cooldown
+
+- For completionists, there’s an additional AA that can be leveled up by completing the first, second and third rank of all class reincarnation AAs
+
+Rendering
+
+- Improved graphical performance of the game.
+
+Disciplines
+
+- Disciplines can now be upgraded similar to Spells using motes.
+
+Items
+
+- Added Fragment Motes, which are rare mote drops with increased upgrade power.
+
+- The Idol of Forsaken Ideals now has 6 AC.
+
+- Sergeant's Leather Belt, Handmaiden's Wristwraps, and Handmaiden's Earring now have 3 AC each.
+
+- Signet Ring of Lord Everling has 10 AC.
+
+- Throwing a spear now throws the pointed end forward instead of up.
+
+Zones
+
+- Adjusted difficulty rating (e.g. ""This creature would require a small army to defeat"") of NPCs in Plane of Hate and Plane of Fear so that the end bosses are differentiated from all other mobs in the zone.
+
+- Improved pathing in narrow hallways of Nektropos Castle's first floor.
+
+Spells
+
+- Effects that are triggered on expire are now upgraded one-to-one with the primary spell, excluding Promised Renewal.
+
+- Denon's Desperate Dirge can now only land on the same target once every 2 ticks (12-17 seconds).
+
+- When upgrading Cancel Magic the effective spell casting level will be increased by half of the upgrade level. For example, a +4 Cancel Magic will cast two levels above the spell’s base casting level.
+
+- Summoned items with + upgrades on them now show the upgraded item when you click the item link.
+
+- Stuns/Mesmerize/Charm/Lull now show their upgraded max levels."
+2026-11-17-post-patch,2026-11-17,2026-11-10-post-patch,18,11830,0,0,EverQuest Legends Patch Notes- 11/17/2026,"Void-Touched Reincarnation Token
+
+Players will now receive a notification of extra rewards upon completion of their third task in a week that awards a Void-Touched Potential. Talking to a voidling after that notification will reward the player with a Void-Touched Reincarnation Token.
+
+Dungeon Crawler's Reincarnation Token
+
+Players can now receive a Dungeon Crawler's Reincarnation Token by completing a set of Dungeon Crawls.
+
+Until the release of Rulers of Kunark on December 8th, 2026, the Dungeon Crawl requirement is as follows: Complete 5 Dungeon Crawls in any of the following zones:
+
+Permafrost Keep, The Ruins of Old Guk, Nagafen's Lair, Kedge Keep, The Ruins of Old Paineel, The Plane of Hate, The Plane of Fear, Nektropos Castle.
+
+Upon the release of Rulers of Kunark, the dungeons eligible for this reward will be shifted to be completed in Kunark dungeons.
+
+If you do not currently have a Dungeon Crawlers Reincarnation Token and you complete a Dungeon Crawl in an eligible zone, you will automatically receive progress towards your next token. A task will automatically be assigned to you so that you can track your progress in the Quest Journal.
+
+Fragments of Potential
+
+- Added a fragment upgrade quest to the Construct of Potential.
+
+Spell Particle Effects
+
+- Restored the classic spell particle effects. Orbiting sprites, bolt trails and explosions that had stopped appearing are back, and many spells look as they did in the early days of EverQuest.
+
+Zones and World
+
+- Improved how far away objects are drawn in all zones:
+
+- Huts, camp props and other small objects no longer fade in and out partway through their draw distance.
+
+- Buildings and other structures are always drawn, so they no longer pop into view.
+
+- Smaller objects are now drawn out to where the zone's fog hides them.
+
+- Fixed a legacy issue with night-sky stars that were drawn misaligned or cut off.
+
+- Fixed a legacy issue with the sun or moon disappearing for the rest of a play session after a graphics error. They now reappear on their own.
+
+- Improved NPC pathing in Nektropos.
+
+- Most doors in The Hole are now unlocked to better support the Dungeon Crawl mode.
+
+Items
+
+- Mote items now show their upgrade values and maximum upgrade tiers.
+
+Spells and Abilities
+
+- Rain clouds and ring effects now stay where they were cast instead of following the caster.
+
+- Bard song pulse orbs, such as the one from Selo's Accelerando, now stay where they appear instead of following a running bard.
+
+- Bolt spells now carry their light inside the bolt instead of slightly ahead of it and above it.
+
+- Bolt spells that had no visible effect while in flight now show a bolt.
+
+- Added colored light types for spell effects.
+
+- Frost Bolt, Fire Bolt and Lightning Bolt now travel to their target as visible bolts, with lights and colors matching their element.
+
+- Many fire-based bolt spells now light up their surroundings, with brighter lights at higher spell levels.
+
+- Fixed an issue where the Reincarnation Ability for Bards would not stack with all other forms of movement speed.
+
+Combat
+
+- Fixed an issue where players could not be stunned after zoning in until they had died and respawned.
+
+- Persistent auto attack now stays on for characters below level 11 who target a red-con creature. Previously it was turned off automatically.
+
+User Interface
+
+- Spell descriptions:
+
+- Added required items: items that are needed to cast a spell, like reagents, but are not used up.
+
+- Added a note to spells such as Spirit of Scale explaining that they are removed when you cast, attack or use a skill.
+
+- Movement speed now scales by 1% per level with the spell. This does not apply to songs.
+
+- Added indoor-only and outdoor-only requirements.
+
+- Added focused endurance values, similar to focused mana values.
+
+- Added details for hate, reflect, defensive procs, blinds, roots, Reclaim Energy, fear, infravision, telescope, increased maximum endurance and additional haste.
+
+- Fixed links to triggered spells, which opened the parent spell instead.
+
+- The Actions window's spell description area now shows spell details.
+
+- Improved how the map fades by height in Nektropos.
+
+- The race list in the Find Item, Bazaar Search and Item Search windows no longer includes Drakkin, and now includes Half Dark Elf.
+
+Bug Fixes
+
+- Fixed an occasional crash when moving between the login screen and the game, or when switching to or from fullscreen.
+
+- Fixed a crash that could happen after your computer woke from sleep with the game open.
+
+- Fixed a crash at startup on some computers when the default audio device changed during loading, for example with audio routing software.
+
+- Music tracks that use drum kits the game did not have now play them with the standard drum kit.
+
+- Fixed a hitch of several seconds shortly after zoning in.
+
+- Fixed an issue where players could get stuck in the Respawn window after dying when choosing to resurrect without a resurrection offer.
+
+- Fixed a crash that could happen when certain NPCs died.
+
+- Fixed an issue where pets left without an owner could summon pets of their own."
+2026-12-01-post-patch,2026-12-01,2026-12-01-pre-patch,91,196,3,0,EverQuest Legends Patch Notes- 12/1/2026,"Zones and World
+
+- Right-clicking an interactive object, such as a chest, now opens it, just like targeting it and typing /open.
+
+- The combat animation stance is now active only while you are in combat or have auto attack on. The rest of the time, your character uses the idle, non-ready stance as intended.
+
+- Rain no longer falls inside buildings or caves.
+
+- Updated which NPCs count toward Dungeon Crawls in The Plane of Hate. NPCs that leave at the change between day and night no longer count, so Dungeon Crawl progress no longer suddenly jumps.
+
+- Fixed an issue where NPCs in Nektropos could pass through doors and other object walls.
+
+- Fixed an issue where the Game Master's Table Flip in Nektropos Castle could hit players on a different floor, such as those waiting in Alexa Everling's room.
+
+- Fixed an issue where NPCs would ""ghost"" while pathing through players or other NPCs.
+
+Quests, NPCs and Loot
+
+- Caster NPCs no longer cast detrimental spells on players through walls.
+
+- When one of these casters is rooted and can't see its target, it now turns its spells on another nearby enemy it can see and reach.
+
+- Casters now hold roots and snares in reserve against targets already in melee range, and use them only when no other harmful spell is available.
+
+- Anlut Heavenfall's quest no longer tries to send players to an out-of-era zone, and its dialogue has been updated to match. The quest also no longer requires Wizard as your primary class.
+
+- Keeper of Souls in the Plane of Sky now has a chance to drop the Pegasus Feather Cloak.
+
+Spells and Abilities
+
+- Fixed an issue where Spellblade gave no proc rate bonus for spells with a lower mana cost. The bonus now scales with a spell's cost compared to your total mana:
+
+- A spell that costs 1/7 of your mana or more gets no bonus.
+
+- A spell that costs 1/18 of your mana or less gets a +110% bonus.
+
+- Fixed knockback effects that push the caster, such as Mana Detonation. They now push the caster away from the target instead of always in the same direction.
+
+- Abilities that cost endurance once again check that you have enough endurance when you use them.
+
+- Endurance cost modifiers now apply everywhere you spend endurance.
+
+- he spell display and Actions windows now show the actual endurance cost after modifiers.
+
+- Drain Touch, the Shadow Knight reincarnation ability, now correctly works as a lifetap.
+
+- Healing abilities used while Empowering Invocation is active should no longer kill the player.
+
+- Rituals that require a target now work more reliably.
+
+- Invisibility landing on a group member no longer clears that member as your target.
+
+- Symphonic Aura invisibility songs no longer remove cast invisibility spells.
+
+- Whirl Till You Hurl now shows its upgraded maximum level and effect details.
+
+- Corrected the AC bonus granted by the Iksar Reincarnation AA.
+
+- Fixed the target type for the spell Healing Touch.
+
+- Fixed an issue where a spell cast by someone else might not appear in the UI if it was cast right after an interrupt.
+
+Combat
+
+- Fixed an issue where charmed, feared or berserk players could be attacked or charmed as if they were NPCs, ignoring their normal PvP protections.
+
+- Fixed an issue where a charmed pet could stay charmed with no owner after its owner died.
+
+Pets
+
+- Revamped the pet UI ahead of Summoner Arte integration.
+
+- The Pet command menu has been updated. Right-clicking any hot button now offers ""Add Button"" and ""Remove Button,"" along with separate controls for each pet in multi-pet loadouts.
+
+- Inventory pet pages have been added. Each pet now has its own tab that shows its stats.
+
+- Block Spell on a pet's buff now adds the spell to the pet's block list, as intended, instead of the player's buff list.
+
+- Pet limit messages now show how many pets you have and where your pet allowance comes from.
+
+- Pet toggles (Hold, Taunt, Spell Hold, etc.) are now saved per summoning spell, so a pet gets them back after it is resummoned or recharmed.
+
+- Fixed an issue where the Pet window would shift out of alignment when resized.
+
+- Fixed an issue that left too much empty space between the sections of the pet bar.
+
+- Fixed an issue where Enchanter pets would show the wrong equipment after a weapon was unequipped.
+
+- Fixed an issue where the pet's target-of-target bar could stop working after zoning.
+
+Loadouts
+
+- Hot buttons that become unusable after a loadout swap now get their text, color, and icons back once they become usable again.
+
+- When a loadout swap reloads the UI, your existing chat now goes back into the windows it belongs in under the new UI's chat filters.
+
+Graphics and Display
+
+- Classic spell effects now follow the Spell Particle Density and Opacity options. With spell particles turned off they no longer appear, and lower opacity fades them.
+
+- Fixed a flickering flash of light from some Classic spell impacts when spell particles were turned off. At lower opacity, the light is now smaller.
+
+- Classic spell effects now follow the Spell Particle Near Clip and draw distance settings, and no longer fade with zone fog.
+
+- Classic spell effects now share the same maximum draw distance as they did prior.
+
+- The light from spell bolts now follows your spell particle filter, density and opacity settings.
+
+- Filter Beneficial Songs now also works on classic spell effects.
+
+- Ice Comet now has its proper classic spell graphic.
+
+- The game now keeps retrying when it can't set up or reset the display, instead of crashing, and can fall back to another display or output.
+
+User Interface
+
+- Added the ability to change the consider colors (Red, Yellow, White, Blue, Light Blue, Green and Gray). You'll find them in Options > Interface > Colors and can edit them like any other color.
+
+- New consider colors take effect right away everywhere they're used, with no need to retarget or zone:
+
+- NPC nameplates
+
+- The target and extended target windows
+
+- /con messages
+
+- The map
+
+- The tracking window
+
+- NPC dots on the map and in the tracking window now use your consider colors.
+
+- Turning the nameplate ""Show Consider Colors"" option on or off now updates nameplates right away.
+
+- A flashing target name now brightens correctly for any NPC whose name is near white, not only even-con NPCs.
+
+- Empty buff slots and gaps between buffs in the Player, Target, Pet and Buff windows no longer block mouse clicks. Clicks now pass through to the game world and to other UI windows behind them.
+
+- Runes now display correctly in the Default and Default_Light skins, including Blood Rune and Blood Scar.
+
+- The Actions window no longer lists unscribed spells from expansions that haven't been released.
+
+- Discipline icons in the Actions window now support Alt-click and Ctrl-click like spell icons.
+
+- Added an Equippable checkbox to the Find Item window that shows only items your character can wear.
+
+- Added tooltips to the Far Clip Plane slider and to each setting on the Spell and Environment particle tabs in Options > Display.
+
+- The experience percentage is now rounded down, so it no longer shows 100% before you actually level or earn an AA.
+
+- Buff details in the Buff, Pet, Target and Player windows now use the caster's level, so they show accurate values.
+
+- Spell details for effects without a usable class, such as discipline effects, now use your current level.
+
+- Spell details now include casting-level boosts, such as the bard's Jamfest, in the caster level.
+
+- Height effects now appear in the spell details.
+
+- Adjusted the camera during appearance selection so female Kerrans are centered.
+
+Bug Fixes
+
+- Fixed an issue where you could try to memorize a spell while feigning death by using the Actions window.
+
+- Fixed a crash that could occur after your computer went to sleep with the game open.
+
+- Fixed a crash at startup on some computers that could happen when the default audio output changed while the game was starting.
+
+- Death messages for deaths caused by spells now include the spell's upgrade suffix."
+2026-12-08-post-patch,2026-12-08,2026-12-01-post-patch,52,8,0,0,EverQuest Legends Patch Notes- 12/8/2026,"Rulers of Kunark Expansion will be live 12/8 at 11am PT!
+
+- The continent of Kunark is now live for players that have the Rulers of Kunark expansion.
+
+- Rulers of Kunark also includes several new features, including Aliases, Collections, Reincarnation, Artes, Auction House, and +11 Gear and Spells.
+
+Aliases
+
+- A character can now have more than one name and switch between them at Character Select.
+
+- Each alias uses an Alias Slot. Alias Slots are shared by every character on your account on that server. Characters start with no Alias Slots.
+
+- The Rulers of Kunark Deluxe Edition includes one Alias Slot.
+
+- You can buy Alias Slots one at a time from the Marketplace, up to a maximum of 6 per account.
+
+- You can see how many Alias Slots you have at Character Select.
+
+- To create an alias, select a character, open the new Alias dropdown and choose Create Alias. Alias names follow the same rules as character names and can't match any other character or alias on the server.
+
+- Each alias keeps its own surname, guild and logout location, and remembers the loadout it last used. A new alias starts with the character's current loadout and location, and no guild.
+
+- All of a character's aliases share its items, bank and other progress, plus its UI layouts, hot buttons and loot filters.
+
+- To play as an alias, pick it in the Alias dropdown before entering the world. The character preview updates to show its name, level, class and appearance.
+
+- Switching a character to a different alias removes it from any expedition or shared task it's in.
+
+Collections
+
+- To use Collections, you need a Collection Book. There are two books, Classic and Rulers of Kunark, and each one unlocks for every character on your account.
+
+- Both books are available in the Marketplace. The Rulers of Kunark Collection Book requires the Rulers of Kunark expansion.
+
+- The Rulers of Kunark Premium Edition includes the Rulers of Kunark Collection Book.
+
+- The Rulers of Kunark Deluxe Edition includes both the Rulers of Kunark and Classic Collection Books.
+
+- Completing a Collections page, chapter or book grants an achievement and shows a message in chat.
+
+- Pages, chapters and books you completed earlier will grant their achievements the next time you enter a zone.
+
+- Armor/Robe and Weapon Ornamentation Tokens are rewards for Collections meta books.
+
+- Ornamentation made from these tokens is marked ""(Reusable Ornamentation)"".
+
+- Right-clicking the ornamentation while it is loose in your inventory turns it back into its token.
+
+- Find Item can now search your Collections. Collected items show under Any Location and under a new Collections location.
+
+- Highlight opens the Collections window to the item's page.
+
+- Grab takes the item out of its slot.
+
+- Advanced Loot:
+
+- Your item loot filters now take priority over Auto-collections.
+
+- Auto-collections now merges an item into an existing copy before using an empty Collections slot.
+
+Reincarnation
+
+- Reincarnation now grants a Race Completionist achievement. If you have already met its requirements, you will receive it when you log in.
+
+- Updated the race and class unlock achievement icons in the Modern UI skin.
+
+New: Artes, Stances and Invocations
+
+- Rulers of Kunark brings exclusive Artes, Stances and Invocations to the game.
+
+- Artes are combination fighting styles that can be used in place of a Stance and Invocation.
+
+- The new Artes, Stances and invocations are unlocked in the Rulers of Kunark expansion. Search out a forbidden scribe in Cabilis to begin your quest.
+
+Auction House
+
+- The Auction House is open! Find the new Auction tab on auction merchants.
+
+- List items from your inventory for a price in platinum. You can list them with no time limit, or for 3, 7 or 14 days. You can change the price or cancel a listing at any time.
+
+- Search every listing on your server by item name or seller.
+
+- Purchases, and listings that are cancelled or expire, arrive in your parcels from ""Auction House."" Use a Delivery Voucher to have them delivered straight to your inventory.
+
+- A 5% commission fee is taken from each sale. You'll get a message when your item sells, even if it was listed by another character on your account.
+
+- Auction listing slots are available in the Marketplace, up to 200 per account.
+
+- No Drop, No Trade, temporary and No Storage items cannot be listed.
+
+- If an account doesn't log in a character for 30 days, its listings are returned to it.
+
++11 Gear and Spells
+
+- +11 Spells, Disciplines and Gear are now available.
+
+- +11 gear provide upgraded stats, and generates an amplification exaltation that provides additional heroic stats.
+
+- Completing Kunark raids provides the ingredient that allows you to cross the +11 threshold.
+
+- Rank 11 spells and disciplines get every normal rank-up improvement, except for a further mana or endurance cost reduction.
+
+Zones and World
+
+- Each zone can now set its own completion percentage for Dungeon Crawls. The Dungeon Crawl tracker's title tooltip shows the percentage needed to complete the crawl.
+
+- The Plane of Hate's Dungeon Crawl now completes at a lower percentage of required creature kills.
+
+- Locked doors now keep their collision even if their door model is missing or altered.
+
+- Fixed an issue where an out-of-era spawn could appear in Lesser Faydark.
+
+- Fixed an issue where Origin and other return-to-start effects could skip some starting cities. The same issue affected characters who had no bind point.
+
+Quests and NPCs
+
+- Quest items can now be handed in to charmed NPCs that have a quest for them.
+
+- Fixed an issue where quest items that scripts add to NPCs sometimes failed to appear on the corpse.
+
+- Pets summoned by NPCs no longer call other NPCs for help or answer their calls, so they no longer cause chain pulls. They also no longer give faction hits when killed under certain conditions.
+
+Items
+
+- Attuned items can no longer be placed in the personal tradeskill depot. Before this fix, attuned items could come back out of the depot unattuned. Items already in a depot are not affected.
+
+Pets
+
+- Pet summoning spells now check the pet limit when the spell lands instead of when the cast starts. A pet that dies or is dismissed during the cast no longer blocks the new one.
+
+- Quick Buff now buffs all of your active pets, not just the first one, and also buffs your group members' pets.
+
+- Pet window:
+
+- Making the window taller now adds rows to each pet's buff area once all command buttons are showing, so you can see all of a pet's buffs.
+
+- Buff timers, counters and limited uses now have their own options, separate from the Player window. You can also toggle them from the window's right-click menu.
+
+Spells and Abilities
+
+- Spell upgrades now lower a spell's required level by one level for every two ranks, so rank 10 is 5 levels lower. This applies to casting, memorizing, spell sets, loadouts, combat abilities and disciplines.
+
+- The class line in the spell display shows the reduced level in green, for example ""SHD(55) (50)"", and the ""Level:"" line shows the reduced level.
+
+- A lower rank of a spell no longer overwrites a higher rank of the same spell already on the target. Spell-blocked messages now show the rank of each spell.
+
+- Recourse spells now use the rank of the spell that triggered them.
+
+- Spellblade:
+
+- Spells that summon pets, warders or swarm pets can no longer be Spellblade procs. If one is in spell gem 1, no proc will fire.
+
+- Fixed an issue where two procs at once could summon more than one pet.
+
+- Only spells cast from spell gems can now Twincast. Procs, clickies and similar effects cannot.
+
+- Berserker Blood Rune is now granted on finishing blows, deadly strikes, and double and triple bow-shot critical hits.
+
+- Regrowth and Cantata of Replenishment now have the same Endurance slot as their base spells.
+
+- Fixed an issue where Frenzied Strength and similar regenerating/degenerating effects grew stronger each tick when their duration was extended by focus effects or Alternate Advancement abilities.
+
+Combat
+
+- Thrash, Rampage and Destructive Force now skip targets that are out of line of sight before swinging. This removes stray ""You can't hit them from here"" messages.
+
+User Interface
+
+- Floating Text Anchors:
+
+- You can now place up to 8 screen anchors that display floating combat text. You choose which kinds of text each anchor shows, and your layout is saved per character.
+
+- Anchors only appear while Options > Combat Text is open, or after you use the new Toggle Floating Text Anchors key (Keyboard > UI, no default key) or /fctanchors.
+
+- You can move and resize anchors like any window. Right-click an anchor to rename it, choose its filters, set where text starts, and set text movement (burst or scroll), text size and scroll speed.
+
+- Filters work like chat channels. Combat text is split into Done by You, Done to You, Done by Others and Done by Your Pet. General text covers fizzles, skill-ups, level-ups, loot, sales and more.
+
+- Each kind of text shows in one anchor, or over heads if no anchor has it. You can also hide text entirely, or send all text back over heads.
+
+- Characters start with no anchors, so text shows over heads until you create one.
+
+- Anchored text works in first person and still shows while you are blind.
+
+- Combat Text options:
+
+- Options > Combat Text is now organized into Text, Anchors and Motion tabs.
+
+- A new Hidden Text menu lets you hide any kind of floating text. It replaces the old Loot and Sell text checkboxes, and your existing settings carry over.
+
+- The Spread and Speed motion settings now each use a single two-handled slider, with a preview of the spread.
+
+- Your pets' resisted spells and damage-over-time ticks, including those from swarm pets and familiars, now appear as floating text under Done by Your Pet.
+
+- Floating text over heads now fades out near the end of its life instead of vanishing all at once.
+
+- The target ring now uses your consider colors.
+
+- Item Display window:
+
+- The window now previews an item's post-merge name, stats and effects when a mote or matching item is placed in the merge slot.
+
+- Fixed an issue where bane damage was hidden.
+
+- Fixed an issue where upgraded item stats sometimes showed one point lower than their actual value.
+
+- nd Item searches for Backstab now include weapons with Backstab Damage.
+
+- Buffs:
+
+- Added ""Show Buff Timer,"" ""Show Buff Counters"" and ""Show Buff Limit Uses"" to the right-click menus of the Player and Pet windows.
+
+- The Names, Duration and Counters checkmarks in the Buffs window's right-click menu now always match your current settings, even if you changed them elsewhere.
+
+- Alternate Advancement:
+
+- Fixed an issue where AA tooltips and hotkeys could show outdated or missing information. This happened after you gained or reset abilities, leveled up or changed classes, and for abilities granted during play, such as those from Reincarnation.
+
+- Hotkeys for AA abilities you can't use right now show a tooltip that explains why.
+
+- Chat windows:
+
+- Renaming a chat window or its first tab now updates the window's title.
+
+- Renaming a chat window that has several tabs now prints the new name and suggests using Rename Tab. Rename Tab now has its own prompt.
+
+- You can now Alt + right-click any slider in the Options window to type an exact value. This replaces the old right-click entry for Max FPS.Ta
+
+- sk steps and descriptions can now include item links.
+
+- The Raid Request window now closes when you enter or resume a raid instance.
+
+Bug Fixes and Performance
+
+- Fixed several client stability issues.
+
+- Further improved rendering performance for the user interface and for crowded areas.
+
+- Fixed Alt, Ctrl and Shift getting stuck or being missed when pressed or released while dragging a window.
+
+- Fixed several issues with mouse and keyboard focus when alt-tabbing in and out of the game.
+
+- Duct tape has been applied to all decapitated robed female Dark Elves."
+2026-12-09-post-patch,2026-12-09,2026-12-09-pre-patch,6,0,0,0,EverQuest Legends Hotfix Notes- 12/9/2026,"GENERAL
+
+- Fixed an issue where the rewards for Collection Books were not being awarded.
+
+- Fixed an issue where the Berserker Epic required a Berserker primary class for a few steps.
+
+- Fixed several client stability issues."
+2026-12-09-pre-patch,2026-12-08,2026-12-08-post-patch,2,0,0,0,,
+2026-12-10-post-patch,2026-12-10,2026-12-09-post-patch,11,1,0,0,EverQuest Legends Patch Notes- 12/10/2026,"General
+
+- Increased the maximum number of spells a player may have scribed in their spellbook.
+
+- Players should no longer be blocked from getting 'Fragment of the Void' tasks if they have two 'Void Fragment of the Beyond' in their inventory.
+
+- Void Fragment of the Beyond now also functions like a Void Touched Potential, but can also break the Tier 11 barrier.
+
+- Dragon Punch / Tail Rake ability tooltips will now properly show Dragon Punch or Tail Rake based on the player's current race.
+
+- Fixed an issue where mouse looking would eat mouse clicks when panning the camera.
+
+- Various Cabilis factions have had their reaction to Kerrans adjusted.
+
+- Fixed an issue where items with three-digit stats would overlap other labels on the Item Display and Item Compare windows.
+
+- Addressed a client stability issue.
+
+Veeshan's Peak
+
+- Commander Grimsnarl should now properly let players know why their Drolvarg Illusion has worn off.
+
+- The Drolvarg Disguise should now properly work against the Skeletons in Veeshans Peak.
+
+Karnor's Castle
+
+- The door near Venril's former lair is no longer locked.
+
+City of Mist
+
+- The Torsis lift key is no longer required to activate the Torsis lift.
+
+- The Stone Key now respects earned achievements, and will allow you to activate the locked Palace of Ghiosk door.
+
+Epic Quests
+
+- The 'presence' for the Monk epic should no longer eat your items and fail to spawn Gwen in Plane of Sky instances.
+
+- The trigger phrase should no longer fail to spawn relevant creatures for the Magician Epic or the Paladin Epic in Plane of Sky instances.
+
+- The Broken Golem for the Wizard Epic should no longer fail to spawn.
+
+- Keras will now respond to non-primary Berserkers on his later Hail dialogues.
+
+- The Magician Epic should now check to ensure you have room in your spell book before accepting your items for the quest."

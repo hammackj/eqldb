@@ -1,0 +1,141 @@
+{
+ "note": "Which armour set belongs to which class, and how many pieces a complete set is. Both are stated because neither can be counted from what we hold. The pieces themselves are NOT listed here: they are derived at export from the tooltip readings, which name the slot and the class the item is for. So a piece nobody has photographed is a gap the page can show, rather than a piece the page does not know exists. The slot list is the denominator. Counting it from the pieces on file would make 'complete' mean 'as much as we happen to have', which is the one thing this page must not say. A set can be worn by more than one class, and those state `classes` rather than `class`: Midnight Clad and Lustrous Russet are each one set shared by several, not several sets that happen to share a name. Rogue is named by both, which is what the tooltips say. Their expansion is left empty because nothing on file states one -- the sixteen single-class sets say Classic because that was stated, not because it was assumed.",
+ "slots": [
+  "Head",
+  "Chest",
+  "Arms",
+  "Wrist",
+  "Hands",
+  "Legs",
+  "Feet"
+ ],
+ "sets": [
+  {
+   "class": "WAR",
+   "set": "Indicolite",
+   "expansion": "Classic",
+   "order": 1
+  },
+  {
+   "class": "CLR",
+   "set": "Ethereal Mist",
+   "expansion": "Classic",
+   "order": 2
+  },
+  {
+   "class": "PAL",
+   "set": "Valorium",
+   "expansion": "Classic",
+   "order": 3
+  },
+  {
+   "class": "RNG",
+   "set": "Thorny Vine",
+   "expansion": "Classic",
+   "order": 4
+  },
+  {
+   "class": "SHD",
+   "set": "Umbral Platemail",
+   "expansion": "Classic",
+   "order": 5
+  },
+  {
+   "class": "DRU",
+   "set": "Vermiculated",
+   "expansion": "Classic",
+   "order": 6
+  },
+  {
+   "class": "MNK",
+   "set": "Shiverback-Hide",
+   "expansion": "Classic",
+   "order": 7
+  },
+  {
+   "class": "BRD",
+   "set": "Imbrued Platemail",
+   "expansion": "Classic",
+   "order": 8
+  },
+  {
+   "class": "ROG",
+   "set": "Woven Shadow",
+   "expansion": "Classic",
+   "order": 9
+  },
+  {
+   "class": "SHM",
+   "set": "Rune Etched",
+   "expansion": "Classic",
+   "order": 10
+  },
+  {
+   "class": "NEC",
+   "set": "Blighted",
+   "expansion": "Classic",
+   "order": 11
+  },
+  {
+   "class": "WIZ",
+   "set": "Carmine",
+   "expansion": "Classic",
+   "order": 12
+  },
+  {
+   "class": "MAG",
+   "set": "Apothic",
+   "expansion": "Classic",
+   "order": 13
+  },
+  {
+   "class": "ENC",
+   "set": "Insidious",
+   "expansion": "Classic",
+   "order": 14
+  },
+  {
+   "class": "BST",
+   "set": "Anthemion",
+   "expansion": "Classic",
+   "order": 15
+  },
+  {
+   "class": "BER",
+   "set": "Shadow Rage",
+   "expansion": "Classic",
+   "order": 16
+  },
+  {
+   "classes": [
+    "DRU",
+    "MNK",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "set": "Midnight Clad",
+   "expansion": "",
+   "order": 17
+  },
+  {
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "set": "Lustrous Russet",
+   "expansion": "",
+   "order": 18
+  }
+ ]
+}

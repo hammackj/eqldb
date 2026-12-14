@@ -1,0 +1,42 @@
+{
+ "old": "2026-09-02-pre-patch",
+ "new": "2026-09-02-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6175864,
+   "size_after": 6175864,
+   "said": []
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": []
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15533176,
+   "size_after": 15528056,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1675896,
+   "size_after": 1676408,
+   "said": []
+  }
+ ]
+}

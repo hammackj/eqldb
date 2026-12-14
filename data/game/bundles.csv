@@ -1,0 +1,330 @@
+id,contributor,generator,generated_at,ingested_at,note
+00806b51f24c6290,hammackj,eqldb-export 0.5.0,1787256523,1787256523,live server only; the test server is excluded
+01ed041b4dd5ea81,hammackj,eqldb-export 0.1.0,1787022065,1787022065,live server only; the test server is excluded
+02fa463307d195a6,hammackj,eqldb-export 0.1.0,1787019351,1787019352,live server only; the test server is excluded
+04512fb739782fc6,hammackj,eqldb-export 0.2.0,1787153720,1787153720,live server only; the test server is excluded
+0524724e45dca057,Aldren,eqldb-export 0.18.0,1790164279,1790164279,
+055c66c16768f53c,hammackj,eqdb-export 0.1.0,1786569535,1786569535,live server only; beta excluded
+07664de1795571b1,hammackj,eqldb-export 0.14.0,1788045580,1788045580,live server only; the test server is excluded
+077086a3c44ee4d3,hammackj,eqldb-export 0.18.0,1794616528,1794616620,live server only; the test server is excluded
+08aac3ad9deb096f,hammackj,eqldb-export 0.9.0,1787457064,1787457064,live server only; the test server is excluded
+096c5a0de8a8e065,hammackj,eqdb-export 0.1.0,1786567648,1786567649,live server only; beta excluded
+0a8825cf58073f05,hammackj,eqldb-export 0.2.0,1787162280,1787162280,live server only; the test server is excluded
+0a8d35f1d06041d5,hammackj,eqldb-export 0.1.0,1786819361,1786819362,live server only; the test server is excluded
+0acc18db6f8b5de3,hammackj,eqldb-export 0.2.0,1787111990,1787111990,live server only; the test server is excluded
+0ad5c6c32ceebd03,Aldren,eqldb-export 0.9.0,1787461511,1787461511,
+0ce390b1bb5bfaae,client,tools/extract-ability-text.py (eqgame.exe),1786751274,1786753504,"Ability, stance and invocation text read from the client's own executable, where the Actions window gets it. Reuse times and class lists are not here: they are computed from binary tables rather than stored as strings, and still need a tooltip. A row with name_confirmed false carries the tooltip heading in place of an Actions-window row name nobody has read yet."
+0e782bf1e5f466c0,hammackj,eqldb-export 0.4.0,1787202573,1787202573,live server only; the test server is excluded
+0eeacaaf70aba960,hammackj,eqldb-export 0.18.0,1796859998,1796860031,live server only; the test server is excluded
+0f02bd14d42ed758,hammackj,eqldb-export 0.1.0,1786852892,1786852892,live server only; the test server is excluded
+103ac0d2e359c8f9,hammackj,eqldb-export 0.14.0,1788059056,1788059057,live server only; the test server is excluded
+1157559563618e88,hammackj,eqldb-export 0.14.0,1788045077,1788045077,live server only; the test server is excluded
+115c5f9949f9ac88,hammackj,eqldb-export 0.1.0,1786937879,1786937879,live server only; the test server is excluded
+122591de1dd0d57d,hammackj,eqdb-export 0.1.0,1786581913,1786581913,live server only; beta excluded
+126f68635b19bc65,Rowan,eqldb-export 0.9.0,1787455664,1787455664,
+12b9bc75b40be063,hammackj,eqldb-export 0.11.0,1787623416,1787623417,live server only; the test server is excluded
+130ef919f54c2320,Ashby,eqldb-export 0.14.0,1788287383,1788287383,
+14566ed13d6139dd,Aldren,eqldb-export 0.14.0,1788288183,1788288183,
+1480760883953378,Rowan,eqldb-export 0.14.0,1788292664,1788292664,
+148908421b8cc20a,hammackj,eqldb-export 0.1.0,1787064220,1787064220,live server only; the test server is excluded
+151b42ecdd4dadfb,hammackj,eqdb-export 0.1.0,1786566548,1786566548,live server only; beta excluded
+15f8fbdffb5d79a5,Brannoc,eqldb-export 0.18.0,1788954721,1788954721,
+164f4ceaa35ea0d8,Brannoc,eqldb-export 0.11.0,1787660541,1787660541,
+19a1dc808d542e92,hammackj,eqldb-export 0.9.0,1787455236,1787455236,live server only; the test server is excluded
+1aaa447702605493,hammackj,eqldb-export 0.14.0,1788288894,1788288895,live server only; the test server is excluded
+1bd1d4902f55d7da,hammackj,eqldb-export 0.1.0,1786989758,1786989758,live server only; the test server is excluded
+1bd30571b802a8c9,Aldren,eqldb-export 0.9.0,1787454346,1787454346,
+1c256eb4a95a7fbe,Ashby,eqldb-export 0.18.0,1790164364,1790164364,
+1dfdd6e18765b505,Brannoc,eqldb-export 0.14.0,1788288509,1788288510,
+1e2721bdf0afeeaf,Ashby,eqldb-export 0.11.0,1787660338,1787660338,
+1e44437af6d21089,hammackj,eqldb-export 0.16.0,1788399266,1788399266,live server only; the test server is excluded
+1e7fdfe69aa68a0a,hammackj,eqldb-export 0.1.0,1786848530,1786848530,live server only; the test server is excluded
+1e96c09aed757ecc,hammackj,eqldb-export 0.1.0,1787095415,1787095415,live server only; the test server is excluded
+1e9b5f3af727b05e,hammackj,eqldb-export 0.18.0,1794528540,1794528635,live server only; the test server is excluded
+1f72b873b1fe43bd,hammackj,eqldb-export 0.9.0,1787454254,1787454254,live server only; the test server is excluded
+203fbe030d410c2b,Brannoc,eqldb-export 0.14.0,1788350739,1788350739,
+2101a63abe2742ab,hammackj,eqldb-export 0.12.0,1787789967,1787789968,live server only; the test server is excluded
+2132d1c711b29454,hammackj,eqldb-export 0.1.0,1787091981,1787091981,live server only; the test server is excluded
+216153acd7222b2f,hammackj,eqldb-export 0.14.0,1788226541,1788226542,live server only; the test server is excluded
+216a74963d8ebe61,hammackj,eqldb-export 0.14.0,1788177074,1788177074,live server only; the test server is excluded
+21c2c0fd34b539d0,hammackj,eqldb-export 0.1.0,1786998027,1786998027,live server only; the test server is excluded
+22e51a220f4f7c78,hammackj,eqlparserd 0.1.0,1789092896,1789093174,
+2309c020a4c5e4a7,hammackj,eqldb-export 0.18.0,1794441458,1794441566,live server only; the test server is excluded
+23493e6c97e180a8,hammackj,eqdb-export 0.1.0,1786569326,1786569326,live server only; beta excluded
+2353ec9f98ad6e9e,hammackj,eqldb-export 0.14.0,1788284884,1788284884,live server only; the test server is excluded
+2354d707f29f2edf,Rowan,eqldb-export 0.11.0,1787660638,1787660638,
+2396c8e240215628,hammackj,eqldb-export 0.13.0,1787928589,1787928590,live server only; the test server is excluded
+23b4198c500b501e,hammackj,eqldb-export 0.12.0,1787745058,1787745058,live server only; the test server is excluded
+23c6db00fa7dc7a4,hammackj,eqldb-export 0.1.0,1786916593,1786916593,live server only; the test server is excluded
+2702c261522a452e,hammackj,eqdb-export 0.1.0,1786572191,1786572191,live server only; beta excluded
+282f2fad1b081ca8,Rowan,eqldb-export 0.14.0,1788287719,1788287719,
+28db6e76c15f02db,hammackj,eqlparserd 0.1.0,1789081762,1789085699,
+28ff3fc9cfbeebe4,hammackj,eqldb-export 0.11.0,1787609983,1787609983,live server only; the test server is excluded
+292ca99388ac378a,hammackj,eqldb-export 0.15.0,1788353630,1788353630,live server only; the test server is excluded
+29725a4cd7e78835,hammackj,eqldb-export 0.2.0,1787166282,1787166282,live server only; the test server is excluded
+2a478af3d65fd99b,hammackj,eqldb-export 0.11.0,1787636081,1787636081,live server only; the test server is excluded
+2b933be19b2d4d68,hammackj,eqldb-export 0.1.0,1787057430,1787057430,live server only; the test server is excluded
+2bf85de59c8f4c9e,hammackj,eqdb-export 0.1.0,1786582109,1786582177,live server only; beta excluded
+2c616c1d9b4e39d8,hammackj,eqldb-export 0.14.0,1788284770,1788284770,live server only; the test server is excluded
+2c7c859e8125eaeb,hammackj,eqldb-export 0.2.0,1787145246,1787145246,live server only; the test server is excluded
+2c8afd52c71445f3,hammackj,eqldb-export 0.5.0,1787330552,1787330552,live server only; the test server is excluded
+2d3df237b8033246,hammackj,eqdb-export 0.1.0,1786569950,1786569950,live server only; beta excluded
+2d49ca21031273ed,hammackj,eqldb-export 0.14.0,1788047082,1788047082,live server only; the test server is excluded
+2ddccf3f6974054d,hammackj,eqdb-export 0.1.0,1786568116,1786568225,live server only; beta excluded
+2ec7780646e30819,hammackj,eqldb-export 0.14.0,1788175200,1788175200,live server only; the test server is excluded
+2f3e7b01fbdea0db,hammackj,eqldb-export 0.14.0,1788283320,1788283320,live server only; the test server is excluded
+2f7e6a14aa5696b2,hammackj,eqldb-export 0.12.0,1787743469,1787743469,live server only; the test server is excluded
+3052947046121276,Rowan,eqldb-export 0.18.0,1789095740,1789095740,
+30e4a30d5a4c9c38,hammackj,eqldb-export 0.1.0,1786841216,1786841216,live server only; the test server is excluded
+31613689906a2578,hammackj,eqldb-export 0.12.0,1787688728,1787688728,live server only; the test server is excluded
+31df3af9e249303d,hammackj,eqldb-export 0.1.0,1786850607,1786850608,live server only; the test server is excluded
+3296d2628112bf13,hammackj,eqldb-export 0.2.0,1787154340,1787154341,live server only; the test server is excluded
+329707ec3272dbc2,hammackj,eqldb-export 0.3.0,1787181163,1787181163,live server only; the test server is excluded
+32d97ae40893fa86,Ashby,eqldb-export 0.9.0,1787455406,1787455406,
+33e4831ab7588779,hammackj,eqldb-export 0.14.0,1788198926,1788198932,live server only; the test server is excluded
+34b1d8d23e4760be,hammackj,eqldb-export 0.1.0,1786995539,1786995539,live server only; the test server is excluded
+34ec3b34d8e15c9f,Brannoc,eqldb-export 0.7.0,1787344997,1787344997,
+356779e208a704dd,hammackj,eqldb-export 0.1.0,1786825722,1786825722,live server only; the test server is excluded
+359b92c7a31f7c5c,hammackj,eqldb-export 0.1.0,1786762460,1786762460,live server only; the test server is excluded
+3650cac0758c733c,hammackj,eqldb-export 0.1.0,1787088840,1787088840,live server only; the test server is excluded
+36738d72dac62113,hammackj,eqldb-export 0.1.0,1787096866,1787096866,live server only; the test server is excluded
+39cf36fd4399be70,hammackj,eqldb-export 0.13.0,1787945939,1787945939,live server only; the test server is excluded
+3acaf81d46ca9860,hammackj,eqldb-export 0.1.0,1786850262,1786850262,live server only; the test server is excluded
+400711b0d502646e,hammackj,eqldb-export 0.3.0,1787190709,1787190710,live server only; the test server is excluded
+425d8bf0a7788055,hammackj,eqldb-export 0.11.0,1787667816,1787667816,live server only; the test server is excluded
+43265458f47b5abc,hammackj,eqldb-export 0.13.0,1787948144,1787948144,live server only; the test server is excluded
+4343bc2e5000ee7e,Rowan,eqldb-export 0.9.0,1787454682,1787454682,
+43abb0ad3613e7d4,hammackj,eqldb-export 0.18.0,1788925187,1788960998,live server only; the test server is excluded
+460c2747c183e6b0,hammackj,eqldb-export 0.1.0,1786919429,1786919429,live server only; the test server is excluded
+46dba4c7f07dde66,hammackj,eqldb-export 0.1.0,1786998189,1786998189,live server only; the test server is excluded
+46e07cc0da97b49f,hammackj,eqldb-export 0.1.0,1787003686,1787003686,live server only; the test server is excluded
+47859847931ea2d7,hammackj,eqldb-export 0.14.0,1788046521,1788046521,live server only; the test server is excluded
+4ab18a2a366ec999,hammackj,eqldb-export 0.18.0,1789087576,1789093173,
+4c5a0f017bd103aa,hammackj,eqldb-export 0.12.0,1787784008,1787784008,live server only; the test server is excluded
+4c61f7a2e744931f,hammackj,eqldb-export 0.1.0,1787056551,1787056551,live server only; the test server is excluded
+4cdd3e8ae7815aa8,hammackj,eqldb-export 0.11.0,1787574898,1787574898,live server only; the test server is excluded
+4e5bb32d91d57a31,Aldren,eqldb-export 0.9.0,1787457622,1787457622,
+4fa1b71b837dd091,hammackj,eqldb-export 0.1.0,1786816604,1786816604,live server only; the test server is excluded
+4ff9d608cee58578,hammackj,eqldb-export 0.1.0,1786934809,1786934809,live server only; the test server is excluded
+5055a2a09b63090e,Ashby,eqldb-export 0.8.0,1787364315,1787364315,
+50a3695cafd5061f,Aldren,eqldb-export 0.9.0,1787455332,1787455332,
+50b8e3985ad062fb,Rowan,eqldb-export 0.9.0,1787457954,1787457954,
+517ee996f952d55c,hammackj,eqldb-export 0.1.0,1786911528,1786911528,live server only; the test server is excluded
+51a87712a5d615fa,hammackj,eqldb-export 0.11.0,1787606895,1787606896,live server only; the test server is excluded
+53c30715d4b4a390,Brannoc,eqldb-export 0.18.0,1789095654,1789095655,
+5503173a71ea6545,Ashby,eqldb-export 0.9.0,1787461583,1787461583,
+55d07cea27e86de4,hammackj,eqldb-export 0.16.0,1788399851,1788399852,live server only; the test server is excluded
+568a00dca4c40405,hammackj,eqldb-export 0.1.0,1786937010,1786937010,live server only; the test server is excluded
+584a5ba1389adec6,hammackj,eqldb-export 0.1.0,1787067100,1787067101,live server only; the test server is excluded
+58f8b783e5be5f4a,hammackj,eqldb-export 0.12.0,1787718443,1787718444,live server only; the test server is excluded
+58fec979f28b2e55,Ashby,eqldb-export 0.8.0,1787362032,1787362032,
+598d02e5bef8b8b9,hammackj,eqldb-export 0.5.0,1787251578,1787251578,live server only; the test server is excluded
+5a416d274f81a79d,hammackj,eqldb-export 0.1.0,1787090026,1787090026,live server only; the test server is excluded
+5ad89f1717e4cccb,hammackj,eqldb-export 0.1.0,1786841435,1786841435,live server only; the test server is excluded
+5c610ef9d40630f2,hammackj,eqldb-export 0.1.0,1787065664,1787065664,live server only; the test server is excluded
+5d9733c15f5221b4,hammackj,eqldb-export 0.4.0,1787233347,1787233347,live server only; the test server is excluded
+5e6bf5e10dcf0ca2,hammackj,eqldb-export 0.1.0,1786814563,1786814563,live server only; the test server is excluded
+5e7e2b60aa58edf9,hammackj,eqldb-export 0.9.0,1787456229,1787456229,live server only; the test server is excluded
+5f3272fe695ef5eb,hammackj,eqldb-export 0.1.0,1786846015,1786846015,live server only; the test server is excluded
+5ff591cbe2a57dd9,Ashby,eqldb-export 0.9.0,1787454421,1787454421,
+63d35c79feb2b8d8,hammackj,eqldb-export 0.9.0,1787460262,1787461445,live server only; the test server is excluded
+6574380a4133b1d7,hammackj,eqldb-export 0.14.0,1788269595,1788269595,live server only; the test server is excluded
+65abb821bbca9285,hammackj,eqldb-export 0.1.0,1787097351,1787097351,live server only; the test server is excluded
+65ec83796ec41186,hammackj,eqdb-export 0.1.0,1786568074,1786568074,live server only; beta excluded
+663984149a06de8d,hammackj,eqldb-export 0.1.0,1786771881,1786771881,live server only; the test server is excluded
+670732f2324782b1,hammackj,eqldb-export 0.1.0,1786985377,1786985377,live server only; the test server is excluded
+678873aeca3045a7,hammackj,eqldb-export 0.1.0,1786818926,1786818926,live server only; the test server is excluded
+67e6597afe036f93,hammackj,eqldb-export 0.1.0,1787025068,1787025068,live server only; the test server is excluded
+6839958156376f40,Fennick,eqldb-export 0.18.0,1790164573,1790164573,
+6860a472b2fca4b4,hammackj,eqldb-export 0.1.0,1787055998,1787055998,live server only; the test server is excluded
+68a348147513e72a,hammackj,eqldb-export 0.4.0,1787244174,1787244174,live server only; the test server is excluded
+69589ceea37f5999,Brannoc,eqldb-export 0.9.0,1787455583,1787455583,
+69848bdb79e55b07,hammackj,eqldb-export 0.1.0,1787066524,1787066524,live server only; the test server is excluded
+6a3f5e517abcfb85,Ashby,eqldb-export 0.14.0,1788288282,1788288282,
+6acc405879473c34,Aldren,eqldb-export 0.18.0,1788954383,1788954383,
+6ae72e256893db89,Vance,eqldb-export 0.18.0,1794532772,1794533307,
+6b6cfc7d8e18b5da,hammackj,eqldb-export 0.1.0,1787066154,1787066154,live server only; the test server is excluded
+6bd0784ef7326b0d,hammackj,eqldb-export 0.4.0,1787239225,1787239225,live server only; the test server is excluded
+6bd5f375750c62ac,hammackj,eqldb-export 0.2.0,1787145116,1787145116,live server only; the test server is excluded
+6cc186388c43adcc,Vance,eqldb-export 0.18.0,1788954978,1788954978,
+6dbde2052080a90e,hammackj,eqldb-export 0.12.0,1787682596,1787682596,live server only; the test server is excluded
+6e42e1f1d819314f,hammackj,eqldb-export 0.14.0,1788177492,1788177492,live server only; the test server is excluded
+6e902eacef49be41,Brannoc,eqldb-export 0.14.0,1788287610,1788287610,
+6ee5d8b45525c61a,Brannoc,eqldb-export 0.14.0,1788292567,1788292567,
+6f7e5f5e6dd71174,hammackj,eqldb-export 0.14.0,1788046801,1788046801,live server only; the test server is excluded
+6fd3ad65cdd7028c,hammackj,eqldb-export 0.1.0,1786759658,1786759658,live server only; the test server is excluded
+70e08324a91a662e,hammackj,eqldb-export 0.1.0,1787025095,1787025095,live server only; the test server is excluded
+71c7274bde32a2d6,hammackj,eqldb-export 0.1.0,1786999283,1786999283,live server only; the test server is excluded
+73484364c2e086ab,hammackj,eqdb-export 0.1.0,1786567099,1786567099,live server only; beta excluded
+7505282feccaa655,hammackj,eqldb-export 0.1.0,1786976629,1786976629,live server only; the test server is excluded
+751ea08cd41b7cf7,Rowan,eqldb-export 0.14.0,1788288607,1788288607,
+758475b4de5d83d9,Aldren,eqldb-export 0.14.0,1788350339,1788350339,
+762b3cf50a2a0fa1,hammackj,eqldb-export 0.18.0,1796766657,1796766700,live server only; the test server is excluded
+798f587a8dbd4326,hammackj,eqldb-export 0.2.0,1787178234,1787178234,live server only; the test server is excluded
+799f55995e7d42ff,hammackj,eqldb-export 0.1.0,1787055833,1787055833,live server only; the test server is excluded
+7b08bb854ef3296d,hammackj,eqldb-export 0.2.0,1787170819,1787170819,live server only; the test server is excluded
+7d60b54471c9ec58,hammackj,eqldb-export 0.13.0,1787954214,1787954215,live server only; the test server is excluded
+7e339ae5bac11dba,Aldren,eqldb-export 0.11.0,1787660250,1787660250,
+7ea27604fe794f68,hammackj,"by hand: an empty bundle, for the ingest's bestiary cull",1790199890,1790199943,empty; runs the ingest's bestiary cull over what eqlparserd's 10-12 Sep bundles left
+7f4e34ffb5d9d45a,hammackj,eqldb-export 0.1.0,1786819038,1786819038,live server only; the test server is excluded
+80cb40db1df879f7,Aldren,eqldb-export 0.14.0,1788287285,1788287285,
+8228749cec18950e,sk-prototype,prototype,1786000000,1786637177,Shadowknight AA prototype
+82297d6277636ff5,hammackj,eqldb-export 0.5.0,1787320678,1787320678,live server only; the test server is excluded
+823e8b5363030d8b,hammackj,eqldb-export 0.1.0,1786928709,1786928709,live server only; the test server is excluded
+826d7d0b61f4187b,hammackj,eqldb-export 0.12.0,1787743203,1787743203,live server only; the test server is excluded
+82cfc8bbdace4a63,hammackj,eqldb-export 0.12.0,1787745297,1787745298,live server only; the test server is excluded
+84f76db669990ef6,hammackj,eqldb-export 0.12.0,1787862161,1787862161,live server only; the test server is excluded
+86695a9ff4fca321,hammackj,eqldb-export 0.12.0,1787681200,1787681200,live server only; the test server is excluded
+86ce9d9bdc381cb4,hammackj,eqldb-export 0.13.0,1787929366,1787929366,live server only; the test server is excluded
+89cf928df28858ed,hammackj,eqldb-export 0.12.0,1787776873,1787776874,live server only; the test server is excluded
+89e68d0a63ab8335,hammackj,eqldb-export 0.18.0,1790203140,1790203988,live server only; the test server is excluded
+8a2d05f23490f6fe,Ashby,eqldb-export 0.14.0,1788350472,1788350472,
+8b312b26eef981d6,hammackj,eqldb-export 0.4.0,1787225507,1787225507,live server only; the test server is excluded
+8d3aefa0290700e1,hammackj,eqdb-export 0.1.0,1786581608,1786581609,live server only; beta excluded
+8de4fca0568e1bd3,hammackj,eqdb-export 0.1.0,1786569877,1786569878,live server only; beta excluded
+8e98bf0634032d29,hammackj,eqldb-export 0.14.0,1788292925,1788292925,live server only; the test server is excluded
+8e9f33313016794d,hammackj,eqldb-export 0.18.0,1796912660,1796912693,live server only; the test server is excluded
+8ff355502870916f,hammackj,eqldb-export 0.11.0,1787617326,1787617326,live server only; the test server is excluded
+9316c39c1fd6213d,Rowan,eqldb-export 0.8.0,1787364398,1787364398,
+93741ba51fb3ec5c,Brannoc,eqldb-export 0.8.0,1787361577,1787361577,
+94303ca7ab602379,Brannoc,eqldb-export 0.18.0,1790162832,1790162832,
+950f14965468b91c,hammackj-eq-inventory,inventory-reimport,1786000000,1786642606,EverQuest item ids from Nomeregard's inventory and guild bank
+95113411887a5e52,hammackj,eqldb-export 0.8.0,1787349256,1787349256,live server only; the test server is excluded
+957403a321772bcd,hammackj,eqldb-export 0.11.0,1787664951,1787664951,live server only; the test server is excluded
+969dc7c8c9addd7e,hammackj,eqldb-export 0.1.0,1786926317,1786926317,live server only; the test server is excluded
+972eddeb7b0d7d5b,hammackj,eqldb-export 0.5.0,1787281213,1787281213,live server only; the test server is excluded
+97309cfedc6108f8,Aldren,eqldb-export 0.9.0,1787425695,1787425695,
+9745f37797ea468c,hammackj,eqldb-export 0.14.0,1788200423,1788200423,live server only; the test server is excluded
+97c6ed08f8080dec,hammackj,eqldb-export 0.18.0,1796948196,1796948227,live server only; the test server is excluded
+9821f8434ad98c92,hammackj,eqldb-export 0.12.0,1787784717,1787784717,live server only; the test server is excluded
+9844daa40800973f,hammackj,eqldb-export 0.1.0,1787006344,1787006344,live server only; the test server is excluded
+98635478fd15ed50,hammackj,eqdb-export 0.1.0,1786568987,1786568988,live server only; beta excluded
+99cd77ac3ee6f800,Fennick,eqldb-export 0.18.0,1794532370,1794533277,
+9ee504a36491c676,Rowan,eqldb-export 0.18.0,1790162942,1790162942,
+9eedbaacf712033a,hammackj,eqldb-export 0.1.0,1786983238,1786983238,live server only; the test server is excluded
+a11b5093a8f1ba45,hammackj,eqldb-export 0.18.0,1790183579,1790183588,live server only; the test server is excluded
+a1aac4fcd4399fcf,Ashby,eqldb-export 0.14.0,1788292352,1788292352,
+a1f7f697d2a8b2f0,hammackj,eqldb-export 0.1.0,1786851443,1786851443,live server only; the test server is excluded
+a222b8b9959671c4,Sterling,eqldb-export 0.18.0,1794532700,1794533297,
+a3256b1012fc2df6,hammackj,eqldb-export 0.12.0,1787717046,1787717046,live server only; the test server is excluded
+a358b0853b237c8d,hammackj,eqldb-export 0.14.0,1788280260,1788280261,live server only; the test server is excluded
+a3ff83e8a351ce63,hammackj,eqldb-export 0.11.0,1787679087,1787679087,live server only; the test server is excluded
+a4fbeb9f893bf296,hammackj,eqldb-export 0.2.0,1787103048,1787103048,live server only; the test server is excluded
+a794347bb4b17645,hammackj,eqldb-export 0.1.0,1786972643,1786972643,live server only; the test server is excluded
+a7c59f48d3d8f939,hammackj,eqldb-export 0.2.0,1787171906,1787171907,live server only; the test server is excluded
+a928d878ec20f4d6,hammackj,eqldb-export 0.1.0,1787028729,1787028729,live server only; the test server is excluded
+aa20c063c20cb1ea,hammackj,eqldb-export 0.18.0,1796945802,1796945835,live server only; the test server is excluded
+ad9aac7287580a84,hammackj,eqdb-export 0.1.0,1786569023,1786569023,live server only; beta excluded
+aebd35df23bdfbf4,Sterling,eqldb-export 0.18.0,1789095769,1789095769,
+af7eb9aa0a2f0cf5,hammackj,eqldb-export 0.1.0,1787009124,1787009124,live server only; the test server is excluded
+aff14ab1900c8d38,hammackj,eqldb-export 0.14.0,1788060702,1788060702,live server only; the test server is excluded
+b198850c050408e5,hammackj,eqldb-export 0.1.0,1786997710,1786997710,live server only; the test server is excluded
+b1d0b0b135f49852,hammackj,eqldb-export 0.1.0,1786828530,1786828530,live server only; the test server is excluded
+b35026f5cbb004d1,hammackj,eqldb-export 0.14.0,1788194289,1788194289,live server only; the test server is excluded
+b3fe60dccee12ecb,hammackj,eqldb-export 0.18.0,1795024120,1795024379,EQLDB-74: per-class scroll copies
+b42c3be20dd1933d,Brannoc,eqldb-export 0.9.0,1787461756,1787461756,
+b54b2ecca72c3f16,hammackj,eqldb-export 0.1.0,1787066113,1787066114,live server only; the test server is excluded
+b55edf388220162e,Rowan,eqldb-export 0.9.0,1787461836,1787461836,
+b5721c1c6b973155,hammackj,eqldb-export 0.1.0,1786819643,1786819643,live server only; the test server is excluded
+b671c3213b0b6649,hammackj,eqldb-export 0.12.0,1787683725,1787683725,live server only; the test server is excluded
+b77c609bc70630a7,hammackj,eqdb-export 0.1.0,1786572407,1786572407,live server only; beta excluded
+b7bef108ee607f6d,hammackj,eqdb-export 0.1.0,1786569604,1786569604,live server only; beta excluded
+b872b44a3bdc90d8,hammackj,eqdb-export 0.1.0,1786566669,1786566670,live server only; beta excluded
+b8a0bbf7ea0366c4,hammackj,eqldb-export 0.4.0,1787244832,1787244842,live server only; the test server is excluded
+b912005f234160fe,hammackj,eqldb-export 0.5.0,1787324357,1787324357,live server only; the test server is excluded
+b9c3fcda6448a63e,hammackj,eqldb-export 0.1.0,1786851215,1786851215,live server only; the test server is excluded
+ba573e1e2981135c,hammackj,eqldb-export 0.12.0,1787789367,1787789368,live server only; the test server is excluded
+bb8c57fabcfa95bd,Brannoc,eqldb-export 0.9.0,1787454599,1787454600,
+bcd9249e76ae25fb,hammackj,eqldb-export 0.1.0,1786839139,1786839139,live server only; the test server is excluded
+bdceb52bc742eaf3,hammackj,eqldb-export 0.1.0,1786837035,1786837035,live server only; the test server is excluded
+bdf94dcc20825b8a,hammackj,eqldb-export 0.2.0,1787151054,1787151054,live server only; the test server is excluded
+be5ac7652239a8b6,hammackj,eqldb-export 0.4.0,1787197461,1787197461,live server only; the test server is excluded
+bee7f142fe7b30c0,hammackj,eqldb-export 0.1.0,1786984424,1786984424,live server only; the test server is excluded
+bfa77341c8e5f06b,hammackj,eqldb-export 0.14.0,1788046255,1788046255,live server only; the test server is excluded
+bfe3a5ce7ade9c33,hammackj,eqldb-export 0.4.0,1787234383,1787234383,live server only; the test server is excluded
+bffc3f8c05fd14c9,Rowan,eqldb-export 0.9.0,1787425775,1787425776,
+c17da4b8ab0a045f,hammackj,eqldb-export 0.12.0,1787684980,1787684980,live server only; the test server is excluded
+c25dfb9726b94d35,hammackj,eqldb-export 0.18.0,1796838070,1796838105,live server only; the test server is excluded
+c296b4ff423a155b,hammackj,eqldb-export 0.1.0,1786826415,1786826415,live server only; the test server is excluded
+c2b01c3b9b2b7530,hammackj,eqldb-export 0.1.0,1786910630,1786910630,live server only; the test server is excluded
+c30639ddbbc4d3e2,hammackj,eqldb-export 0.18.0,1788958738,1788961003,
+c4ffc3a73d2421fa,hammackj,eqldb-export 0.11.0,1787674153,1787674153,live server only; the test server is excluded
+c5f5c35eb84b8886,hammackj,eqlparserd 0.1.0,1789179409,1790164206,
+c68bf47fe7ec1438,hammackj,eqldb-export 0.18.0,1796779871,1796779906,live server only; the test server is excluded
+c6a73654ecb0c22c,hammackj,eqldb-export 0.1.0,1786819191,1786819192,live server only; the test server is excluded
+c8f3ed7a9dcec0d3,hammackj,eqldb-export 0.1.0,1787090893,1787090893,live server only; the test server is excluded
+c955a5a5616a030f,hammackj,eqldb-export 0.1.0,1787028903,1787028903,live server only; the test server is excluded
+ca4d7a500f938a57,hammackj,eqdb-export 0.1.0,1786581656,1786581656,live server only; beta excluded
+cb1ae2888dc4379e,hammackj,eqldb-export 0.13.0,1787946210,1787946211,live server only; the test server is excluded
+cc364dd45c02a5da,hammackj,eqldb-export 0.2.0,1787149987,1787149987,live server only; the test server is excluded
+cc78544db3464017,hammackj,eqldb-export 0.4.0,1787230092,1787230092,live server only; the test server is excluded
+cdce70ffa18ede8f,Sterling,eqldb-export 0.18.0,1790162970,1790162970,
+cf7c964e888b4e4c,hammackj,eqldb-export 0.1.0,1786935138,1786935138,live server only; the test server is excluded
+cf9d343cbc2e852f,hammackj,eqldb-export 0.1.0,1786936828,1786936828,live server only; the test server is excluded
+cfc4031c6286d8a3,hammackj,eqdb-export 0.1.0,1786664200,1786664228,live server only; beta excluded
+d018b15471eac885,Ashby,eqldb-export 0.9.0,1787457696,1787457696,
+d02e7e896682ac5f,hammackj,eqldb-export 0.1.0,1787064378,1787064378,live server only; the test server is excluded
+d034a36850e52d2a,client,tools/extract-ability-text.py (eqgame.exe),1790126568,1790126657,"Ability, stance and invocation text read from the client's own executable, where the Actions window gets it. Reuse times and class lists are not here: they are computed from binary tables rather than stored as strings, and still need a tooltip. A row with name_confirmed false carries the tooltip heading in place of an Actions-window row name nobody has read yet."
+d054a018cae263b7,hammackj,eqldb-export 0.18.0,1796877131,1796877164,live server only; the test server is excluded
+d06a5b7946b779f1,hammackj,eqldb-export 0.13.0,1787954852,1787954852,live server only; the test server is excluded
+d17ca029ac0a9620,Aldren,eqldb-export 0.14.0,1788292257,1788292257,
+d1eb4329cb558a08,hammackj,eqldb-export 0.11.0,1787515581,1787515581,live server only; the test server is excluded
+d1ecb1d5de587735,hammackj,eqldb-export 0.13.0,1788044013,1788044014,live server only; the test server is excluded
+d2f3ab18f6c0270e,hammackj,eqldb-export 0.1.0,1786850429,1786850429,live server only; the test server is excluded
+d6d5f1a08a52d966,hammackj,eqldb-export 0.1.0,1786976837,1786976837,live server only; the test server is excluded
+d742ee4f5a86d1ab,hammackj,eqldb-export 0.1.0,1786997886,1786997886,live server only; the test server is excluded
+d77908b12a8ce908,hammackj,eqldb-export 0.2.0,1787171745,1787171745,live server only; the test server is excluded
+d8b9351a649fc605,hammackj,eqldb-export 0.4.0,1787231647,1787231647,live server only; the test server is excluded
+d9012d5826d7d8e3,hammackj,eqldb-export 0.2.0,1787152907,1787152907,live server only; the test server is excluded
+d98c1033225ce850,hammackj,eqldb-export 0.18.0,1796779638,1796779679,live server only; the test server is excluded
+da013a41bef11c9c,hammackj,eqldb-export 0.16.0,1788455437,1788455438,live server only; the test server is excluded
+da03c3a6784a86e2,Ashby,eqldb-export 0.8.0,1787361651,1787361651,
+da3ff41ce02f8120,hammackj,eqldb-export 0.1.0,1786828044,1786828044,live server only; the test server is excluded
+da6aafabc7907467,hammackj,eqdb-export 0.1.0,1786573304,1786573304,live server only; beta excluded
+db2f5d3bf223ac37,hammackj,eqldb-export 0.18.0,1789086047,1789087567,
+db70bedd421910f3,hammackj,eqldb-export 0.1.0,1786837154,1786837154,live server only; the test server is excluded
+dbe127f3d9bbf47d,hammackj,eqldb-export 0.1.0,1786983391,1786983391,live server only; the test server is excluded
+dc58a78cf60515f8,Fennick,eqldb-export 0.18.0,1788954960,1788954961,
+dd6cee1bbdf60ffe,hammackj,eqldb-export 0.14.0,1788193916,1788193917,live server only; the test server is excluded
+dee4b7f043338d14,hammackj,eqldb-export 0.12.0,1787867425,1787867425,live server only; the test server is excluded
+e02aa31ca1275e10,hammackj,eqldb-export 0.2.0,1787145836,1787145836,live server only; the test server is excluded
+e0580a5837e66183,hammackj,eqldb-export 0.1.0,1786934970,1786934970,live server only; the test server is excluded
+e23d2b70d1ef2fae,hammackj,eqldb-export 0.9.0,1787457555,1787457555,live server only; the test server is excluded
+e291e9a9c0870f27,hammackj,eqldb-export 0.1.0,1786937185,1786937185,live server only; the test server is excluded
+e2e70538e51a14c0,hammackj,eqldb-export 0.1.0,1787095499,1787095499,live server only; the test server is excluded
+e36ea7c1908483e9,hammackj,eqldb-export 0.14.0,1788183026,1788183026,live server only; the test server is excluded
+e6ba5baba1173703,hammackj,eqldb-export 0.18.0,1796936204,1796936237,live server only; the test server is excluded
+e71a0c54f7a888d7,hammackj,eqldb-export 0.1.0,1786994958,1786994958,live server only; the test server is excluded
+e81c3c6b61605f26,hammackj,eqldb-export 0.14.0,1788059757,1788059757,live server only; the test server is excluded
+e9546ea3cd9d4fcc,hammackj,eqldb-export 0.18.0,1796854163,1796854200,live server only; the test server is excluded
+e95ef1a7529eb58f,hammackj,eqldb-export 0.8.0,1787352400,1787352400,live server only; the test server is excluded
+eb443a9b0ed8a769,hammackj,eqldb-export 0.11.0,1787678515,1787678515,live server only; the test server is excluded
+ebc766c472d5666b,hammackj,eqldb-export 0.1.0,1787093248,1787093248,live server only; the test server is excluded
+edcc36ad13532565,hammackj,eqldb-export 0.11.0,1787618279,1787618279,live server only; the test server is excluded
+edd38e85d66ed49a,hammackj,eqdb-export 0.1.0,1786581488,1786581488,live server only; beta excluded
+eee1308fe94d785d,hammackj,eqldb-export 0.18.0,1796794265,1796794303,live server only; the test server is excluded
+f023240655b74142,hammackj,eqldb-export 0.5.0,1787331161,1787331161,live server only; the test server is excluded
+f044fffdfa234717,hammackj,eqldb-export 0.9.0,1787456145,1787456145,live server only; the test server is excluded
+f0c94b661f2023ef,Rowan,eqldb-export 0.8.0,1787361732,1787361732,
+f18021c6a808e5cc,hammackj,eqldb-export 0.11.0,1787663982,1787663982,live server only; the test server is excluded
+f1a903cdf58bea07,hammackj,eqldb-export 0.5.0,1787260363,1787260363,live server only; the test server is excluded
+f1cbc33a767b6b0b,hammackj,eqldb-export 0.1.0,1786838942,1786838942,live server only; the test server is excluded
+f20f9fce4a6a38f9,hammackj,eqldb-export 0.1.0,1787002712,1787002712,live server only; the test server is excluded
+f27459ce9a9c6fc9,hammackj,eqldb-export 0.1.0,1786837696,1786837696,live server only; the test server is excluded
+f319c16242be9cfa,hammackj,eqldb-export 0.18.0,1796827038,1796827074,live server only; the test server is excluded
+f4cea9ab6b3fc27b,Ashby,eqldb-export 0.18.0,1788954500,1788954500,
+f638a07cef9bd2fc,hammackj,eqldb-export 0.11.0,1787672243,1787672243,live server only; the test server is excluded
+f6c1b656454ccd89,hammackj,eqdb-export 0.1.0,1786574140,1786574140,live server only; beta excluded
+f7079ada08050230,Ashby,eqldb-export 0.8.0,1787361905,1787361905,
+f7e5024c6883ab30,Brannoc,eqldb-export 0.9.0,1787457873,1787457873,
+f8476094df0b632c,hammackj,eqldb-export 0.3.0,1787190761,1787190761,live server only; the test server is excluded
+f8bc742f00fb0481,hammackj,eqldb-export 0.1.0,1786912222,1786912222,live server only; the test server is excluded
+fa701b95799cba17,Rowan,eqldb-export 0.18.0,1794532570,1794533288,
+faaa2a7831906e22,Brannoc,eqldb-export 0.8.0,1787364240,1787364240,
+fc5b5b239ec56c59,hammackj,eqldb-export 0.4.0,1787202440,1787202440,live server only; the test server is excluded
+fd2f7af0f531d51b,Aldren,eqldb-export 0.9.0,1787423220,1787423220,
+fe5e5cf85a283056,hammackj,eqldb-export 0.1.0,1787057543,1787057544,live server only; the test server is excluded
+fe9a30ab78709926,Vance,eqldb-export 0.18.0,1790164592,1790164592,
+ff4d8a946cd12a87,hammackj,eqldb-export 0.11.0,1787679425,1787679426,live server only; the test server is excluded
+ffb4dd5c35260e5b,hammackj,eqldb-export 0.18.0,1796771881,1796771914,live server only; the test server is excluded
+ffc483bb25923d63,hammackj,eqldb-export 0.1.0,1787022444,1787022444,live server only; the test server is excluded

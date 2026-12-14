@@ -1,0 +1,393 @@
+contributor,skill,skill_key,at_least
+Aldren,1H Blunt,1h blunt,162
+Aldren,1H Piercing,1h piercing,162
+Aldren,1H Slashing,1h slashing,80
+Aldren,2H Slashing,2h slashing,250
+Aldren,Brass Instruments,brass instruments,95
+Aldren,Common Tongue,common tongue,97
+Aldren,Disarm Traps,disarm traps,1
+Aldren,Double Attack,double attack,225
+Aldren,Dual Wield,dual wield,145
+Aldren,Hand to Hand,hand to hand,80
+Aldren,Percussion Instruments,percussion instruments,145
+Aldren,Pick Lock,pick lock,1
+Aldren,Pick Pockets,pick pockets,1
+Aldren,Safe Fall,safe fall,9
+Aldren,Sense Traps,sense traps,1
+Aldren,Specialize Abjure,specialize abjure,170
+Aldren,Specialize Alteration,specialize alteration,225
+Aldren,Specialize Conjuration,specialize conjuration,125
+Aldren,Specialize Divination,specialize divination,125
+Aldren,Specialize Evocation,specialize evocation,120
+Aldren,Stringed Instruments,stringed instruments,145
+Aldren,Wind Instruments,wind instruments,1
+Aldren,Abjuration,abjuration,250
+Aldren,Alchemy,alchemy,185
+Aldren,Alteration,alteration,250
+Aldren,Archery,archery,146
+Aldren,Athletics,athletics,250
+Aldren,Backstab,backstab,1
+Aldren,Baking,baking,107
+Aldren,Bash,bash,225
+Aldren,Blacksmithing,blacksmithing,18
+Aldren,Brewing,brewing,135
+Aldren,Channeling,channeling,200
+Aldren,Conjuration,conjuration,250
+Aldren,Defense,defense,230
+Aldren,Disarm,disarm,1
+Aldren,Divination,divination,192
+Aldren,Dodge,dodge,205
+Aldren,Evocation,evocation,185
+Aldren,Forage,forage,59
+Aldren,Frenzy,frenzy,1
+Aldren,Hide,hide,55
+Aldren,Intimidation,intimidation,1
+Aldren,Kick,kick,1
+Aldren,Meditate,meditate,275
+Aldren,Offense,offense,200
+Aldren,Parry,parry,180
+Aldren,Reave,reave,210
+Aldren,Riposte,riposte,155
+Aldren,Singing,singing,145
+Aldren,Smite,smite,1
+Aldren,Sneak,sneak,28
+Aldren,Strategy,strategy,250
+Aldren,Swimming,swimming,161
+Aldren,Taunt,taunt,13
+Aldren,Throwing,throwing,183
+Aldren,Tracking,tracking,125
+Ashby,1H Blunt,1h blunt,270
+Ashby,1H Piercing,1h piercing,250
+Ashby,1H Slashing,1h slashing,250
+Ashby,2H Slashing,2h slashing,250
+Ashby,Bind Wound,bind wound,5
+Ashby,Brass Instruments,brass instruments,250
+Ashby,Double Attack,double attack,240
+Ashby,Dragon Punch,dragon punch,255
+Ashby,Dual Wield,dual wield,252
+Ashby,Eagle Strike,eagle strike,175
+Ashby,Feign Death,feign death,156
+Ashby,Flying Kick,flying kick,255
+Ashby,Hand to Hand,hand to hand,270
+Ashby,Percussion Instruments,percussion instruments,250
+Ashby,Round Kick,round kick,195
+Ashby,Safe Fall,safe fall,183
+Ashby,Specialize Abjure,specialize abjure,225
+Ashby,Specialize Alteration,specialize alteration,225
+Ashby,Specialize Conjuration,specialize conjuration,149
+Ashby,Specialize Divination,specialize divination,130
+Ashby,Specialize Evocation,specialize evocation,111
+Ashby,Stringed Instruments,stringed instruments,250
+Ashby,Tiger Claw,tiger claw,255
+Ashby,Triple Attack,triple attack,100
+Ashby,Wind Instruments,wind instruments,204
+Ashby,Abjuration,abjuration,250
+Ashby,Alteration,alteration,250
+Ashby,Athletics,athletics,250
+Ashby,Backstab,backstab,154
+Ashby,Bash,bash,250
+Ashby,Block,block,205
+Ashby,Channeling,channeling,200
+Ashby,Cleave,cleave,200
+Ashby,Conjuration,conjuration,250
+Ashby,Defense,defense,230
+Ashby,Disarm,disarm,255
+Ashby,Divination,divination,166
+Ashby,Dodge,dodge,250
+Ashby,Evocation,evocation,234
+Ashby,Forage,forage,200
+Ashby,Frenzy,frenzy,112
+Ashby,Hide,hide,9
+Ashby,Kick,kick,225
+Ashby,Meditate,meditate,275
+Ashby,Mend,mend,200
+Ashby,Offense,offense,230
+Ashby,Parry,parry,230
+Ashby,Reave,reave,210
+Ashby,Riposte,riposte,180
+Ashby,Singing,singing,250
+Ashby,Smite,smite,210
+Ashby,Sneak,sneak,75
+Ashby,Strategy,strategy,250
+Ashby,Swimming,swimming,160
+Ashby,Throwing,throwing,200
+Brannoc,1H Blunt,1h blunt,174
+Brannoc,1H Piercing,1h piercing,250
+Brannoc,1H Slashing,1h slashing,250
+Brannoc,2H Blunt,2h blunt,250
+Brannoc,2H Slashing,2h slashing,246
+Brannoc,Alcohol Tolerance,alcohol tolerance,7
+Brannoc,Brass Instruments,brass instruments,250
+Brannoc,Disarm Traps,disarm traps,1
+Brannoc,Double Attack,double attack,240
+Brannoc,Dual Wield,dual wield,252
+Brannoc,Eagle Strike,eagle strike,160
+Brannoc,Feign Death,feign death,200
+Brannoc,Flying Kick,flying kick,255
+Brannoc,Hand to Hand,hand to hand,270
+Brannoc,Jewelry Making,jewelry making,250
+Brannoc,Percussion Instruments,percussion instruments,250
+Brannoc,Round Kick,round kick,173
+Brannoc,Safe Fall,safe fall,98
+Brannoc,Specialize Abjure,specialize abjure,225
+Brannoc,Specialize Alteration,specialize alteration,225
+Brannoc,Specialize Conjuration,specialize conjuration,225
+Brannoc,Specialize Divination,specialize divination,181
+Brannoc,Specialize Evocation,specialize evocation,125
+Brannoc,Stringed Instruments,stringed instruments,250
+Brannoc,Tail Rake,tail rake,255
+Brannoc,Tiger Claw,tiger claw,255
+Brannoc,Triple Attack,triple attack,100
+Brannoc,Wind Instruments,wind instruments,239
+Brannoc,Abjuration,abjuration,250
+Brannoc,Alchemy,alchemy,191
+Brannoc,Alteration,alteration,250
+Brannoc,Archery,archery,270
+Brannoc,Athletics,athletics,250
+Brannoc,Backstab,backstab,200
+Brannoc,Baking,baking,135
+Brannoc,Bash,bash,250
+Brannoc,Blacksmithing,blacksmithing,163
+Brannoc,Block,block,205
+Brannoc,Brewing,brewing,248
+Brannoc,Channeling,channeling,200
+Brannoc,Cleave,cleave,200
+Brannoc,Conjuration,conjuration,250
+Brannoc,Defense,defense,230
+Brannoc,Divination,divination,208
+Brannoc,Dodge,dodge,250
+Brannoc,Evocation,evocation,250
+Brannoc,Fletching,fletching,273
+Brannoc,Forage,forage,206
+Brannoc,Frenzy,frenzy,204
+Brannoc,Hide,hide,67
+Brannoc,Kick,kick,225
+Brannoc,Meditate,meditate,275
+Brannoc,Mend,mend,200
+Brannoc,Offense,offense,230
+Brannoc,Parry,parry,230
+Brannoc,Pottery,pottery,20
+Brannoc,Reave,reave,210
+Brannoc,Riposte,riposte,180
+Brannoc,Singing,singing,250
+Brannoc,Smite,smite,210
+Brannoc,Sneak,sneak,116
+Brannoc,Strategy,strategy,250
+Brannoc,Swimming,swimming,178
+Brannoc,Tailoring,tailoring,76
+Brannoc,Taunt,taunt,78
+Brannoc,Tracking,tracking,200
+Fennick,1H Blunt,1h blunt,270
+Fennick,1H Piercing,1h piercing,150
+Fennick,1H Slashing,1h slashing,250
+Fennick,2H Slashing,2h slashing,75
+Fennick,Bind Wound,bind wound,2
+Fennick,Brass Instruments,brass instruments,250
+Fennick,Common Tongue,common tongue,96
+Fennick,Disarm Traps,disarm traps,120
+Fennick,Double Attack,double attack,240
+Fennick,Dragon Punch,dragon punch,255
+Fennick,Dual Wield,dual wield,252
+Fennick,Eagle Strike,eagle strike,255
+Fennick,Feign Death,feign death,187
+Fennick,Flying Kick,flying kick,255
+Fennick,Hand to Hand,hand to hand,270
+Fennick,Percussion Instruments,percussion instruments,250
+Fennick,Pick Lock,pick lock,87
+Fennick,Pick Pockets,pick pockets,1
+Fennick,Round Kick,round kick,255
+Fennick,Safe Fall,safe fall,138
+Fennick,Sense Traps,sense traps,1
+Fennick,Specialize Abjure,specialize abjure,26
+Fennick,Specialize Alteration,specialize alteration,50
+Fennick,Specialize Conjuration,specialize conjuration,40
+Fennick,Specialize Divination,specialize divination,25
+Fennick,Specialize Evocation,specialize evocation,130
+Fennick,Stringed Instruments,stringed instruments,250
+Fennick,Tiger Claw,tiger claw,255
+Fennick,Triple Attack,triple attack,100
+Fennick,Wind Instruments,wind instruments,250
+Fennick,Abjuration,abjuration,181
+Fennick,Alteration,alteration,250
+Fennick,Archery,archery,115
+Fennick,Athletics,athletics,250
+Fennick,Backstab,backstab,26
+Fennick,Bash,bash,225
+Fennick,Blacksmithing,blacksmithing,102
+Fennick,Block,block,205
+Fennick,Brewing,brewing,161
+Fennick,Channeling,channeling,200
+Fennick,Cleave,cleave,45
+Fennick,Conjuration,conjuration,130
+Fennick,Defense,defense,230
+Fennick,Disarm,disarm,255
+Fennick,Divination,divination,133
+Fennick,Dodge,dodge,250
+Fennick,Evocation,evocation,250
+Fennick,Forage,forage,58
+Fennick,Frenzy,frenzy,52
+Fennick,Hide,hide,11
+Fennick,Kick,kick,255
+Fennick,Meditate,meditate,250
+Fennick,Mend,mend,200
+Fennick,Offense,offense,230
+Fennick,Parry,parry,180
+Fennick,Reave,reave,30
+Fennick,Riposte,riposte,155
+Fennick,Singing,singing,250
+Fennick,Smite,smite,210
+Fennick,Sneak,sneak,113
+Fennick,Strategy,strategy,250
+Fennick,Swimming,swimming,201
+Fennick,Tailoring,tailoring,76
+Fennick,Taunt,taunt,200
+Fennick,Throwing,throwing,250
+Fennick,Tracking,tracking,104
+Rowan,2H Slashing,2h slashing,137
+Rowan,Eagle Strike,eagle strike,255
+Rowan,Feign Death,feign death,200
+Rowan,Hand to Hand,hand to hand,270
+Rowan,Percussion Instruments,percussion instruments,18
+Rowan,Round Kick,round kick,255
+Rowan,Safe Fall,safe fall,184
+Rowan,Specialize Abjure,specialize abjure,201
+Rowan,Specialize Divination,specialize divination,125
+Rowan,Specialize Evocation,specialize evocation,146
+Rowan,Stringed Instruments,stringed instruments,80
+Rowan,Tiger Claw,tiger claw,255
+Rowan,Abjuration,abjuration,238
+Rowan,Alchemy,alchemy,255
+Rowan,Alteration,alteration,250
+Rowan,Baking,baking,46
+Rowan,Begging,begging,18
+Rowan,Blacksmithing,blacksmithing,29
+Rowan,Brewing,brewing,135
+Rowan,Conjuration,conjuration,250
+Rowan,Disarm,disarm,255
+Rowan,Divination,divination,189
+Rowan,Evocation,evocation,194
+Rowan,Forage,forage,52
+Rowan,Intimidation,intimidation,195
+Rowan,Kick,kick,255
+Rowan,Mend,mend,200
+Rowan,Singing,singing,70
+Rowan,Swimming,swimming,195
+Rowan,Taunt,taunt,200
+Rowan,Tracking,tracking,65
+Sterling,Hand to Hand,hand to hand,187
+Sterling,Safe Fall,safe fall,2
+Sterling,Specialize Divination,specialize divination,125
+Sterling,Abjuration,abjuration,240
+Sterling,Divination,divination,200
+Sterling,Evocation,evocation,235
+Sterling,Hide,hide,55
+Sterling,Sneak,sneak,55
+Sterling,Swimming,swimming,192
+Vance,1H Slashing,1h slashing,250
+Vance,2H Blunt,2h blunt,80
+Vance,2H Slashing,2h slashing,250
+Vance,Brass Instruments,brass instruments,110
+Vance,Disarm Traps,disarm traps,1
+Vance,Double Attack,double attack,240
+Vance,Dragon Punch,dragon punch,255
+Vance,Feign Death,feign death,145
+Vance,Flying Kick,flying kick,255
+Vance,Hand to Hand,hand to hand,270
+Vance,Percussion Instruments,percussion instruments,105
+Vance,Round Kick,round kick,255
+Vance,Safe Fall,safe fall,143
+Vance,Specialize Abjure,specialize abjure,225
+Vance,Specialize Alteration,specialize alteration,50
+Vance,Specialize Conjuration,specialize conjuration,225
+Vance,Specialize Divination,specialize divination,131
+Vance,Specialize Evocation,specialize evocation,50
+Vance,Stringed Instruments,stringed instruments,110
+Vance,Tiger Claw,tiger claw,250
+Vance,Triple Attack,triple attack,100
+Vance,Abjuration,abjuration,250
+Vance,Alchemy,alchemy,100
+Vance,Alteration,alteration,249
+Vance,Athletics,athletics,250
+Vance,Block,block,205
+Vance,Conjuration,conjuration,250
+Vance,Disarm,disarm,18
+Vance,Divination,divination,145
+Vance,Dodge,dodge,250
+Vance,Evocation,evocation,250
+Vance,Kick,kick,255
+Vance,Meditate,meditate,275
+Vance,Reave,reave,50
+Vance,Singing,singing,110
+Vance,Smite,smite,210
+Vance,Sneak,sneak,58
+Vance,Swimming,swimming,171
+hammackj,1H Blunt,1h blunt,250
+hammackj,1H Piercing,1h piercing,186
+hammackj,1H Slashing,1h slashing,265
+hammackj,2H Slashing,2h slashing,250
+hammackj,Brass Instruments,brass instruments,250
+hammackj,Common Tongue,common tongue,96
+hammackj,Disarm Traps,disarm traps,1
+hammackj,Double Attack,double attack,250
+hammackj,Dual Wield,dual wield,252
+hammackj,Eagle Strike,eagle strike,170
+hammackj,Feign Death,feign death,124
+hammackj,Flying Kick,flying kick,280
+hammackj,Hand to Hand,hand to hand,285
+hammackj,Jewelry Making,jewelry making,256
+hammackj,Percussion Instruments,percussion instruments,250
+hammackj,Pick Lock,pick lock,1
+hammackj,Pick Pockets,pick pockets,1
+hammackj,Round Kick,round kick,155
+hammackj,Safe Fall,safe fall,183
+hammackj,Sense Traps,sense traps,1
+hammackj,Specialize Abjure,specialize abjure,230
+hammackj,Specialize Alteration,specialize alteration,225
+hammackj,Specialize Conjuration,specialize conjuration,225
+hammackj,Specialize Divination,specialize divination,72
+hammackj,Specialize Evocation,specialize evocation,225
+hammackj,Stringed Instruments,stringed instruments,250
+hammackj,Tail Rake,tail rake,150
+hammackj,Tiger Claw,tiger claw,280
+hammackj,Triple Attack,triple attack,175
+hammackj,Wind Instruments,wind instruments,250
+hammackj,Abjuration,abjuration,255
+hammackj,Alchemy,alchemy,189
+hammackj,Alteration,alteration,270
+hammackj,Archery,archery,258
+hammackj,Athletics,athletics,250
+hammackj,Backstab,backstab,162
+hammackj,Baking,baking,20
+hammackj,Bash,bash,250
+hammackj,Blacksmithing,blacksmithing,92
+hammackj,Block,block,230
+hammackj,Brewing,brewing,135
+hammackj,Channeling,channeling,210
+hammackj,Cleave,cleave,200
+hammackj,Conjuration,conjuration,270
+hammackj,Defense,defense,250
+hammackj,Disarm,disarm,272
+hammackj,Divination,divination,105
+hammackj,Dodge,dodge,275
+hammackj,Evocation,evocation,250
+hammackj,Fishing,fishing,76
+hammackj,Fletching,fletching,20
+hammackj,Forage,forage,102
+hammackj,Frenzy,frenzy,76
+hammackj,Hide,hide,1
+hammackj,Intimidation,intimidation,1
+hammackj,Kick,kick,225
+hammackj,Meditate,meditate,300
+hammackj,Mend,mend,188
+hammackj,Offense,offense,245
+hammackj,Parry,parry,230
+hammackj,Pottery,pottery,20
+hammackj,Reave,reave,235
+hammackj,Riposte,riposte,180
+hammackj,Singing,singing,250
+hammackj,Sneak,sneak,61
+hammackj,Strategy,strategy,250
+hammackj,Swimming,swimming,198
+hammackj,Tailoring,tailoring,20
+hammackj,Taunt,taunt,215
+hammackj,Tracking,tracking,137

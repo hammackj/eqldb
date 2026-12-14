@@ -1,0 +1,779 @@
+{
+ "note": "Zones EverQuest Legends has, taken from its own achievements: one `<Zone> Traveler` per zone and `Hunter of <Zone>` where the zone has a bestiary. This is a roster of names and says nothing about which map file belongs to which — a map is named by its archive shortname and nothing in the client pairs the two. Two achievements name post-classic zones the game does not have and are left out; see NOT_IN_THIS_GAME in the importer.",
+ "game": "eql",
+ "zones": [
+  {
+   "zone": "Ak'Anon",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Befallen",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Blackburrow",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Butcherblock Mountains",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Cabilis",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Chardok",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Chardok: The Halls of Betrayal",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Clan Crushbone",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": false
+  },
+  {
+   "zone": "Crushbone",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Dagnor's Cauldron",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Dragoncrypt",
+   "bestiary": false,
+   "continent": "Special events",
+   "from_achievement": true
+  },
+  {
+   "zone": "East Commonlands",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "East Freeport",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Eastern Plains of Karana",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Erud's Crossing",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "Erudin",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "Everfrost Peaks",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "EverQuest Legends Tutorial",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "Frontier Mountains",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Grobb",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Guild Hall",
+   "bestiary": false,
+   "continent": "Guild halls",
+   "from_achievement": true
+  },
+  {
+   "zone": "Guild Hall (Grand)",
+   "bestiary": false,
+   "continent": "Guild halls",
+   "from_achievement": true
+  },
+  {
+   "zone": "Guild Hall (Modest)",
+   "bestiary": false,
+   "continent": "Guild halls",
+   "from_achievement": true
+  },
+  {
+   "zone": "Guild Hall (Palatial)",
+   "bestiary": false,
+   "continent": "Guild halls",
+   "from_achievement": true
+  },
+  {
+   "zone": "Guild Lobby",
+   "bestiary": false,
+   "continent": "Guild halls",
+   "from_achievement": true
+  },
+  {
+   "zone": "Halas",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "High Keep",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Highpass Hold",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Bixie Hive)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Evantil's Abode)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Hermit's Hideaway)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (One Room Stone Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (One Room Stucco Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (One Room Wood Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Three Room Stone Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Three Room Stucco Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "House (Three Room Wood Interior)",
+   "bestiary": false,
+   "continent": "Housing",
+   "from_achievement": true
+  },
+  {
+   "zone": "Kaesora",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Karnor's Castle",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Kedge Keep",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Kerra Isle",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": false
+  },
+  {
+   "zone": "Kithicor Forest",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Kurn's Tower",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Lake Nerius",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "Lake of Ill Omen",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Lake Rathetear",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Nagafen's Lair",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Najena",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Nektropos Castle",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "Neriak - Commons",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Neriak - Foreign Quarter",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Neriak - Third Gate",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "New Sebilis Expedition",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "North Freeport",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "North Kaladim",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "North Qeynos",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Northern Felwithe",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Oggok",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Paineel",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "Permafrost Keep",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "Rivervale",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Shadowrest",
+   "bestiary": false,
+   "continent": "Special events",
+   "from_achievement": true
+  },
+  {
+   "zone": "Solusek's Eye",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "South Kaladim",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "South Qeynos",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Southern Felwithe",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "Temple of Cazic-Thule",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Arena",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Burning Wood",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Castle of Mistmoore",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The City of Guk",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The City of Mist",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Crypt of Dalnir",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Dreadlands",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Emerald Jungle",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Erudin Palace",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Estate of Unrest",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Feerrott",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Field of Bone",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Gorge of King Xorbb",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Greater Faydark",
+   "bestiary": false,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Howling Stones",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Innothule Swamp",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Lair of the Splitpaw",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Lavastorm Mountains",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Lesser Faydark",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Liberated Citadel of Runnyeye",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Mines of Nurga",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Misty Thicket",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Nektulos Forest",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Northern Desert of Ro",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Northern Plains of Karana",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Oasis of Marr",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Ocean of Tears",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Overthere",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Permafrost Caverns",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Plane of Fear",
+   "bestiary": false,
+   "continent": "The Planes",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Plane of Hate",
+   "bestiary": false,
+   "continent": "The Planes",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Plane of Sky",
+   "bestiary": false,
+   "continent": "The Planes",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Qeynos Aqueduct System",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Qeynos Hills",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Rathe Mountains",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Ruins of Old Guk",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Ruins of Old Paineel",
+   "bestiary": true,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Ruins of Sebilis",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Skyfire Mountains",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Southern Desert of Ro",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Southern Plains of Karana",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Steamfont Mountains",
+   "bestiary": true,
+   "continent": "Faydwer",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Stonebrunt Mountains",
+   "bestiary": true,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Surefall Glade",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Swamp of No Hope",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Temple of Droga",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Temple of Solusek Ro",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Warrens",
+   "bestiary": true,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Warsliks Woods",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "The Western Plains of Karana",
+   "bestiary": true,
+   "continent": "Antonica",
+   "from_achievement": true
+  },
+  {
+   "zone": "Timorous Deep",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Tomar's Terrorfields",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Toxxulia Forest",
+   "bestiary": false,
+   "continent": "Odus",
+   "from_achievement": true
+  },
+  {
+   "zone": "Trakanon's Teeth",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Veeshan's Peak",
+   "bestiary": true,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Veksar",
+   "bestiary": false,
+   "continent": "Kunark",
+   "from_achievement": true
+  },
+  {
+   "zone": "Wedding Chapel (Dark)",
+   "bestiary": false,
+   "continent": "Special events",
+   "from_achievement": true
+  },
+  {
+   "zone": "Wedding Chapel (Light)",
+   "bestiary": false,
+   "continent": "Special events",
+   "from_achievement": true
+  },
+  {
+   "zone": "West Commonlands",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": false
+  },
+  {
+   "zone": "West Freeport",
+   "bestiary": false,
+   "continent": "Antonica",
+   "from_achievement": true
+  }
+ ],
+ "hunters_without_a_zone": [
+  "Faydwer",
+  "North Desert of Ro",
+  "Northeast Antonica",
+  "Northwest Antonica",
+  "Odus",
+  "South Desert of Ro",
+  "Southeast Antonica",
+  "Southwest Antonica",
+  "The Planes"
+ ]
+}

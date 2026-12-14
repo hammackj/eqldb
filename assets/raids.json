@@ -1,0 +1,64 @@
+{
+ "note": "Raids for EverQuest Legends, stated by hammackj from playing.\n\nNothing in a log or a client file says a creature is a raid encounter. Health is the obvious proxy and it is a proxy: thresholding at 100,000 returns eleven creatures, of which some are raid bosses and some are trash in a raid zone, and no number separates them. Maestro of Rancor at 317,919 is an encounter; dracoliche at 210,746 is one; and the same threshold that catches them catches Bazzzazzt in the Plane of Sky, which is not the same kind of thing.\n\nSo these are asserted, the way the recipes are. Every encounter names a creature by the name the bestiary files it under -- `Innoruuk, the Prince of Hate` and not `Innoruuk` -- so the loot, the kills and the health on the page come from a join that cannot silently miss.\n\nA raid is not always one boss. The Plane of Hate has Innoruuk and the Maestro; the Plane of Fear has Cazic-Thule and four more. Those are one raid with several encounters rather than several raids, which is how somebody going there thinks about it.\n\n`order` is stated because alphabetical would put Kunark before Classic.",
+ "raids": [
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "Lady Vox",
+   "zone": "Permafrost Keep",
+   "encounters": [
+    "Lady Vox"
+   ]
+  },
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "Lord Nagafen",
+   "zone": "Nagafen's Lair",
+   "encounters": [
+    "Lord Nagafen"
+   ]
+  },
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "Phinigel Autropos",
+   "zone": "Kedge Keep",
+   "encounters": [
+    "Phinigel Autropos"
+   ]
+  },
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "Master Yael",
+   "zone": "The Ruins of Old Paineel",
+   "encounters": [
+    "Master Yael"
+   ]
+  },
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "The Plane of Hate",
+   "zone": "The Plane of Hate",
+   "encounters": [
+    "Innoruuk, the Prince of Hate",
+    "Maestro of Rancor"
+   ]
+  },
+  {
+   "expansion": "Classic",
+   "order": 1,
+   "raid": "The Plane of Fear",
+   "zone": "The Plane of Fear",
+   "encounters": [
+    "Cazic-Thule",
+    "dracoliche",
+    "Terror",
+    "Fright",
+    "Dread"
+   ]
+  }
+ ]
+}

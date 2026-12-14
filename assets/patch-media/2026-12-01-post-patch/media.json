@@ -1,0 +1,295 @@
+{
+ "groups": [
+  {
+   "title": "Zones",
+   "wide": true,
+   "items": [
+    {
+     "file": "cabilis.png",
+     "title": "Cabilis",
+     "note": "rebuilt, east and west as one"
+    },
+    {
+     "file": "chardokb.png",
+     "title": "Chardok B",
+     "note": "new"
+    },
+    {
+     "file": "veksar.png",
+     "title": "Veksar",
+     "note": "new"
+    },
+    {
+     "file": "permafrosteql.png",
+     "title": "Permafrost Keep",
+     "note": "new"
+    }
+   ]
+  },
+  {
+   "title": "Creatures",
+   "wide": false,
+   "items": [
+    {
+     "file": "ike.png",
+     "title": "Iksar Empress",
+     "note": "new"
+    },
+    {
+     "file": "mep.png",
+     "title": "Man-Eating Plant",
+     "note": "new"
+    },
+    {
+     "file": "bwd.png",
+     "title": "Dragon (BWD)",
+     "note": "new, Swamp of No Hope"
+    },
+    {
+     "file": "gdr.png",
+     "title": "Dragon (GDR)",
+     "note": "new, Swamp of No Hope"
+    },
+    {
+     "file": "lyc.png",
+     "title": "Drolvarg",
+     "note": "re-textured"
+    }
+   ]
+  },
+  {
+   "title": "Kunark armor",
+   "wide": true,
+   "items": [
+    {
+     "file": "armor17.png",
+     "title": "Armor set 17",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor18.png",
+     "title": "Armor set 18",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor19.png",
+     "title": "Armor set 19",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor20.png",
+     "title": "Armor set 20",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor21.png",
+     "title": "Armor set 21",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor22.png",
+     "title": "Armor set 22",
+     "note": "every race that has it; men above, women below"
+    },
+    {
+     "file": "armor23.png",
+     "title": "Armor set 23",
+     "note": "every race that has it; men above, women below"
+    }
+   ]
+  },
+  {
+   "title": "Weapons",
+   "wide": false,
+   "items": [
+    {
+     "file": "it231.png",
+     "title": "IT231",
+     "note": "new"
+    },
+    {
+     "file": "it232.png",
+     "title": "IT232",
+     "note": "new"
+    },
+    {
+     "file": "it233.png",
+     "title": "IT233",
+     "note": "new"
+    },
+    {
+     "file": "it235.png",
+     "title": "IT235",
+     "note": "new"
+    }
+   ]
+  },
+  {
+   "title": "New and changed spell icons",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "spell-icon-2263-before-679662b2.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "before (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2263-after-369aa2c2.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "after (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2263-before-3767f709.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "spell-icon-2263-after-abd46601.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "spell-icon-2267-679662b2.png",
+     "title": "Icon 2267",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2267-05b2b2c9.png",
+     "title": "Icon 2267",
+     "note": "new (default_modern)"
+    }
+   ]
+  },
+  {
+   "title": "Images",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "uifiles-default-eq-expansion-logos-tga-before.png",
+     "title": "EQ_expansion_logos.tga",
+     "note": "before"
+    },
+    {
+     "file": "uifiles-default-eq-expansion-logos-tga-after.png",
+     "title": "EQ_expansion_logos.tga",
+     "note": "after"
+    },
+    {
+     "file": "uifiles-default-black-tga.png",
+     "title": "black.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0001-tga.png",
+     "title": "collection_art_0001.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0002-tga.png",
+     "title": "collection_art_0002.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0004-tga.png",
+     "title": "collection_art_0004.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0005-tga.png",
+     "title": "collection_art_0005.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0006-tga.png",
+     "title": "collection_art_0006.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0007-tga.png",
+     "title": "collection_art_0007.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0008-tga.png",
+     "title": "collection_art_0008.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0009-tga.png",
+     "title": "collection_art_0009.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0010-tga.png",
+     "title": "collection_art_0010.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0011-tga.png",
+     "title": "collection_art_0011.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0012-tga.png",
+     "title": "collection_art_0012.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0013-tga.png",
+     "title": "collection_art_0013.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0014-tga.png",
+     "title": "collection_art_0014.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0015-tga.png",
+     "title": "collection_art_0015.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0016-tga.png",
+     "title": "collection_art_0016.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0017-tga.png",
+     "title": "collection_art_0017.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0018-tga.png",
+     "title": "collection_art_0018.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0019-tga.png",
+     "title": "collection_art_0019.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-collections-art-collection-art-0020-tga.png",
+     "title": "collection_art_0020.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-pet-target-arrow-tga.png",
+     "title": "pet_target_arrow.tga",
+     "note": "new"
+    },
+    {
+     "file": "uifiles-default-stoneui-pieces01-tga-before.png",
+     "title": "stoneui_pieces01.tga",
+     "note": "before"
+    },
+    {
+     "file": "uifiles-default-stoneui-pieces01-tga-after.png",
+     "title": "stoneui_pieces01.tga",
+     "note": "after"
+    }
+   ]
+  }
+ ]
+}

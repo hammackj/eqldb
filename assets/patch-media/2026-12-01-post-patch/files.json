@@ -1,0 +1,2946 @@
+{
+ "old": "2026-12-01-pre-patch",
+ "new": "2026-12-01-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [
+    "CreateDevice: Failed to enumerate adapters with error %X.",
+    "CreateDevice: no display output on any adapter, creating the device without one.",
+    "CreateDevice: using a display output of adapter %u.",
+    "CRender::SetResolution: %d-bit requested, using 32-bit (the only depth the DX11 wrapper supports).",
+    "CRender::UpdateDisplay: device reset after %u failed tries.",
+    "CRender::UpdateDisplay: ResetDevice failed (%u in a row), retrying in %u ms.",
+    "GetAdapterDisplayMode: no display output, using the desktop mode %ux%u."
+   ],
+   "text_removed": [
+    "9,CreateDevice: Failed to enumerate adapters with error %X.",
+    "?CBufferSet::AllocateIndices() failed.",
+    "CreateDevice: Failed to enumerate outputs with error %X.",
+    "CRender::InitDevice: Asked for 32bit, but card doesn't support it. Reverting to 16bit.",
+    "CRender::InitDevice: Failed 24bit Z with 16Bit Color, Retrying with 16bit Z.",
+    "CRender::InitDevice: Using 16bit 1555 mode.",
+    "CRender::InitDevice: Using 16bit 565 mode.",
+    "EverQuest Legends"
+   ],
+   "change": "changed",
+   "size_before": 4321912,
+   "size_after": 4321400,
+   "said": [
+    "built Nov 30 2026 21:56:42 (was Nov 17 2026 09:42:25)",
+    "38 strings added, 49 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-12-01 06:04 UTC (was 2026-11-17 17:49 UTC)",
+    "4 strings added, 3 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategories.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 14951,
+   "size_after": 15059,
+   "said": [
+    "2 rows changed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategoryAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13695,
+   "size_after": 13765,
+   "said": [
+    "2 rows added"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 168719,
+   "size_after": 168927,
+   "said": [
+    "5 rows added, 2 changed, 1 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 111634,
+   "size_after": 112272,
+   "said": [
+    "5 rows added, 4 changed, 1 removed"
+   ]
+  },
+  {
+   "path": "Resources/GlobalLoad.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4288,
+   "size_after": 4410,
+   "said": []
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20266,
+   "size_after": 20324,
+   "said": [
+    "zone 78 (The Field of Bone) changed",
+    "zone 79 (The Warsliks Woods) changed",
+    "zone 81 (The Temple of Droga) changed",
+    "zone 82 (Cabilis West) changed",
+    "zone 83 (The Swamp of No Hope) changed",
+    "zone 84 (Tomar's Terrorfields) changed",
+    "zone 85 (Lake of Ill Omen) changed",
+    "zone 86 (The Dreadlands) changed",
+    "zone 87 (The Burning Woods) changed",
+    "zone 88 (Kaesora) changed",
+    "zone 89 (The Ruins of Sebilis) changed",
+    "zone 90 (The City of Mist) changed",
+    "zone 91 (The Skyfire Mountains) changed",
+    "zone 92 (Frontier Mountains) changed",
+    "zone 93 (The Overthere) changed",
+    "zone 94 (The Emerald Jungle) changed",
+    "zone 95 (Trakanon's Teeth) changed",
+    "zone 96 (Timorous Deep) changed",
+    "zone 97 (Kurn's Tower) changed",
+    "zone 102 (Karnor's Castle) changed",
+    "zone 103 (Chardok) changed",
+    "zone 104 (The Crypt of Dalnir) changed",
+    "zone 105 (Howling Stones) changed",
+    "zone 106 renamed Cabilis East → Cabilis",
+    "zone 107 (The Mines of Nurga) changed",
+    "zone 108 (Veeshan's Peak) changed",
+    "zone 109 (Veksar) changed",
+    "zone 503 renamed Firiona Vie → Tomar's Terrorfields"
+   ]
+  },
+  {
+   "path": "Resources/actortaginfo.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6691109,
+   "size_after": 6691221,
+   "said": []
+  },
+  {
+   "path": "Resources/requirements.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 958663,
+   "size_after": 958808,
+   "said": []
+  },
+  {
+   "path": "Textures/Alternate 1/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "Textures/Alternate 3/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "actoremittersnew.edd",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 583240,
+   "size_after": 588648,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9849029,
+   "size_after": 9849957,
+   "said": [
+    "11 database strings added, 64 changed"
+   ]
+  },
+  {
+   "path": "emeraldjungle_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 3823781,
+   "size_after": 3839859,
+   "said": []
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "%d item%s belong%s to collections you haven't unlocked.",
+    "%s belongs to the %s collection, which you haven't unlocked yet.",
+    "%s can't be collected because it can't be equipped.",
+    "%s can't be collected because it can't leave this zone.",
+    "%s can't be collected because it is stackable.",
+    "%s can't be collected because it is temporary.",
+    "%s can't be placed in your collections right now.",
+    "%s is a container. Place the items inside it one at a time, or use Add All.",
+    "%s is not part of any collection.",
+    "(right-click to change)",
+    ", device lost",
+    "- not unlocked",
+    "...and %d more items couldn't be collected.",
+    "Add All stopped.",
+    "Add All stopped: a different item ended up on your cursor.",
+    "Add All stopped: an item couldn't be placed, so it is still on your cursor.",
+    "Add All stopped: Collections are currently unavailable.",
+    "Add All stopped: the server didn't answer an item move.",
+    "Add All stopped: your cursor is holding an item.",
+    "Add button",
+    "Added %d item%s to your collections.",
+    "All pets",
+    "Allows 2 pets. Summoning a pet costs no mana and takes half the cast time. Maximum mana is reduced by one third. Pets can not be summoned in combat and charm can not be used. Requires 2 of the necromancer, magician, enchanter and beastlord classes.",
+    "Allows 3 pets, one of which may be charmed. Pets can not be summoned in combat. Requires 3 of the necromancer, magician, enchanter and beastlord classes.",
+    "Amplification Glyph:",
+    "Bifurcation Invocation",
+    "Changes height",
+    "Checked pets",
+    "Click to remove glyph",
+    "CollectionBooks.txt",
+    "CollectionChapters.txt",
+    "CollectionItemPages.txt",
+    "CollectionItems.txt",
+    "CollectionManager: %s book %d has no feature_id, so nobody can own it.",
+    "CollectionManager: %s item %d already fills slot_id %d, dropping slot_id %d.",
+    "CollectionManager: %s slot_id %d is loaded more than once (already item %d), dropping item %d.",
+    "CollectionManager: item page %d uses slot_id %d, which is not loaded, so it is not placed on page %d.",
+    "CollectionPages.txt",
+    "Collections are currently unavailable.",
+    "Collections book %d: %s.",
+    "Collections entitlement forced off.",
+    "Collections entitlement forced on.",
+    "Collections entitlement override cleared.",
+    "Collections Root",
+    "Collections: page art %s not found or not loadable (art index %d); the page shows the plain panel.",
+    "CollectionsManagerLog.txt",
+    "Drop glyph here to install",
+    "eqclient.ini FullscreenBitsPerPixel=%d ignored, using 32",
+    "Failed to load collections data from Resources\\Collection*.txt--collections will not work.",
+    "forced locked",
+    "forced owned",
+    "Gave up after %d zone-not-ready replies for %s",
+    "get lost %d",
+    "InitDevice: no usable display on any adapter (%X%s), retrying in %u ms",
+    "InitializeWindow() ResetDevice() failed, retrying in windowed mode in %u ms.",
+    "invalid bitset position",
+    "inventory and bank",
+    "Item Price: %sp",
+    "Items that can go into an empty Collections slot will be auto looted to Collections",
+    "Items will no longer be auto looted to Collections",
+    "Move %d item%s from your %s into your collections?",
+    "Moves every collectable item from your inventory (and your bank, while it is open) into its collection slot.",
+    "Open the Collections window",
+    "override cleared",
+    "Pet buttons control",
+    "Please wait for your last item move to finish.",
+    "Put down the item on your cursor first.",
+    "Remove button",
+    "Resources\\NewArmorTagData.txt",
+    "Right-click to choose a command for this button",
+    "Show the information and stats of",
+    "Spin Target",
+    "Spins target for %i second(s) (Max Level %s).",
+    "That item",
+    "this item is Attuned",
+    "Unlock a Collections book to add items to your collections.",
+    "Unlock the %s collection to add items to this page.",
+    "You are not holding a glyph to insert",
+    "You have already collected %s.",
+    "You have no new collection items in your inventory or bank.",
+    "You have no new collection items in your inventory. Open your bank to include it.",
+    "You need to own this item's Collections book to take it out.",
+    "Your account has not unlocked the Collections feature."
+   ],
+   "text_removed": [
+    "Allows multiple pets based on the number of pet classes in your loadout.",
+    "Cannot destroy a trader satchel while in active trade mode.",
+    "EQNSDV.DLG",
+    "EQNSDV.EQUIPMENT",
+    "EQNSDV.EQUIPMENT_ASSOCIATION",
+    "EQNSDV.EQUIPMENT_SET",
+    "EQNSDV.EQUIPMENT_SUBSET",
+    "EQNSDV.ITEM_BASE",
+    "EQNSDV.ITEM_LIST",
+    "EQNSDV.ITEM_SOCKETS",
+    "EQNSDV.ITEM_SPELL_DATA",
+    "EQNSDV.ITEM_SPELL_SKILL_DATA",
+    "EQNSDV.NPC_DIALOGUE_ASSOCIATIONS",
+    "EQNSDV.QST",
+    "EQNSDV.SCRIPT",
+    "EQNSDV.TREASURE_CLASS_ASSOCIATIONS",
+    "Fatal error: The system is not able to initialize the game window in",
+    "fullscreen exclusive",
+    "I@Resources\\NewArmorTagData.txt",
+    "InitDevice: no usable display on any adapter (%X), retrying in %u ms",
+    "InitializeWindow() ResetDevice() failed, Click OK to retry in windowed mode.",
+    "Item Price: %s",
+    "mode at this time.",
+    "Shadow Knight"
+   ],
+   "change": "changed",
+   "size_before": 15637624,
+   "size_after": 16028280,
+   "said": [
+    "built Nov 30 2026 21:52:47 (was Nov 17 2026 09:39:03)",
+    "619 strings added, 845 removed"
+   ]
+  },
+  {
+   "path": "eqlsstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 19070,
+   "size_after": 19071,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [
+    ", device lost",
+    "eqclient.ini FullscreenBitsPerPixel=%d ignored, using 32",
+    "InitDevice: no usable display on any adapter (%X%s), retrying in %u ms",
+    "InitializeWindow() ResetDevice() failed, retrying in windowed mode in %u ms."
+   ],
+   "text_removed": [
+    "Fatal error: The system is not able to initialize the game window in",
+    "fullscreen exclusive",
+    "InitDevice: no usable display on any adapter (%X), retrying in %u ms",
+    "InitializeWindow() ResetDevice() failed, Click OK to retry in windowed mode.",
+    "mode at this time."
+   ],
+   "change": "changed",
+   "size_before": 1659512,
+   "size_after": 1662072,
+   "said": [
+    "signed 2026-12-01 06:05 UTC (was 2026-11-17 17:50 UTC)",
+    "44 strings added, 45 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 458530,
+   "size_after": 462767,
+   "said": [
+    "68 strings added, 1 changed"
+   ]
+  },
+  {
+   "path": "fieldofbone.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4370068,
+   "size_after": 5490075,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2693120,
+   "size_after": 3169826,
+   "said": []
+  },
+  {
+   "path": "firiona.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5058409,
+   "size_after": 5061764,
+   "said": []
+  },
+  {
+   "path": "firiona_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 3586868,
+   "size_after": 3713380,
+   "said": []
+  },
+  {
+   "path": "lakeofillomen.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6132377,
+   "size_after": 7390309,
+   "said": []
+  },
+  {
+   "path": "lyc_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 281449,
+   "size_after": 348872,
+   "said": []
+  },
+  {
+   "path": "maps/burningwood.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 207449,
+   "size_after": 1065198,
+   "said": []
+  },
+  {
+   "path": "maps/dreadlands.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 372956,
+   "size_after": 1392428,
+   "said": []
+  },
+  {
+   "path": "maps/emeraldjungle.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 282030,
+   "size_after": 1140053,
+   "said": []
+  },
+  {
+   "path": "maps/fieldofbone.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 416976,
+   "size_after": 755066,
+   "said": []
+  },
+  {
+   "path": "maps/firiona.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 476695,
+   "size_after": 1082844,
+   "said": []
+  },
+  {
+   "path": "maps/swampofnohope.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 337985,
+   "size_after": 1083709,
+   "said": []
+  },
+  {
+   "path": "maps/timorous.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 224042,
+   "size_after": 1341896,
+   "said": []
+  },
+  {
+   "path": "overthere.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5870233,
+   "size_after": 6040900,
+   "said": []
+  },
+  {
+   "path": "racedata.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 158722,
+   "size_after": 158722,
+   "said": [
+    "48 rows changed"
+   ]
+  },
+  {
+   "path": "skyfire_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1690626,
+   "size_after": 1725963,
+   "said": []
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40752305,
+   "size_after": 40902331,
+   "said": [
+    "4 spells added, 275 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5222341,
+   "size_after": 5222566,
+   "said": [
+    "messages written for Health Convert, Mana Convert, Vigor Convert"
+   ]
+  },
+  {
+   "path": "swampofnohope.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 3947798,
+   "size_after": 5139809,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 10255,
+   "size_after": 10303,
+   "said": [
+    "1 line added"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_AdvancedLootWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 16906,
+   "size_after": 17709,
+   "said": [
+    "1 control added: ADLW_AutoCollectionsCheckbox",
+    "5 controls changed: ADLW_AlwaysDepotCheckbox, ADLW_AutoDepotCheckbox, ADLW_AutoShowWindowCheckbox, ADLW_AutoStackCheckbox, ADLW_CheckboxesScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_Animations.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 523898,
+   "size_after": 523999,
+   "said": [
+    "1 control added: black.tga"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_BazaarSearchWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 22666,
+   "size_after": 20782,
+   "said": [
+    "2 controls added: BZR_SellerNameInput, BZR_SellerNameLabel",
+    "9 controls changed: BZR_ItemList, BZR_MaxResultsPerTraderInput, BZR_MaxResultsPerTraderLabel, BZR_QueryButton, BZR_RequestItemButton, BZR_RequestPreviewButton and 3 more",
+    "5 controls removed: BZR_FindTraderButton, BZR_HideTradersButton, BZR_PlayersCombobox, BZR_PlayersLabel, BZR_UpdatePlayerButton"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_FindItemWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 19823,
+   "size_after": 20574,
+   "said": [
+    "1 control added: FIW_EquippableCheckbox",
+    "12 controls changed: FIW_CharacterView, FIW_ItemAugmentCombobox, FIW_ItemAugmentLabel, FIW_ItemPrestigeCombobox, FIW_ItemPrestigeLabel, FIW_ItemTypeCombobox and 6 more"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_InventoryWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 247211,
+   "size_after": 248546,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "8 controls changed: INV_RightStatsBackground, IWM_PetIllusionComboBox, IWM_PetIllusionLabel, IWM_PetInfoScreen, IWM_PetStatsScreen, IW_Achievements and 2 more"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_InventoryWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 221944,
+   "size_after": 223253,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "16 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 10 more"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_MerchantWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 26215,
+   "size_after": 35426,
+   "said": [
+    "3 controls added: MW_AuctionDurationCombo, MW_AuctionPriceEdit, MW_AuctionSlotsLabel"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_OptionsWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 165843,
+   "size_after": 167523,
+   "said": [
+    "14 controls changed: ODP_ClipPlaneSlider, ODP_EnvironmentParticlesDensityCombobox, ODP_EnvironmentParticlesDensityLabel, ODP_EnvironmentParticlesNearClipCombobox, ODP_EnvironmentParticlesNearClipLabel, ODP_EnvironmentParticlesOpacitySlider and 8 more"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PetInfoWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 14469,
+   "size_after": 36983,
+   "said": [
+    "25 controls added: A_PetCellTargetIndicator, BDT_PetCellTargetIndicator, BDT_PetClose, PIWDragBox1, PIW_PetBuffArea, PIW_PetCellName and 19 more",
+    "18 controls changed: PIW_BuffButtons, PIW_Pet0_Button, PIW_Pet10_Button, PIW_Pet11_Button, PIW_Pet12_Button, PIW_Pet13_Button and 12 more",
+    "4 controls removed: PIW_BuffWindow, PIW_PetHPGauge, PIW_PetTargetHPGauge, Pet_Gauges_Background"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43092,
+   "size_after": 43717,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43329,
+   "size_after": 43954,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43268,
+   "size_after": 43893,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43183,
+   "size_after": 43808,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43342,
+   "size_after": 43967,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43281,
+   "size_after": 43906,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43198,
+   "size_after": 43823,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_SpellDisplayWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5491,
+   "size_after": 6867,
+   "said": [
+    "3 controls added: SDW_Socket_Slot_1_Description, SDW_Socket_Slot_1_Glyph, SDW_Socket_Slot_1_Screen",
+    "1 control changed: SpellDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_SpellDisplayWindowToolTip.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4333,
+   "size_after": 5710,
+   "said": [
+    "3 controls added: SDW_Socket_Slot_1_Description, SDW_Socket_Slot_1_Glyph, SDW_Socket_Slot_1_Screen",
+    "1 control changed: SpellDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_Templates.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 170891,
+   "size_after": 175178,
+   "said": [
+    "1 control added: WDT_Black"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQ_expansion_logos.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1049115,
+   "size_after": 1049115,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/stoneui_pieces01.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_InventoryWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 244156,
+   "size_after": 245495,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "7 controls changed: INV_RightStatsBackground, IWM_PetIllusionComboBox, IWM_PetIllusionLabel, IWM_PetInfoScreen, IWM_PetStatsScreen, IW_DoneButton and 1 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_InventoryWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 218605,
+   "size_after": 219914,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "16 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 10 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43092,
+   "size_after": 43717,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43329,
+   "size_after": 43954,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43268,
+   "size_after": 43893,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43183,
+   "size_after": 43808,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43342,
+   "size_after": 43967,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43281,
+   "size_after": 43906,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 43198,
+   "size_after": 43823,
+   "said": [
+    "1 control added: PW_HP_Background",
+    "2 controls changed: IW_Gauges_Background, Player_HP"
+   ]
+  },
+  {
+   "path": "uifiles/default_light/EQ_expansion_logos.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1049115,
+   "size_after": 1049115,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262683,
+   "size_after": 262683,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 10252,
+   "size_after": 10297,
+   "said": [
+    "1 line added"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_AdvancedLootWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 17032,
+   "size_after": 17835,
+   "said": [
+    "1 control added: ADLW_AutoCollectionsCheckbox",
+    "5 controls changed: ADLW_AlwaysDepotCheckbox, ADLW_AutoDepotCheckbox, ADLW_AutoShowWindowCheckbox, ADLW_AutoStackCheckbox, ADLW_CheckboxesScreen"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_Animations.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 496701,
+   "size_after": 497203,
+   "said": [
+    "1 control added: A_PetControlCheckPressed"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_BazaarSearchWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 22706,
+   "size_after": 20817,
+   "said": [
+    "2 controls added: BZR_SellerNameInput, BZR_SellerNameLabel",
+    "9 controls changed: BZR_ItemList, BZR_MaxResultsPerTraderInput, BZR_MaxResultsPerTraderLabel, BZR_QueryButton, BZR_RequestItemButton, BZR_RequestPreviewButton and 3 more",
+    "5 controls removed: BZR_FindTraderButton, BZR_HideTradersButton, BZR_PlayersCombobox, BZR_PlayersLabel, BZR_UpdatePlayerButton"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_FindItemWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20171,
+   "size_after": 20922,
+   "said": [
+    "1 control added: FIW_EquippableCheckbox",
+    "11 controls changed: FIW_ItemAugmentCombobox, FIW_ItemAugmentLabel, FIW_ItemPrestigeCombobox, FIW_ItemPrestigeLabel, FIW_ItemTypeCombobox, FIW_ItemTypeLabel and 5 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 259342,
+   "size_after": 260938,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "15 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 9 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 259351,
+   "size_after": 260950,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "14 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 8 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 221836,
+   "size_after": 223154,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "16 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 10 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_InventoryWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 260743,
+   "size_after": 262343,
+   "said": [
+    "2 controls added: IWM_PetTab, IW_Collections",
+    "14 controls changed: IWM_Class, IWM_ClassLabel, IWM_Level, IWM_LevelLabel, IWM_Name, IWM_NameLabel and 8 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_MerchantWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 26421,
+   "size_after": 35632,
+   "said": [
+    "3 controls added: MW_AuctionDurationCombo, MW_AuctionPriceEdit, MW_AuctionSlotsLabel"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_OptionsWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 165843,
+   "size_after": 167523,
+   "said": [
+    "14 controls changed: ODP_ClipPlaneSlider, ODP_EnvironmentParticlesDensityCombobox, ODP_EnvironmentParticlesDensityLabel, ODP_EnvironmentParticlesNearClipCombobox, ODP_EnvironmentParticlesNearClipLabel, ODP_EnvironmentParticlesOpacitySlider and 8 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PetInfoWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 19469,
+   "size_after": 37802,
+   "said": [
+    "25 controls added: A_PetCellTargetIndicator, BDT_PetCellTargetIndicator, BDT_PetClose, PIW_Pet14_Button, PIW_Pet15_Button, PIW_Pet16_Button and 19 more",
+    "19 controls changed: PIWDragBox1, PIW_BuffButtons, PIW_Pet0_Button, PIW_Pet10_Button, PIW_Pet11_Button, PIW_Pet12_Button and 13 more",
+    "11 controls removed: PIW_BuffWindow, PIW_PetButtons, PIW_PetHPGauge, PIW_PetHPGaugeLabel, PIW_PetHPGauge_NameOnly, PIW_PetTargetHPGauge and 5 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PetInfoWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 19574,
+   "size_after": 37797,
+   "said": [
+    "25 controls added: A_PetCellTargetIndicator, BDT_PetCellTargetIndicator, BDT_PetClose, PIW_Pet14_Button, PIW_Pet15_Button, PIW_Pet16_Button and 19 more",
+    "19 controls changed: PIWDragBox1, PIW_BuffButtons, PIW_Pet0_Button, PIW_Pet10_Button, PIW_Pet11_Button, PIW_Pet12_Button and 13 more",
+    "11 controls removed: PIW_BuffWindow, PIW_PetButtons, PIW_PetHPGauge, PIW_PetHPGaugeLabel, PIW_PetHPGauge_NameOnly, PIW_PetTargetHPGauge and 5 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PetInfoWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 19565,
+   "size_after": 34726,
+   "said": [
+    "24 controls added: A_PetCellTargetIndicator, BDT_PetCellTargetIndicator, BDT_PetClose, PIW_Pet14_Button, PIW_Pet15_Button, PIW_Pet16_Button and 18 more",
+    "18 controls changed: PIWDragBox1, PIW_Pet0_Button, PIW_Pet10_Button, PIW_Pet11_Button, PIW_Pet12_Button, PIW_Pet13_Button and 12 more",
+    "13 controls removed: PIW_BuffButtons, PIW_BuffWindow, PIW_PetBuff_Template, PIW_PetButtons, PIW_PetHPGauge, PIW_PetHPGaugeLabel and 7 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_SpellDisplayWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5643,
+   "size_after": 7022,
+   "said": [
+    "3 controls added: SDW_Socket_Slot_1_Description, SDW_Socket_Slot_1_Glyph, SDW_Socket_Slot_1_Screen",
+    "1 control changed: SpellDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_SpellDisplayWindowToolTip.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4297,
+   "size_after": 5678,
+   "said": [
+    "3 controls added: SDW_Socket_Slot_1_Description, SDW_Socket_Slot_1_Glyph, SDW_Socket_Slot_1_Screen",
+    "1 control changed: SpellDisplayWindow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_Templates.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 150127,
+   "size_after": 155313,
+   "said": [
+    "2 controls added: BDT_PetControlCheck, WDT_RoundedNoTitleTransparentNoArrow"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/Spells63.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262188,
+   "size_after": 262188,
+   "said": []
+  },
+  {
+   "path": "warslikswood.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6916929,
+   "size_after": 8172024,
+   "said": []
+  },
+  {
+   "path": "Resources/CollectionBooks.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 91,
+   "said": []
+  },
+  {
+   "path": "Resources/CollectionChapters.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 248,
+   "said": []
+  },
+  {
+   "path": "Resources/CollectionItemPages.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 5250,
+   "said": []
+  },
+  {
+   "path": "Resources/CollectionItems.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 13111,
+   "said": []
+  },
+  {
+   "path": "Resources/CollectionPages.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1531,
+   "said": []
+  },
+  {
+   "path": "burningwood_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 143,
+   "said": []
+  },
+  {
+   "path": "burningwood_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 185,
+   "said": []
+  },
+  {
+   "path": "burningwood_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1512,
+   "said": []
+  },
+  {
+   "path": "cabeast.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 25412593,
+   "said": []
+  },
+  {
+   "path": "cabeast.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 959859,
+   "said": []
+  },
+  {
+   "path": "cabeast_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 47,
+   "said": []
+  },
+  {
+   "path": "cabeast_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 173,
+   "said": []
+  },
+  {
+   "path": "cabeast_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 171,
+   "said": []
+  },
+  {
+   "path": "cabeast_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1764,
+   "said": []
+  },
+  {
+   "path": "cabwest_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 9,
+   "said": []
+  },
+  {
+   "path": "cabwest_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 147,
+   "said": []
+  },
+  {
+   "path": "cabwest_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 186,
+   "said": []
+  },
+  {
+   "path": "cabwest_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1764,
+   "said": []
+  },
+  {
+   "path": "charasis_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 199,
+   "said": []
+  },
+  {
+   "path": "charasis_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 142,
+   "said": []
+  },
+  {
+   "path": "charasis_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3948,
+   "said": []
+  },
+  {
+   "path": "chardok_2_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 25844,
+   "said": []
+  },
+  {
+   "path": "chardok_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 160,
+   "said": []
+  },
+  {
+   "path": "chardok_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 112,
+   "said": []
+  },
+  {
+   "path": "chardok_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1596,
+   "said": []
+  },
+  {
+   "path": "chardokb.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3502559,
+   "said": []
+  },
+  {
+   "path": "chardokb_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 212,
+   "said": []
+  },
+  {
+   "path": "chardokb_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3305294,
+   "said": []
+  },
+  {
+   "path": "citymist_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 147,
+   "said": []
+  },
+  {
+   "path": "citymist_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 116,
+   "said": []
+  },
+  {
+   "path": "citymist_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 924,
+   "said": []
+  },
+  {
+   "path": "dalnir_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 169,
+   "said": []
+  },
+  {
+   "path": "dalnir_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 125,
+   "said": []
+  },
+  {
+   "path": "dalnir_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1260,
+   "said": []
+  },
+  {
+   "path": "dreadlands_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 265,
+   "said": []
+  },
+  {
+   "path": "dreadlands_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 115,
+   "said": []
+  },
+  {
+   "path": "dreadlands_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1092,
+   "said": []
+  },
+  {
+   "path": "droga_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 7,
+   "said": []
+  },
+  {
+   "path": "droga_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 134,
+   "said": []
+  },
+  {
+   "path": "droga_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 213,
+   "said": []
+  },
+  {
+   "path": "droga_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 12348,
+   "said": []
+  },
+  {
+   "path": "emeraldjungle_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 182,
+   "said": []
+  },
+  {
+   "path": "emeraldjungle_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 117,
+   "said": []
+  },
+  {
+   "path": "emeraldjungle_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1596,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_2_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 271936,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 16,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 256,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_environmentemitters.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 217,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 209,
+   "said": []
+  },
+  {
+   "path": "fieldofbone_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2772,
+   "said": []
+  },
+  {
+   "path": "firiona_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 11,
+   "said": []
+  },
+  {
+   "path": "firiona_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 230,
+   "said": []
+  },
+  {
+   "path": "firiona_lit.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 172459,
+   "said": []
+  },
+  {
+   "path": "firiona_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 308,
+   "said": []
+  },
+  {
+   "path": "firiona_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 39144,
+   "said": []
+  },
+  {
+   "path": "frontiermtns_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 160,
+   "said": []
+  },
+  {
+   "path": "frontiermtns_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 87,
+   "said": []
+  },
+  {
+   "path": "frontiermtns_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 756,
+   "said": []
+  },
+  {
+   "path": "global17_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3075596,
+   "said": []
+  },
+  {
+   "path": "global18_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3532352,
+   "said": []
+  },
+  {
+   "path": "global19_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3064457,
+   "said": []
+  },
+  {
+   "path": "global20_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3610049,
+   "said": []
+  },
+  {
+   "path": "global21_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3827281,
+   "said": []
+  },
+  {
+   "path": "global22_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3140812,
+   "said": []
+  },
+  {
+   "path": "global23_amr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 408047,
+   "said": []
+  },
+  {
+   "path": "ike_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 828739,
+   "said": []
+  },
+  {
+   "path": "kaesora_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 199,
+   "said": []
+  },
+  {
+   "path": "kaesora_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 186,
+   "said": []
+  },
+  {
+   "path": "kaesora_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 6804,
+   "said": []
+  },
+  {
+   "path": "karnor_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 16,
+   "said": []
+  },
+  {
+   "path": "karnor_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 205,
+   "said": []
+  },
+  {
+   "path": "karnor_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 86,
+   "said": []
+  },
+  {
+   "path": "karnor_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 588,
+   "said": []
+  },
+  {
+   "path": "kunarkequip.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 45369,
+   "said": []
+  },
+  {
+   "path": "kunarkequip2026.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 137127,
+   "said": []
+  },
+  {
+   "path": "kurn_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 134,
+   "said": []
+  },
+  {
+   "path": "kurn_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 96,
+   "said": []
+  },
+  {
+   "path": "kurn_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 756,
+   "said": []
+  },
+  {
+   "path": "lakeofillomen_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 343,
+   "said": []
+  },
+  {
+   "path": "lakeofillomen_lit.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 491717,
+   "said": []
+  },
+  {
+   "path": "lakeofillomen_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 201,
+   "said": []
+  },
+  {
+   "path": "lakeofillomen_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1680,
+   "said": []
+  },
+  {
+   "path": "maps/burningwood_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 292,
+   "said": []
+  },
+  {
+   "path": "maps/charasis.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 235459,
+   "said": []
+  },
+  {
+   "path": "maps/charasis_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 306,
+   "said": []
+  },
+  {
+   "path": "maps/chardok.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 567098,
+   "said": []
+  },
+  {
+   "path": "maps/chardok_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 71,
+   "said": []
+  },
+  {
+   "path": "maps/citymist.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 441603,
+   "said": []
+  },
+  {
+   "path": "maps/citymist_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 72,
+   "said": []
+  },
+  {
+   "path": "maps/dalnir.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 213788,
+   "said": []
+  },
+  {
+   "path": "maps/dalnir_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 199,
+   "said": []
+  },
+  {
+   "path": "maps/dreadlands_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 302,
+   "said": []
+  },
+  {
+   "path": "maps/droga.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 689050,
+   "said": []
+  },
+  {
+   "path": "maps/droga_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 228,
+   "said": []
+  },
+  {
+   "path": "maps/emeraldjungle_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 218,
+   "said": []
+  },
+  {
+   "path": "maps/fieldofbone_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 512,
+   "said": []
+  },
+  {
+   "path": "maps/firiona_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 288,
+   "said": []
+  },
+  {
+   "path": "maps/frontiermtns.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 493897,
+   "said": []
+  },
+  {
+   "path": "maps/frontiermtns_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 437,
+   "said": []
+  },
+  {
+   "path": "maps/kaesora.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 380578,
+   "said": []
+  },
+  {
+   "path": "maps/kaesora_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 73,
+   "said": []
+  },
+  {
+   "path": "maps/karnor.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 573719,
+   "said": []
+  },
+  {
+   "path": "maps/karnor_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 134,
+   "said": []
+  },
+  {
+   "path": "maps/kurn.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 415005,
+   "said": []
+  },
+  {
+   "path": "maps/kurn_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 138,
+   "said": []
+  },
+  {
+   "path": "maps/nurga.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 241892,
+   "said": []
+  },
+  {
+   "path": "maps/nurga_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 220,
+   "said": []
+  },
+  {
+   "path": "maps/sebilis.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 592139,
+   "said": []
+  },
+  {
+   "path": "maps/sebilis_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 135,
+   "said": []
+  },
+  {
+   "path": "maps/skyfire.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1223832,
+   "said": []
+  },
+  {
+   "path": "maps/skyfire_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 220,
+   "said": []
+  },
+  {
+   "path": "maps/swampofnohope_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 357,
+   "said": []
+  },
+  {
+   "path": "maps/timorous_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 923,
+   "said": []
+  },
+  {
+   "path": "maps/trakanon.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1416514,
+   "said": []
+  },
+  {
+   "path": "maps/trakanon_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 230,
+   "said": []
+  },
+  {
+   "path": "maps/veeshan.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 570680,
+   "said": []
+  },
+  {
+   "path": "maps/veeshan_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 390,
+   "said": []
+  },
+  {
+   "path": "maps/veksar.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 618878,
+   "said": []
+  },
+  {
+   "path": "maps/veksar_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 71,
+   "said": []
+  },
+  {
+   "path": "maps/warslikswood.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 903828,
+   "said": []
+  },
+  {
+   "path": "maps/warslikswood_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 354,
+   "said": []
+  },
+  {
+   "path": "mep_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 160479,
+   "said": []
+  },
+  {
+   "path": "nurga_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 143,
+   "said": []
+  },
+  {
+   "path": "nurga_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 228,
+   "said": []
+  },
+  {
+   "path": "nurga_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 8904,
+   "said": []
+  },
+  {
+   "path": "overthere_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 10,
+   "said": []
+  },
+  {
+   "path": "overthere_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 369,
+   "said": []
+  },
+  {
+   "path": "overthere_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 98,
+   "said": []
+  },
+  {
+   "path": "overthere_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1764,
+   "said": []
+  },
+  {
+   "path": "permafrosteql.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3349872,
+   "said": []
+  },
+  {
+   "path": "permafrosteql_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 14,
+   "said": []
+  },
+  {
+   "path": "permafrosteql_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 214,
+   "said": []
+  },
+  {
+   "path": "permafrosteql_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1882174,
+   "said": []
+  },
+  {
+   "path": "permafrosteql_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 78,
+   "said": []
+  },
+  {
+   "path": "permafrosteql_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2772,
+   "said": []
+  },
+  {
+   "path": "sebilis_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 188,
+   "said": []
+  },
+  {
+   "path": "sebilis_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 222,
+   "said": []
+  },
+  {
+   "path": "sebilis_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1848,
+   "said": []
+  },
+  {
+   "path": "skyfire_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 364,
+   "said": []
+  },
+  {
+   "path": "skyfire_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 219,
+   "said": []
+  },
+  {
+   "path": "skyfire_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 84000,
+   "said": []
+  },
+  {
+   "path": "swampofnohope_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 174,
+   "said": []
+  },
+  {
+   "path": "swampofnohope_chr2.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 787693,
+   "said": []
+  },
+  {
+   "path": "swampofnohope_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 233,
+   "said": []
+  },
+  {
+   "path": "swampofnohope_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 17724,
+   "said": []
+  },
+  {
+   "path": "timorous_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 48,
+   "said": []
+  },
+  {
+   "path": "timorous_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 249,
+   "said": []
+  },
+  {
+   "path": "timorous_lit.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 613537,
+   "said": []
+  },
+  {
+   "path": "timorous_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 123,
+   "said": []
+  },
+  {
+   "path": "timorous_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1680,
+   "said": []
+  },
+  {
+   "path": "trakanon_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 147,
+   "said": []
+  },
+  {
+   "path": "trakanon_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 167,
+   "said": []
+  },
+  {
+   "path": "trakanon_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2100,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_CollectionsWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 15411,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PetInfoWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 34872,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PetInfoWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 34026,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/black.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 587,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0001.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0002.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0003.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0004.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0005.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0006.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0007.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0008.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0009.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0010.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0011.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0012.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0013.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0014.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0015.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0016.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0017.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0018.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0019.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/collections/art/collection_art_0020.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3145772,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/pet_target_arrow.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 802,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PetInfoWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 34872,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PetInfoWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 34026,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_CollectionsWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 15389,
+   "said": []
+  },
+  {
+   "path": "veeshan_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 16,
+   "said": []
+  },
+  {
+   "path": "veeshan_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 378,
+   "said": []
+  },
+  {
+   "path": "veeshan_environmentemitters.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 214,
+   "said": []
+  },
+  {
+   "path": "veeshan_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 257,
+   "said": []
+  },
+  {
+   "path": "veeshan_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 7224,
+   "said": []
+  },
+  {
+   "path": "veksar.emt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 4384,
+   "said": []
+  },
+  {
+   "path": "veksar.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3816266,
+   "said": []
+  },
+  {
+   "path": "veksar_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 147,
+   "said": []
+  },
+  {
+   "path": "veksar_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 3552419,
+   "said": []
+  },
+  {
+   "path": "warslikswood_assets.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 16,
+   "said": []
+  },
+  {
+   "path": "warslikswood_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 107,
+   "said": []
+  },
+  {
+   "path": "warslikswood_environmentemitters.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 211,
+   "said": []
+  },
+  {
+   "path": "warslikswood_lit.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 389037,
+   "said": []
+  },
+  {
+   "path": "warslikswood_sndbnk.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 262,
+   "said": []
+  },
+  {
+   "path": "warslikswood_sounds.eff",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 4704,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQLSUI_AVATAR.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 1258,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQLSUI_AVATAR_MacroEditorDialog.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 8530,
+   "size_after": null,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PetInfoWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "removed",
+   "size_before": 19630,
+   "size_after": null,
+   "said": []
+  }
+ ]
+}

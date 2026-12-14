@@ -1,0 +1,55 @@
+# One site, one file. deploy/deploy.sh fills in the @...@ markers from
+# deploy.env and copies the result to $DEPLOY_DIR/Caddyfile.snippet on the
+# server; install that copy as root:
+#
+#   sudo install -m 644 /srv/eqldb/Caddyfile.snippet /etc/caddy/sites/@DOMAIN@.caddy
+#   sudo caddy validate --config /etc/caddy/Caddyfile
+#   sudo systemctl reload caddy
+#
+# The directory needs an `import sites/*.caddy` in /etc/caddy/Caddyfile, or
+# paste the block in beside the others. Caddy gets the certificate itself on
+# the first request, which needs @DOMAIN@ to already resolve to this host.
+
+@DOMAIN@ {
+  encode gzip zstd
+
+  # The icon sheets never change without the binary changing, and the binary
+  # is replaced on deploy. The stylesheet is served from memory and sets its
+  # own age.
+  @static path /static/*
+  header @static Cache-Control "public, max-age=86400"
+
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    X-Content-Type-Options "nosniff"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    Permissions-Policy "interest-cohort=()"
+    # The app sets no frame headers of its own, so everything is framable
+    # until something here says otherwise.
+    X-Frame-Options "DENY"
+    # Belt and braces with /robots.txt, because the two cover different
+    # failures: robots.txt stops the crawl, which is the load; this stops
+    # the indexing of a URL a crawler saw linked and fetched anyway.
+    #
+    # If a pasted link still shows nothing in Discord after robots.txt lets
+    # its bot through, this header is the next thing to try removing -- some
+    # unfurlers read `noindex` as "do not show this either".
+    X-Robots-Tag "noindex, nofollow"
+    -Server
+  }
+
+  # The spell tooltips under /embed are meant to be framed by another site,
+  # and nothing else is. X-Frame-Options cannot name more than one origin, so
+  # it comes off there and CSP does the naming: DEPLOY_EMBED_ORIGINS, space
+  # separated, every hostname the embedding site answers on.
+  @embed path /embed/*
+  header @embed -X-Frame-Options
+  header @embed Content-Security-Policy "frame-ancestors 'self' @EMBED_ORIGINS@"
+
+  reverse_proxy 127.0.0.1:@PORT@
+
+  log {
+    output file /var/log/caddy/@DOMAIN@.log
+    format console
+  }
+}

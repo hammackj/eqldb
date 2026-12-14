@@ -1,0 +1,834 @@
+{
+ "name": "Nature Walkers Scimitar",
+ "published": true,
+ "series": "Druid Epic",
+ "classes": [
+  "DRU"
+ ],
+ "reward": [
+  "Nature Walkers Scimitar"
+ ],
+ "giver": "Telin Darkforest",
+ "zone": "The Burning Wood",
+ "level": "46+",
+ "story": "Druids sense that Innoruuk, working with the god of disease, is poisoning the forests of Norrath. A circle of druids sends you to rebuild a broken gem called Nature's Balance, which earns you Ella Foodcrafter's scimitar, and then to cleanse the corrupted spirits of Antonica, Faydwer and Kunark. The quest is mostly long solo errands and foraging, broken by group and raid kills: Venril Sathir, Ulump Pujluk, Faydedar and several summoning corrupted creatures.",
+ "parts": [
+  {
+   "title": "Telin's Note",
+   "story": "A druid hiding in the Burning Wood suspects a dark god is poisoning the forests and sends you to his contacts for proof.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Find Telin Darkforest in his hidden grove near the Skyfire zone line and ask him what action must be taken.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "say": [
+      "action"
+     ],
+     "get": [
+      "Worn Note"
+     ],
+     "note": "He sits near 3240, 2862. He needs about level 46 and amiable faction (Faydark's Champions); wolf form often raises his con enough. The Muffin for Pandos quest in Freeport builds faction if not."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill orc pawns near Crushbone until Faelin Bloodbriar spawns in their place.",
+     "zone": "The Greater Faydark",
+     "kill": [
+      "orc pawn"
+     ],
+     "note": "Rare spawn around 1500, 500, about a 7 minute respawn."
+    },
+    {
+     "kind": "give",
+     "do": "Chase Faelin Bloodbriar down and hand her the Worn Note.",
+     "npc": "Faelin Bloodbriar",
+     "give": [
+      "Worn Note"
+     ],
+     "get": [
+      "Faelin`s Ring"
+     ],
+     "note": "She never stops running, so have Spirit of the Wolf on. She despawns after the hand-in."
+    },
+    {
+     "kind": "give",
+     "do": "Track down Giz X`Tin on the road toward Highpass and give him the ring.",
+     "zone": "Kithicor Forest",
+     "npc": "Giz X`Tin",
+     "give": [
+      "Faelin`s Ring"
+     ],
+     "get": [
+      "Dark Metal Coin"
+     ],
+     "note": "A level 50 Teir`Dal Reaver spawns and attacks after the hand-in; it hits hard and summons, so run with SoW or bring help. Roughly a 4 hour respawn on Giz."
+    },
+    {
+     "kind": "give",
+     "do": "Return to Telin Darkforest and give him the coin.",
+     "zone": "The Burning Wood",
+     "npc": "Telin Darkforest",
+     "give": [
+      "Dark Metal Coin"
+     ],
+     "get": [
+      "Worn Dark Metal Coin"
+     ],
+     "note": "He must con amiable; use wolf form if needed."
+    }
+   ]
+  },
+  {
+   "title": "The Gathering in East Karana",
+   "story": "An arch druid calls her circle together, and the ritual draws out a dark elf war party you must stop before it reaches them.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Althele the worn coin near the shore west of the barbarian fishing village.",
+     "zone": "Eastern Plains of Karana",
+     "npc": "Althele",
+     "give": [
+      "Worn Dark Metal Coin"
+     ],
+     "get": [
+      "Braided Grass Amulet"
+     ],
+     "note": "She stands near -3650, -1600. This starts a chain that ends in a fight; do not begin until you are buffed and ready."
+    },
+    {
+     "kind": "give",
+     "do": "Show the amulet to Sionae at the farm.",
+     "npc": "Sionae",
+     "give": [
+      "Braided Grass Amulet"
+     ],
+     "get": [
+      "Braided Grass Amulet"
+     ],
+     "note": "Near -2300, -930; check both sides of the farm. The amulet comes back."
+    },
+    {
+     "kind": "give",
+     "do": "Show the amulet to Nuien near the gnolls.",
+     "npc": "Nuien",
+     "give": [
+      "Braided Grass Amulet"
+     ],
+     "get": [
+      "Braided Grass Amulet"
+     ],
+     "note": "Near -3650, 300, often outside tracking range. The amulet comes back."
+    },
+    {
+     "kind": "give",
+     "do": "Show the amulet to Teloa near the waterfall, then do not follow her.",
+     "npc": "Teloa",
+     "give": [
+      "Braided Grass Amulet"
+     ],
+     "note": "This triggers the encounter: a Dark Elf Corruptor and two Dark Elf Reavers spawn a minute or two later, with a zone shout from the Corruptor, and move very fast toward the druids."
+    },
+    {
+     "kind": "kill",
+     "do": "Intercept and kill the Dark Elf Corruptor before he reaches the druids, then loot the tome.",
+     "npc": "Dark Elf Corruptor",
+     "kill": [
+      "Dark Elf Corruptor"
+     ],
+     "get": [
+      "Fleshbound Tome"
+     ],
+     "note": "If the druids die or he reaches them, he despawns and you must restart from the coin. The Reavers are optional kills and are shadow knights with harm touch; Harmony lets you peel the Corruptor away alone."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Fleshbound Tome to Althele.",
+     "npc": "Althele",
+     "give": [
+      "Fleshbound Tome"
+     ],
+     "get": [
+      "Earth Stained Note"
+     ],
+     "note": "She despawns for about an hour after the turn-in, so if several druids are doing this together, everyone should kill a Corruptor before anyone turns in."
+    },
+    {
+     "kind": "give",
+     "do": "Chase down Ella Foodcrafter and give her the note, then ask about her two tasks.",
+     "zone": "The Misty Thicket",
+     "npc": "Ella Foodcrafter",
+     "give": [
+      "Earth Stained Note"
+     ],
+     "say": [
+      "two tasks",
+      "second task"
+     ],
+     "get": [
+      "Shiny Tin Bowl"
+     ],
+     "note": "She runs constantly. The bowl is a container, so keep an inventory slot free."
+    }
+   ]
+  },
+  {
+   "title": "The Hardened Mixture",
+   "story": "Ella needs a cleansing mixture made from four foraged ingredients combined in her bowl.",
+   "steps": [
+    {
+     "kind": "forage",
+     "do": "Forage a Chilled Tundra Root.",
+     "zone": "Everfrost Peaks",
+     "get": [
+      "Chilled Tundra Root"
+     ],
+     "note": "Needs forage skill above 100; the item forages anywhere in the zone and can take hours."
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Sweetened Mudroot.",
+     "zone": "The Misty Thicket",
+     "get": [
+      "Sweetened Mudroot"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Speckled Molded Mushroom.",
+     "zone": "The Innothule Swamp",
+     "get": [
+      "Speckled Molded Mushroom"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Ripened Heartfruit.",
+     "zone": "The Greater Faydark",
+     "get": [
+      "Ripened Heartfruit"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four ingredients in the Shiny Tin Bowl.",
+     "give": [
+      "Chilled Tundra Root",
+      "Sweetened Mudroot",
+      "Speckled Molded Mushroom",
+      "Ripened Heartfruit"
+     ],
+     "get": [
+      "Hardened Mixture"
+     ],
+     "note": "Keep the bowl if you plan to make the mixture again for another player."
+    }
+   ]
+  },
+  {
+   "title": "The Ancient Pattern",
+   "story": "A scholar on Chess Island trades a bowl pattern for an errand to Felwithe.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Find Alrik Farsight on Chess Island and ask about ancient bowls, then offer to take the artifact.",
+     "zone": "Timorous Deep",
+     "npc": "Alrik Farsight",
+     "say": [
+      "ancient bowls",
+      "I will take the artifact"
+     ],
+     "get": [
+      "Crushed Pot"
+     ],
+     "note": "He wanders near -5875, 2845. Needs amiable faction with Keepers of the Art. You cannot bind on the island."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Crushed Pot to Farios Elianos in the merchant building near the caster guilds.",
+     "zone": "Southern Felwithe",
+     "npc": "Farios Elianos",
+     "give": [
+      "Crushed Pot"
+     ],
+     "get": [
+      "Grocery List"
+     ],
+     "note": "He needs amiable Keepers of the Art faction; the bat wings quest in Felwithe raises it."
+    },
+    {
+     "kind": "give",
+     "do": "Take the Grocery List to Merchant Nora in the Shop of All Halos.",
+     "zone": "Northern Felwithe",
+     "npc": "Merchant Nora",
+     "give": [
+      "Grocery List"
+     ],
+     "get": [
+      "Bag of Provisions"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Bring the Bag of Provisions back to Farios Elianos.",
+     "zone": "Southern Felwithe",
+     "npc": "Farios Elianos",
+     "give": [
+      "Bag of Provisions"
+     ],
+     "get": [
+      "Receipt"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Receipt to Alrik Farsight.",
+     "zone": "Timorous Deep",
+     "npc": "Alrik Farsight",
+     "give": [
+      "Receipt"
+     ],
+     "get": [
+      "Ancient Pattern"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Platinum Speckled Powder",
+   "story": "A lovesick ranger, a skeleton in the Frontier Mountains and a grieving woman together give up the powder the pattern calls for.",
+   "steps": [
+    {
+     "kind": "forage",
+     "do": "Forage a Rose of Firiona.",
+     "zone": "Firiona Vie",
+     "get": [
+      "Rose of Firiona"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Merdan Fleetfoot near the water at the back of the zone and ask who Niera is.",
+     "zone": "The Surefall Glade",
+     "npc": "Merdan Fleetfoot",
+     "say": [
+      "Who is Niera?"
+     ],
+     "note": "Near 245, -75. Binding here saves a run later."
+    },
+    {
+     "kind": "give",
+     "do": "Give Merdan Fleetfoot the rose.",
+     "npc": "Merdan Fleetfoot",
+     "give": [
+      "Rose of Firiona"
+     ],
+     "get": [
+      "Wood Painting"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Find a human skeleton behind the giant fort and give it the painting.",
+     "zone": "Frontier Mountains",
+     "npc": "a human skeleton",
+     "give": [
+      "Wood Painting"
+     ],
+     "get": [
+      "Silver Chained Locket"
+     ],
+     "note": "Level 40; along the outside of the fort's west wall, around -261, -574, and may wander toward the Burning Wood zone line. Invisibility helps."
+    },
+    {
+     "kind": "give",
+     "do": "Give the locket to Niera Farbreeze near the water close to the druid guild.",
+     "zone": "The Surefall Glade",
+     "npc": "Niera Farbreeze",
+     "give": [
+      "Silver Chained Locket"
+     ],
+     "get": [
+      "Platinum Speckled Powder"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Runecrested Bowl",
+   "story": "A dwarf smith wants a jade axe in payment for enchanted clay, the last piece of the bowl.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill black reavers in the City of Mist until one drops a Jade Reaver.",
+     "zone": "The City of Mist",
+     "npc": "a black reaver",
+     "kill": [
+      "a black reaver"
+     ],
+     "get": [
+      "Jade Reaver"
+     ],
+     "note": "Rare drop from roughly level 52 mobs that need one or two full groups. The Jade Reaver is tradeable and can be bought instead."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Jade Reaver to Kinlo Strongarm in the Everhot Forge.",
+     "zone": "North Kaladim",
+     "npc": "Kinlo Strongarm",
+     "say": [
+      "what mud",
+      "do it for me"
+     ],
+     "give": [
+      "Jade Reaver"
+     ],
+     "get": [
+      "Enchanted Clay"
+     ],
+     "note": "If Kinlo is KOS to you, invisibility and a turn-in from behind works."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the pattern, clay and powder in any pottery wheel.",
+     "give": [
+      "Ancient Pattern",
+      "Platinum Speckled Powder",
+      "Enchanted Clay"
+     ],
+     "get": [
+      "Runecrested Bowl"
+     ],
+     "note": "No pottery skill needed."
+    }
+   ]
+  },
+  {
+   "title": "The Stones",
+   "story": "Ella turns the mixture and bowl into half of a broken gem; the other half must come from the undead iksar Venril Sathir.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Ella Foodcrafter the Hardened Mixture and the Runecrested Bowl.",
+     "zone": "The Misty Thicket",
+     "npc": "Ella Foodcrafter",
+     "give": [
+      "Hardened Mixture",
+      "Runecrested Bowl"
+     ],
+     "get": [
+      "Softly Glowing Stone"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Find Foloal Stormforest on the north wall of the city and ask her the circle's questions about Venril Sathir.",
+     "zone": "Firiona Vie",
+     "npc": "Foloal Stormforest",
+     "say": [
+      "Are you one such as myself?",
+      "What answers?",
+      "Who is Venril Sathir?"
+     ],
+     "note": "Near -3390, 3482."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy Spell: Resurrection from a cleric guild vendor.",
+     "get": [
+      "Spell: Resurrection"
+     ],
+     "note": "Level 49 cleric spell; you only hand it over, you do not scribe it."
+    },
+    {
+     "kind": "craft",
+     "do": "Cast Dance of the Fireflies to summon a Firefly Globe.",
+     "get": [
+      "Summoned: Firefly Globe"
+     ],
+     "note": "Low-level druid spell (Spell: Dance of the Fireflies), only castable at night (about 7pm to 4am game time). The globe is temporary, so cast it close to the turn-in."
+    },
+    {
+     "kind": "give",
+     "do": "After Venril Sathir has been killed, give his remains the Firefly Globe.",
+     "zone": "Karnor's Castle",
+     "npc": "Venril Sathirs remains",
+     "give": [
+      "Summoned: Firefly Globe"
+     ],
+     "note": "The remains appear after a raid kills Venril Sathir, within about 24 hours. Handing over the globe raises the Spirit of Venril Sathir."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Spirit of Venril Sathir the resurrection scroll.",
+     "npc": "Spirit of Venril Sathir",
+     "give": [
+      "Spell: Resurrection"
+     ],
+     "note": "This spawns a weaker, triggered Venril Sathir that attacks you; bring a small raid."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the triggered Venril Sathir and loot the stone.",
+     "npc": "Venril Sathir",
+     "kill": [
+      "Venril Sathir"
+     ],
+     "get": [
+      "Pulsing Green Stone"
+     ],
+     "note": "A Pulsing Green Stone from another player's kill also works."
+    },
+    {
+     "kind": "give",
+     "do": "Give Foloal Stormforest both stones.",
+     "zone": "Firiona Vie",
+     "npc": "Foloal Stormforest",
+     "give": [
+      "Softly Glowing Stone",
+      "Pulsing Green Stone"
+     ],
+     "get": [
+      "Warmly Glowing Stone"
+     ],
+     "note": "The Druid and Ranger epics share every step up to here."
+    },
+    {
+     "kind": "give",
+     "do": "Give Ella Foodcrafter the Warmly Glowing Stone.",
+     "zone": "The Misty Thicket",
+     "npc": "Ella Foodcrafter",
+     "give": [
+      "Warmly Glowing Stone"
+     ],
+     "get": [
+      "Elaborate Scimitar"
+     ],
+     "note": "She then sends you to cleanse the spirits of three continents."
+    }
+   ]
+  },
+  {
+   "title": "The Cleansed Spirit of Antonica",
+   "story": "A sick treant in the Karanas asks you to kill three corrupted creatures and carry his heart to the priest spreading the sickness.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail the withered treant at the north end of the zone and ask what sickness.",
+     "zone": "The Northern Plains of Karana",
+     "npc": "withered treant",
+     "say": [
+      "What sickness?"
+     ],
+     "note": "Near 1175, -1050, close to Xanuusus."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill wooly mammoth calves until a tainted wooly mammoth spawns, kill it, then kill the corrupted wooly mammoth that may rise from its corpse.",
+     "zone": "Everfrost Peaks",
+     "npc": "corrupted wooly mammoth",
+     "kill": [
+      "a wooly mammoth calf",
+      "tainted wooly mammoth",
+      "corrupted wooly mammoth"
+     ],
+     "get": [
+      "Chunk of Tundra"
+     ],
+     "note": "Level 30 or below; near the Permafrost zone line, try around 837, -2537. A Tainted does not always produce a Corrupted, and the Corrupted depops if left alone."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the aquagoblins atop the underwater tower until a tainted aquagoblin spawns, kill it, then kill the corrupted shaman.",
+     "zone": "Lake Rathetear",
+     "npc": "corrupted shaman",
+     "kill": [
+      "tainted aquagoblin",
+      "corrupted shaman"
+     ],
+     "get": [
+      "Clean Lakewater"
+     ],
+     "note": "Mid 30s. Wolf form keeps the other goblins off you; pulling to the surface avoids Enduring Breath trouble."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill hill giants south of the guard tower hill until a tainted hill giant spawns, kill it, then kill the corrupted hill giant.",
+     "zone": "The Rathe Mountains",
+     "npc": "corrupted hill giant",
+     "kill": [
+      "tainted hill giant",
+      "corrupted hill giant"
+     ],
+     "get": [
+      "Ancient Rock"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the withered treant the three items.",
+     "zone": "The Northern Plains of Karana",
+     "npc": "withered treant",
+     "give": [
+      "Chunk of Tundra",
+      "Clean Lakewater",
+      "Ancient Rock"
+     ],
+     "get": [
+      "Warm Pulsing Treant Heart"
+     ],
+     "note": "Requires level 46. The treant despawns."
+    },
+    {
+     "kind": "give",
+     "do": "Give the heart to Yeka Ias by the water far east of the bridge.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Yeka Ias",
+     "give": [
+      "Warm Pulsing Treant Heart"
+     ],
+     "get": [
+      "Cleansed Spirit of Antonica"
+     ],
+     "note": "Near 2330, -2340."
+    }
+   ]
+  },
+  {
+   "title": "The Cleansed Spirit of Faydwer",
+   "story": "A pained unicorn needs three corruptions from land, ocean and the sunken city, and its horn will destroy a corrupt gnome priest.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail the pained unicorn north of the zone centre and ask what corruption.",
+     "zone": "The Lesser Faydark",
+     "npc": "pained unicorn",
+     "say": [
+      "What corruption?"
+     ],
+     "note": "It ignores you below level 46."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill brownie scouts at 0, 0 until a tainted brownie spawns, kill it, then kill the corrupted brownie.",
+     "npc": "Corrupted brownie",
+     "kill": [
+      "brownie scout",
+      "tainted brownie",
+      "Corrupted brownie"
+     ],
+     "get": [
+      "Green Heartwood Branch"
+     ],
+     "note": "Level 51 druid that summons; a mid-40s group with a fear kiter handles it. Raise magic resist."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill seafury cyclopes on the island west of Sister Island until a tainted one spawns, kill it, then kill the corrupted seafury cyclops.",
+     "zone": "The Ocean of Tears",
+     "npc": "Corrupted seafury cyclops",
+     "kill": [
+      "tainted seafury cyclops",
+      "Corrupted seafury cyclops"
+     ],
+     "get": [
+      "Ocean of Tears Seavines"
+     ],
+     "note": "Around level 52, hits hard and summons; 3-4 high-level players, or a necromancer to fear kite."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill seahorses past Estrella's area until a tainted seahorse spawns, kill it, then kill the corrupted seahorse.",
+     "zone": "Kedge Keep",
+     "npc": "corrupted seahorse",
+     "kill": [
+      "tainted seahorse",
+      "corrupted seahorse"
+     ],
+     "get": [
+      "Kedge Cave Crystals"
+     ],
+     "note": "Level 53 cleric that heals itself and summons; bring 1-2 groups, crowd control and Enduring Breath. The tainted spawn is near 152, -401."
+    },
+    {
+     "kind": "give",
+     "do": "Give the pained unicorn the three items.",
+     "zone": "The Lesser Faydark",
+     "npc": "pained unicorn",
+     "give": [
+      "Kedge Cave Crystals",
+      "Ocean of Tears Seavines",
+      "Green Heartwood Branch"
+     ],
+     "get": [
+      "Gleaming Unicorn Horn"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the horn to Silox Azrix near the mines on the left bank of the river.",
+     "zone": "Ak'Anon",
+     "npc": "Silox Azrix",
+     "give": [
+      "Gleaming Unicorn Horn"
+     ],
+     "get": [
+      "Cleansed Spirit of Faydwer"
+     ],
+     "note": "Near 2000, -260. No faction needed for him."
+    }
+   ]
+  },
+  {
+   "title": "The Cleansed Spirit of Kunark",
+   "story": "A dying froglok, two corrupted beasts and a wounded dragon supply the four items that destroy a gnome poisoning the Overthere.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Ulump Pujluk and loot his essence.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Ulump Pujluk",
+     "say": [
+      "What corruption?"
+     ],
+     "kill": [
+      "Ulump Pujluk"
+     ],
+     "get": [
+      "Froglok Essence"
+     ],
+     "note": "Near -110, -1760. Level 55+ warrior with about 32,000 hp and near-total magic resist; bring about two groups heavy on melee and healing."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill tottering gorillas on the north plateau until a tainted gorilla spawns, kill it, then kill the corrupted gorilla.",
+     "zone": "The Emerald Jungle",
+     "npc": "Corrupted Gorilla",
+     "kill": [
+      "tottering gorilla",
+      "tainted gorilla",
+      "Corrupted Gorilla"
+     ],
+     "get": [
+      "Green Tree Bark"
+     ],
+     "note": "Mid 40s and moves at SoW speed; Repulse Animal fears it. Reach the plateau by the western giant stairs, and watch for Severilous."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill barracudas in the main lake until a tainted barracuda spawns, kill it, then kill the corrupted barracuda.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Corrupted barracuda",
+     "kill": [
+      "tainted barracuda",
+      "Corrupted barracuda"
+     ],
+     "get": [
+      "Pure Lakewater"
+     ],
+     "note": "Around -900, -900; placeholders respawn every 60 seconds."
+    },
+    {
+     "kind": "give",
+     "do": "Swim into the hidden oasis and give Dolgin Codslayer the Froglok Essence.",
+     "zone": "Timorous Deep",
+     "npc": "Dolgin Codslayer",
+     "say": [
+      "A beast?",
+      "Faydedar?",
+      "I will risk it."
+     ],
+     "give": [
+      "Froglok Essence"
+     ],
+     "get": [
+      "Froglok Essence"
+     ],
+     "note": "He stands on the beach near -11840, -1855; the cove entrance is near -11300, -3500 through underwater tunnels. He returns the essence and despawns, which spawns Faydedar."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Faydedar in the oasis and loot the pod.",
+     "npc": "Faydedar",
+     "kill": [
+      "Faydedar"
+     ],
+     "get": [
+      "Pod of Seawater"
+     ],
+     "note": "Level 53+ dragon with AE, fear, dispels and high magic resist; a raid of tanks and clerics. Keep casters back in the tunnel at first, carry junk buffs to soak dispels, and walk rather than run."
+    },
+    {
+     "kind": "give",
+     "do": "Give Nekexin Virulence the four items by the water at the far north of the zone.",
+     "zone": "The Overthere",
+     "npc": "Nekexin Virulence",
+     "give": [
+      "Froglok Essence",
+      "Pod of Seawater",
+      "Green Tree Bark",
+      "Pure Lakewater"
+     ],
+     "get": [
+      "Cleansed Spirit of Kunark"
+     ],
+     "note": "Near 3660, -790, east of the evil outpost; approach from the east. He respawns about 2 hours after the turn-in."
+    }
+   ]
+  },
+  {
+   "title": "Nature Walkers Scimitar",
+   "story": "Xanuusus binds the three cleansed spirits into Ella's scimitar.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Xanuusus the Elaborate Scimitar and the three cleansed spirits.",
+     "zone": "The Northern Plains of Karana",
+     "npc": "Xanuusus",
+     "give": [
+      "Elaborate Scimitar",
+      "Cleansed Spirit of Antonica",
+      "Cleansed Spirit of Faydwer",
+      "Cleansed Spirit of Kunark"
+     ],
+     "get": [
+      "Nature Walkers Scimitar"
+     ],
+     "note": "He stands near 1335, 495."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Faction: Telin Darkforest needs amiable (Faydark's Champions); wolf form often helps, and the Muffin for Pandos quest raises it. Alrik Farsight and Farios Elianos need amiable Keepers of the Art. Killing druids, treants, the Millers or Holly Windstalker in Qeynos Hills, or fighting in the Plane of Growth hurts the faction you need.",
+  "Several NPCs only respond at level 46 or above (Telin, the withered treant, the pained unicorn).",
+  "Every corrupted creature follows the same pattern: kill placeholders until a tainted version appears; killing the tainted may, or may not, raise the corrupted version from its corpse. The corrupted one depops if ignored.",
+  "EQL (wiki): be ready to fight before handing Teloa the amulet, because the dark elves it triggers move almost at SoW speed.",
+  "The Elaborate Scimitar is a usable weapon in its own right while you collect the spirits.",
+  "The Druid and Ranger epics share every step up to the Warmly Glowing Stone."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Druid Epic Quest",
+   "url": "https://eqlwiki.com/Druid_Epic_Quest",
+   "revision": 202470,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "The Dark Elf Corruptor's spawn point: the checklist gives -700, -1450, the dialogue walkthrough -1500, -1000.",
+  "Whether Sionae hands the amulet back as Braided Grass Amulet or as a Frayed Braided Grass Amulet.",
+  "Item and NPC spelling with a backtick or apostrophe: Faelin`s Ring and Giz X`Tin.",
+  "Dolgin Codslayer's respawn: 14 hours in the checklist, 12 hours in the walkthrough.",
+  "Dance of the Fireflies is given as both level 1 and level 5.",
+  "Telin's minimum level: player reports range from 46 to 50.",
+  "Whether each Venril Sathir kill yields one or two Pulsing Green Stones.",
+  "Firiona Vie is not in eqldb's zone list; NPC locations in Kunark zones are unconfirmed for EQL's Rulers of Kunark."
+ ]
+}

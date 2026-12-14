@@ -1,0 +1,106 @@
+{
+ "old": "2026-09-01-pre-patch",
+ "new": "2026-09-01-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6175352,
+   "size_after": 6175864,
+   "said": []
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": []
+  },
+  {
+   "path": "Resources/Achievements/AchievementAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1904,
+   "size_after": 1890,
+   "said": [
+    "1 row removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategoryAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13727,
+   "size_after": 13660,
+   "said": []
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 168609,
+   "size_after": 169020,
+   "said": [
+    "1 row changed, 4 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 112103,
+   "size_after": 111473,
+   "said": [
+    "4 rows removed"
+   ]
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9834657,
+   "size_after": 9834940,
+   "said": [
+    "2 database strings changed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15517304,
+   "size_after": 15533176,
+   "said": []
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1676408,
+   "size_after": 1675896,
+   "said": []
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 455404,
+   "size_after": 456310,
+   "said": [
+    "10 strings added"
+   ]
+  }
+ ]
+}

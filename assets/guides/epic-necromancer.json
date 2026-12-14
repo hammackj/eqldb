@@ -1,0 +1,434 @@
+{
+ "name": "Scythe of the Shadowed Soul",
+ "published": true,
+ "series": "Necromancer Epic",
+ "classes": [
+  "NEC"
+ ],
+ "reward": [
+  "Scythe of the Shadowed Soul"
+ ],
+ "giver": "Venenzi Oberzendi",
+ "zone": "The Nektulos Forest",
+ "level": "46+",
+ "story": "Kazen Fecae, a necromancer on the shore of Lake Rathetear who wants to outlive death the way Miragul did, takes you on as an apprentice. You earn a chain of symbols by running errands for him and his two assistants, from a Freeport knight's head to a sarnak royal herb in Chardok. The last stretch is a raid's worth of planar reagents, which buy you a tome that traps Kazen's own father, Gkzzallk, in a box in the Plane of Sky. Kazen trades the boxed soul for the scythe.",
+ "parts": [
+  {
+   "title": "Symbol of the Apprentice",
+   "story": "Meet Kazen's circle and prove yourself by killing a wandering paladin.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: hail Venenzi Oberzendi, who points you to her master Kazen.",
+     "zone": "The Nektulos Forest",
+     "npc": "Venenzi Oberzendi",
+     "say": [
+      "master"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Kazen Fecae and tell him you wish to study the dark arts, then ask how to prove yourself.",
+     "zone": "Lake Rathetear",
+     "npc": "Kazen Fecae",
+     "say": [
+      "I wish to study the dark arts",
+      "how can I prove myself"
+     ],
+     "note": "Kazen stands near +340, -1600."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Sir Edwin Motte and loot his head.",
+     "zone": "East Freeport",
+     "npc": "Sir Edwin Motte",
+     "kill": [
+      "Sir Edwin Motte"
+     ],
+     "get": [
+      "Sir Edwin Motte's Head"
+     ],
+     "note": "Level 33 paladin with several spawn points; the inn by the East Freeport docks is the usual camp, on a rotation with other NPCs. The EQL checklist files him under West Freeport near the docks."
+    },
+    {
+     "kind": "give",
+     "do": "Give the head to Kazen Fecae.",
+     "zone": "Lake Rathetear",
+     "npc": "Kazen Fecae",
+     "give": [
+      "Sir Edwin Motte's Head"
+     ],
+     "get": [
+      "Symbol of the Apprentice"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Kazen how to advance and about the symbol of the apprentice to hear the next errand.",
+     "npc": "Kazen Fecae",
+     "say": [
+      "How can I advance",
+      "symbol of the apprentice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Symbol of the Serpent",
+   "story": "Collect Venenzi's reagents for Kazen's assistant Emkel.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Symbol of the Apprentice to Venenzi Oberzendi and ask about her task.",
+     "zone": "The Nektulos Forest",
+     "npc": "Venenzi Oberzendi",
+     "give": [
+      "Symbol of the Apprentice"
+     ],
+     "get": [
+      "Twisted Symbol of the Apprentice"
+     ],
+     "say": [
+      "task"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Najena in her dungeon and loot a Flowing Black Robe.",
+     "zone": "Najena",
+     "npc": "Najena",
+     "kill": [
+      "Najena"
+     ],
+     "get": [
+      "Flowing Black Robe"
+     ],
+     "note": "A fairly common drop; buying one from another player also works."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Flowing Black Robe to Venenzi Oberzendi.",
+     "zone": "The Nektulos Forest",
+     "npc": "Venenzi Oberzendi",
+     "give": [
+      "Flowing Black Robe"
+     ],
+     "get": [
+      "Rolling Stone Moss"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Rolling Stone Moss and the Twisted Symbol of the Apprentice to Emkel Kabae by the stone skeleton tower.",
+     "zone": "Lake Rathetear",
+     "npc": "Emkel Kabae",
+     "give": [
+      "Rolling Stone Moss",
+      "Twisted Symbol of the Apprentice"
+     ],
+     "get": [
+      "Symbol of the Serpent"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Symbol of Testing",
+   "story": "Take the serpent symbol to an Iksar herbalist and bring him a sarnak royal herb from Chardok.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Symbol of the Serpent to Ssessthrass in the house in the pass toward the Field of Bone.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Ssessthrass",
+     "give": [
+      "Symbol of the Serpent"
+     ],
+     "get": [
+      "Scaled Symbol of the Serpent"
+     ],
+     "note": "Near +3800, +1600."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Grand Herbalist Mak`ha or a Royal Sarnak Herbalist and loot the Manisi Herb.",
+     "zone": "Chardok",
+     "kill": [
+      "Grand Herbalist Mak`ha",
+      "Royal Sarnak Herbalist"
+     ],
+     "get": [
+      "Manisi Herb"
+     ],
+     "note": "The Grand Herbalist spawns in the herb house north of the Chardok bank, behind a waterfall; a Dizok Herbalist is his placeholder and the herb is not a guaranteed drop. Bring one or two groups of 54+."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Manisi Herb and the Scaled Symbol of the Serpent to Ssessthrass.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Ssessthrass",
+     "give": [
+      "Manisi Herb",
+      "Scaled Symbol of the Serpent"
+     ],
+     "get": [
+      "Refined Manisi Herb"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Refined Manisi Herb to Emkel Kabae.",
+     "zone": "Lake Rathetear",
+     "npc": "Emkel Kabae",
+     "give": [
+      "Refined Manisi Herb"
+     ],
+     "get": [
+      "Symbol of Testing"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Symbol of Insanity",
+   "story": "Survive Kazen's test: three of his creations rise one after another.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Kazen Fecae you have a symbol of testing.",
+     "zone": "Lake Rathetear",
+     "npc": "Kazen Fecae",
+     "say": [
+      "I have a symbol of testing"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Give the Symbol of Testing to Kazen Fecae to start the encounter.",
+     "npc": "Kazen Fecae",
+     "give": [
+      "Symbol of Testing"
+     ],
+     "note": "Killing Kazen Fecae also starts the same encounter. Do not hand the symbol to Emkel."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a bone golem in the small inlet east of Emkel Kabae.",
+     "kill": [
+      "a bone golem"
+     ],
+     "note": "About level 55; two groups of 50+ handle the chain."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a failed apprentice, which spawns when the golem dies.",
+     "kill": [
+      "a failed apprentice"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a tortured soul, which spawns last, and loot the Symbol of Insanity.",
+     "kill": [
+      "a tortured soul"
+     ],
+     "get": [
+      "Symbol of Insanity"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gkzzallk in a Box",
+   "story": "A mad gnome sends you after three planar reagents, which Kazen trades for the tome that traps his father.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Symbol of Insanity to Drendico Metalbones on the stony hill to the right of the Overthere dock.",
+     "zone": "Timorous Deep",
+     "npc": "Drendico Metalbones",
+     "give": [
+      "Symbol of Insanity"
+     ],
+     "note": "He wanders near +6485, +3829 and hands back his journal, which lists the three reagents. Keep it for the turn-in."
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Jzil GSix in the Plane of Sky quest room that you will take the test of power.",
+     "zone": "The Plane of Sky",
+     "npc": "Jzil GSix",
+     "say": [
+      "I will take the test of power"
+     ],
+     "note": "Reach the room with a Key of Veeshan on the portal pad."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill azaracks and other second-island monsters for a Silver Disc.",
+     "kill": [
+      "an azarack"
+     ],
+     "get": [
+      "Silver Disc"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill gorgalasks and other third-island monsters for Spiroc Feathers.",
+     "kill": [
+      "a gorgalask"
+     ],
+     "get": [
+      "Spiroc Feathers"
+     ],
+     "note": "The long walkthrough credits the third island's watchful guardian instead."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Keeper of Souls, the fourth-island boss, for a Black Silk Cape.",
+     "kill": [
+      "Keeper of Souls"
+     ],
+     "get": [
+      "Black Silk Cape"
+     ],
+     "note": "Level 60, death-touches about every 30 seconds and quads; raid target. The cape does not drop every time."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Silver Disc, Spiroc Feathers and Black Silk Cape to Jzil GSix.",
+     "npc": "Jzil GSix",
+     "give": [
+      "Silver Disc",
+      "Spiroc Feathers",
+      "Black Silk Cape"
+     ],
+     "get": [
+      "Cloak of Spiroc Feathers"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a Plane of Hate mini-boss such as Lord of Ire, Lord of Loathing or Master of Spite for the Eye of Innoruuk.",
+     "zone": "The Plane of Hate",
+     "kill": [
+      "Lord of Ire",
+      "Lord of Loathing",
+      "Master of Spite"
+     ],
+     "get": [
+      "Eye of Innoruuk"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill one of the Plane of Fear golems Fright, Dread or Terror for the Slime Blood of Cazic Thule.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Fright",
+      "Dread",
+      "Terror"
+     ],
+     "get": [
+      "Slime Blood of Cazic Thule"
+     ],
+     "note": "Level 60 raid targets. The EQL checklist also lists Cazic-Thule himself."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Cloak of Spiroc Feathers, Eye of Innoruuk, Slime Blood of Cazic Thule and the journal to Drendico Metalbones.",
+     "zone": "Timorous Deep",
+     "npc": "Drendico Metalbones",
+     "give": [
+      "Cloak of Spiroc Feathers",
+      "Eye of Innoruuk",
+      "Slime Blood of Cazic Thule"
+     ],
+     "get": [
+      "Prepared Reagents Box"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Prepared Reagents Box to Kazen Fecae.",
+     "zone": "Lake Rathetear",
+     "npc": "Kazen Fecae",
+     "give": [
+      "Prepared Reagents Box"
+     ],
+     "get": [
+      "Tome of Instruction"
+     ]
+    },
+    {
+     "kind": "spawn",
+     "do": "Ask a thunder spirit princess on the first island about Gkzzallk and give her 10 gold to spawn him.",
+     "zone": "The Plane of Sky",
+     "npc": "a thunder spirit princess",
+     "say": [
+      "Gkzzallk"
+     ],
+     "note": "This despawns the princess for 6 hours and stops a raid on island 1 from getting its keys. Do not do it in another guild's Sky slot without asking their officers."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Tome of Instruction to Gkzzallk in the windmill on the third island.",
+     "npc": "Gkzzallk",
+     "give": [
+      "Tome of Instruction"
+     ],
+     "get": [
+      "Gkzzallk in a Box"
+     ],
+     "note": "He does not seem to despawn until the tome is handed in or he is killed."
+    }
+   ]
+  },
+  {
+   "title": "Scythe of the Shadowed Soul",
+   "story": "Deliver the boxed soul.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give Gkzzallk in a Box to Kazen Fecae.",
+     "zone": "Lake Rathetear",
+     "npc": "Kazen Fecae",
+     "give": [
+      "Gkzzallk in a Box"
+     ],
+     "get": [
+      "Scythe of the Shadowed Soul"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "In EQL the Eye of Innoruuk drops from Plane of Hate mini-bosses and the Slime Blood from the Plane of Fear golems; the wiki greys out Innoruuk and Cazic-Thule as sources.",
+  "The classic shortcut of killing Emkel and Kazen to skip straight to the golem chain was closed on live in 2003; killing Kazen at the Symbol of Testing stage still starts the chain per the EQL wiki.",
+  "Planning: the Manisi Herb needs a Chardok group; the cape, eye and blood are raid drops."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Necromancer Epic Quest",
+   "url": "https://eqlwiki.com/Necromancer_Epic_Quest",
+   "revision": 162925,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": true,
+ "unverified": [
+  "The wiki's reward list also names Twisted Bone Earring and Apprentice Ring; it does not say which step gives them, so they are left out.",
+  "Name of Drendico's journal item is not given by the wiki.",
+  "Sir Edwin Motte's zone: the quest page says East Freeport, the checklist files him under West Freeport near the docks.",
+  "Spiroc Feathers source: the checklist says gorgalasks and other third-island mobs; the long walkthrough says the watchful guardian.",
+  "Whether Cazic-Thule himself still drops the Slime Blood in EQL (checklist says yes, quest page greys it out).",
+  "Grand Herbalist Mak`ha is spelled with a backtick on the quest page and an apostrophe on the checklist."
+ ]
+}

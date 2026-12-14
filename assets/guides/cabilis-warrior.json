@@ -1,0 +1,1461 @@
+{
+ "name": "Pride of the Legion",
+ "published": true,
+ "series": "Cabilis Warrior",
+ "classes": [
+  "WAR"
+ ],
+ "reward": [
+  "Pride of the Legion"
+ ],
+ "giver": "Drill Master Vygan",
+ "zone": "Cabilis",
+ "level": "1+ to start; pike #6 about 40, #7 about 45, #8 about 52",
+ "story": "The Legion of Cabilis promotes its warriors one rank at a time, and each rank comes with a better polearm that you forge yourself. You begin as a partisan with a starter pike and climb through militia, footman, soldier, trooper and legionnaire by hunting traitors, thieves and enemy patrols for the Drill Masters, the War Baron and the three garrison Warlords. The last three ranks trade the pike for a mancatcher and follow the fate of the lost Warlord Xyzith, ending with his spirit and the Pride of the Legion. Every step from the footman pike on needs blacksmithing and a Geozite Tool.",
+ "parts": [
+  {
+   "title": "The Penance",
+   "story": "Only needed if you have no Guild Summons, which non-Iksar never start with. The rite earns you the starter pike instead.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail the Legion guild master and tell him you do not have your [partisan's pike].",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "say": [
+      "I do not have my partisan's pike"
+     ],
+     "get": [
+      "Ragged Book"
+     ],
+     "note": "The wiki names the penance giver for every Cabilis class except warriors; Vygan is the warrior guild master and the likeliest giver."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Ragged Book to the Toilmaster.",
+     "npc": "the Toilmaster",
+     "give": [
+      "Ragged Book"
+     ],
+     "get": [
+      "Rites of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the hammer.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the Hammer of Exoneration"
+     ],
+     "get": [
+      "Hammer of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the bag.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the bag"
+     ],
+     "get": [
+      "Penance Bag"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the skeletal mortician near the necromancer guild for a mortar and pestle.",
+     "npc": "a mortician",
+     "say": [
+      "I desire a mortar and pestle"
+     ],
+     "get": [
+      "Grotesque Mortar and Pestle"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Fight with the Hammer of Exoneration equipped until its Bone Shatter effect has fired 56 times, collecting a Bone Fragment each time.",
+     "zone": "Lake of Ill Omen",
+     "get": [
+      "Bone Fragment x56"
+     ],
+     "note": "Any long, safe fight works; Lake of Ill Omen is the usual choice."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine 8 Bone Fragments at a time in the mortar and pestle, seven times.",
+     "give": [
+      "Bone Fragment x56"
+     ],
+     "get": [
+      "Powdered Bone x7"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Obtain a Flask of Bloodwater.",
+     "get": [
+      "Flask of Bloodwater"
+     ],
+     "note": "Sources do not say where the flask comes from."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the seven Powdered Bone and the Flask of Bloodwater in the Penance Bag.",
+     "give": [
+      "Powdered Bone x7",
+      "Flask of Bloodwater"
+     ],
+     "get": [
+      "Filled Penance Bag"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hand the filled bag and the book back to the guild master who sent you.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "give": [
+      "Filled Penance Bag",
+      "Rites of Exoneration"
+     ],
+     "get": [
+      "Partisan's Pike"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Partisan's Pike (#0)",
+   "story": "An Iksar warrior reports to the Legion with the summons every new warrior carries.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give your Guild Summons to Drill Master Vygan in Fortress Talishan.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "give": [
+      "Guild Summons"
+     ],
+     "get": [
+      "Partisan's Pike"
+     ],
+     "note": "Skip this if you did The Penance; that already gave you the pike."
+    }
+   ]
+  },
+  {
+   "title": "Militia's Pike (#1)",
+   "story": "Someone is smuggling shackle keys to the froglok slaves. Catch the froglok escort and the Iksar traitor behind it.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Drill Master Vygan about the militia pike and say you want to upgrade.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "say": [
+      "militia pike",
+      "desire to upgrade the partisan pike"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a froglok escort on the islands south of the city along the road.",
+     "zone": "The Swamp of No Hope",
+     "kill": [
+      "a froglok escort"
+     ],
+     "get": [
+      "Froglok Escort Fife",
+      "Bixie Berry Pie"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the baker Klok Unlar near the bank about the pie.",
+     "zone": "Cabilis",
+     "npc": "Klok Unlar",
+     "say": [
+      "bixie berry pie"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show the pie to Klok Unlar; he finds a lockpick in it and calls for his apprentice.",
+     "npc": "Klok Unlar",
+     "give": [
+      "Bixie Berry Pie"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Run outside and kill Bugrin the Gatherer before he escapes.",
+     "kill": [
+      "Bugrin the Gatherer"
+     ],
+     "get": [
+      "Iksar Head"
+     ],
+     "note": "Bugrin spawns just outside the bakery and flees fast."
+    },
+    {
+     "kind": "give",
+     "do": "Give the head, the fife and your pike to Drill Master Vygan.",
+     "npc": "Drill Master Vygan",
+     "give": [
+      "Partisan's Pike",
+      "Iksar Head",
+      "Froglok Escort Fife"
+     ],
+     "get": [
+      "Militia's Pike"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Geozite Tool",
+   "story": "Every later pike and mancatcher is forged with a Geozite Tool, so earn one now. Vygan sends you to one of three Warlords at random; you only need to finish one.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Drill Master Vygan about the geozite tool.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "say": [
+      "geozite tool"
+     ],
+     "get": [
+      "Pincer Satchel"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill large scorpions in the centre of the Field of Bone for two pincers.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "a large scorpion"
+     ],
+     "get": [
+      "Large Scorpion Pincer x2"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the two pincers in the Pincer Satchel.",
+     "give": [
+      "Large Scorpion Pincer x2"
+     ],
+     "get": [
+      "Full Pincer Satchel"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the full satchel to Drill Master Vygan.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "give": [
+      "Full Pincer Satchel"
+     ],
+     "get": [
+      "Note to Iksar Lord"
+     ],
+     "note": "The note goes to a random Warlord. You may hand in more satchels to get the one you prefer."
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Warlord Vyzer on the balcony just outside the city.",
+     "zone": "The Warsliks Woods",
+     "npc": "Warlord Vyzer",
+     "give": [
+      "Note to Iksar Lord"
+     ],
+     "get": [
+      "Book Binder"
+     ],
+     "note": "If your note names Warlord Hikyg (Swamp of No Hope), he asks for 8 Busted Froglok Slave Shackles combined in a Slave Shackle Bag; Warlord Zyzz (Field of Bone) asks for Charred Bone Shards combined in a Charred Bone Box."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin thieves and scouts between the succor point and the goblin pond for the four pages of the love poem.",
+     "kill": [
+      "a goblin thief",
+      "a goblin scout"
+     ],
+     "get": [
+      "A Page of A Poem x4"
+     ],
+     "note": "Each of the four pages is a different lore item."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four pages in the Book Binder.",
+     "give": [
+      "A Page of A Poem x4"
+     ],
+     "get": [
+      "Magically Locked Poem"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the locked poem to Warlord Vyzer.",
+     "npc": "Warlord Vyzer",
+     "give": [
+      "Magically Locked Poem"
+     ],
+     "get": [
+      "Geozite Tool"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Footman's Pike (#2)",
+   "story": "Prove yourself against the Legion's foes by bringing back their javelins, then forge your first pike.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Drill Master Kyg about the footman pike and agree to slay many beasts.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Kyg",
+     "say": [
+      "footman pike",
+      "slay many beasts",
+      "weapons of our foes"
+     ],
+     "get": [
+      "Footman's Pack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill froglok bounders in the middle of the swamp until you have two javelins.",
+     "zone": "The Swamp of No Hope",
+     "kill": [
+      "a froglok bounder"
+     ],
+     "get": [
+      "Froglok Bounder Javelin x2"
+     ],
+     "note": "About one in four carries a javelin, and it shows as wielded."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin hunters in the valley leading to the lake until you have two javelins.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a goblin hunter"
+     ],
+     "get": [
+      "Goblin Hunter Javelin x2"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four javelins in the Footman's Pack.",
+     "give": [
+      "Froglok Bounder Javelin x2",
+      "Goblin Hunter Javelin x2"
+     ],
+     "get": [
+      "Full Footman's Pack"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the full pack and your militia pike to Drill Master Kyg.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Kyg",
+     "give": [
+      "Full Footman's Pack",
+      "Militia's Pike"
+     ],
+     "get": [
+      "Footman Head Plans"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Petrified Redwood.",
+     "zone": "The Warsliks Woods",
+     "get": [
+      "Petrified Redwood"
+     ],
+     "note": "Also dropped by succulents in The Overthere."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Raw Pike Head, a Forging Hammer and an Iron Rod from Weaponsmith Grugl outside the fort.",
+     "zone": "Cabilis",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Raw Pike Head",
+      "Forging Hammer",
+      "Iron Rod"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the raw head, the plans, the redwood and your Geozite Tool.",
+     "give": [
+      "Raw Pike Head",
+      "Footman Head Plans",
+      "Petrified Redwood",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Footman's Pike Head"
+     ],
+     "note": "Blacksmithing, trivial 15. A failure returns the tool and plans."
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the pike head, the Iron Rod and the Forging Hammer.",
+     "give": [
+      "Footman's Pike Head",
+      "Iron Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Footman's Pike"
+     ],
+     "note": "Trivial 21. A failure returns the head."
+    }
+   ]
+  },
+  {
+   "title": "Soldier's Pike (#3)",
+   "story": "The War Baron's trophy from Sebilis, three gems, was stolen by a gang of Forsaken thieves who now haunt Kurn's Tower as skeletons.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask War Baron Eator about his Memory of Sebilis.",
+     "zone": "Cabilis",
+     "npc": "War Baron Eator",
+     "say": [
+      "memory of Sebilis"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Klok Poklon in the Tink and Babble about the memory and the Steelhead gang for the backstory.",
+     "npc": "Klok Poklon",
+     "say": [
+      "memory of Sebilis",
+      "Steelhead gang"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill thick boned skeletons in the basement of Kurn's Tower until you have all three stolen items.",
+     "zone": "Kurn's Tower",
+     "kill": [
+      "a thick boned skeleton"
+     ],
+     "get": [
+      "An Emerald",
+      "A Sapphire",
+      "Thick Iksar Skull"
+     ],
+     "note": "Each spawn drops a different one. The gems are lore but tradeable."
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the Thick Iksar Skull with a Forging Hammer to free the last gem.",
+     "give": [
+      "Thick Iksar Skull",
+      "Forging Hammer"
+     ],
+     "get": [
+      "A Ruby"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three gems and your footman's pike to War Baron Eator.",
+     "zone": "Cabilis",
+     "npc": "War Baron Eator",
+     "give": [
+      "An Emerald",
+      "A Ruby",
+      "A Sapphire",
+      "Footman's Pike"
+     ],
+     "get": [
+      "Soldier Head Plans"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage the Gold Nugget that identifies as Frontier Fool's Gold.",
+     "zone": "Frontier Mountains",
+     "get": [
+      "Gold Nugget"
+     ],
+     "note": "Two nuggets forage there; the stackable one that will not sell is the right one."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Raw Pike Head, a Forging Hammer and an Iron Rod from Weaponsmith Grugl.",
+     "zone": "Cabilis",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Raw Pike Head",
+      "Forging Hammer",
+      "Iron Rod"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the raw head, the plans, the nugget and your Geozite Tool.",
+     "give": [
+      "Raw Pike Head",
+      "Soldier Head Plans",
+      "Gold Nugget",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Soldier's Pike Head"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the pike head, the Iron Rod and the Forging Hammer.",
+     "give": [
+      "Soldier's Pike Head",
+      "Iron Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Soldier's Pike"
+     ],
+     "note": "Trivial below 63."
+    }
+   ]
+  },
+  {
+   "title": "Trooper's Pike (#4)",
+   "story": "A demoted footman failed to bring Warlord Hikyg the heads of the three Gubbnubb froglok triplets. Finish his job.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Drill Master Kyg about Footman Moglok and offer to assist Warlord Hikyg.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Kyg",
+     "say": [
+      "Footman Moglok",
+      "assist Warlord Hikyg"
+     ],
+     "get": [
+      "A Sealed Note"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Footman Moglok, sitting in a building of the swamp garrison near the Cabilis zone line.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Footman Moglok",
+     "give": [
+      "A Sealed Note"
+     ],
+     "get": [
+      "Froglok Head"
+     ],
+     "note": "This head identifies as Head of Narsh."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the western froglok outlander of the two static spawns near the waterfall to Trakanon's Teeth (about 830, -2880).",
+     "kill": [
+      "a froglok outlander"
+     ],
+     "get": [
+      "Froglok Head"
+     ],
+     "note": "This head identifies as Head of Barsh."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the rare froglok outlander that replaces the gaz knight at the neighbouring spawn.",
+     "kill": [
+      "a froglok outlander"
+     ],
+     "get": [
+      "Froglok Head"
+     ],
+     "note": "This head identifies as Head of Flindle. Its placeholder gives a Frogloks of Guk faction hit. The same outlander also roams The Innothule Swamp and Upper Guk."
+    },
+    {
+     "kind": "give",
+     "do": "Give the three heads and your soldier's pike to Warlord Hikyg.",
+     "npc": "Warlord Hikyg",
+     "give": [
+      "Froglok Head x3",
+      "Soldier's Pike"
+     ],
+     "get": [
+      "Trooper Head Plans"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Radiant Meteorite.",
+     "zone": "The Burning Wood",
+     "get": [
+      "Radiant Meteorite"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Raw Pike Head, a Forging Hammer and an Iron Rod from Weaponsmith Grugl.",
+     "zone": "Cabilis",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Raw Pike Head",
+      "Forging Hammer",
+      "Iron Rod"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the raw head, the plans, the meteorite and your Geozite Tool.",
+     "give": [
+      "Raw Pike Head",
+      "Trooper Head Plans",
+      "Radiant Meteorite",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Trooper's Pike Head"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the pike head, the Iron Rod and the Forging Hammer.",
+     "give": [
+      "Trooper's Pike Head",
+      "Iron Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Trooper's Pike"
+     ],
+     "note": "Trivial 74."
+    }
+   ]
+  },
+  {
+   "title": "Legionnaire's Mancatcher (#5)",
+   "story": "Serve each of the three garrisons, lake, woods and swamp, and bring their recommendations back to the War Baron.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell War Baron Eator you are a brave trooper of the empire.",
+     "zone": "Cabilis",
+     "npc": "War Baron Eator",
+     "say": [
+      "brave trooper of the empire"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Report for duty to Warlord Geot.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Warlord Geot",
+     "say": [
+      "trooper reporting for duty"
+     ],
+     "get": [
+      "Lake Garrison Pack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak legionnaires for four tattooed heads.",
+     "kill": [
+      "a sarnak legionnaire"
+     ],
+     "get": [
+      "Tattooed Sarnak Head x4"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four heads in the Lake Garrison Pack.",
+     "give": [
+      "Tattooed Sarnak Head x4"
+     ],
+     "get": [
+      "Four Sarnak Heads"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the heads to Warlord Geot.",
+     "npc": "Warlord Geot",
+     "give": [
+      "Four Sarnak Heads"
+     ],
+     "get": [
+      "Legionnaire Recommendation"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Report for duty to Warlord Vyzer.",
+     "zone": "The Warsliks Woods",
+     "npc": "Warlord Vyzer",
+     "say": [
+      "trooper reporting for duty"
+     ],
+     "get": [
+      "Woods Garrison Pack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin warlords for four sets of warbeads.",
+     "kill": [
+      "a goblin warlord"
+     ],
+     "get": [
+      "Goblin Warlord Warbeads x4"
+     ],
+     "note": "They are in Lake of Ill Omen as well as Warsliks Woods."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four warbeads in the Woods Garrison Pack.",
+     "give": [
+      "Goblin Warlord Warbeads x4"
+     ],
+     "get": [
+      "Four Warbeads"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the warbeads to Warlord Vyzer.",
+     "npc": "Warlord Vyzer",
+     "give": [
+      "Four Warbeads"
+     ],
+     "get": [
+      "Legionnaire Recommendation"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Report for duty to Warlord Hikyg.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Warlord Hikyg",
+     "say": [
+      "trooper reporting for duty"
+     ],
+     "get": [
+      "Swamp Garrison Pack"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the rare krup guards in the froglok city of Krup for four shields.",
+     "kill": [
+      "a froglok krup guard"
+     ],
+     "get": [
+      "Krup Warrior Guard x4"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four shields in the Swamp Garrison Pack.",
+     "give": [
+      "Krup Warrior Guard x4"
+     ],
+     "get": [
+      "Four Crushed Shields"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the crushed shields to Warlord Hikyg.",
+     "npc": "Warlord Hikyg",
+     "give": [
+      "Four Crushed Shields"
+     ],
+     "get": [
+      "Legionnaire Recommendation"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three recommendations and your trooper's pike to War Baron Eator.",
+     "zone": "Cabilis",
+     "npc": "War Baron Eator",
+     "give": [
+      "Legionnaire Recommendation x3",
+      "Trooper's Pike"
+     ],
+     "get": [
+      "Legionnaire Crown Plans"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Mancatcher Crown, a Steel Rod and a Forging Hammer from Weaponsmith Grugl, and a Peridot from a gem merchant near the bank.",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Mancatcher Crown",
+      "Steel Rod",
+      "Forging Hammer",
+      "Peridot"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the crown, the plans, the Peridot and your Geozite Tool.",
+     "give": [
+      "Mancatcher Crown",
+      "Legionnaire Crown Plans",
+      "Peridot",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Legionnaire's Mancatcher Crown"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the forged crown, the Steel Rod and the Forging Hammer.",
+     "give": [
+      "Legionnaire's Mancatcher Crown",
+      "Steel Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Legionnaire's Mancatcher"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Champion's Mancatcher (#6)",
+   "story": "Intercept the messengers running notes between the Legion's enemies and have them read by a trooper in the Field of Bone.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Drill Master Vygan you are a true warrior of the legion and a legionnaire.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "say": [
+      "true warrior of the legion",
+      "legionnaire"
+     ],
+     "get": [
+      "Book of Bindings"
+     ],
+     "note": "Classic sources disagree whether he takes your Legionnaire's Mancatcher here; most say the keywords alone work."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the goblin messenger near the southern entrance of the goblin fort.",
+     "zone": "The Warsliks Woods",
+     "kill": [
+      "a goblin messenger"
+     ],
+     "get": [
+      "Unfinished Note"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the sarnak messenger on the road near the Warsliks Woods zone line.",
+     "zone": "The Overthere",
+     "kill": [
+      "a sarnak messenger"
+     ],
+     "get": [
+      "Unfinished Note"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the goblin messenger near the entrance to the Mines of Nurga.",
+     "zone": "Frontier Mountains",
+     "kill": [
+      "a goblin messenger"
+     ],
+     "get": [
+      "Unfinished Note"
+     ],
+     "note": "It often sits inside the mountain wall; wait above the mine entrance."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the sarnak messenger near the Frontier Mountains zone line.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a sarnak messenger"
+     ],
+     "get": [
+      "Unfinished Note"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four notes in the Book of Bindings.",
+     "give": [
+      "Unfinished Note x4"
+     ],
+     "get": [
+      "Illegible Message"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the message to Trooper Drix, who patrols the small ruins north of the pit, then ask about his calling and the items.",
+     "zone": "The Field of Bone",
+     "npc": "Trooper Drix",
+     "give": [
+      "Illegible Message"
+     ],
+     "say": [
+      "What calling?",
+      "What items?"
+     ],
+     "get": [
+      "Drix's Satchel"
+     ],
+     "note": "The satchel combine below uses the note too, so Drix appears to hand the message back."
+    },
+    {
+     "kind": "forage",
+     "do": "Forage or loot a Frost Crystal.",
+     "zone": "The Dreadlands",
+     "get": [
+      "Frost Crystal"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak berserkers until one is carrying a war braid.",
+     "zone": "The Overthere",
+     "kill": [
+      "a sarnak berserker"
+     ],
+     "get": [
+      "Sarnak War Braid"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Bloodgill goblin scavenger on the underwater pillar near the entrance to Veksar.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a Bloodgill Goblin Scavenger"
+     ],
+     "get": [
+      "Silver Oxide"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the message and the three items in Drix's Satchel.",
+     "give": [
+      "Illegible Message",
+      "Frost Crystal",
+      "Sarnak War Braid",
+      "Silver Oxide"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the filled satchel to Trooper Drix and take the sealed note he returns.",
+     "zone": "The Field of Bone",
+     "npc": "Trooper Drix"
+    },
+    {
+     "kind": "give",
+     "do": "Give the sealed note to Drill Master Vygan.",
+     "zone": "Cabilis",
+     "npc": "Drill Master Vygan",
+     "get": [
+      "Champion Crown Plans"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Mancatcher Crown, a Steel Rod and a Forging Hammer from Weaponsmith Grugl, and an Opal from the jeweller.",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Mancatcher Crown",
+      "Steel Rod",
+      "Forging Hammer",
+      "Opal"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the crown, the plans, the Opal and your Geozite Tool.",
+     "give": [
+      "Mancatcher Crown",
+      "Champion Crown Plans",
+      "Opal",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Champion's Mancatcher Crown"
+     ],
+     "note": "Classic players report a failure destroys the plans and the tool; raise blacksmithing first (successes reported at 82 and up)."
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the forged crown, the Steel Rod and the Forging Hammer.",
+     "give": [
+      "Champion's Mancatcher Crown",
+      "Steel Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Champion's Mancatcher"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Warlord Mancatcher (#7)",
+   "story": "Mercenaries are attacking the city's suppliers, and the trail leads to the fate of the vanished Warlord Xyzith, whose ghost you must lay to rest.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Klok Scaleroot, the alchemy supplier, and ask about the attacks and mercenaries, then offer help.",
+     "zone": "Cabilis",
+     "npc": "Klok Scaleroot",
+     "say": [
+      "attacks",
+      "mercenaries",
+      "help"
+     ],
+     "note": "Classic places her in West Cabilis."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Iksar mercenaries near the Warsliks Woods zone line until you hold all three bands.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "an Iksar mercenary"
+     ],
+     "get": [
+      "Band of the Chosen [A Rank]",
+      "Band of the Chosen [B Rank]",
+      "Band of the Chosen [C Rank]"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three bands to Klok Scaleroot.",
+     "zone": "Cabilis",
+     "npc": "Klok Scaleroot",
+     "give": [
+      "Band of the Chosen [A Rank]",
+      "Band of the Chosen [B Rank]",
+      "Band of the Chosen [C Rank]"
+     ],
+     "get": [
+      "Klok Scaleroot's Note"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the note to Drill Master Kyg.",
+     "npc": "Drill Master Kyg",
+     "give": [
+      "Klok Scaleroot's Note"
+     ],
+     "get": [
+      "Kyg's Approval"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Kyg's Approval to War Baron Eator and offer to share our findings.",
+     "npc": "War Baron Eator",
+     "give": [
+      "Kyg's Approval"
+     ],
+     "say": [
+      "share our findings"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Warlord Geot about Xyzith and where he searched.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Warlord Geot",
+     "say": [
+      "Xyzith"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the fearless, challenging, rebellious and victorious goblins near the Frontier Mountains entrance for Xyzith's lost gear.",
+     "zone": "The Mines of Nurga",
+     "kill": [
+      "a fearless goblin",
+      "a challenging goblin",
+      "a rebellious goblin",
+      "a victorious goblin"
+     ],
+     "get": [
+      "Symbol of the Legion",
+      "Broken Mancatcher Crown",
+      "Rusted Shield",
+      "Tattered Bracer"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show the Tattered Bracer to Warlord Geot; he returns it with a pack.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Warlord Geot",
+     "give": [
+      "Tattered Bracer"
+     ],
+     "get": [
+      "Tattered Bracer",
+      "Geot's Pack"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four items in Geot's Pack.",
+     "give": [
+      "Symbol of the Legion",
+      "Broken Mancatcher Crown",
+      "Rusted Shield",
+      "Tattered Bracer"
+     ],
+     "get": [
+      "Xyzith's Belongings"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Xyzith's Belongings to Warlord Geot.",
+     "npc": "Warlord Geot",
+     "give": [
+      "Xyzith's Belongings"
+     ],
+     "note": "You need the belongings again for Master Rixiz, so Geot must hand them back; check your inventory before leaving."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Master Rixiz in the necromancers' Tower of Death whether he can speak to the dead.",
+     "zone": "Cabilis",
+     "npc": "Master Rixiz",
+     "say": [
+      "Can you speak to the dead?"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Iksar traitor camped with three companions at the foot of the cliff in the northwest corner.",
+     "zone": "The Emerald Jungle",
+     "kill": [
+      "an Iksar traitor"
+     ],
+     "get": [
+      "Head of a Traitor"
+     ],
+     "note": "Hits hard and avoids well; bring a group."
+    },
+    {
+     "kind": "give",
+     "do": "Give the head and the belongings to Master Rixiz to call up Xyzith's ghost.",
+     "zone": "Cabilis",
+     "npc": "Master Rixiz",
+     "give": [
+      "Head of a Traitor",
+      "Xyzith's Belongings"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the ghost of Warlord Xyzith.",
+     "kill": [
+      "Warlord Xyzith"
+     ],
+     "get": [
+      "Xyzith's Destroyed Belongings"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the destroyed belongings to Master Rixiz.",
+     "npc": "Master Rixiz",
+     "give": [
+      "Xyzith's Destroyed Belongings"
+     ],
+     "get": [
+      "Seal of Rixiz"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the seal to War Baron Eator.",
+     "npc": "War Baron Eator",
+     "give": [
+      "Seal of Rixiz"
+     ],
+     "get": [
+      "Warlord Crown Plans"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Mancatcher Crown, a Titanium Rod and a Forging Hammer from Weaponsmith Grugl, and a Black Pearl from a merchant.",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Mancatcher Crown",
+      "Titanium Rod",
+      "Forging Hammer",
+      "Black Pearl"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the crown, the plans, the Black Pearl and your Geozite Tool.",
+     "give": [
+      "Mancatcher Crown",
+      "Warlord Crown Plans",
+      "Black Pearl",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Warlord's Mancatcher Crown"
+     ],
+     "note": "Classic players report a failure here consumes everything."
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the forged crown, the Titanium Rod and the Forging Hammer.",
+     "give": [
+      "Warlord's Mancatcher Crown",
+      "Titanium Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Warlord Mancatcher"
+     ],
+     "note": "Trivial 85."
+    }
+   ]
+  },
+  {
+   "title": "Pride of the Legion (#8)",
+   "story": "A broken medal leads from Droga to an alchemist and a hierophant who can summon Xyzith once more; his spirit earns the plans for the Legion's finest weapon.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Stone Seer Kaigek for a broken medal.",
+     "zone": "The Temple of Droga",
+     "kill": [
+      "Stone Seer Kaigek"
+     ],
+     "get": [
+      "Broken Medal"
+     ],
+     "note": "Players report two spawn points (about -885, -514 and -2185, 254); check both. This is the slowest step."
+    },
+    {
+     "kind": "give",
+     "do": "Give the medal to Warlord Geot.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Warlord Geot",
+     "give": [
+      "Broken Medal"
+     ],
+     "get": [
+      "Black Stone"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the stone to Izatri at the chessboard island.",
+     "zone": "Timorous Deep",
+     "npc": "Izatri",
+     "give": [
+      "Black Stone"
+     ],
+     "get": [
+      "Black Stone"
+     ],
+     "note": "She returns a different Black Stone."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a reflective soul in the northern ruins for a Mirrored Gem.",
+     "zone": "The Emerald Jungle",
+     "kill": [
+      "a reflective soul"
+     ],
+     "get": [
+      "Mirrored Gem"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Obtain two Celestial Essences.",
+     "get": [
+      "Celestial Essence x2"
+     ],
+     "note": "The classic walkthrough does not say where they come from."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Hierophant Liyx, west of the Plane of Knowledge book, for his aid.",
+     "zone": "The Field of Bone",
+     "npc": "Hierophant Liyx"
+    },
+    {
+     "kind": "give",
+     "do": "Give Liyx the stone, the gem and the two essences to summon Warlord Xyzith.",
+     "npc": "Hierophant Liyx",
+     "give": [
+      "Black Stone",
+      "Mirrored Gem",
+      "Celestial Essence x2"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Warlord Xyzith.",
+     "kill": [
+      "Warlord Xyzith"
+     ],
+     "get": [
+      "Xyzith's Spirit"
+     ],
+     "note": "Stronger than his ghost in pike #7, and may flee at low health."
+    },
+    {
+     "kind": "give",
+     "do": "Give Xyzith's Spirit to War Baron Eator.",
+     "zone": "Cabilis",
+     "npc": "War Baron Eator",
+     "give": [
+      "Xyzith's Spirit"
+     ],
+     "get": [
+      "Pride of the Legion Plans"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Titanium Rod and a Forging Hammer from Weaponsmith Grugl, and obtain a Blue Diamond.",
+     "npc": "Weaponsmith Grugl",
+     "get": [
+      "Titanium Rod",
+      "Forging Hammer",
+      "Blue Diamond"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the plans, your Warlord Mancatcher, the Blue Diamond and your Geozite Tool.",
+     "give": [
+      "Pride of the Legion Plans",
+      "Warlord Mancatcher",
+      "Blue Diamond",
+      "Geozite Tool"
+     ],
+     "get": [
+      "Unfinished Mancatcher"
+     ],
+     "note": "Players report the Geozite Tool is used up here."
+    },
+    {
+     "kind": "craft",
+     "do": "In a forge, combine the unfinished mancatcher, the Titanium Rod and the Forging Hammer.",
+     "give": [
+      "Unfinished Mancatcher",
+      "Titanium Rod",
+      "Forging Hammer"
+     ],
+     "get": [
+      "Pride of the Legion"
+     ],
+     "note": "Trivial reported between 85 and 112."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "EQL ties the line to the Warrior class, not the Iksar race; non-Iksar need extra Cabilis faction (Legion of Cabilis first) before the guild will deal with them.",
+  "In classic EverQuest pikes #6 to #8 were only finished in Gates of Discord; EQL says the whole line is in at Rulers of Kunark launch.",
+  "Every pike from #2 on is forged in Cabilis with parts from Weaponsmith Grugl and your Geozite Tool, so train blacksmithing as you go. Each rank also asks for the previous pike, so keep it.",
+  "Each hand-in raises Legion of Cabilis, Cabilis Residents, Scaled Mystics, Crusaders of Greenmist and Swift Tails."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Warrior Pike Quests",
+   "url": "https://eqlwiki.com/Warrior_Pike_Quests",
+   "revision": 125626,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Geozite Tool Quest",
+   "url": "https://eqlwiki.com/Geozite_Tool_Quest",
+   "revision": 30825,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: The Penance",
+   "url": "https://eqlwiki.com/The_Penance",
+   "revision": 31217,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Pride of the Legion",
+   "url": "https://eqlwiki.com/Pride_of_the_Legion",
+   "revision": 167074,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Warrior Pike #6 (Champion's Mancatcher)",
+   "url": "https://everquest.allakhazam.com/db/quest/2861",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Warrior Pike #7 (Warlord Mancatcher)",
+   "url": "https://everquest.allakhazam.com/db/quest/4876",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Warrior Pike #8 (Pride of the Legion)",
+   "url": "https://everquest.allakhazam.com/db/quest/4877",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Whether EQL's penance quest is The Penance described here, who gives it to warriors, and where the Flask of Bloodwater comes from.",
+  "NPC locations in rebuilt Cabilis: Fortress Talishan, Weaponsmith Grugl, Klok Unlar's bakery, the Tink and Babble, the Toilmaster, the mortician, Klok Scaleroot and Master Rixiz were split between East and West Cabilis in classic.",
+  "Faction needed by non-Iksar warriors, and how much.",
+  "Pikes #6-#8 are not covered by the EQL wiki and come from classic Gates of Discord-era walkthroughs; EQL may have changed them.",
+  "Whether Vygan keeps the Legionnaire's Mancatcher at the start of #6.",
+  "Name of the sealed note Trooper Drix returns in #6, and whether he returns the Illegible Message.",
+  "Whether Warlord Geot hands Xyzith's Belongings back in #7.",
+  "Sources of Celestial Essence and Blue Diamond for #8.",
+  "Kunark zones were revamped for EQL; spawn points and coordinates in classic walkthroughs may be stale."
+ ]
+}

@@ -1,0 +1,438 @@
+kind,key,marked
+cash-loot,crystallized sulfur,1787632647
+cash-loot,emerald ring,1787663280
+cash-loot,fire emerald ring,1787663298
+cash-loot,gold ring,1787693891
+cash-loot,jade earring,1787753142
+cash-loot,mithril earring,1787693875
+cash-loot,opal bracelet,1787663289
+cash-loot,pearl necklace,1787663287
+cash-loot,ruby crown,1787663296
+cash-loot,sapphire necklace,1787663349
+cash-loot,silver amulet,1787693851
+cash-loot,star ruby earring,1787663371
+faction,bone chips,1787634820
+faction,deathfist slashed belt,1787664553
+faction,kobold molar,1787693674
+faction,phosphorous powder,1787634766
+quest,bard test of brass,1786919477
+quest,bard test of harmony,1786919477
+quest,bard test of pitch,1786919477
+quest,bard test of tone,1787330282
+quest,bard test of voice,1787056391
+quest,bard test of wind,1787166359
+quest,beastlord test of aviak,1787021575
+quest,beastlord test of azarack,1786919477
+quest,beastlord test of claw,1786919477
+quest,beastlord test of harpy,1787226826
+quest,beastlord test of wind,1786919477
+quest,berserker test of burden,1786919477
+quest,berserker test of ferocity,1786919477
+quest,berserker test of fools errand,1786919477
+quest,berserker test of will,1786919477
+quest,cleric test of courage,1787170760
+quest,cleric test of protection,1787339109
+quest,cleric test of resolution,1786919477
+quest,cleric test of skill,1786919477
+quest,cleric test of the weak,1786919477
+quest,cleric test of theurgy,1786919477
+quest,danger to rivervale,1788923219
+quest,druid test of bear,1786919477
+quest,druid test of eagle,1788923248
+quest,druid test of nature,1786919477
+quest,druid test of the bee,1787173101
+quest,druid test of tree,1787343509
+quest,druid test of wolf,1786919477
+quest,enchanter test of deception,1787170760
+quest,enchanter test of disillusion,1786919477
+quest,enchanter test of illusion,1787339184
+quest,enchanter test of incapacitation,1787021969
+quest,enchanter test of memorization,1786919477
+quest,enchanter test of metamorphism,1786919477
+quest,fragment of the void - guardians of the peak - weekly,1796947031
+quest,fragment of the void - trakanon - weekly,1796947031
+quest,iksar race unlock: supplies for crusader iktra,1787244852
+quest,key of veeshan,1796776077
+quest,key to charasis,1796776077
+quest,magician test of displacement,1786919477
+quest,magician test of empowerment,1786919477
+quest,magician test of gesticulation,1786919477
+quest,magician test of interpretation,1786919477
+quest,magician test of shielding,1786919477
+quest,magician test of summoning,1786919477
+quest,monk test of fists,1786919477
+quest,monk test of sight,1787056403
+quest,monk test of speed,1787056403
+quest,monk test of strength,1786919477
+quest,monk test of tranquility,1786919477
+quest,necromancer test of finger,1786919477
+quest,necromancer test of hands,1786919477
+quest,necromancer test of heart,1787339355
+quest,necromancer test of mind,1787339480
+quest,necromancer test of power,1786919477
+quest,paladin test of compassion,1786919477
+quest,paladin test of love,1788179564
+quest,paladin test of sacrifice,1787170760
+quest,paladin test of spirit,1786919477
+quest,potential of the void - cazic thule - weekly,1787170760
+quest,potential of the void - innoruuk - weekly,1787173101
+quest,potential of the void - lady vox - weekly,1787170760
+quest,potential of the void - lord nagafen - weekly,1787170760
+quest,potential of the void - master yael - weekly,1787170760
+quest,potential of the void - phinigel autropos - weekly,1787170760
+quest,ranger test of blade,1786919477
+quest,ranger test of body,1786919477
+quest,ranger test of defense,1786919477
+quest,ranger test of ranged attack,1787170760
+quest,ranger test of the earth,1787339480
+quest,ranger test of thunder,1786919477
+quest,renouncing your faith,1786658336
+quest,rogue test of cunning,1787170760
+quest,rogue test of deception,1787056403
+quest,rogue test of silence,1786919477
+quest,rogue test of stealth,1786919477
+quest,rogue test of thievery,1787343509
+quest,rogue test of trickery,1786919477
+quest,shadow knight raising of the dead,1786919477
+quest,shadow knight test of bash,1786919477
+quest,shadow knight test of disempowerment,1787347099
+quest,shadow knight test of envenoming,1786919477
+quest,shadow knight test of necropotence,1786919477
+quest,shadow knight test of slash,1786919477
+quest,shadow knight test of smash,1786919477
+quest,shaman test of health,1786919477
+quest,shaman test of might,1786919477
+quest,shaman test of shrink,1786919477
+quest,shaman test of sight,1787347099
+quest,shaman test of snake,1786919477
+quest,shaman test of the witch doctor,1786919477
+quest,trakanon idol,1796776077
+quest,warrior test of bash,1786919477
+quest,warrior test of force,1787170760
+quest,warrior test of skill,1787170760
+quest,warrior test of smash,1788182937
+quest,warrior test of strength,1786919477
+quest,warrior test of think,1786919477
+quest,white dragonscale cloak,1788182957
+quest,wizard test of concentration,1787367923
+quest,wizard test of conception,1786919477
+quest,wizard test of focus,1786919477
+quest,wizard test of meditation,1787347099
+quest,wizard test of preparation,1786919477
+quest,wizard test of visualization,1787347099
+quest-draft,a minor dilemma,1788290264
+quest-draft,aid the kerrans of kerra isle,1788179494
+quest-draft,beastlord test of wind,1788176267
+quest-draft,berserker test of blood,1788176264
+quest-draft,berserker test of sharpness,1788176262
+quest-draft,come to serve our lord,1788198458
+quest-draft,danger to rivervale,1788179496
+quest-draft,darkforge armor,1787103049
+quest-draft,druid test of eagle,1788176251
+quest-draft,feskr's supplies,1788179497
+quest-draft,first test of kejaar,1788179499
+quest-draft,fish dinner,1788179500
+quest-draft,fragment of the void - guardians of the peak - weekly,1796947031
+quest-draft,fragment of the void - trakanon - weekly,1796947031
+quest-draft,guardians of the vale: runnyeye warbeads,1788177165
+quest-draft,health potion,1788179641
+quest-draft,joogl honeybugger's bandage,1788179578
+quest-draft,key of veeshan,1796776077
+quest-draft,key to charasis,1796776077
+quest-draft,magician test of clarification,1788179573
+quest-draft,monk test of tears,1788177181
+quest-draft,necromancer test of flight,1788179569
+quest-draft,paladin test of love,1788179542
+quest-draft,paladin: fiery avenger,1787244861
+quest-draft,paladin: soulfire,1787244861
+quest-draft,red dragonscale armor,1788179536
+quest-draft,rogue test of silence,1788179534
+quest-draft,rogue test of stealth,1788179531
+quest-draft,shaman test of health,1788179528
+quest-draft,shaman test of the witch doctor,1788177185
+quest-draft,skunk scent gland,1788176960
+quest-draft,something is wrrrong,1788176959
+quest-draft,the luck of allix,1788176957
+quest-draft,this means warrr,1788176955
+quest-draft,trakanon idol,1796776077
+quest-draft,warrior test of smash,1788176962
+quest-draft,white dragonscale cloak,1788176944
+quest-verified,bard test of brass,1786989435
+quest-verified,bard test of harmony,1786989440
+quest-verified,bard test of pitch,1787166296
+quest-verified,bard test of tone,1787330274
+quest-verified,bard test of voice,1787055908
+quest-verified,bard test of wind,1787166296
+quest-verified,beastlord test of aviak,1787021552
+quest-verified,beastlord test of azarack,1787319428
+quest-verified,beastlord test of claw,1787170760
+quest-verified,beastlord test of harpy,1787226826
+quest-verified,berserker test of burden,1787229325
+quest-verified,berserker test of ferocity,1787173101
+quest-verified,berserker test of fools errand,1787056013
+quest-verified,berserker test of will,1787055745
+quest-verified,cleric test of courage,1787170760
+quest-verified,cleric test of protection,1787339099
+quest-verified,cleric test of resolution,1787321295
+quest-verified,cleric test of skill,1787055723
+quest-verified,cleric test of the weak,1787055790
+quest-verified,cleric test of theurgy,1787330274
+quest-verified,danger to rivervale,1788290476
+quest-verified,druid test of bear,1787023122
+quest-verified,druid test of eagle,1788923246
+quest-verified,druid test of nature,1787320539
+quest-verified,druid test of the bee,1787173101
+quest-verified,druid test of tree,1787343509
+quest-verified,druid test of wolf,1787319428
+quest-verified,enchanter test of deception,1787170760
+quest-verified,enchanter test of disillusion,1787367072
+quest-verified,enchanter test of illusion,1787339184
+quest-verified,enchanter test of incapacitation,1787021942
+quest-verified,enchanter test of memorization,1787320539
+quest-verified,enchanter test of metamorphism,1787021810
+quest-verified,fragment of the void - guardians of the peak - weekly,1796948345
+quest-verified,fragment of the void - trakanon - weekly,1796948345
+quest-verified,iksar race unlock: supplies for crusader iktra,1787244852
+quest-verified,key of veeshan,1796776077
+quest-verified,key to charasis,1796776077
+quest-verified,magician test of displacement,1787226826
+quest-verified,magician test of empowerment,1787170760
+quest-verified,magician test of gesticulation,1787226826
+quest-verified,magician test of interpretation,1787226826
+quest-verified,magician test of shielding,1787321186
+quest-verified,magician test of summoning,1787055926
+quest-verified,monk test of fists,1787056391
+quest-verified,monk test of sight,1787056391
+quest-verified,monk test of speed,1787056391
+quest-verified,monk test of strength,1787056391
+quest-verified,monk test of tranquility,1787022431
+quest-verified,necromancer test of finger,1787055833
+quest-verified,necromancer test of hands,1787339184
+quest-verified,necromancer test of heart,1787339355
+quest-verified,necromancer test of mind,1787339480
+quest-verified,necromancer test of power,1787339480
+quest-verified,paladin test of compassion,1787339355
+quest-verified,paladin test of love,1788179560
+quest-verified,paladin test of sacrifice,1787170760
+quest-verified,paladin test of spirit,1787173101
+quest-verified,potential of the void - cazic thule - weekly,1787170760
+quest-verified,potential of the void - innoruuk - weekly,1787173101
+quest-verified,potential of the void - lady vox - weekly,1787170760
+quest-verified,potential of the void - lord nagafen - weekly,1787170760
+quest-verified,potential of the void - master yael - weekly,1787170760
+quest-verified,potential of the void - phinigel autropos - weekly,1787170760
+quest-verified,ranger test of blade,1787232137
+quest-verified,ranger test of body,1787343509
+quest-verified,ranger test of defense,1787170760
+quest-verified,ranger test of ranged attack,1787170760
+quest-verified,ranger test of the earth,1787339480
+quest-verified,ranger test of thunder,1787343509
+quest-verified,renouncing your faith,1787002717
+quest-verified,rogue test of cunning,1787170760
+quest-verified,rogue test of deception,1787056391
+quest-verified,rogue test of thievery,1787343509
+quest-verified,rogue test of trickery,1787347099
+quest-verified,shadow knight raising of the dead,1787347099
+quest-verified,shadow knight test of bash,1787347099
+quest-verified,shadow knight test of disempowerment,1787347099
+quest-verified,shadow knight test of envenoming,1787347099
+quest-verified,shadow knight test of necropotence,1787347099
+quest-verified,shadow knight test of slash,1787347099
+quest-verified,shadow knight test of smash,1787170760
+quest-verified,shaman test of might,1787362776
+quest-verified,shaman test of shrink,1787170760
+quest-verified,shaman test of sight,1787347099
+quest-verified,shaman test of snake,1787347099
+quest-verified,trakanon idol,1796776077
+quest-verified,warrior test of bash,1787170760
+quest-verified,warrior test of force,1787170760
+quest-verified,warrior test of skill,1787170760
+quest-verified,warrior test of smash,1788182931
+quest-verified,warrior test of strength,1787170760
+quest-verified,warrior test of think,1787170760
+quest-verified,white dragonscale cloak,1788182950
+quest-verified,wizard test of concentration,1787367137
+quest-verified,wizard test of conception,1787367045
+quest-verified,wizard test of focus,1787175624
+quest-verified,wizard test of meditation,1787347099
+quest-verified,wizard test of preparation,1787347099
+quest-verified,wizard test of visualization,1787347099
+raid,lady vox,1787663705
+raid,lord nagafen,1787663705
+raid,master yael,1787663705
+raid,phinigel autropos,1787663705
+raid,the plane of fear,1787663705
+raid,the plane of hate,1787663705
+raid-verified,lady vox,1787663705
+raid-verified,lord nagafen,1787663705
+raid-verified,master yael,1787663705
+raid-verified,phinigel autropos,1787663705
+raid-verified,the plane of fear,1787663705
+raid-verified,the plane of hate,1787663705
+recipe,adrenaline tap/alchemy,1787711793
+recipe,ant's potion/alchemy,1787711845
+recipe,army ant potion/alchemy,1787711974
+recipe,banded gorget/blacksmithing,1787662274
+recipe,benefit awareness i/alchemy,1787753521
+recipe,benefit awareness ii/alchemy,1787753587
+recipe,benefit awareness iii/alchemy,1787753639
+recipe,benefit awareness iv/alchemy,1787753712
+recipe,blood of the wolf/alchemy,1787712127
+recipe,cold awareness i/alchemy,1787753740
+recipe,cold awareness ii/alchemy,1787753766
+recipe,cold awareness iii/alchemy,1787753788
+recipe,cold awareness iv/alchemy,1787753867
+recipe,disease awareness i/alchemy,1787754118
+recipe,disease awareness ii/alchemy,1787754128
+recipe,disease awareness iii/alchemy,1787754140
+recipe,disease awareness iv/alchemy,1787754358
+recipe,distillate of alacrity vi/alchemy,1788491866
+recipe,elixir of greater concentration/alchemy,1787543380
+recipe,gate potion/alchemy,1787713257
+recipe,kilva's skin of flame/alchemy,1787662230
+recipe,metal bits/blacksmithing,1787662300
+recipe,potion of accuracy/alchemy,1787543409
+recipe,potion of lesser cohesion/alchemy,1787754054
+recipe,potion of the frost/alchemy,1787712337
+recipe,potion of the swamp/alchemy,1787712414
+recipe,sheet metal/blacksmithing,1787662397
+recipe,short beer/brewing,1787663164
+recipe,small brick of high quality ore/blacksmithing,1787662395
+recipe,small piece of high quality ore/blacksmithing,1787662394
+recipe,tumpy tonic/brewing,1787663180
+recipe-draft,batwing crunchies/baking,1787662239
+recipe-draft,bog juice/brewing,1787662400
+recipe-draft,cat eye platinum necklace/jewelry making,1787663234
+recipe-draft,edible goo/baking,1787662241
+recipe-draft,electrum amber earring/jewelry making,1787663235
+recipe-draft,electrum malachite bracelet/jewelry making,1787663236
+recipe-draft,electrum onyx pendant/jewelry making,1787663237
+recipe-draft,electrum peridot bracelet/jewelry making,1787663237
+recipe-draft,elixir of concentration/alchemy,1787662180
+recipe-draft,fire emerald golden bracelet/jewelry making,1787663238
+recipe-draft,fish fillets/baking,1787662242
+recipe-draft,fish rolls/baking,1787662242
+recipe-draft,gold malachite bracelet/jewelry making,1787663238
+recipe-draft,golden fire wedding ring/jewelry making,1787663239
+recipe-draft,golden jaded bracelet/jewelry making,1787663241
+recipe-draft,golden opal amulet/jewelry making,1787663245
+recipe-draft,golden star ruby ring/jewelry making,1787663245
+recipe-draft,greater potion of accuracy/alchemy,1787662189
+recipe-draft,jaded platinum ring/jewelry making,1787663246
+recipe-draft,jasper gold earring/jewelry making,1787663248
+recipe-draft,platinum amber ring/jewelry making,1787663250
+recipe-draft,platinum carnelian wedding ring/jewelry making,1787663243
+recipe-draft,platinum lapis lazuli necklace/jewelry making,1787663230
+recipe-draft,potion of mystical aptitude/alchemy,1787662236
+recipe-draft,short ale/brewing,1787662405
+recipe-draft,skull ale/brewing,1787663234
+recipe-verified,adrenaline tap/alchemy,1787711791
+recipe-verified,ant's potion/alchemy,1787711843
+recipe-verified,army ant potion/alchemy,1787711971
+recipe-verified,banded gorget/blacksmithing,1787662268
+recipe-verified,benefit awareness i/alchemy,1787753520
+recipe-verified,benefit awareness ii/alchemy,1787753586
+recipe-verified,benefit awareness iii/alchemy,1787753637
+recipe-verified,benefit awareness iv/alchemy,1787753710
+recipe-verified,blood of the wolf/alchemy,1787712125
+recipe-verified,cold awareness i/alchemy,1787753739
+recipe-verified,cold awareness ii/alchemy,1787753764
+recipe-verified,cold awareness iii/alchemy,1787753787
+recipe-verified,cold awareness iv/alchemy,1787753865
+recipe-verified,disease awareness i/alchemy,1787754115
+recipe-verified,disease awareness ii/alchemy,1787754126
+recipe-verified,disease awareness iii/alchemy,1787754138
+recipe-verified,disease awareness iv/alchemy,1787754356
+recipe-verified,distillate of alacrity vi/alchemy,1788491862
+recipe-verified,elixir of greater concentration/alchemy,1787543379
+recipe-verified,gate potion/alchemy,1787713250
+recipe-verified,kilva's skin of flame/alchemy,1787662228
+recipe-verified,metal bits/blacksmithing,1787662296
+recipe-verified,potion of accuracy/alchemy,1787543407
+recipe-verified,potion of lesser cohesion/alchemy,1787754029
+recipe-verified,potion of the frost/alchemy,1787712308
+recipe-verified,potion of the swamp/alchemy,1787712407
+recipe-verified,sheet metal/blacksmithing,1787662370
+recipe-verified,short beer/brewing,1787663163
+recipe-verified,small brick of high quality ore/blacksmithing,1787662371
+recipe-verified,small piece of high quality ore/blacksmithing,1787662391
+recipe-verified,tumpy tonic/brewing,1787663178
+tradeskill,ashwood bowstave,1788921486
+tradeskill,backpack pattern,1788960416
+tradeskill,belt pattern,1789073250
+tradeskill,belt sectional mold,1788960456
+tradeskill,bone chips,1787634919
+tradeskill,boot mold,1788921101
+tradeskill,bundled bone arrow shafts,1789046903
+tradeskill,bundled wooden arrow shafts,1789046093
+tradeskill,chunk of meat,1787694049
+tradeskill,cloak pattern,1789046496
+tradeskill,crude coal,1789073977
+tradeskill,cup of flour,1789073302
+tradeskill,duskglow vine,1787635489
+tradeskill,dwarf meat,1789179935
+tradeskill,elm bowstave,1788959832
+tradeskill,fine steel long sword,1787664185
+tradeskill,flame agate,1787693836
+tradeskill,gorget mold,1787662256
+tradeskill,gorget pattern,1789046471
+tradeskill,hemp twine,1789073006
+tradeskill,hickory bowstave,1788921521
+tradeskill,jug of sauces,1789085765
+tradeskill,kiola nut,1787663188
+tradeskill,large block of clay,1789073047
+tradeskill,large groove nocks,1789074120
+tradeskill,mail sectional mold,1789073107
+tradeskill,mantle sectional mold,1789073177
+tradeskill,mask mold,1788921553
+tradeskill,mask pattern,1789045593
+tradeskill,metal bits,1787662291
+tradeskill,metal tempering chemicals,1789085789
+tradeskill,needle mold,1789073166
+tradeskill,quiver pattern,1789074106
+tradeskill,ruined wolf pelt,1787667281
+tradeskill,several round cut fletchings,1789085802
+tradeskill,several shield cut fletchings,1789085845
+tradeskill,shoulderpad pattern,1789073132
+tradeskill,silk string,1789046922
+tradeskill,sleeve pattern,1789047084
+tradeskill,sleeves sectional mold,1789085889
+tradeskill,small brick of high quality ore,1787662316
+tradeskill,small brick of ore,1789046508
+tradeskill,small piece of ore,1787662289
+tradeskill,smithy hammer,1789046528
+tradeskill,spider silk,1787635520
+tradeskill,thimble mold,1789046774
+tradeskill,undead froglok tongue,1787694042
+tradeskill,valerian root,1787713284
+tradeskill,violet tri-tube sap,1787635494
+tradeskill,water flask,1787662261
+tradeskill,whip pattern,1789046643
+tradeskill,whittling blade,1789073060
+tradeskill,wolf blood,1787713296
+tradeskill,wolf meat,1787664538
+tradeskill,wristband pattern,1789073212
+tradeskill,allspice,1789180396
+tradeskill,amber,1787753139
+tradeskill,barley,1787662431
+tradeskill,berries,1789075715
+tradeskill,birthwort,1787713292
+tradeskill,cask,1787662433
+tradeskill,clover,1787662199
+tradeskill,clubmoss,1787662201
+tradeskill,comfrey,1787713272
+tradeskill,dhea,1787713274
+tradeskill,fenugreek,1787713294
+tradeskill,feverfew,1787713282
+tradeskill,garnish,1789073233
+tradeskill,hops,1787662435
+tradeskill,ivory,1787693843
+tradeskill,jade,1787753137
+tradeskill,jatamasi,1787662203
+tradeskill,malt,1787662440
+tradeskill,pearl,1787753144
+tradeskill,quill,1788998608
+tradeskill,sumbul,1787713278
+tradeskill,topaz,1787693846
+tradeskill,vegetables,1789180713
+tradeskill,vinegar,1789075687

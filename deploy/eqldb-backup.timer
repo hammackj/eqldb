@@ -1,0 +1,14 @@
+[Unit]
+Description=eqldb backup, daily
+
+[Timer]
+OnCalendar=daily
+# A workstation is not always on at 00:00, and a backup that only runs when
+# the machine happens to be awake at the right minute is a backup that
+# quietly stops happening. Persistent runs it on the next boot instead.
+Persistent=true
+# Not on the hour with everything else on the machine.
+RandomizedDelaySec=30m
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,319 @@
+{
+ "name": "Staff of the Four",
+ "published": true,
+ "series": "Wizard Epic",
+ "classes": [
+  "WIZ"
+ ],
+ "reward": [
+  "Staff of the Four"
+ ],
+ "giver": "Solomen",
+ "zone": "The Temple of Solusek Ro",
+ "level": "46+",
+ "story": "Solusek Ro once trained four wizards, gave each a personal relic, and stripped their powers when they turned on him. One of the four, Arantir Karondor, still lives in disguise in Halas. You unmask him, recover the staves of the other three (one from the water wizard Phinigel Autropos, one from Venril Sathir, and one from the gnome Kandin Firepot, whose brother Gabstik owned it), and Arantir seals all four into a bag that Solomen exchanges for the Staff of the Four.",
+ "parts": [
+  {
+   "title": "Solomen and Camin",
+   "story": "An optional opening that builds Truespirit faction and introduces the story; any other way of raising Truespirit works as well.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: hail Solomen in his study in the Temple of Solusek Ro and agree to carry his envelope.",
+     "zone": "The Temple of Solusek Ro",
+     "npc": "Solomen",
+     "say": [
+      "What history?",
+      "What wizards?",
+      "I agree"
+     ],
+     "get": [
+      "Note to Camin"
+     ],
+     "note": "He is on the third floor, left side of the temple, between two undead knights, one room from Lord Searfire. Skip this part entirely if you are using an Ornate Velium Pendant."
+    },
+    {
+     "kind": "give",
+     "do": "Optional: hand the note to Camin upstairs in the Vasty Deep Inn.",
+     "zone": "Erudin",
+     "npc": "Camin",
+     "give": [
+      "Note to Camin"
+     ],
+     "note": "Up the stairs on the right, then the first door on the left down the hall."
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: hail Camin and ask what he is searching for.",
+     "npc": "Camin",
+     "say": [
+      "What are you searching for?"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Optional: pay Camin 1000 platinum to hear about Arantir Karondor.",
+     "npc": "Camin",
+     "note": "Coin, not an item. Only buys information and a little Truespirit faction; doing it twice still does not reach indifferent."
+    }
+   ]
+  },
+  {
+   "title": "Unmasking Arantir",
+   "story": "Prove that the Halas potion seller Dargon is Arantir in hiding, run his errand to Challice, and hear his story.",
+   "steps": [
+    {
+     "kind": "buy",
+     "do": "Buy a Ro's Breath potion from Dargon outside the shaman guild.",
+     "zone": "Halas",
+     "npc": "Dargon",
+     "get": [
+      "Ro's Breath"
+     ],
+     "note": "About 900 to 1100 platinum depending on faction and charisma. Evil races and Dark Elves: use wolf form, harmony the nearby guards, or have someone pull Dargon to the zone-in. Succor and Abscond drop you at the main guard post."
+    },
+    {
+     "kind": "give",
+     "do": "Hand Ro's Breath to Camin; he gives it back with its charge removed.",
+     "zone": "Erudin",
+     "npc": "Camin",
+     "give": [
+      "Ro's Breath"
+     ],
+     "get": [
+      "Ro's Breath"
+     ],
+     "note": "This trip cannot be skipped; Dargon does not react to a potion that still has its charge."
+    },
+    {
+     "kind": "give",
+     "do": "Return the drained Ro's Breath to Dargon, who reveals herself as Arantir Karondor.",
+     "zone": "Halas",
+     "npc": "Dargon",
+     "give": [
+      "Ro's Breath"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Arantir Karondor to receive a ring for Challice.",
+     "npc": "Arantir Karondor",
+     "get": [
+      "Arantir's Ring"
+     ],
+     "note": "Arantir despawns after about three minutes. Once he is up, any number of wizards can hail him for a ring."
+    },
+    {
+     "kind": "give",
+     "do": "Give Arantir's Ring to Challice in the basement of the paladin guild; she returns a different ring.",
+     "zone": "Northern Felwithe",
+     "npc": "Challice",
+     "give": [
+      "Arantir's Ring"
+     ],
+     "get": [
+      "Arantir's Ring"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hand Challice's ring to Arantir, or to Dargon if he has despawned, which brings him back.",
+     "zone": "Halas",
+     "npc": "Arantir Karondor",
+     "give": [
+      "Arantir's Ring"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Arantir for his story and about each of the other three wizards; the gnome question earns a letter.",
+     "npc": "Arantir Karondor",
+     "say": [
+      "I wish to hear your story",
+      "What about Sylen Tyrn?",
+      "What about Demunir Scry?",
+      "Who is the gnome?"
+     ],
+     "get": [
+      "Note from Arantir"
+     ],
+     "note": "Saying 'Who is the gnome?' straight away skips to the letter. If he despawns first, repeat the Challice hand-in to call him back."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Note from Arantir to Kandin Firepot by the docks.",
+     "zone": "Butcherblock Mountains",
+     "npc": "Kandin Firepot",
+     "give": [
+      "Note from Arantir"
+     ],
+     "note": "Near -1500, +2800, close to the water."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Kandin Firepot and ask about the oil to receive a Golem Sprocket.",
+     "npc": "Kandin Firepot",
+     "say": [
+      "what oil?"
+     ],
+     "get": [
+      "Golem Sprocket"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The three staves",
+   "story": "Collect the relics of Sylen Tyrn, Demunir Scry and Gabstik.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Phinigel Autropos, the water wizard who captured Sylen Tyrn.",
+     "zone": "Kedge Keep",
+     "kill": [
+      "Phinigel Autropos"
+     ],
+     "note": "Spawns about every 12 hours behind guardians that repop in roughly 20 minutes; pull the guardians quickly, then Phinigel. A slower helps."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Blue Crystal Staff from Phinigel Autropos.",
+     "get": [
+      "Blue Crystal Staff"
+     ],
+     "note": "A rare drop; expect several kills."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Venril Sathir, the warrior whose trophy is Demunir's staff.",
+     "zone": "Karnor's Castle",
+     "kill": [
+      "Venril Sathir"
+     ],
+     "note": "Raid target: heavy regeneration, two healers beside him and a large lifetap proc. Spawns about every 68 to 72 hours."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Gnarled Staff from Venril Sathir.",
+     "get": [
+      "Gnarled Staff"
+     ],
+     "note": "Not a guaranteed drop."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Golem Sprocket to a broken golem, which turns into an enraged golem.",
+     "zone": "The Plane of Fear",
+     "npc": "a broken golem",
+     "give": [
+      "Golem Sprocket"
+     ],
+     "note": "The broken golem stands near -720, -109. Bring a raid of tanks and healers before handing it in."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the enraged golem.",
+     "kill": [
+      "an enraged golem"
+     ],
+     "note": "Level 65, around 150,000 hit points, double hits for about 400 and does not cast."
+    },
+    {
+     "kind": "loot",
+     "do": "Loot the Green Oil from the enraged golem.",
+     "get": [
+      "Green Oil"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Bring the Green Oil to Kandin Firepot for his brother's staff and a note.",
+     "zone": "Butcherblock Mountains",
+     "npc": "Kandin Firepot",
+     "give": [
+      "Green Oil"
+     ],
+     "get": [
+      "Staff of Gabstik",
+      "Note to Arantir"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Staff of the Four",
+   "story": "Arantir binds the four relics together, and Solomen hands over the finished staff.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the Note to Arantir to Dargon so Arantir Karondor appears.",
+     "zone": "Halas",
+     "npc": "Dargon",
+     "give": [
+      "Note to Arantir"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Arantir Karondor.",
+     "npc": "Arantir Karondor"
+    },
+    {
+     "kind": "give",
+     "do": "Give Arantir the three staves to receive a sealed bag.",
+     "npc": "Arantir Karondor",
+     "give": [
+      "Blue Crystal Staff",
+      "Gnarled Staff",
+      "Staff of Gabstik"
+     ],
+     "get": [
+      "Magically Sealed Bag"
+     ],
+     "note": "Check each staff by name before the hand-in; several unrelated staves share these icons and a wrong one means starting over."
+    },
+    {
+     "kind": "give",
+     "do": "Deliver the Magically Sealed Bag to Solomen for the Staff of the Four.",
+     "zone": "The Temple of Solusek Ro",
+     "npc": "Solomen",
+     "give": [
+      "Magically Sealed Bag"
+     ],
+     "get": [
+      "Staff of the Four"
+     ],
+     "note": "This last hand-in lowers Truespirit faction."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The whole line runs on Truespirit faction. The Solomen and Camin opening only raises it; if your Truespirit is already good enough, start at Dargon.",
+  "Ornate Velium Pendant: with it you can go straight to Kandin Firepot for the Golem Sprocket, but you must then use the pendant on every later hand-in NPC, or the hand-ins are eaten.",
+  "This guide follows the post-revamp route (Golem Sprocket and Green Oil). The pre-revamp route still works for anyone holding an old Cazic's Skin: give it to Kandin for Kandin's Bag, give him Mistletoe Powder from Tolapumj in The Ruins of Sebilis for the Staff of Gabstik, then return the bag for the note.",
+  "Evil races and Dark Elves can reach Dargon in Halas by wolf form (the shaman guildmasters do not attack it, the guards do), by harmonying the nearby NPCs, or by having someone pull Dargon to the zone-in. Binding at the zone line helps.",
+  "The source page shows no EverQuest Legends-specific change to this quest; it is the classic quest with the classic revamp."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Wizard Epic Quest",
+   "url": "https://eqlwiki.com/Wizard_Epic_Quest",
+   "revision": 202476,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Whether the Ornate Velium Pendant shortcut exists in EverQuest Legends; it is a Velious item and the page does not say.",
+  "Challice's zone: the source says the Felwithe paladin guild basement; Northern Felwithe is assumed.",
+  "Names of the intermediate items Note to Camin and Magically Sealed Bag come from the walkthrough text, not item links.",
+  "Drop rates and respawn timers for Phinigel Autropos and Venril Sathir are classic figures, not EQL observations."
+ ]
+}

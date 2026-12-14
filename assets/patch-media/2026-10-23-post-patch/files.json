@@ -1,0 +1,72 @@
+{
+ "old": "2026-10-23-pre-hotfix",
+ "new": "2026-10-23-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6193272,
+   "size_after": 6193272,
+   "said": [
+    "built Oct 22 2026 20:49:16 (was Oct 21 2026 23:06:09)",
+    "13 strings added, 17 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-10-23 03:56 UTC (was 2026-10-22 06:14 UTC)",
+    "4 strings added, 6 removed"
+   ]
+  },
+  {
+   "path": "Resources/GlobalLoad_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 912,
+   "size_after": 938,
+   "said": []
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15655544,
+   "size_after": 15655544,
+   "said": [
+    "built Oct 22 2026 20:46:56 (was Oct 21 2026 23:03:19)",
+    "193 strings added, 186 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1679480,
+   "size_after": 1677944,
+   "said": [
+    "signed 2026-10-23 03:57 UTC (was 2026-10-22 06:15 UTC)",
+    "19 strings added, 25 removed"
+   ]
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38380222,
+   "size_after": 38380222,
+   "said": []
+  }
+ ]
+}

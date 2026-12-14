@@ -1,0 +1,77 @@
+{
+ "old": "2026-12-09-pre-patch",
+ "new": "2026-12-09-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4380792,
+   "size_after": 4380792,
+   "said": [
+    "built 22:03:10 (was 04:01:52)",
+    "12 strings added, 12 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-12-09 06:10 UTC (was 2026-12-08 12:09 UTC)",
+    "2 strings added, 3 removed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "SIDL.xml schema class %u is \"%s\", expected \"%s\". The skin's SIDL.xml is out of date: delete it from the skin folder.",
+    "SIDL.xml schema has %d classes, expected %d. The skin's SIDL.xml is out of date: delete it from the skin folder."
+   ],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 16230520,
+   "size_after": 16227960,
+   "said": [
+    "built 21:59:20 (was 03:57:55)",
+    "149 strings added, 188 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1673848,
+   "size_after": 1673336,
+   "said": [
+    "signed 2026-12-09 06:11 UTC (was 2026-12-08 12:10 UTC)",
+    "35 strings added, 19 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 465634,
+   "size_after": 465667,
+   "said": [
+    "1 string added"
+   ]
+  },
+  {
+   "path": "uifiles/default/CascadeMenu.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2563,
+   "size_after": 2691,
+   "said": []
+  }
+ ]
+}

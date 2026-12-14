@@ -1,0 +1,11 @@
+# Rust files allowed past tools/check-file-sizes.py's limit, and how far.
+#
+#   <lines> <path>
+#
+# Each number is the file's size when it was listed, and the check fails if
+# the file grows past it. Shrinking a file is fine; lower its number in the
+# same commit, or the room it freed is room to regrow into. A file that comes
+# back under the limit must leave the list -- the check says so.
+#
+# Empty since EQLDB-204 split the last of them. Adding a line here is a
+# decision to let a file stay big, and belongs in the commit that says why.

@@ -1,0 +1,500 @@
+{
+ "groups": [
+  {
+   "title": "Zones",
+   "wide": true,
+   "items": [
+    {
+     "file": "cabilis.png",
+     "title": "Cabilis",
+     "note": "furnished: 156 new models, placements 118 to 235"
+    },
+    {
+     "file": "overthere.png",
+     "title": "The Overthere",
+     "note": "reshaped"
+    },
+    {
+     "file": "fieldofbone.png",
+     "title": "The Field of Bone",
+     "note": "reshaped in part"
+    },
+    {
+     "file": "lavastorm.png",
+     "title": "Lavastorm Mountains",
+     "note": "four regions edited"
+    },
+    {
+     "file": "firiona.png",
+     "title": "Tomar's Terrorfields",
+     "note": ""
+    },
+    {
+     "file": "lakeofillomen.png",
+     "title": "Lake of Ill Omen",
+     "note": ""
+    },
+    {
+     "file": "swampofnohope.png",
+     "title": "The Swamp of No Hope",
+     "note": ""
+    },
+    {
+     "file": "warslikswood.png",
+     "title": "The Warsliks Woods",
+     "note": ""
+    },
+    {
+     "file": "emeraldjungle.png",
+     "title": "The Emerald Jungle",
+     "note": ""
+    },
+    {
+     "file": "burningwood.png",
+     "title": "The Burning Wood",
+     "note": ""
+    },
+    {
+     "file": "dreadlands.png",
+     "title": "The Dreadlands",
+     "note": ""
+    },
+    {
+     "file": "frontiermtns.png",
+     "title": "Frontier Mountains",
+     "note": ""
+    },
+    {
+     "file": "skyfire.png",
+     "title": "The Skyfire Mountains",
+     "note": ""
+    },
+    {
+     "file": "timorous.png",
+     "title": "Timorous Deep",
+     "note": ""
+    },
+    {
+     "file": "trakanon.png",
+     "title": "Trakanon's Teeth",
+     "note": ""
+    },
+    {
+     "file": "kaesora.png",
+     "title": "Kaesora",
+     "note": ""
+    },
+    {
+     "file": "kurn.png",
+     "title": "Kurn's Tower",
+     "note": ""
+    },
+    {
+     "file": "citymist.png",
+     "title": "The City of Mist",
+     "note": ""
+    },
+    {
+     "file": "dalnir.png",
+     "title": "The Crypt of Dalnir",
+     "note": ""
+    },
+    {
+     "file": "nurga.png",
+     "title": "The Mines of Nurga",
+     "note": ""
+    },
+    {
+     "file": "droga.png",
+     "title": "The Temple of Droga",
+     "note": ""
+    },
+    {
+     "file": "charasis.png",
+     "title": "The Howling Stones",
+     "note": ""
+    },
+    {
+     "file": "sebilis.png",
+     "title": "The Ruins of Sebilis",
+     "note": ""
+    },
+    {
+     "file": "karnor.png",
+     "title": "Karnor's Castle",
+     "note": ""
+    },
+    {
+     "file": "chardok.png",
+     "title": "Chardok",
+     "note": ""
+    },
+    {
+     "file": "chardokb.png",
+     "title": "Chardok: The Halls of Betrayal",
+     "note": ""
+    },
+    {
+     "file": "veksar.png",
+     "title": "Veksar",
+     "note": ""
+    },
+    {
+     "file": "veeshan.png",
+     "title": "Veeshan's Peak",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "Creatures",
+   "wide": false,
+   "items": [
+    {
+     "file": "ike.png",
+     "title": "Iksar Empress",
+     "note": "re-textured"
+    },
+    {
+     "file": "gar.png",
+     "title": "Gargoyle",
+     "note": "now in Cabilis"
+    }
+   ]
+  },
+  {
+   "title": "Weapons",
+   "wide": false,
+   "items": [
+    {
+     "file": "it237.png",
+     "title": "IT237",
+     "note": "new"
+    },
+    {
+     "file": "it239.png",
+     "title": "IT239",
+     "note": "new"
+    }
+   ]
+  },
+  {
+   "title": "Weapon effects",
+   "wide": false,
+   "items": [
+    {
+     "file": "it234-glow.gif",
+     "title": "IT234 glow",
+     "note": "now a green mist, was one white sprite"
+    }
+   ]
+  },
+  {
+   "title": "New and changed item icons",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "item-icon-4460-before-311676f0.png",
+     "title": "Icon 4460",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4460-after-eb6e9c9f.png",
+     "title": "Icon 4460",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4461-before-0f9a5bf5.png",
+     "title": "Icon 4461",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4461-after-57ba73aa.png",
+     "title": "Icon 4461",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4462-before-56b575e9.png",
+     "title": "Icon 4462",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4462-after-fafd9d77.png",
+     "title": "Icon 4462",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4463-before-8e23cabd.png",
+     "title": "Icon 4463",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4463-after-6755a691.png",
+     "title": "Icon 4463",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4465-before-cec9e05d.png",
+     "title": "Icon 4465",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4465-after-a34c89ff.png",
+     "title": "Icon 4465",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4466-before-d350bfe8.png",
+     "title": "Icon 4466",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4466-after-d70cd512.png",
+     "title": "Icon 4466",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4467-before-6e02b657.png",
+     "title": "Icon 4467",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4467-after-b10413ed.png",
+     "title": "Icon 4467",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4468-before-c6887730.png",
+     "title": "Icon 4468",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4468-after-e04a9c13.png",
+     "title": "Icon 4468",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4471-before-d7bd55d6.png",
+     "title": "Icon 4471",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4471-after-91419447.png",
+     "title": "Icon 4471",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4472-before-a5738b0c.png",
+     "title": "Icon 4472",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4472-after-f828c6a1.png",
+     "title": "Icon 4472",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4473-before-5ed6af55.png",
+     "title": "Icon 4473",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4473-after-d256f8fa.png",
+     "title": "Icon 4473",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4474-before-ab8d2565.png",
+     "title": "Icon 4474",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4474-after-a0287c25.png",
+     "title": "Icon 4474",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4477-before-3da014fa.png",
+     "title": "Icon 4477",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4477-after-dc60cc99.png",
+     "title": "Icon 4477",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4478-before-1f927d44.png",
+     "title": "Icon 4478",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4478-after-0f6a71fa.png",
+     "title": "Icon 4478",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4479-before-f7a8ff87.png",
+     "title": "Icon 4479",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4479-after-3685f046.png",
+     "title": "Icon 4479",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4480-before-491ba7e2.png",
+     "title": "Icon 4480",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4480-after-1b24cce8.png",
+     "title": "Icon 4480",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4482-before-62e47e04.png",
+     "title": "Icon 4482",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4482-after-35a3abb6.png",
+     "title": "Icon 4482",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4484-before-b23c8960.png",
+     "title": "Icon 4484",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4484-after-a63dd81e.png",
+     "title": "Icon 4484",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4485-before-a41f9f2b.png",
+     "title": "Icon 4485",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4485-after-b2d3b89e.png",
+     "title": "Icon 4485",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4486-before-973eb113.png",
+     "title": "Icon 4486",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4486-after-82665892.png",
+     "title": "Icon 4486",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4491-before-15094c88.png",
+     "title": "Icon 4491",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4491-after-2f12ea27.png",
+     "title": "Icon 4491",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4492-before-1f48c28e.png",
+     "title": "Icon 4492",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4492-after-75d12577.png",
+     "title": "Icon 4492",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4493-before-528ff091.png",
+     "title": "Icon 4493",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4493-after-ba5ea341.png",
+     "title": "Icon 4493",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4494-before-bd0472ba.png",
+     "title": "Icon 4494",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4494-after-edd318df.png",
+     "title": "Icon 4494",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-4495-before-2dbe8b4e.png",
+     "title": "Icon 4495",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-4495-after-f7c4dbf2.png",
+     "title": "Icon 4495",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-13964-before-7f3be3f9.png",
+     "title": "Icon 13964",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-13964-after-4d1557f5.png",
+     "title": "Icon 13964",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-13965-before-831ba6a2.png",
+     "title": "Icon 13965",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "item-icon-13965-after-65dc38d2.png",
+     "title": "Icon 13965",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "item-icon-13966-51cdaf4c.png",
+     "title": "Icon 13966",
+     "note": "new (default_modern)"
+    }
+   ]
+  },
+  {
+   "title": "Images",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "resources-loadscreen-jpg-before.png",
+     "title": "loadscreen.jpg",
+     "note": "before"
+    },
+    {
+     "file": "resources-loadscreen-jpg-after.png",
+     "title": "loadscreen.jpg",
+     "note": "after"
+    },
+    {
+     "file": "uifiles-default-window-pieces08-tga-before.png",
+     "title": "window_pieces08.tga",
+     "note": "before"
+    },
+    {
+     "file": "uifiles-default-window-pieces08-tga-after.png",
+     "title": "window_pieces08.tga",
+     "note": "after"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "groups": [
+  {
+   "title": "Images",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "resources-sky-colormap-defaultnightnomoon-dds.png",
+     "title": "colormap-defaultnightnomoon.dds",
+     "note": "new"
+    }
+   ]
+  }
+ ]
+}

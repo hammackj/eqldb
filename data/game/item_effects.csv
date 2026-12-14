@@ -1,0 +1,1143 @@
+contributor,item,base_key,tier,kind,spell,spell_key,detail
+hammackj,Adamantite Bo Stick,adamantite bo stick,0,proc,Lightning Storm,lightning storm,
+hammackj,Adrenaline Tap,adrenaline tap,0,consumable,Flurry,flurry,Cast Time: 8.0 seconds
+hammackj,Al`Kabor's Cap of Binding,al'kabor's cap of binding,0,click,Bonds of Force,bonds of force,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Amethyst Bracelet,amethyst bracelet,0,focus,Reagent Conservation II,reagent conservation ii,
+hammackj,Amulet of Necropotence (Exaltation),amulet of necropotence (exaltation),0,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence +1,amulet of necropotence,1,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence +2,amulet of necropotence,2,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence +3,amulet of necropotence,3,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence +4,amulet of necropotence,4,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence +6,amulet of necropotence,6,click,Illusion: Skeleton,illusion: skeleton,"Cast Time: Instant, Cooldown: 1 seconds, Cooldown Group: 50"
+hammackj,Amulet of Necropotence,amulet of necropotence,0,click,Illusion: Skeleton,illusion: skeleton,
+hammackj,Amulet of the Fae,amulet of the fae,0,click,Healing,healing,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Amulet of the Sphinx Eye,amulet of the sphinx eye,0,worn,Ultravision,ultravision,
+hammackj,Amulet of the Void,amulet of the void,0,click,Alter Plane: Sky,alter plane: sky,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Ancient Spurned Waistcoat (Exaltation),ancient spurned waistcoat (exaltation),0,focus,Improved Healing I,improved healing i,
+hammackj,Ancient Spurned Waistcoat +4,ancient spurned waistcoat,4,focus,Improved Healing I,improved healing i,
+hammackj,Ancient Spurned Waistcoat,ancient spurned waistcoat,0,focus,Improved Healing I,improved healing i,
+hammackj,Ant's Potion,ant's potion,0,consumable,Ant Legs,ant legs,Cast Time: 4.0 seconds
+hammackj,Arm of Power II 1 Benefit,arm of power ii 1 benefit,0,worn,Strength Increase XI,strength increase xi,
+hammackj,Arm of Power II 2 Benefit,arm of power ii 2 benefit,0,worn,Strength Increase XII,strength increase xii,
+hammackj,Arm of Power II Benefit RoS,arm of power ii benefit ros,0,worn,Strength Increase XIII,strength increase xiii,
+hammackj,Army Ant Potion,army ant potion,0,consumable,Donlo's Dementia,donlo's dementia,Cast Time: 10.0 seconds
+hammackj,Arydryidriyorn (Exaltation),arydryidriyorn (exaltation),0,proc,Shield of Brambles,shield of brambles,(Req Level 45)
+hammackj,Arydryidriyorn +1,arydryidriyorn,1,proc,Shield of Brambles,shield of brambles,(Req Level 45)
+hammackj,Arydryidriyorn +2,arydryidriyorn,2,proc,Shield of Brambles,shield of brambles,(Req Level 45)
+hammackj,Aura of Preservation 1 Benefit,aura of preservation 1 benefit,0,focus,Mana Preservation I,mana preservation i,
+hammackj,Aura of Preservation 10 Benefit,aura of preservation 10 benefit,0,focus,Mana Preservation X,mana preservation x,
+hammackj,Aura of Preservation 2 Benefit,aura of preservation 2 benefit,0,focus,Mana Preservation II,mana preservation ii,
+hammackj,Aura of Preservation 3 Benefit,aura of preservation 3 benefit,0,focus,Mana Preservation III,mana preservation iii,
+hammackj,Aura of Preservation 4 Benefit,aura of preservation 4 benefit,0,focus,Mana Preservation IV,mana preservation iv,
+hammackj,Aura of Preservation 5 Benefit,aura of preservation 5 benefit,0,focus,Mana Preservation V,mana preservation v,
+hammackj,Aura of Preservation 6 Benefit,aura of preservation 6 benefit,0,focus,Mana Preservation VI,mana preservation vi,
+hammackj,Aura of Preservation 7 Benefit,aura of preservation 7 benefit,0,focus,Mana Preservation VII,mana preservation vii,
+hammackj,Aura of Preservation 8 Benefit,aura of preservation 8 benefit,0,focus,Mana Preservation VIII,mana preservation viii,
+hammackj,Aura of Preservation 9 Benefit,aura of preservation 9 benefit,0,focus,Mana Preservation IX,mana preservation ix,
+hammackj,Aura of Preservation Benefit LS,aura of preservation benefit ls,0,focus,Mana Preservation XVI,mana preservation xvi,
+hammackj,Aura of Preservation Benefit SOR,aura of preservation benefit sor,0,focus,Mana Preservation XVII,mana preservation xvii,
+hammackj,Aura of Preservation Benefit ToL,aura of preservation benefit tol,0,focus,Mana Preservation XV,mana preservation xv,
+hammackj,Aura of Preservation Benefit ToV,aura of preservation benefit tov,0,focus,Mana Preservation XIV,mana preservation xiv,
+hammackj,Aura of Preservation II 1 Benefit,aura of preservation ii 1 benefit,0,focus,Mana Preservation XI,mana preservation xi,
+hammackj,Aura of Preservation II 2 Benefit,aura of preservation ii 2 benefit,0,focus,Mana Preservation XII,mana preservation xii,
+hammackj,Aura of Preservation II Benefit RoS,aura of preservation ii benefit ros,0,focus,Mana Preservation XIII,mana preservation xiii,
+hammackj,Azarack Skin Wristwraps,azarack skin wristwraps,0,click,Whirl Bolt,whirl bolt,"(Must Equip), Cast Time: 1.0 seconds, Required Level: 46, Cooldown: 240 seconds"
+hammackj,Azure Sleeves,azure sleeves,0,focus,Improved Damage I,improved damage i,
+hammackj,Ball of Golem Clay,ball of golem clay,0,consumable,Illusion: Earth Elemental,illusion: earth elemental,
+hammackj,Band of Wailing Winds (Exaltation),band of wailing winds (exaltation),0,click,Invoke Fear,invoke fear,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Band of Wailing Winds +1,band of wailing winds,1,click,Invoke Fear,invoke fear,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Band of Wailing Winds +2,band of wailing winds,2,click,Invoke Fear,invoke fear,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Band of Wailing Winds,band of wailing winds,0,click,Invoke Fear,invoke fear,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Barbarian Spiritist`s Hammer (Exaltation),barbarian spiritist's hammer (exaltation),0,proc,Winter's Roar,winter's roar,"(Rate +64%, Req Level 30)"
+hammackj,Barbarian Spiritist`s Hammer +2,barbarian spiritist's hammer,2,proc,Winter's Roar,winter's roar,"(Rate +64%, Req Level 30)"
+hammackj,Barbarian Spiritist`s Hammer +4,barbarian spiritist's hammer,4,proc,Winter's Roar,winter's roar,"(Rate +64%, Req Level 30)"
+hammackj,Barbarian Spiritist`s Hammer,barbarian spiritist's hammer,0,proc,Winter's Roar,winter's roar,"(Rate +64%, Req Level 30)"
+hammackj,Bark Potion,bark potion,0,consumable,Stalwart Regeneration,stalwart regeneration,
+hammackj,Baton of Faith,baton of faith,0,proc,Healing,healing,
+hammackj,Baton of the Sky,baton of the sky,0,click,Blessing of the Lord Commander,blessing of the lord commander,"(Must Equip), Cast Time: Instant, Required Level: 49, Cooldown: 600 seconds"
+hammackj,Beetle Stinger,beetle stinger,0,proc,Steal Strength,steal strength,
+hammackj,Benefit Awareness I,benefit awareness i,0,consumable,Benefit Awareness I,benefit awareness i,Cast Time: 10.0 seconds
+hammackj,Benefit Awareness II,benefit awareness ii,0,consumable,Benefit Awareness II,benefit awareness ii,Cast Time: 10.0 seconds
+hammackj,Benefit Awareness III,benefit awareness iii,0,consumable,Benefit Awareness III,benefit awareness iii,Cast Time: 10.0 seconds
+hammackj,Benefit Awareness IV,benefit awareness iv,0,consumable,Benefit Awareness IV,benefit awareness iv,Cast Time: 10.0 seconds
+hammackj,Benefit: Accuracy 01,benefit: accuracy 01,0,worn,Accuracy I,accuracy i,
+hammackj,Benefit: Accuracy 02,benefit: accuracy 02,0,worn,Accuracy II,accuracy ii,
+hammackj,Benefit: Accuracy 03,benefit: accuracy 03,0,worn,Accuracy III,accuracy iii,
+hammackj,Benefit: Accuracy 04,benefit: accuracy 04,0,worn,Accuracy IV,accuracy iv,
+hammackj,Benefit: Accuracy 05,benefit: accuracy 05,0,worn,Accuracy V,accuracy v,
+hammackj,Benefit: Accuracy 06,benefit: accuracy 06,0,worn,Accuracy VI,accuracy vi,
+hammackj,Benefit: Accuracy 07,benefit: accuracy 07,0,worn,Accuracy VII,accuracy vii,
+hammackj,Benefit: Accuracy 08,benefit: accuracy 08,0,worn,Accuracy VIII,accuracy viii,
+hammackj,Benefit: Affliction Efficiency 01,benefit: affliction efficiency 01,0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Benefit: Affliction Efficiency 02,benefit: affliction efficiency 02,0,focus,Affliction Efficiency II,affliction efficiency ii,
+hammackj,Benefit: Affliction Efficiency 03,benefit: affliction efficiency 03,0,focus,Affliction Efficiency III,affliction efficiency iii,
+hammackj,Benefit: Affliction Efficiency 04,benefit: affliction efficiency 04,0,focus,Affliction Efficiency IV,affliction efficiency iv,
+hammackj,Benefit: Affliction Efficiency 05,benefit: affliction efficiency 05,0,focus,Affliction Efficiency V,affliction efficiency v,
+hammackj,Benefit: Affliction Efficiency 06,benefit: affliction efficiency 06,0,focus,Affliction Efficiency VI,affliction efficiency vi,
+hammackj,Benefit: Affliction Efficiency 07,benefit: affliction efficiency 07,0,focus,Affliction Efficiency VII,affliction efficiency vii,
+hammackj,Benefit: Affliction Efficiency 08,benefit: affliction efficiency 08,0,focus,Affliction Efficiency VIII,affliction efficiency viii,
+hammackj,Benefit: Affliction Efficiency 09,benefit: affliction efficiency 09,0,focus,Affliction Efficiency IX,affliction efficiency ix,
+hammackj,Benefit: Affliction Efficiency 10,benefit: affliction efficiency 10,0,focus,Affliction Efficiency X,affliction efficiency x,
+hammackj,Benefit: Affliction Haste 01,benefit: affliction haste 01,0,focus,Affliction Haste I,affliction haste i,
+hammackj,Benefit: Affliction Haste 02,benefit: affliction haste 02,0,focus,Affliction Haste II,affliction haste ii,
+hammackj,Benefit: Affliction Haste 03,benefit: affliction haste 03,0,focus,Affliction Haste III,affliction haste iii,
+hammackj,Benefit: Affliction Haste 04,benefit: affliction haste 04,0,focus,Affliction Haste IV,affliction haste iv,
+hammackj,Benefit: Affliction Haste 05,benefit: affliction haste 05,0,focus,Affliction Haste V,affliction haste v,
+hammackj,Benefit: Affliction Haste 06,benefit: affliction haste 06,0,focus,Affliction Haste VI,affliction haste vi,
+hammackj,Benefit: Affliction Haste 07,benefit: affliction haste 07,0,focus,Affliction Haste VII,affliction haste vii,
+hammackj,Benefit: Affliction Haste 08,benefit: affliction haste 08,0,focus,Affliction Haste VIII,affliction haste viii,
+hammackj,Benefit: Affliction Haste 09,benefit: affliction haste 09,0,focus,Affliction Haste IX,affliction haste ix,
+hammackj,Benefit: Affliction Haste 10,benefit: affliction haste 10,0,focus,Affliction Haste X,affliction haste x,
+hammackj,Benefit: Agility Cap 02,benefit: agility cap 02,0,worn,Agility Increase I,agility increase i,
+hammackj,Benefit: Agility Cap 04,benefit: agility cap 04,0,worn,Agility Increase II,agility increase ii,
+hammackj,Benefit: Agility Cap 06,benefit: agility cap 06,0,worn,Agility Increase III,agility increase iii,
+hammackj,Benefit: Agility Cap 08,benefit: agility cap 08,0,worn,Agility Increase IV,agility increase iv,
+hammackj,Benefit: Agility Cap 10,benefit: agility cap 10,0,worn,Agility Increase V,agility increase v,
+hammackj,Benefit: Agility Cap 12,benefit: agility cap 12,0,worn,Agility Increase VI,agility increase vi,
+hammackj,Benefit: Agility Cap 14,benefit: agility cap 14,0,worn,Agility Increase VII,agility increase vii,
+hammackj,Benefit: Agility Cap 16,benefit: agility cap 16,0,worn,Agility Increase VIII,agility increase viii,
+hammackj,Benefit: Agility Cap 18,benefit: agility cap 18,0,worn,Agility Increase IX,agility increase ix,
+hammackj,Benefit: Agility Cap 20,benefit: agility cap 20,0,worn,Agility Increase X,agility increase x,
+hammackj,Benefit: All Instrument Modifier 01,benefit: all instrument modifier 01,0,focus,Performance Resonance 2,performance resonance 2,
+hammackj,Benefit: All Instrument Modifier 02,benefit: all instrument modifier 02,0,focus,Performance Resonance 4,performance resonance 4,
+hammackj,Benefit: All Instrument Modifier 03,benefit: all instrument modifier 03,0,focus,Performance Resonance 6,performance resonance 6,
+hammackj,Benefit: Brass Modifier 01,benefit: brass modifier 01,0,focus,Brass Resonance 3,brass resonance 3,
+hammackj,Benefit: Brass Modifier 02,benefit: brass modifier 02,0,focus,Brass Resonance 5,brass resonance 5,
+hammackj,Benefit: Brass Modifier 03,benefit: brass modifier 03,0,focus,Brass Resonance 7,brass resonance 7,
+hammackj,Benefit: Burning Affliction 01,benefit: burning affliction 01,0,focus,Burning Affliction I,burning affliction i,
+hammackj,Benefit: Burning Affliction 02,benefit: burning affliction 02,0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Benefit: Burning Affliction 03,benefit: burning affliction 03,0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Benefit: Burning Affliction 04,benefit: burning affliction 04,0,focus,Burning Affliction IV,burning affliction iv,
+hammackj,Benefit: Burning Affliction 05,benefit: burning affliction 05,0,focus,Burning Affliction V,burning affliction v,
+hammackj,Benefit: Burning Affliction 06,benefit: burning affliction 06,0,focus,Burning Affliction VI,burning affliction vi,
+hammackj,Benefit: Burning Affliction 07,benefit: burning affliction 07,0,focus,Burning Affliction VII,burning affliction vii,
+hammackj,Benefit: Burning Affliction 08,benefit: burning affliction 08,0,focus,Burning Affliction VIII,burning affliction viii,
+hammackj,Benefit: Burning Affliction 09,benefit: burning affliction 09,0,focus,Burning Affliction IX,burning affliction ix,
+hammackj,Benefit: Burning Affliction 10,benefit: burning affliction 10,0,focus,Burning Affliction X,burning affliction x,
+hammackj,Benefit: Charisma Cap 02,benefit: charisma cap 02,0,worn,Charisma Increase I,charisma increase i,
+hammackj,Benefit: Charisma Cap 04,benefit: charisma cap 04,0,worn,Charisma Increase II,charisma increase ii,
+hammackj,Benefit: Charisma Cap 06,benefit: charisma cap 06,0,worn,Charisma Increase III,charisma increase iii,
+hammackj,Benefit: Charisma Cap 08,benefit: charisma cap 08,0,worn,Charisma Increase IV,charisma increase iv,
+hammackj,Benefit: Charisma Cap 10,benefit: charisma cap 10,0,worn,Charisma Increase V,charisma increase v,
+hammackj,Benefit: Charisma Cap 12,benefit: charisma cap 12,0,worn,Charisma Increase VI,charisma increase vi,
+hammackj,Benefit: Charisma Cap 14,benefit: charisma cap 14,0,worn,Charisma Increase VII,charisma increase vii,
+hammackj,Benefit: Charisma Cap 16,benefit: charisma cap 16,0,worn,Charisma Increase VIII,charisma increase viii,
+hammackj,Benefit: Charisma Cap 18,benefit: charisma cap 18,0,worn,Charisma Increase IX,charisma increase ix,
+hammackj,Benefit: Charisma Cap 20,benefit: charisma cap 20,0,worn,Charisma Increase X,charisma increase x,
+hammackj,Benefit: Dexterity Cap 02,benefit: dexterity cap 02,0,worn,Dexterity Increase I,dexterity increase i,
+hammackj,Benefit: Dexterity Cap 04,benefit: dexterity cap 04,0,worn,Dexterity Increase II,dexterity increase ii,
+hammackj,Benefit: Dexterity Cap 06,benefit: dexterity cap 06,0,worn,Dexterity Increase III,dexterity increase iii,
+hammackj,Benefit: Dexterity Cap 08,benefit: dexterity cap 08,0,worn,Dexterity Increase IV,dexterity increase iv,
+hammackj,Benefit: Dexterity Cap 10,benefit: dexterity cap 10,0,worn,Dexterity Increase V,dexterity increase v,
+hammackj,Benefit: Dexterity Cap 12,benefit: dexterity cap 12,0,worn,Dexterity Increase VI,dexterity increase vi,
+hammackj,Benefit: Dexterity Cap 14,benefit: dexterity cap 14,0,worn,Dexterity Increase VII,dexterity increase vii,
+hammackj,Benefit: Dexterity Cap 16,benefit: dexterity cap 16,0,worn,Dexterity Increase VIII,dexterity increase viii,
+hammackj,Benefit: Dexterity Cap 18,benefit: dexterity cap 18,0,worn,Dexterity Increase IX,dexterity increase ix,
+hammackj,Benefit: Dexterity Cap 20,benefit: dexterity cap 20,0,worn,Dexterity Increase X,dexterity increase x,
+hammackj,Benefit: Divine Resurrection 01,benefit: divine resurrection 01,0,worn,Divine Res I,divine res i,
+hammackj,Benefit: Divine Resurrection 02,benefit: divine resurrection 02,0,worn,Divine Res II,divine res ii,
+hammackj,Benefit: Divine Resurrection 03,benefit: divine resurrection 03,0,worn,Divine Res III,divine res iii,
+hammackj,Benefit: Drum Modifier 01,benefit: drum modifier 01,0,focus,Percussion Resonance 2,percussion resonance 2,
+hammackj,Benefit: Drum Modifier 02,benefit: drum modifier 02,0,focus,Percussion Resonance 4,percussion resonance 4,
+hammackj,Benefit: Drum Modifier 03,benefit: drum modifier 03,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Benefit: Enduring Breath,benefit: enduring breath,0,worn,Enduring Breath,enduring breath,
+hammackj,Benefit: Enhancement Haste 01,benefit: enhancement haste 01,0,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Benefit: Enhancement Haste 02,benefit: enhancement haste 02,0,focus,Enhancement Haste II,enhancement haste ii,
+hammackj,Benefit: Enhancement Haste 03,benefit: enhancement haste 03,0,focus,Enhancement Haste III,enhancement haste iii,
+hammackj,Benefit: Enhancement Haste 04,benefit: enhancement haste 04,0,focus,Enhancement Haste IV,enhancement haste iv,
+hammackj,Benefit: Enhancement Haste 05,benefit: enhancement haste 05,0,focus,Enhancement Haste V,enhancement haste v,
+hammackj,Benefit: Enhancement Haste 06,benefit: enhancement haste 06,0,focus,Enhancement Haste VI,enhancement haste vi,
+hammackj,Benefit: Enhancement Haste 07,benefit: enhancement haste 07,0,focus,Enhancement Haste VII,enhancement haste vii,
+hammackj,Benefit: Enhancement Haste 08,benefit: enhancement haste 08,0,focus,Enhancement Haste VIII,enhancement haste viii,
+hammackj,Benefit: Enhancement Haste 09,benefit: enhancement haste 09,0,focus,Enhancement Haste IX,enhancement haste ix,
+hammackj,Benefit: Enhancement Haste 10,benefit: enhancement haste 10,0,focus,Enhancement Haste X,enhancement haste x,
+hammackj,Benefit: Extended Enhancement 01,benefit: extended enhancement 01,0,focus,Extended Enhancement I,extended enhancement i,
+hammackj,Benefit: Extended Enhancement 02,benefit: extended enhancement 02,0,focus,Extended Enhancement II,extended enhancement ii,
+hammackj,Benefit: Extended Enhancement 03,benefit: extended enhancement 03,0,focus,Extended Enhancement III,extended enhancement iii,
+hammackj,Benefit: Extended Enhancement 04,benefit: extended enhancement 04,0,focus,Extended Enhancement IV,extended enhancement iv,
+hammackj,Benefit: Extended Enhancement 05,benefit: extended enhancement 05,0,focus,Extended Enhancement V,extended enhancement v,
+hammackj,Benefit: Extended Enhancement 06,benefit: extended enhancement 06,0,focus,Extended Enhancement VI,extended enhancement vi,
+hammackj,Benefit: Extended Enhancement 07,benefit: extended enhancement 07,0,focus,Extended Enhancement VII,extended enhancement vii,
+hammackj,Benefit: Extended Enhancement 08,benefit: extended enhancement 08,0,focus,Extended Enhancement VIII,extended enhancement viii,
+hammackj,Benefit: Extended Enhancement 09,benefit: extended enhancement 09,0,focus,Extended Enhancement IX,extended enhancement ix,
+hammackj,Benefit: Extended Enhancement 10,benefit: extended enhancement 10,0,focus,Extended Enhancement X,extended enhancement x,
+hammackj,Benefit: Extended Range 01,benefit: extended range 01,0,focus,Extended Range I,extended range i,
+hammackj,Benefit: Extended Range 02,benefit: extended range 02,0,focus,Extended Range II,extended range ii,
+hammackj,Benefit: Extended Range 03,benefit: extended range 03,0,focus,Extended Range III,extended range iii,
+hammackj,Benefit: Extended Range 04,benefit: extended range 04,0,focus,Extended Range IV,extended range iv,
+hammackj,Benefit: Extended Range 05,benefit: extended range 05,0,focus,Extended Range V,extended range v,
+hammackj,Benefit: Extended Range 06,benefit: extended range 06,0,focus,Extended Reach VI,extended reach vi,
+hammackj,Benefit: Extended Range 07,benefit: extended range 07,0,focus,Extended Reach VII,extended reach vii,
+hammackj,Benefit: Extended Range 08,benefit: extended range 08,0,focus,Extended Reach VIII,extended reach viii,
+hammackj,Benefit: Extended Range 09,benefit: extended range 09,0,focus,Extended Reach IX,extended reach ix,
+hammackj,Benefit: Extended Range 10,benefit: extended range 10,0,focus,Extended Reach X,extended reach x,
+hammackj,Benefit: Faerune,benefit: faerune,0,worn,Faerune,faerune,
+hammackj,Benefit: Flurry 01,benefit: flurry 01,0,worn,Flurry I,flurry i,
+hammackj,Benefit: Flurry 02,benefit: flurry 02,0,worn,Flurry II,flurry ii,
+hammackj,Benefit: Flurry 03,benefit: flurry 03,0,worn,Flurry III,flurry iii,
+hammackj,Benefit: Improved Damage 01,benefit: improved damage 01,0,focus,Improved Damage I,improved damage i,
+hammackj,Benefit: Improved Damage 02,benefit: improved damage 02,0,focus,Improved Damage II,improved damage ii,
+hammackj,Benefit: Improved Damage 03,benefit: improved damage 03,0,focus,Improved Damage III,improved damage iii,
+hammackj,Benefit: Improved Damage 04,benefit: improved damage 04,0,focus,Improved Damage IV,improved damage iv,
+hammackj,Benefit: Improved Damage 05,benefit: improved damage 05,0,focus,Improved Damage V,improved damage v,
+hammackj,Benefit: Improved Damage 06,benefit: improved damage 06,0,focus,Improved Damage VI,improved damage vi,
+hammackj,Benefit: Improved Damage 07,benefit: improved damage 07,0,focus,Improved Damage VII,improved damage vii,
+hammackj,Benefit: Improved Damage 08,benefit: improved damage 08,0,focus,Improved Damage VIII,improved damage viii,
+hammackj,Benefit: Improved Damage 09,benefit: improved damage 09,0,focus,Improved Damage IX,improved damage ix,
+hammackj,Benefit: Improved Damage 10,benefit: improved damage 10,0,focus,Improved Damage X,improved damage x,
+hammackj,Benefit: Improved Healing 01,benefit: improved healing 01,0,focus,Improved Healing I,improved healing i,
+hammackj,Benefit: Improved Healing 02,benefit: improved healing 02,0,focus,Improved Healing II,improved healing ii,
+hammackj,Benefit: Improved Healing 03,benefit: improved healing 03,0,focus,Improved Healing III,improved healing iii,
+hammackj,Benefit: Improved Healing 04,benefit: improved healing 04,0,focus,Improved Healing IV,improved healing iv,
+hammackj,Benefit: Improved Healing 05,benefit: improved healing 05,0,focus,Improved Healing V,improved healing v,
+hammackj,Benefit: Improved Healing 06,benefit: improved healing 06,0,focus,Improved Healing VI,improved healing vi,
+hammackj,Benefit: Improved Healing 07,benefit: improved healing 07,0,focus,Improved Healing VII,improved healing vii,
+hammackj,Benefit: Improved Healing 08,benefit: improved healing 08,0,focus,Improved Healing VIII,improved healing viii,
+hammackj,Benefit: Improved Healing 09,benefit: improved healing 09,0,focus,Improved Healing IX,improved healing ix,
+hammackj,Benefit: Improved Healing 10,benefit: improved healing 10,0,focus,Improved Healing X,improved healing x,
+hammackj,Benefit: Intelligence Cap 02,benefit: intelligence cap 02,0,worn,Intelligence Increase I,intelligence increase i,
+hammackj,Benefit: Intelligence Cap 04,benefit: intelligence cap 04,0,worn,Intelligence Increase II,intelligence increase ii,
+hammackj,Benefit: Intelligence Cap 06,benefit: intelligence cap 06,0,worn,Intelligence Increase III,intelligence increase iii,
+hammackj,Benefit: Intelligence Cap 08,benefit: intelligence cap 08,0,worn,Intelligence Increase IV,intelligence increase iv,
+hammackj,Benefit: Intelligence Cap 10,benefit: intelligence cap 10,0,worn,Intelligence Increase V,intelligence increase v,
+hammackj,Benefit: Intelligence Cap 12,benefit: intelligence cap 12,0,worn,Intelligence Increase VI,intelligence increase vi,
+hammackj,Benefit: Intelligence Cap 14,benefit: intelligence cap 14,0,worn,Intelligence Increase VII,intelligence increase vii,
+hammackj,Benefit: Intelligence Cap 16,benefit: intelligence cap 16,0,worn,Intelligence Increase VIII,intelligence increase viii,
+hammackj,Benefit: Intelligence Cap 18,benefit: intelligence cap 18,0,worn,Intelligence Increase IX,intelligence increase ix,
+hammackj,Benefit: Intelligence Cap 20,benefit: intelligence cap 20,0,worn,Intelligence Increase X,intelligence increase x,
+hammackj,Benefit: Mana Preservation 01,benefit: mana preservation 01,0,focus,Mana Preservation I,mana preservation i,
+hammackj,Benefit: Mana Preservation 02,benefit: mana preservation 02,0,focus,Mana Preservation II,mana preservation ii,
+hammackj,Benefit: Mana Preservation 03,benefit: mana preservation 03,0,focus,Mana Preservation III,mana preservation iii,
+hammackj,Benefit: Mana Preservation 04,benefit: mana preservation 04,0,focus,Mana Preservation IV,mana preservation iv,
+hammackj,Benefit: Mana Preservation 05,benefit: mana preservation 05,0,focus,Mana Preservation V,mana preservation v,
+hammackj,Benefit: Mana Preservation 06,benefit: mana preservation 06,0,focus,Mana Preservation VI,mana preservation vi,
+hammackj,Benefit: Mana Preservation 07,benefit: mana preservation 07,0,focus,Mana Preservation VII,mana preservation vii,
+hammackj,Benefit: Mana Preservation 08,benefit: mana preservation 08,0,focus,Mana Preservation VIII,mana preservation viii,
+hammackj,Benefit: Mana Preservation 09,benefit: mana preservation 09,0,focus,Mana Preservation IX,mana preservation ix,
+hammackj,Benefit: Mana Preservation 10,benefit: mana preservation 10,0,focus,Mana Preservation X,mana preservation x,
+hammackj,Benefit: See Invisible,benefit: see invisible,0,worn,See Invisible,see invisible,
+hammackj,Benefit: Singing Modifier 01,benefit: singing modifier 01,0,focus,Singing Resonance 2,singing resonance 2,
+hammackj,Benefit: Singing Modifier 02,benefit: singing modifier 02,0,focus,Singing Resonance 4,singing resonance 4,
+hammackj,Benefit: Singing Modifier 03,benefit: singing modifier 03,0,focus,Singing Resonance 6,singing resonance 6,
+hammackj,Benefit: Spell Haste 01,benefit: spell haste 01,0,focus,Spell Haste I,spell haste i,
+hammackj,Benefit: Spell Haste 02,benefit: spell haste 02,0,focus,Spell Haste II,spell haste ii,
+hammackj,Benefit: Spell Haste 03,benefit: spell haste 03,0,focus,Spell Haste III,spell haste iii,
+hammackj,Benefit: Spell Haste 04,benefit: spell haste 04,0,focus,Spell Haste IV,spell haste iv,
+hammackj,Benefit: Spell Haste 05,benefit: spell haste 05,0,focus,Spell Haste V,spell haste v,
+hammackj,Benefit: Spell Haste 06,benefit: spell haste 06,0,focus,Spell Alacrity VI,spell alacrity vi,
+hammackj,Benefit: Spell Haste 07,benefit: spell haste 07,0,focus,Spell Alacrity VII,spell alacrity vii,
+hammackj,Benefit: Spell Haste 08,benefit: spell haste 08,0,focus,Spell Alacrity VIII,spell alacrity viii,
+hammackj,Benefit: Spell Haste 09,benefit: spell haste 09,0,focus,Spell Alacrity IX,spell alacrity ix,
+hammackj,Benefit: Spell Haste 10,benefit: spell haste 10,0,focus,Spell Alacrity X,spell alacrity x,
+hammackj,Benefit: Stamina Cap 02,benefit: stamina cap 02,0,worn,Stamina Increase I,stamina increase i,
+hammackj,Benefit: Stamina Cap 04,benefit: stamina cap 04,0,worn,Stamina Increase II,stamina increase ii,
+hammackj,Benefit: Stamina Cap 06,benefit: stamina cap 06,0,worn,Stamina Increase III,stamina increase iii,
+hammackj,Benefit: Stamina Cap 08,benefit: stamina cap 08,0,worn,Stamina Increase IV,stamina increase iv,
+hammackj,Benefit: Stamina Cap 10,benefit: stamina cap 10,0,worn,Stamina Increase V,stamina increase v,
+hammackj,Benefit: Stamina Cap 12,benefit: stamina cap 12,0,worn,Stamina Increase VI,stamina increase vi,
+hammackj,Benefit: Stamina Cap 14,benefit: stamina cap 14,0,worn,Stamina Increase VII,stamina increase vii,
+hammackj,Benefit: Stamina Cap 16,benefit: stamina cap 16,0,worn,Stamina Increase VIII,stamina increase viii,
+hammackj,Benefit: Stamina Cap 18,benefit: stamina cap 18,0,worn,Stamina Increase IX,stamina increase ix,
+hammackj,Benefit: Stamina Cap 20,benefit: stamina cap 20,0,worn,Stamina Increase X,stamina increase x,
+hammackj,Benefit: Strength Cap 02,benefit: strength cap 02,0,worn,Strength Increase I,strength increase i,
+hammackj,Benefit: Strength Cap 04,benefit: strength cap 04,0,worn,Strength Increase II,strength increase ii,
+hammackj,Benefit: Strength Cap 06,benefit: strength cap 06,0,worn,Strength Increase III,strength increase iii,
+hammackj,Benefit: Strength Cap 08,benefit: strength cap 08,0,worn,Strength Increase IV,strength increase iv,
+hammackj,Benefit: Strength Cap 10,benefit: strength cap 10,0,worn,Strength Increase V,strength increase v,
+hammackj,Benefit: Strength Cap 12,benefit: strength cap 12,0,worn,Strength Increase VI,strength increase vi,
+hammackj,Benefit: Strength Cap 14,benefit: strength cap 14,0,worn,Strength Increase VII,strength increase vii,
+hammackj,Benefit: Strength Cap 16,benefit: strength cap 16,0,worn,Strength Increase VIII,strength increase viii,
+hammackj,Benefit: Strength Cap 18,benefit: strength cap 18,0,worn,Strength Increase IX,strength increase ix,
+hammackj,Benefit: Strength Cap 20,benefit: strength cap 20,0,worn,Strength Increase X,strength increase x,
+hammackj,Benefit: String Modifier 01,benefit: string modifier 01,0,focus,String Resonance 2,string resonance 2,
+hammackj,Benefit: String Modifier 02,benefit: string modifier 02,0,focus,String Resonance 4,string resonance 4,
+hammackj,Benefit: String Modifier 03,benefit: string modifier 03,0,focus,String Resonance 6,string resonance 6,
+hammackj,Benefit: Summoning Efficiency 01,benefit: summoning efficiency 01,0,focus,Summoning Efficiency I,summoning efficiency i,
+hammackj,Benefit: Summoning Efficiency 02,benefit: summoning efficiency 02,0,focus,Summoning Efficiency II,summoning efficiency ii,
+hammackj,Benefit: Summoning Efficiency 03,benefit: summoning efficiency 03,0,focus,Summoning Efficiency III,summoning efficiency iii,
+hammackj,Benefit: Summoning Efficiency 04,benefit: summoning efficiency 04,0,focus,Summoning Efficiency IV,summoning efficiency iv,
+hammackj,Benefit: Summoning Efficiency 05,benefit: summoning efficiency 05,0,focus,Summoning Efficiency V,summoning efficiency v,
+hammackj,Benefit: Summoning Efficiency 06,benefit: summoning efficiency 06,0,focus,Summoning Efficiency VI,summoning efficiency vi,
+hammackj,Benefit: Summoning Efficiency 07,benefit: summoning efficiency 07,0,focus,Summoning Efficiency VII,summoning efficiency vii,
+hammackj,Benefit: Summoning Efficiency 08,benefit: summoning efficiency 08,0,focus,Summoning Efficiency VIII,summoning efficiency viii,
+hammackj,Benefit: Summoning Efficiency 09,benefit: summoning efficiency 09,0,focus,Summoning Efficiency IX,summoning efficiency ix,
+hammackj,Benefit: Summoning Efficiency 10,benefit: summoning efficiency 10,0,focus,Summoning Efficiency X,summoning efficiency x,
+hammackj,Benefit: Summoning Haste 01,benefit: summoning haste 01,0,focus,Summoning Haste I,summoning haste i,
+hammackj,Benefit: Summoning Haste 02,benefit: summoning haste 02,0,focus,Summoning Haste II,summoning haste ii,
+hammackj,Benefit: Summoning Haste 03,benefit: summoning haste 03,0,focus,Summoning Haste III,summoning haste iii,
+hammackj,Benefit: Summoning Haste 04,benefit: summoning haste 04,0,focus,Summoning Haste IV,summoning haste iv,
+hammackj,Benefit: Summoning Haste 05,benefit: summoning haste 05,0,focus,Summoning Haste V,summoning haste v,
+hammackj,Benefit: Summoning Haste 06,benefit: summoning haste 06,0,focus,Summoning Haste VI,summoning haste vi,
+hammackj,Benefit: Summoning Haste 07,benefit: summoning haste 07,0,focus,Summoning Haste VII,summoning haste vii,
+hammackj,Benefit: Summoning Haste 08,benefit: summoning haste 08,0,focus,Summoning Haste VIII,summoning haste viii,
+hammackj,Benefit: Summoning Haste 09,benefit: summoning haste 09,0,focus,Summoning Haste IX,summoning haste ix,
+hammackj,Benefit: Summoning Haste 10,benefit: summoning haste 10,0,focus,Summoning Haste X,summoning haste x,
+hammackj,Benefit: Ultravision,benefit: ultravision,0,worn,Ultravision,ultravision,
+hammackj,Benefit: Wind Modifier 01,benefit: wind modifier 01,0,focus,Wind Resonance 2,wind resonance 2,
+hammackj,Benefit: Wind Modifier 02,benefit: wind modifier 02,0,focus,Wind Resonance 4,wind resonance 4,
+hammackj,Benefit: Wind Modifier 03,benefit: wind modifier 03,0,focus,Wind Resonance 6,wind resonance 6,
+hammackj,Benefit: Wisdom Cap 02,benefit: wisdom cap 02,0,worn,Wisdom Increase I,wisdom increase i,
+hammackj,Benefit: Wisdom Cap 04,benefit: wisdom cap 04,0,worn,Wisdom Increase II,wisdom increase ii,
+hammackj,Benefit: Wisdom Cap 06,benefit: wisdom cap 06,0,worn,Wisdom Increase III,wisdom increase iii,
+hammackj,Benefit: Wisdom Cap 08,benefit: wisdom cap 08,0,worn,Wisdom Increase IV,wisdom increase iv,
+hammackj,Benefit: Wisdom Cap 10,benefit: wisdom cap 10,0,worn,Wisdom Increase V,wisdom increase v,
+hammackj,Benefit: Wisdom Cap 12,benefit: wisdom cap 12,0,worn,Wisdom Increase VI,wisdom increase vi,
+hammackj,Benefit: Wisdom Cap 14,benefit: wisdom cap 14,0,worn,Wisdom Increase VII,wisdom increase vii,
+hammackj,Benefit: Wisdom Cap 16,benefit: wisdom cap 16,0,worn,Wisdom Increase VIII,wisdom increase viii,
+hammackj,Benefit: Wisdom Cap 18,benefit: wisdom cap 18,0,worn,Wisdom Increase IX,wisdom increase ix,
+hammackj,Benefit: Wisdom Cap 20,benefit: wisdom cap 20,0,worn,Wisdom Increase X,wisdom increase x,
+hammackj,Bixie Stinger +1,bixie stinger (sky),1,proc,Weak Poison,weak poison,(Req Level 46)
+hammackj,Bixie Stinger,bixie stinger,0,proc,Weak Poison,weak poison,(Req Level 46)
+hammackj,Black Alloy Medallion (Exaltation),black alloy medallion (exaltation),0,focus,Mana Preservation II,mana preservation ii,
+hammackj,Black Alloy Medallion +4,black alloy medallion,4,focus,Mana Preservation II,mana preservation ii,
+hammackj,Black Tome with Silver Runes (Exaltation),black tome with silver runes (exaltation),0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Black Tome with Silver Runes,black tome with silver runes,0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Blade of Strategy,blade of strategy,0,proc,Rage of Vallon,rage of vallon,
+hammackj,Blade of Tactics,blade of tactics,0,worn,Rage of Tallon,rage of tallon,
+hammackj,Bladestopper (Exaltation),bladestopper (exaltation),0,click,Rune IV,rune iv,"(Must Equip), Cast Time: Instant, Required Level: 40, Cooldown: 600 seconds"
+hammackj,Bladestopper +5,bladestopper,5,click,Rune IV,rune iv,"(Must Equip), Cast Time: Instant, Required Level: 40, Cooldown: 600 seconds"
+hammackj,Blazing Wand,blazing wand,0,charge,Blaze,blaze,"(Can Equip), Cast Time: Instant, Charges: 5, Required Level: 35"
+hammackj,"Blight, Hammer of the Scourge +2","blight, hammer of the scourge",2,proc,Scourge,scourge,(Req Level 30)
+hammackj,"Blight, Hammer of the Scourge +3","blight, hammer of the scourge",3,proc,Scourge,scourge,(Req Level 30)
+hammackj,"Blight, Hammer of the Scourge","blight, hammer of the scourge",0,proc,Scourge,scourge,(Req Level 30)
+hammackj,Blood Ember Boots,blood ember boots,0,click,Fear,fear,
+hammackj,Blood Ember Bracer,blood ember bracer,0,click,Gather Shadows,gather shadows,
+hammackj,Blood Ember Breastplate,blood ember breastplate,0,click,Major Shielding,major shielding,
+hammackj,Blood Ember Gauntlets,blood ember gauntlets,0,click,Engulfing Darkness,engulfing darkness,
+hammackj,Blood Ember Greaves,blood ember greaves,0,click,Feign Death,feign death,
+hammackj,Blood Ember Helm,blood ember helm,0,click,Deadeye,deadeye,
+hammackj,Blood Ember Vambraces,blood ember vambraces,0,click,Vampiric Embrace,vampiric embrace,
+hammackj,Blood Fire (Exaltation),blood fire (exaltation),0,proc,Boil Blood,boil blood,(Req Level 46)
+hammackj,Blood Fire +1,blood fire,1,proc,Boil Blood,boil blood,(Req Level 46)
+hammackj,Blood Fire +4,blood fire,4,proc,Boil Blood,boil blood,(Req Level 46)
+hammackj,Blood Fire,blood fire,0,proc,Boil Blood,boil blood,(Req Level 46)
+hammackj,Blood Point,blood point,0,proc,Siphon,siphon,
+hammackj,Blood of the Dhampyre,blood of the dhampyre,0,consumable,Extended Regeneration,extended regeneration,Cast Time: Instant
+hammackj,Blood of the Wolf,blood of the wolf,0,consumable,Spirit of Wolf,spirit of wolf,Cast Time: 4.0 seconds
+hammackj,Bloodmoon (Exaltation),bloodmoon (exaltation),0,focus,Improved Vampirism III,improved vampirism iii,
+hammackj,Bloodmoon +3,bloodmoon,3,focus,Improved Vampirism III,improved vampirism iii,
+hammackj,Body of Divinity II 1 Benefit,body of divinity ii 1 benefit,0,worn,Stamina Increase XI,stamina increase xi,
+hammackj,Body of Divinity II 2 Benefit,body of divinity ii 2 benefit,0,worn,Stamina Increase XII,stamina increase xii,
+hammackj,Body of Divinity II Benefit RoS,body of divinity ii benefit ros,0,worn,Stamina Increase XIII,stamina increase xiii,
+hammackj,Bone-Clasped Girdle (Exaltation),bone-clasped girdle (exaltation),0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Bone-Clasped Girdle +1,bone-clasped girdle,1,focus,Burning Affliction III,burning affliction iii,
+hammackj,Bone-Clasped Girdle +2,bone-clasped girdle,2,focus,Burning Affliction III,burning affliction iii,
+hammackj,Bone-Clasped Girdle,bone-clasped girdle,0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Boots of Wrath,boots of wrath,0,click,Endure Poison,endure poison,
+hammackj,Boots of the Long Road (Exaltation),boots of the long road (exaltation),0,click,Spirit of the Traveler,spirit of the traveler,"(Must Equip), Cast Time: Instant, Cooldown: 10 seconds"
+hammackj,Boots of the Long Road +1,boots of the long road,1,click,Spirit of the Traveler,spirit of the traveler,"(Must Equip), Cast Time: Instant, Cooldown: 10 seconds"
+hammackj,Boots of the Long Road +2,boots of the long road,2,click,Spirit of the Traveler,spirit of the traveler,"(Must Equip), Cast Time: Instant, Cooldown: 10 seconds"
+hammackj,Boots of the Long Road,boots of the long road,0,click,Spirit of the Traveler,spirit of the traveler,"(Must Equip), Cast Time: Instant, Cooldown: 10 seconds"
+hammackj,Bottle of Alternate Adventure,bottle of alternate adventure,0,consumable,Bottle of Alternate Adventure,bottle of alternate adventure,"Cast Time: 5.0 seconds, Cooldown: 5 seconds, Cooldown Group: 13"
+hammackj,Bracelet of the Spirits (Exaltation),bracelet of the spirits (exaltation),0,click,Alacrity,alacrity,(Must Equip)
+hammackj,Bracelet of the Spirits,bracelet of the spirits,0,click,Alacrity,alacrity,
+hammackj,Bracer of Wrath,bracer of wrath,0,click,Spirit Strength,spirit strength,
+hammackj,Brazier of Elemental Summoning,brazier of elemental summoning,0,consumable,Elemental: Fire,elemental: fire,Cast Time: Instant
+hammackj,Breath of Harmony,breath of harmony,0,click,Item Benefit: Niv's Melody of Preservation,item benefit: niv's melody of preservation,
+hammackj,Brell's Girdle (Exaltation),brell's girdle (exaltation),0,focus,Summoning Haste III,summoning haste iii,
+hammackj,Brell's Girdle +1,brell's girdle,1,focus,Summoning Haste III,summoning haste iii,
+hammackj,Brell's Girdle,brell's girdle,0,focus,Summoning Haste III,summoning haste iii,
+hammackj,Bristly Boar Reins,bristly boar reins,0,click,Summon Bristly Boar,summon bristly boar,"(Can Equip), Cast Time: Instant"
+hammackj,Broken Sacrificial Blade,broken sacrificial blade,0,charge,Dead Man Floating,dead man floating,
+hammackj,Burnt Sheer Blade,burnt sheer blade,0,proc,Burn,burn,(Req Level 10)
+hammackj,Burrowing Goggles (Exaltation),burrowing goggles (exaltation),0,focus,Burning Affliction I,burning affliction i,
+hammackj,Burrowing Goggles +2,burrowing goggles,2,focus,Burning Affliction I,burning affliction i,
+hammackj,Cape of Midnight Mist,cape of midnight mist,0,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Carved Ivory Mask (Exaltation),carved ivory mask (exaltation),0,focus,Reanimation Haste I,reanimation haste i,
+hammackj,Carved Ivory Mask,carved ivory mask,0,focus,Reanimation Haste I,reanimation haste i,
+hammackj,Cat Skull Cap (Exaltation),cat skull cap (exaltation),0,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Cat Skull Cap +4,cat skull cap,4,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Cat Skull Cap,cat skull cap,0,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Celestial Fists,celestial fists,0,click,Celestial Tranquility,celestial tranquility,
+hammackj,Cherista's Fangs (Exaltation),cherista's fangs (exaltation),0,proc,Lifebite,lifebite,
+hammackj,Cherista's Fangs +4,cherista's fangs,4,proc,Lifebite,lifebite,
+hammackj,Cherista's Fangs,cherista's fangs,0,proc,Lifebite,lifebite,
+hammackj,Chipped Bone Rod +2,chipped bone rod,2,charge,Locate Corpse,locate corpse,Cast Time: Instant
+hammackj,Chipped Bone Rod,chipped bone rod,0,charge,Locate Corpse,locate corpse,Cast Time: Instant
+hammackj,Chrysoberyl Talisman (Exaltation),chrysoberyl talisman (exaltation),0,focus,Affliction Haste II,affliction haste ii,
+hammackj,Chrysoberyl Talisman,chrysoberyl talisman,0,focus,Affliction Haste II,affliction haste ii,
+hammackj,Circlet of Shadow,circlet of shadow,0,click,Gather Shadows,gather shadows,
+hammackj,Cloudy Potion,cloudy potion,0,consumable,Invisibility,invisibility,
+hammackj,Cobalt Boots,cobalt boots,0,click,Strength of the Kunzar,strength of the kunzar,
+hammackj,Cobalt Bracer,cobalt bracer,0,click,Shrink,shrink,
+hammackj,Cobalt Breastplate,cobalt breastplate,0,click,Invigorate,invigorate,
+hammackj,Cobalt Gauntlets,cobalt gauntlets,0,click,Reckless Strength,reckless strength,
+hammackj,Cobalt Greaves,cobalt greaves,0,click,Invisibility,invisibility,
+hammackj,Cobalt Helm,cobalt helm,0,worn,Serpent Sight,serpent sight,
+hammackj,Cobalt Vambraces,cobalt vambraces,0,click,Lesser Shielding,lesser shielding,
+hammackj,Coif of Wrath,coif of wrath,0,click,Skin like Steel,skin like steel,
+hammackj,Coin Depicting Innoruuk,coin depicting innoruuk,0,charge,Clarity,clarity,
+hammackj,Cold Awareness I,cold awareness i,0,consumable,Cold Awareness I,cold awareness i,Cast Time: 10.0 seconds
+hammackj,Cold Awareness II,cold awareness ii,0,consumable,Cold Awareness II,cold awareness ii,Cast Time: 10.0 seconds
+hammackj,Cold Awareness III,cold awareness iii,0,consumable,Cold Awareness III,cold awareness iii,Cast Time: 10.0 seconds
+hammackj,Cold Awareness IV,cold awareness iv,0,consumable,Cold Awareness IV,cold awareness iv,Cast Time: 10.0 seconds
+hammackj,Collar of Necropotence,collar of necropotence,0,effect,Pet Illusion: Skeleton,pet illusion: skeleton,(Casting Time: 6.0)
+hammackj,Commanding Presence Benefit LS,commanding presence benefit ls,0,focus,Summoning Haste XVI,summoning haste xvi,
+hammackj,Commanding Presence Benefit SOR,commanding presence benefit sor,0,focus,Summoning Haste XVII,summoning haste xvii,
+hammackj,Commanding Presence Benefit ToL,commanding presence benefit tol,0,focus,Summoning Haste XV,summoning haste xv,
+hammackj,Commanding Presence Benefit ToV,commanding presence benefit tov,0,focus,Summoning Haste XIV,summoning haste xiv,
+hammackj,Commanding Presence II 1 Benefit,commanding presence ii 1 benefit,0,focus,Summoning Haste XI,summoning haste xi,
+hammackj,Commanding Presence II 2 Benefit,commanding presence ii 2 benefit,0,focus,Summoning Haste XII,summoning haste xii,
+hammackj,Commanding Presence II Benefit RoS,commanding presence ii benefit ros,0,focus,Summoning Haste XIII,summoning haste xiii,
+hammackj,Cone of the Mystics,cone of the mystics,0,click,Nullify Magic,nullify magic,
+hammackj,Countenance of Ardor II 1 Benefit,countenance of ardor ii 1 benefit,0,worn,Charisma Increase XI,charisma increase xi,
+hammackj,Countenance of Ardor II 2 Benefit,countenance of ardor ii 2 benefit,0,worn,Charisma Increase XII,charisma increase xii,
+hammackj,Countenance of Ardor II Benefit RoS,countenance of ardor ii benefit ros,0,worn,Charisma Increase XIII,charisma increase xiii,
+hammackj,Courier`s Potion,courier's potion,0,charge,Overthere,overthere,
+hammackj,Crimson Potion,crimson potion,0,consumable,Reckless Health,reckless health,
+hammackj,Crown of King Tranix (Exaltation),crown of king tranix (exaltation),0,worn,Serpent Sight,serpent sight,
+hammackj,Crown of King Tranix +4,crown of king tranix,4,worn,Serpent Sight,serpent sight,
+hammackj,Crown of King Tranix,crown of king tranix,0,worn,Serpent Sight,serpent sight,
+hammackj,Crown of Rile,crown of rile,0,click,Ultravision,ultravision,
+hammackj,Crude Wooden Flute (Exaltation),crude wooden flute (exaltation),0,focus,Wind Resonance 8,wind resonance 8,
+hammackj,Crude Wooden Flute,crude wooden flute,0,focus,Wind Resonance 8,wind resonance 8,
+hammackj,Crystal Mask,crystal mask,0,click,Gather Shadows,gather shadows,"(Can Equip), Cast Time: 5.0 seconds, Required Level: 45"
+hammackj,Crystalline Orb,crystalline orb,0,charge,Eye of Zomm,eye of zomm,Cast Time: Instant
+hammackj,Crystallized Pumice,crystallized pumice,0,charge,Nullify Magic,nullify magic,
+hammackj,Cudgel of the Fool +1,cudgel of the fool,1,proc,Fury of the Chosen,fury of the chosen,
+hammackj,Cudgel of the Fool +2,cudgel of the fool,2,proc,Fury of the Chosen,fury of the chosen,
+hammackj,Cudgel of the Fool,cudgel of the fool,0,proc,Fury of the Chosen,fury of the chosen,
+hammackj,Damask Robe (Exaltation),damask robe (exaltation),0,focus,Extended Enhancement I,extended enhancement i,
+hammackj,Damask Robe +2,damask robe,2,focus,Extended Enhancement I,extended enhancement i,
+hammackj,Dark Cloak of the Sky,dark cloak of the sky,0,click,Haste,haste,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Dark Reaver +1,dark reaver,1,proc,Steal Strength,steal strength,(Req Level 30)
+hammackj,Dark Reaver,dark reaver,0,proc,Steal Strength,steal strength,(Req Level 30)
+hammackj,"DawnFire, Morning Star of Light (Exaltation)","dawnfire, morning star of light (exaltation)",0,proc,Banish Undead,banish undead,"(Rate +54%, Req Level 40)"
+hammackj,"DawnFire, Morning Star of Light +2","dawnfire, morning star of light",2,proc,Banish Undead,banish undead,"(Rate +54%, Req Level 40)"
+hammackj,"DawnFire, Morning Star of Light +3","dawnfire, morning star of light",3,proc,Banish Undead,banish undead,"(Rate +54%, Req Level 40)"
+hammackj,"DawnFire, Morning Star of Light","dawnfire, morning star of light",0,proc,Banish Undead,banish undead,"(Rate +54%, Req Level 40)"
+hammackj,Death Scarab Gland,death scarab gland,0,charge,Burrowing Scarab,burrowing scarab,Cast Time: Instant
+hammackj,Deathcaller's Ring,deathcaller's ring,0,click,Focus Death,focus death,
+hammackj,Deepwater Boots,deepwater boots,0,click,Endure Magic,endure magic,
+hammackj,Deepwater Bracer,deepwater bracer,0,click,Stun,stun,
+hammackj,Deepwater Breastplate,deepwater breastplate,0,click,Symbol of Pinzarn,symbol of pinzarn,
+hammackj,Deepwater Gauntlets,deepwater gauntlets,0,click,Cancel Magic,cancel magic,
+hammackj,Deepwater Greaves,deepwater greaves,0,click,Spirit Strength,spirit strength,
+hammackj,Deepwater Helm,deepwater helm,0,click,Daring,daring,
+hammackj,Deepwater Vambraces,deepwater vambraces,0,click,Soothe,soothe,
+hammackj,Deity Unlock Token,deity unlock token,0,click,Study Potential,study potential,"Cast Time: 2.0 seconds, Cooldown: 30 seconds"
+hammackj,Denon's Horn of Disaster (Exaltation),denon's horn of disaster (exaltation),0,focus,Brass Resonance 15,brass resonance 15,
+hammackj,Denon's Horn of Disaster +1,denon's horn of disaster,1,focus,Brass Resonance 15,brass resonance 15,
+hammackj,Denon's Horn of Disaster,denon's horn of disaster,0,focus,Brass Resonance 15,brass resonance 15,
+hammackj,Di`Zok Oracle Shillelagh,di'zok oracle shillelagh,0,proc,Togor's Insects,togor's insects,
+hammackj,Diamond Rod +2,diamond rod,2,click,Diamondskin,diamondskin,"(Can Equip), Cast Time: 6.0 seconds, Required Level: 46"
+hammackj,Diamondine Earring (Exaltation),diamondine earring (exaltation),0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Diamondine Earring +5,diamondine earring,5,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Diamondine Earring,diamondine earring,0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Disease Awareness I,disease awareness i,0,consumable,Disease Awareness I,disease awareness i,Cast Time: 10.0 seconds
+hammackj,Disease Awareness II,disease awareness ii,0,consumable,Disease Awareness II,disease awareness ii,Cast Time: 10.0 seconds
+hammackj,Disease Awareness III,disease awareness iii,0,consumable,Disease Awareness III,disease awareness iii,Cast Time: 10.0 seconds
+hammackj,Disease Awareness IV,disease awareness iv,0,consumable,Disease Awareness IV,disease awareness iv,Cast Time: 10.0 seconds
+hammackj,Distillate of Clarity IV,distillate of clarity iv,0,consumable,Elixir of Clarity IV,elixir of clarity iv,"Cast Time: 1.5 seconds, Required Level: 20"
+hammackj,Distillate of Divine Healing IV,distillate of divine healing iv,0,consumable,Healing Potion IV,healing potion iv,"Cast Time: Instant, Required Level: 20, Cooldown: 120 seconds, Cooldown Group: 9"
+hammackj,Djarn's Amethyst Ring (Exaltation),djarn's amethyst ring (exaltation),0,focus,Spell Haste II,spell haste ii,
+hammackj,Djarn's Amethyst Ring +3,djarn's amethyst ring,3,focus,Spell Haste II,spell haste ii,
+hammackj,Djarn's Amethyst Ring,djarn's amethyst ring,0,focus,Spell Haste II,spell haste ii,
+hammackj,Doll's Fang,doll's fang,0,proc,Lifedraw,lifedraw,
+hammackj,Donal's Boots of Mourning,donal's boots of mourning,0,click,Tremor,tremor,
+hammackj,Donal's Bracer of Mourning,donal's bracer of mourning,0,click,Pacify,pacify,
+hammackj,Donal's Chestplate of Mourning,donal's chestplate of mourning,0,click,Complete Heal,complete heal,
+hammackj,Donal's Gauntlets of Mourning,donal's gauntlets of mourning,0,click,Armor of Faith,armor of faith,
+hammackj,Donal's Helm of Mourning,donal's helm of mourning,0,click,Yaulp II,yaulp ii,
+hammackj,Donal's Leggings of Mourning,donal's leggings of mourning,0,click,Symbol of Naltron,symbol of naltron,
+hammackj,Donal's Vambraces of Mourning,donal's vambraces of mourning,0,click,Valor,valor,
+hammackj,Dragon Horn Ykesha,dragon horn ykesha,0,proc,Ykesha,ykesha,
+hammackj,Drake-Hide Amice,drake-hide amice,0,click,Malaise,malaise,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Drake-Hide Leggings (Exaltation),drake-hide leggings (exaltation),0,focus,Reagent Conservation I,reagent conservation i,
+hammackj,Drake-Hide Leggings,drake-hide leggings,0,focus,Reagent Conservation I,reagent conservation i,
+hammackj,Drake-Hide Sleeves,drake-hide sleeves,0,focus,Extended Range I,extended range i,
+hammackj,Drakescale Belt,drakescale belt,0,focus,Extended Enhancement II,extended enhancement ii,
+hammackj,Drolvarg Disguise,drolvarg disguise,0,click,Drolvarg Disguise,drolvarg disguise,
+hammackj,Drolvarg Warbow,drolvarg warbow,0,proc,Frost Dagger,frost dagger,
+hammackj,Drolvarg Warcaller,drolvarg warcaller,0,focus,Brass Resonance 15,brass resonance 15,
+hammackj,Duennan Shielding Ring,duennan shielding ring,0,click,Harmshield,harmshield,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 900 seconds"
+hammackj,Dusty Bloodstained Gloves,dusty bloodstained gloves,0,focus,Summoning Efficiency I,summoning efficiency i,
+hammackj,Earring of Displacement,earring of displacement,0,click,Gravity Flux,gravity flux,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Earring of Purity,earring of purity,0,click,Counteract Disease,counteract disease,
+hammackj,Earring of Woven Bark,earring of woven bark,0,click,Snare,snare,
+hammackj,Earthshaker (Exaltation),earthshaker (exaltation),0,proc,Earthquake,earthquake,(Req Level 45)
+hammackj,Earthshaker's Mantle,earthshaker's mantle,0,click,Earthquake,earthquake,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Efreeti War Horn (Exaltation),efreeti war horn (exaltation),0,focus,Brass Resonance 13,brass resonance 13,
+hammackj,Efreeti War Horn,efreeti war horn,0,focus,Brass Resonance 13,brass resonance 13,
+hammackj,Elder Spiritist's Boots,elder spiritist's boots,0,click,Levitate,levitate,
+hammackj,Elder Spiritist's Bracer,elder spiritist's bracer,0,click,Share Wolf Form,share wolf form,
+hammackj,Elder Spiritist's Breastplate,elder spiritist's breastplate,0,click,Chloroplast,chloroplast,
+hammackj,Elder Spiritist's Gauntlets,elder spiritist's gauntlets,0,click,Snare,snare,
+hammackj,Elder Spiritist's Greaves,elder spiritist's greaves,0,click,Skin like Diamond,skin like diamond,
+hammackj,Elder Spiritist's Helm,elder spiritist's helm,0,click,Superior Camouflage,superior camouflage,
+hammackj,Elder Spiritist's Vambraces,elder spiritist's vambraces,0,click,Drones of Doom,drones of doom,
+hammackj,Elixir of Greater Concentration,elixir of greater concentration,0,consumable,Greater Concentration,greater concentration,Cast Time: 15.0 seconds
+hammackj,Embroidered Black Sleeves (Exaltation),embroidered black sleeves (exaltation),0,focus,Summoning Efficiency II,summoning efficiency ii,
+hammackj,Embroidered Black Sleeves,embroidered black sleeves,0,focus,Summoning Efficiency II,summoning efficiency ii,
+hammackj,Encyclopedia Necrotheurgia (Exaltation),encyclopedia necrotheurgia (exaltation),0,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Encyclopedia Necrotheurgia,encyclopedia necrotheurgia,0,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Encyclopedia Necrotheurgia,encyclopedia necrotheurgia,0,focus,Minion of Hate,minion of hate,
+hammackj,Enshrouded Veil,enshrouded veil,0,focus,Summoning Efficiency III,summoning efficiency iii,
+hammackj,Envenomed Runeblade,envenomed runeblade,0,proc,Froglok Poison,froglok poison,
+hammackj,Epic Weapon Ornamentation,epic weapon ornamentation,0,click,Choose Ornamentation,choose ornamentation,
+hammackj,Ervaj's Flute of Flight,ervaj's flute of flight,0,focus,Wind Resonance 12,wind resonance 12,
+hammackj,Evil Eye Lens,evil eye lens,0,charge,Glimpse,glimpse,Cast Time: Instant
+hammackj,Executioner's Axe,executioner's axe,0,proc,Haste,haste,(Req Level 30)
+hammackj,Expeditious Aid Benefit LS,expeditious aid benefit ls,0,focus,Enhancement Haste XVI,enhancement haste xvi,
+hammackj,Expeditious Aid Benefit SOR,expeditious aid benefit sor,0,focus,Enhancement Haste XVII,enhancement haste xvii,
+hammackj,Expeditious Aid Benefit ToL,expeditious aid benefit tol,0,focus,Enhancement Haste XV,enhancement haste xv,
+hammackj,Expeditious Aid Benefit ToV,expeditious aid benefit tov,0,focus,Enhancement Haste XIV,enhancement haste xiv,
+hammackj,Expeditious Aid II 1 Benefit,expeditious aid ii 1 benefit,0,focus,Enhancement Haste XI,enhancement haste xi,
+hammackj,Expeditious Aid II 2 Benefit,expeditious aid ii 2 benefit,0,focus,Enhancement Haste XII,enhancement haste xii,
+hammackj,Expeditious Aid II Benefit RoS,expeditious aid ii benefit ros,0,focus,Enhancement Haste XIII,enhancement haste xiii,
+hammackj,Eye of Innoruuk +2,eye of innoruuk,2,click,Chill Sight,chill sight,"(Can Equip), Cast Time: Instant"
+hammackj,Eye of Innoruuk +6,eye of innoruuk,6,click,Chill Sight,chill sight,"(Can Equip), Cast Time: Instant"
+hammackj,Eye of Innoruuk,eye of innoruuk,0,click,Chill Sight,chill sight,"(Can Equip), Cast Time: Instant"
+hammackj,Eye of Shadow,eye of shadow,0,consumable,Deadeye,deadeye,Cast Time: Instant
+hammackj,Eye of the Storm,eye of the storm,0,proc,Storm Strike,storm strike,
+hammackj,Fairy-Hide Mantle (Exaltation),fairy-hide mantle (exaltation),0,click,Guardian Spirit,guardian spirit,(Must Equip)
+hammackj,Fairy-Hide Mantle,fairy-hide mantle,0,click,Guardian Spirit,guardian spirit,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 600 seconds"
+hammackj,Fancy Velvet Mantle,fancy velvet mantle,0,focus,Extended Range III,extended range iii,
+hammackj,Fangol (Exaltation),fangol (exaltation),0,proc,Fangol's Breath,fangol's breath,(Req Level 50)
+hammackj,Fayguard Bladecatcher,fayguard bladecatcher,0,proc,Word of Pain,word of pain,
+hammackj,Fiery Avenger,fiery avenger,0,proc,Flame Shock,flame shock,(Req Level 45)
+hammackj,Fiery Avenger,fiery avenger,0,worn,Virtuous Bash,virtuous bash,
+hammackj,Fiery Defender,fiery defender,0,proc,Holy Shock,holy shock,
+hammackj,Fiery Defender,fiery defender,0,worn,Virtuous Bash,virtuous bash,
+hammackj,Fish Gill Extract,fish gill extract,0,consumable,Enduring Breath,enduring breath,
+hammackj,Fishbone Earring (Exaltation),fishbone earring (exaltation),0,worn,Enduring Breath,enduring breath,
+hammackj,Fishbone Earring,fishbone earring,0,worn,Enduring Breath,enduring breath,
+hammackj,Fleshripper (Exaltation),fleshripper (exaltation),0,proc,Word of Shadow,word of shadow,(Req Level 35)
+hammackj,Fleshripper +2,fleshripper,2,proc,Word of Shadow,word of shadow,(Req Level 35)
+hammackj,Fluxbladed Axe,fluxbladed axe,0,proc,Chaos Flux,chaos flux,(Req Level 46)
+hammackj,Frenzy of Conquest 1 Benefit,frenzy of conquest 1 benefit,0,focus,Improve All Damage I,improve all damage i,
+hammackj,Frenzy of Conquest 1 Benefit,frenzy of conquest 1 benefit,0,focus,Percussion Resonance 2,percussion resonance 2,
+hammackj,Frenzy of Conquest 10 Benefit,frenzy of conquest 10 benefit,0,focus,Improve All Damage X,improve all damage x,
+hammackj,Frenzy of Conquest 10 Benefit,frenzy of conquest 10 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 2 Benefit,frenzy of conquest 2 benefit,0,focus,Improve All Damage II,improve all damage ii,
+hammackj,Frenzy of Conquest 2 Benefit,frenzy of conquest 2 benefit,0,focus,Percussion Resonance 4,percussion resonance 4,
+hammackj,Frenzy of Conquest 3 Benefit,frenzy of conquest 3 benefit,0,focus,Improve All Damage III,improve all damage iii,
+hammackj,Frenzy of Conquest 3 Benefit,frenzy of conquest 3 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 4 Benefit,frenzy of conquest 4 benefit,0,focus,Improve All Damage IV,improve all damage iv,
+hammackj,Frenzy of Conquest 4 Benefit,frenzy of conquest 4 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 5 Benefit,frenzy of conquest 5 benefit,0,focus,Improve All Damage V,improve all damage v,
+hammackj,Frenzy of Conquest 5 Benefit,frenzy of conquest 5 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 6 Benefit,frenzy of conquest 6 benefit,0,focus,Improve All Damage VI,improve all damage vi,
+hammackj,Frenzy of Conquest 6 Benefit,frenzy of conquest 6 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 7 Benefit,frenzy of conquest 7 benefit,0,focus,Improve All Damage VII,improve all damage vii,
+hammackj,Frenzy of Conquest 7 Benefit,frenzy of conquest 7 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 8 Benefit,frenzy of conquest 8 benefit,0,focus,Improve All Damage VIII,improve all damage viii,
+hammackj,Frenzy of Conquest 8 Benefit,frenzy of conquest 8 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest 9 Benefit,frenzy of conquest 9 benefit,0,focus,Improve All Damage IX,improve all damage ix,
+hammackj,Frenzy of Conquest 9 Benefit,frenzy of conquest 9 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest Benefit LS,frenzy of conquest benefit ls,0,focus,Improve All Damage XVI,improve all damage xvi,
+hammackj,Frenzy of Conquest Benefit LS,frenzy of conquest benefit ls,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Frenzy of Conquest Benefit SOR,frenzy of conquest benefit sor,0,focus,Improve All Damage XVII,improve all damage xvii,
+hammackj,Frenzy of Conquest Benefit SOR,frenzy of conquest benefit sor,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Frenzy of Conquest Benefit ToL,frenzy of conquest benefit tol,0,focus,Improve All Damage XV,improve all damage xv,
+hammackj,Frenzy of Conquest Benefit ToL,frenzy of conquest benefit tol,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Frenzy of Conquest Benefit ToV,frenzy of conquest benefit tov,0,focus,Improve All Damage XIV,improve all damage xiv,
+hammackj,Frenzy of Conquest Benefit ToV,frenzy of conquest benefit tov,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Frenzy of Conquest II 1 Benefit,frenzy of conquest ii 1 benefit,0,focus,Improve All Damage XI,improve all damage xi,
+hammackj,Frenzy of Conquest II 1 Benefit,frenzy of conquest ii 1 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest II 2 Benefit,frenzy of conquest ii 2 benefit,0,focus,Improve All Damage XII,improve all damage xii,
+hammackj,Frenzy of Conquest II 2 Benefit,frenzy of conquest ii 2 benefit,0,focus,Percussion Resonance 6,percussion resonance 6,
+hammackj,Frenzy of Conquest II Benefit RoS,frenzy of conquest ii benefit ros,0,focus,Improve All Damage XIII,improve all damage xiii,
+hammackj,Frenzy of Conquest II Benefit RoS,frenzy of conquest ii benefit ros,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Froglok Bonecaster's Robe,froglok bonecaster's robe,0,focus,Reanimation Haste III,reanimation haste iii,
+hammackj,Frothy Goblin Tonic,frothy goblin tonic,0,consumable,Aura of Marr,aura of marr,
+hammackj,Frozen Zweihander,frozen zweihander,0,proc,Frost Shock,frost shock,
+hammackj,Fungus Covered Great Staff,fungus covered great staff,0,click,Fungal Regrowth,fungal regrowth,
+hammackj,Fungus Spores,fungus spores,0,consumable,Fungus Spores,fungus spores,Cast Time: Instant
+hammackj,Gamblers Gambit,gamblers gambit,0,proc,Supernova,supernova,
+hammackj,Gate Potion,gate potion,0,consumable,Gate,gate,Cast Time: 10.0 seconds
+hammackj,Gatorscale Sleeves,gatorscale sleeves,0,focus,Enhancement Haste I,enhancement haste i,
+hammackj,Ghoulbane +1,ghoulbane,1,proc,Dismiss Undead,dismiss undead,(Req Level 20)
+hammackj,Gilded Cloth (Exaltation),gilded cloth (exaltation),0,focus,Spell Haste I,spell haste i,
+hammackj,Gilded Cloth,gilded cloth,0,focus,Spell Haste I,spell haste i,
+hammackj,Gladius (Exaltation),gladius (exaltation),0,proc,Laceration,laceration,(Req Level 15)
+hammackj,Glob of Gooey Goo,glob of gooey goo,0,charge,Immobilize,immobilize,
+hammackj,Gloves of Wrath,gloves of wrath,0,click,Lesser Shielding,lesser shielding,
+hammackj,Glowing Stone Band,glowing stone band,0,worn,Serpent Sight,serpent sight,
+hammackj,Gnoll Hide Lariat,gnoll hide lariat,0,proc,Stun,stun,(Req Level 25)
+hammackj,Gold Plated Koshigatana +1,gold plated koshigatana,1,proc,Dismiss Summoned,dismiss summoned,(Req Level 30)
+hammackj,Gold Plated Koshigatana +3,gold plated koshigatana,3,proc,Dismiss Summoned,dismiss summoned,(Req Level 30)
+hammackj,Gold Plated Koshigatana,gold plated koshigatana,0,proc,Dismiss Summoned,dismiss summoned,
+hammackj,Golden Efreeti Boots (Exaltation),golden efreeti boots (exaltation),0,focus,Enhancement Haste II,enhancement haste ii,
+hammackj,Golden Efreeti Boots,golden efreeti boots,0,focus,Enhancement Haste II,enhancement haste ii,
+hammackj,Golem Metal Wand (Exaltation),golem metal wand (exaltation),0,click,Pillage Enchantment,pillage enchantment,"(Must Equip), Cast Time: 4.0 seconds, Cooldown: 240 seconds"
+hammackj,Golem Metal Wand +1,golem metal wand,1,click,Pillage Enchantment,pillage enchantment,"(Must Equip), Cast Time: 4.0 seconds, Cooldown: 240 seconds"
+hammackj,Golem Metal Wand +2,golem metal wand,2,click,Pillage Enchantment,pillage enchantment,"(Must Equip), Cast Time: 4.0 seconds, Cooldown: 240 seconds"
+hammackj,Golem Metal Wand +4,golem metal wand,4,click,Pillage Enchantment,pillage enchantment,"(Must Equip), Cast Time: 4.0 seconds, Cooldown: 240 seconds"
+hammackj,Golem Metal Wand,golem metal wand,0,click,Pillage Enchantment,pillage enchantment,
+hammackj,Gorgon Head Staff,gorgon head staff,0,proc,Tishan's Clash,tishan's clash,(Req Level 50)
+hammackj,Gossamer Robe,gossamer robe,0,focus,Summoning Efficiency I,summoning efficiency i,
+hammackj,Green Silken Drape (Exaltation),green silken drape (exaltation),0,focus,Affliction Haste II,affliction haste ii,
+hammackj,Green Silken Drape +1,green silken drape,1,focus,Affliction Haste II,affliction haste ii,
+hammackj,Green Silken Drape,green silken drape,0,focus,Affliction Haste II,affliction haste ii,
+hammackj,Griffon Wing Spaulders,griffon wing spaulders,0,click,Levitate,levitate,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Guardians Mace,guardians mace,0,proc,Guard,guard,
+hammackj,Guise of the Deceived,guise of the deceived,0,effect,Pet Illusion: Dark Elf,pet illusion: dark elf,(Casting Time: 6.0)
+hammackj,Guise of the Deceiver (Exaltation),guise of the deceiver (exaltation),0,click,Illusion: Dark Elf,illusion: dark elf,Cast Time: 6.0 seconds
+hammackj,Guise of the Deceiver +5,guise of the deceiver,5,click,Illusion: Dark Elf,illusion: dark elf,Cast Time: 6.0 seconds
+hammackj,Guise of the Deceiver,guise of the deceiver,0,click,Illusion: Dark Elf,illusion: dark elf,Cast Time: 6.0 seconds
+hammackj,Hand Drum,hand drum,0,focus,Percussion Resonance 8,percussion resonance 8,
+hammackj,Hand of the Reaper,hand of the reaper,0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Hand of the Reaper,hand of the reaper,0,worn,Ultravision,ultravision,
+hammackj,Harvest Crystal,harvest crystal,0,charge,Summon Food,summon food,
+hammackj,Helot Skull Helm,helot skull helm,0,worn,Serpent Sight,serpent sight,
+hammackj,Hierophant`s Crook (Exaltation),hierophant's crook (exaltation),0,proc,Earthquake,earthquake,(Req Level 30)
+hammackj,Hierophant`s Crook +1,hierophant's crook,1,proc,Earthquake,earthquake,(Req Level 30)
+hammackj,Hierophant`s Crook +3,hierophant's crook,3,proc,Earthquake,earthquake,(Req Level 30)
+hammackj,Hierophant`s Crook,hierophant's crook,0,proc,Earthquake,earthquake,(Req Level 30)
+hammackj,Howling Cutlass,howling cutlass,0,proc,Shrieking Howl,shrieking howl,
+hammackj,Idol of the Thorned,idol of the thorned,0,click,Shield of Thistles,shield of thistles,
+hammackj,Idol of the Underking (Exaltation),idol of the underking (exaltation),0,focus,Improved Healing III,improved healing iii,
+hammackj,Idol of the Underking,idol of the underking,0,focus,Improved Healing III,improved healing iii,
+hammackj,Iksar Berserker Club,iksar berserker club,0,proc,Fleeting Fury,fleeting fury,
+hammackj,Iksar Hide Mask,iksar hide mask,0,click,Illusion: Iksar,illusion: iksar,
+hammackj,Impskin Gloves,impskin gloves,0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Innoruuk's Curse,innoruuk's curse,0,proc,Soul Consumption,soul consumption,
+hammackj,Innoruuk's Curse,innoruuk's curse,0,worn,Two-Handed Bash,two-handed bash,
+hammackj,Iron Bound Tome,iron bound tome,0,proc,Cancel Magic,cancel magic,
+hammackj,Ivandyr's Hoop,ivandyr's hoop,0,charge,Spirit Tap,spirit tap,"Cast Time: 0.3 seconds, Cooldown: 1 seconds, Cooldown Group: 3"
+hammackj,Ivory Bracelet,ivory bracelet,0,focus,Reanimation Haste I,reanimation haste i,
+hammackj,Jagged Blade of War,jagged blade of war,0,proc,Rage of Zek,rage of zek,
+hammackj,Jaundiced Bone Boots,jaundiced bone boots,0,click,Nimble,nimble,
+hammackj,Jaundiced Bone Bracer,jaundiced bone bracer,0,click,Winter's Roar,winter's roar,
+hammackj,Jaundiced Bone Breastplate,jaundiced bone breastplate,0,click,Bramblecoat,bramblecoat,
+hammackj,Jaundiced Bone Gauntlets,jaundiced bone gauntlets,0,click,Deftness,deftness,
+hammackj,Jaundiced Bone Greaves,jaundiced bone greaves,0,click,Health,health,
+hammackj,Jaundiced Bone Helm,jaundiced bone helm,0,click,Glamour,glamour,
+hammackj,Jaundiced Bone Vambraces,jaundiced bone vambraces,0,click,Furious Strength,furious strength,
+hammackj,Journeyman's Boots (Exaltation),journeyman's boots (exaltation),0,click,Journeyman Boots,journeyman boots,Cast Time: Instant
+hammackj,Journeyman's Boots +2,journeyman's boots,2,click,Journeyman Boots,journeyman boots,Cast Time: Instant
+hammackj,Journeyman's Boots,journeyman's boots,0,click,Journeyman Boots,journeyman boots,
+hammackj,Journeyman's Walking Stick,journeyman's walking stick,0,proc,Tashani,tashani,
+hammackj,Juggler's Grace II 1 Benefit,juggler's grace ii 1 benefit,0,worn,Dexterity Increase XI,dexterity increase xi,
+hammackj,Juggler's Grace II 2 Benefit,juggler's grace ii 2 benefit,0,worn,Dexterity Increase XII,dexterity increase xii,
+hammackj,Juggler's Grace II Benefit RoS,juggler's grace ii benefit ros,0,worn,Dexterity Increase XIII,dexterity increase xiii,
+hammackj,Kelin`s Seven Stringed Lute (Exaltation),kelin's seven stringed lute (exaltation),0,focus,String Resonance 14,string resonance 14,
+hammackj,Kelin`s Seven Stringed Lute +1,kelin's seven stringed lute,1,focus,String Resonance 14,string resonance 14,
+hammackj,Kelin`s Seven Stringed Lute,kelin's seven stringed lute,0,focus,String Resonance 14,string resonance 14,
+hammackj,Kerasian Axe of Ire,kerasian axe of ire,0,worn,Rage of Keras,rage of keras,
+hammackj,Khyldorn the Blood Drinker (Exaltation),khyldorn the blood drinker (exaltation),0,proc,Siphon,siphon,(Req Level 50)
+hammackj,Khyldorn the Blood Drinker,khyldorn the blood drinker,0,proc,Siphon,siphon,(Req Level 50)
+hammackj,Kilva's Skin of Flame,kilva's skin of flame,0,consumable,Kilva's Skin of Flame,kilva's skin of flame,Cast Time: 10.0 seconds
+hammackj,Kithar's Disease Treatment,kithar's disease treatment,0,consumable,Counteract Disease,counteract disease,Cast Time: 2.0 seconds
+hammackj,Kobold-Hide Boots (Exaltation),kobold-hide boots (exaltation),0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Kobold-Hide Boots,kobold-hide boots,0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Larrikan's Mask,larrikan's mask,0,charge,Superior Camouflage,superior camouflage,
+hammackj,Leggings of Wrath,leggings of wrath,0,worn,Simmering Rage,simmering rage,
+hammackj,Lizard Blood Potion,lizard blood potion,0,consumable,Cazic Temple Gate,cazic temple gate,
+hammackj,Lockjaw Hide Vest,lockjaw hide vest,0,focus,Extended Enhancement I,extended enhancement i,
+hammackj,Lost Staff of the Scorned,lost staff of the scorned,0,click,Nektulos Portal,nektulos portal,
+hammackj,Luminescent Staff,luminescent staff,0,click,Lightning Strike,lightning strike,
+hammackj,Lute (Exaltation),lute (exaltation),0,focus,String Resonance 10,string resonance 10,
+hammackj,Lute of the Gypsy Princess,lute of the gypsy princess,0,focus,String Resonance 11,string resonance 11,
+hammackj,Lycanthropic Staff,lycanthropic staff,0,click,Form of the Great Wolf,form of the great wolf,
+hammackj,Lyssa`s Darkwood Piccolo (Exaltation),lyssa's darkwood piccolo (exaltation),0,focus,Wind Resonance 14,wind resonance 14,
+hammackj,Lyssa`s Darkwood Piccolo,lyssa's darkwood piccolo,0,focus,Wind Resonance 14,wind resonance 14,
+hammackj,Mana Robe,mana robe,0,click,Mana Conversion,mana conversion,
+hammackj,Mane Attraction (Exaltation),mane attraction (exaltation),0,focus,Mana Preservation II,mana preservation ii,
+hammackj,Mane Attraction +1,mane attraction,1,focus,Mana Preservation II,mana preservation ii,
+hammackj,Mantle of the Songweaver +1,mantle of the songweaver,1,click,Fury,fury,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Mantle of the Songweaver,mantle of the songweaver,0,click,Fury,fury,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Mask of Efficiency,mask of efficiency,0,focus,Mana Preservation II,mana preservation ii,
+hammackj,Mask of Efficiency,mask of efficiency,0,focus,Spell Haste II,spell haste ii,
+hammackj,Mask of Empowerment,mask of empowerment,0,click,Burnout III,burnout iii,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Mask of Obtenebration,mask of obtenebration,0,click,Illusion: Erudite,illusion: erudite,
+hammackj,McVaxius` Horn of War (Exaltation),mcvaxius' horn of war (exaltation),0,focus,Brass Resonance 14,brass resonance 14,
+hammackj,McVaxius` Horn of War +4,mcvaxius' horn of war,4,focus,Brass Resonance 14,brass resonance 14,
+hammackj,McVaxius` Horn of War,mcvaxius' horn of war,0,focus,Brass Resonance 14,brass resonance 14,
+hammackj,Meditative Blanket,meditative blanket,0,focus,Improved Healing II,improved healing ii,
+hammackj,Mempo of Likato (Exaltation),mempo of likato (exaltation),0,worn,Ultravision,ultravision,
+hammackj,Mempo of Likato +2,mempo of likato,2,worn,Ultravision,ultravision,
+hammackj,Mempo of Likato +3,mempo of likato,3,worn,Ultravision,ultravision,
+hammackj,Mempo of Likato,mempo of likato,0,worn,Ultravision,ultravision,
+hammackj,Minotaur Horn,minotaur horn,0,focus,Wind Resonance 10,wind resonance 10,
+hammackj,Mistmoore Battle Drums,mistmoore battle drums,0,focus,Percussion Resonance 11,percussion resonance 11,
+hammackj,Mistmoore Heirloom Ring (Exaltation),mistmoore heirloom ring (exaltation),0,worn,Heritage of Mistmoore,heritage of mistmoore,
+hammackj,Mistmoore Heirloom Ring,mistmoore heirloom ring,0,worn,Heritage of Mistmoore,heritage of mistmoore,
+hammackj,Mithril-Runed Tunic (Exaltation),mithril-runed tunic (exaltation),0,focus,Spell Haste II,spell haste ii,
+hammackj,Mithril-Runed Tunic,mithril-runed tunic,0,focus,Spell Haste II,spell haste ii,
+hammackj,Moonstone Ring (Exaltation),moonstone ring (exaltation),0,focus,Extended Range II,extended range ii,
+hammackj,Moonstone Ring +1,moonstone ring,1,focus,Extended Range II,extended range ii,
+hammackj,Moonstone Ring,moonstone ring,0,focus,Extended Range II,extended range ii,
+hammackj,Mrylokar's Boots,mrylokar's boots,0,click,Fade,fade,
+hammackj,Mrylokar's Bracer,mrylokar's bracer,0,click,Summon Throwing Dagger,summon throwing dagger,
+hammackj,Mrylokar's Breastplate,mrylokar's breastplate,0,click,Invigorate,invigorate,
+hammackj,Mrylokar's Gauntlets,mrylokar's gauntlets,0,click,Cancel Magic,cancel magic,
+hammackj,Mrylokar's Greaves,mrylokar's greaves,0,click,Serpent Sight,serpent sight,
+hammackj,Mrylokar's Helm,mrylokar's helm,0,click,Ultravision,ultravision,
+hammackj,Mrylokar's Vambraces,mrylokar's vambraces,0,click,Strength of Earth,strength of earth,
+hammackj,Murky Vial,murky vial,0,charge,Blinding Step,blinding step,
+hammackj,Necklace of Refuge,necklace of refuge,0,focus,Extended Enhancement III,extended enhancement iii,
+hammackj,Necklace of Resolution,necklace of resolution,0,click,Promised Renewal,promised renewal,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 300 seconds"
+hammackj,Necklace of Whispering Winds,necklace of whispering winds,0,click,Cajoling Whispers,cajoling whispers,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Nightmare Hide +1,nightmare hide,1,charge,Restore Sight,restore sight,Cast Time: Instant
+hammackj,Nightmare Hide +2,nightmare hide,2,charge,Restore Sight,restore sight,Cast Time: Instant
+hammackj,Nightshade Wreath,nightshade wreath,0,focus,Reanimation Haste I,reanimation haste i,
+hammackj,Obulus Death Shroud,obulus death shroud,0,focus,Mana Preservation III,mana preservation iii,
+hammackj,Orb of Tishan,orb of tishan,0,proc,Tashania,tashania,(Req Level 40)
+hammackj,Orchid Bloom Katana,orchid bloom katana,0,proc,Spirit of Wolf,spirit of wolf,
+hammackj,Painbringer (Exaltation),painbringer (exaltation),0,proc,Word of Pain,word of pain,(Req Level 35)
+hammackj,Painbringer +1,painbringer,1,proc,Word of Pain,word of pain,(Req Level 35)
+hammackj,Pale Green Potion,pale green potion,0,consumable,Envenomed Heal,envenomed heal,
+hammackj,Pauldrons of the Blue Sky (Exaltation),pauldrons of the blue sky (exaltation),0,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pauldrons of the Blue Sky +1,pauldrons of the blue sky,1,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pauldrons of the Blue Sky +2,pauldrons of the blue sky,2,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pauldrons of the Blue Sky +3,pauldrons of the blue sky,3,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pauldrons of the Blue Sky +4,pauldrons of the blue sky,4,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pauldrons of the Blue Sky,pauldrons of the blue sky,0,click,Spirit of Cheetah,spirit of cheetah,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Pawbuster Bandana,pawbuster bandana,0,click,Augmentation,augmentation,
+hammackj,Pearlescent Mask,pearlescent mask,0,worn,Serpent Sight,serpent sight,
+hammackj,Persistent Boon Benefit LS,persistent boon benefit ls,0,focus,Extended Enhancement XVI,extended enhancement xvi,
+hammackj,Persistent Boon Benefit SOR,persistent boon benefit sor,0,focus,Extended Enhancement XVII,extended enhancement xvii,
+hammackj,Persistent Boon Benefit ToL,persistent boon benefit tol,0,focus,Extended Enhancement XV,extended enhancement xv,
+hammackj,Persistent Boon Benefit ToV,persistent boon benefit tov,0,focus,Extended Enhancement XIV,extended enhancement xiv,
+hammackj,Persistent Boon II 1 Benefit,persistent boon ii 1 benefit,0,focus,Extended Enhancement XI,extended enhancement xi,
+hammackj,Persistent Boon II 2 Benefit,persistent boon ii 2 benefit,0,focus,Extended Enhancement XII,extended enhancement xii,
+hammackj,Persistent Boon II Benefit RoS,persistent boon ii benefit ros,0,focus,Extended Enhancement XIII,extended enhancement xiii,
+hammackj,Petamorph Wand: Gelatinous Cube,petamorph wand: gelatinous cube,0,click,Summon Familiar: Gelatinous Cube,summon familiar: gelatinous cube,
+hammackj,Petamorph Wand: Murderbee,petamorph wand: murderbee,0,click,Summon Familiar: Murderbee,summon familiar: murderbee,
+hammackj,Petamorph Wand: Spectre,petamorph wand: spectre,0,click,Summon Familiar: Spectre,summon familiar: spectre,
+hammackj,Petamorph Wand: Undead Froglok,petamorph wand: undead froglok,0,click,Summon Familiar: Undead Froglok,summon familiar: undead froglok,
+hammackj,Petamorph Wand: Werewolf,petamorph wand: werewolf,0,click,Summon Familiar: Werewolf,summon familiar: werewolf,
+hammackj,Platinum Armband (Exaltation),platinum armband (exaltation),0,focus,Mana Preservation I,mana preservation i,
+hammackj,Platinum Armband,platinum armband,0,focus,Mana Preservation I,mana preservation i,
+hammackj,Platinum Skull Ring (Exaltation),platinum skull ring (exaltation),0,focus,Reanimation Efficiency II,reanimation efficiency ii,
+hammackj,Platinum Skull Ring +4,platinum skull ring,4,focus,Reanimation Efficiency II,reanimation efficiency ii,
+hammackj,Platinum Tiara (Exaltation),platinum tiara (exaltation),0,focus,Enhancement Haste II,enhancement haste ii,
+hammackj,Platinum Tiara,platinum tiara,0,focus,Enhancement Haste II,enhancement haste ii,
+hammackj,Poison Wind Censer,poison wind censer,0,proc,Gale of Poison,gale of poison,
+hammackj,Polished Bone Bracelet (Exaltation),polished bone bracelet (exaltation),0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Polished Bone Bracelet +4,polished bone bracelet,4,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Polished Bone Bracelet,polished bone bracelet,0,focus,Affliction Efficiency I,affliction efficiency i,
+hammackj,Polished Bone Hoop (Exaltation),polished bone hoop (exaltation),0,focus,Mana Preservation I,mana preservation i,
+hammackj,Polished Bone Hoop +4,polished bone hoop,4,focus,Mana Preservation I,mana preservation i,
+hammackj,Polished Bone Hoop,polished bone hoop,0,focus,Mana Preservation I,mana preservation i,
+hammackj,Polished Mithril Mask (Exaltation),polished mithril mask (exaltation),0,focus,Improved Damage II,improved damage ii,
+hammackj,Polished Mithril Mask +2,polished mithril mask,2,focus,Improved Damage II,improved damage ii,
+hammackj,Polished Mithril Mask +3,polished mithril mask,3,focus,Improved Damage II,improved damage ii,
+hammackj,Polished Mithril Mask +4,polished mithril mask,4,focus,Improved Damage II,improved damage ii,
+hammackj,Polished Mithril Mask,polished mithril mask,0,focus,Improved Damage II,improved damage ii,
+hammackj,Potion of Accuracy,potion of accuracy,0,consumable,Accuracy,accuracy,Cast Time: 4.0 seconds
+hammackj,Potion of Amnesia,potion of amnesia,0,consumable,Change Name,change name,Cast Time: Instant
+hammackj,Potion of Lesser Cohesion,potion of lesser cohesion,0,consumable,Cohesion,cohesion,Cast Time: 4.0 seconds
+hammackj,Potion of Lesser Stability,potion of lesser stability,0,consumable,Stability,stability,Cast Time: 4.0 seconds
+hammackj,Potion of Light Healing,potion of light healing,0,consumable,Light Healing,light healing,
+hammackj,Potion of the Bone Field,potion of the bone field,0,consumable,Field of Bone Port,field of bone port,
+hammackj,Potion of the Frost,potion of the frost,0,consumable,Frost Port,frost port,Cast Time: 30.0 seconds
+hammackj,Potion of the Swamp,potion of the swamp,0,consumable,Swamp Port,swamp port,Cast Time: 30.0 seconds
+hammackj,Pouch of Ghoul Ash,pouch of ghoul ash,0,consumable,See Invisible,see invisible,Cast Time: Instant
+hammackj,Power of Alacrity Benefit LS,power of alacrity benefit ls,0,focus,Spell Alacrity XVI,spell alacrity xvi,
+hammackj,Power of Alacrity Benefit SOR,power of alacrity benefit sor,0,focus,Spell Alacrity XVII,spell alacrity xvii,
+hammackj,Power of Alacrity Benefit ToL,power of alacrity benefit tol,0,focus,Spell Alacrity XV,spell alacrity xv,
+hammackj,Power of Alacrity Benefit ToV,power of alacrity benefit tov,0,focus,Spell Alacrity XIV,spell alacrity xiv,
+hammackj,Power of Alacrity II 1 Benefit,power of alacrity ii 1 benefit,0,focus,Spell Alacrity XI,spell alacrity xi,
+hammackj,Power of Alacrity II 2 Benefit,power of alacrity ii 2 benefit,0,focus,Spell Alacrity XII,spell alacrity xii,
+hammackj,Power of Alacrity II Benefit RoS,power of alacrity ii benefit ros,0,focus,Spell Alacrity XIII,spell alacrity xiii,
+hammackj,Power of Conservation Benefit LS,power of conservation benefit ls,0,focus,Mana Preservation XVI,mana preservation xvi,
+hammackj,Power of Conservation Benefit SOR,power of conservation benefit sor,0,focus,Mana Preservation XVII,mana preservation xvii,
+hammackj,Power of Conservation Benefit ToL,power of conservation benefit tol,0,focus,Mana Preservation XV,mana preservation xv,
+hammackj,Power of Conservation Benefit ToV,power of conservation benefit tov,0,focus,Mana Preservation XIV,mana preservation xiv,
+hammackj,Power of Conservation II 1 Benefit,power of conservation ii 1 benefit,0,focus,Mana Preservation XI,mana preservation xi,
+hammackj,Power of Conservation II 2 Benefit,power of conservation ii 2 benefit,0,focus,Mana Preservation XII,mana preservation xii,
+hammackj,Power of Conservation II Benefit RoS,power of conservation ii benefit ros,0,focus,Mana Preservation XIII,mana preservation xiii,
+hammackj,Power of Recovery Benefit LS,power of recovery benefit ls,0,focus,Improved Healing XVI,improved healing xvi,
+hammackj,Power of Recovery Benefit SOR,power of recovery benefit sor,0,focus,Improved Healing XVII,improved healing xvii,
+hammackj,Power of Recovery Benefit ToL,power of recovery benefit tol,0,focus,Improved Healing XV,improved healing xv,
+hammackj,Power of Recovery Benefit ToV,power of recovery benefit tov,0,focus,Improved Healing XIV,improved healing xiv,
+hammackj,Power of Recovery II 1 Benefit,power of recovery ii 1 benefit,0,focus,Improved Healing XI,improved healing xi,
+hammackj,Power of Recovery II 2 Benefit,power of recovery ii 2 benefit,0,focus,Improved Healing XII,improved healing xii,
+hammackj,Power of Recovery II Benefit RoS,power of recovery ii benefit ros,0,focus,Improved Healing XIII,improved healing xiii,
+hammackj,Power of Sight Benefit LS,power of sight benefit ls,0,focus,Extended Reach XVI,extended reach xvi,
+hammackj,Power of Sight Benefit SOR,power of sight benefit sor,0,focus,Extended Reach XVII,extended reach xvii,
+hammackj,Power of Sight Benefit ToL,power of sight benefit tol,0,focus,Extended Reach XV,extended reach xv,
+hammackj,Power of Sight Benefit ToV,power of sight benefit tov,0,focus,Extended Reach XIV,extended reach xiv,
+hammackj,Power of Sight II 1 Benefit,power of sight ii 1 benefit,0,focus,Extended Reach XI,extended reach xi,
+hammackj,Power of Sight II 2 Benefit,power of sight ii 2 benefit,0,focus,Extended Reach XII,extended reach xii,
+hammackj,Power of Sight II Benefit RoS,power of sight ii benefit ros,0,focus,Extended Reach XIII,extended reach xiii,
+hammackj,Power of Suffering Benefit LS,power of suffering benefit ls,0,focus,Burning Affliction XVI,burning affliction xvi,
+hammackj,Power of Suffering Benefit SOR,power of suffering benefit sor,0,focus,Burning Affliction XVII,burning affliction xvii,
+hammackj,Power of Suffering Benefit ToL,power of suffering benefit tol,0,focus,Burning Affliction XV,burning affliction xv,
+hammackj,Power of Suffering Benefit ToV,power of suffering benefit tov,0,focus,Burning Affliction XIV,burning affliction xiv,
+hammackj,Power of Suffering II 1 Benefit,power of suffering ii 1 benefit,0,focus,Burning Affliction XI,burning affliction xi,
+hammackj,Power of Suffering II 2 Benefit,power of suffering ii 2 benefit,0,focus,Burning Affliction XII,burning affliction xii,
+hammackj,Power of Suffering II Benefit RoS,power of suffering ii benefit ros,0,focus,Burning Affliction XIII,burning affliction xiii,
+hammackj,Power of Will Benefit LS,power of will benefit ls,0,focus,Improved Damage XVI,improved damage xvi,
+hammackj,Power of Will Benefit SOR,power of will benefit sor,0,focus,Improved Damage XVII,improved damage xvii,
+hammackj,Power of Will Benefit ToL,power of will benefit tol,0,focus,Improved Damage XV,improved damage xv,
+hammackj,Power of Will Benefit ToV,power of will benefit tov,0,focus,Improved Damage XIV,improved damage xiv,
+hammackj,Power of Will II 1 Benefit,power of will ii 1 benefit,0,focus,Improved Damage XI,improved damage xi,
+hammackj,Power of Will II 2 Benefit,power of will ii 2 benefit,0,focus,Improved Damage XII,improved damage xii,
+hammackj,Power of Will II Benefit RoS,power of will ii benefit ros,0,focus,Improved Damage XIII,improved damage xiii,
+hammackj,Prayers of Life,prayers of life,0,charge,Word of Healing,word of healing,Cast Time: Instant
+hammackj,Primary Class Unlock Token,primary class unlock token,0,click,Study Potential,study potential,"Cast Time: 2.0 seconds, Cooldown: 30 seconds"
+hammackj,Pugius +4,pugius,4,proc,Rising Dexterity,rising dexterity,(Req Level 15)
+hammackj,Puppet Strings,puppet strings,0,charge,Allure,allure,Cast Time: Instant
+hammackj,Race Unlock Token,race unlock token,0,click,Study Potential,study potential,"Cast Time: 2.0 seconds, Cooldown: 30 seconds"
+hammackj,Raiment of Thunder,raiment of thunder,0,click,Thunder Strike,thunder strike,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Rain Caller,rain caller,0,click,Firestrike,firestrike,"(Must Equip), Cast Time: Instant, Required Level: 40, Cooldown: 120 seconds"
+hammackj,Ravener Tail Whip,ravener tail whip,0,charge,Levitation,levitation,
+hammackj,Reaper of the Dead,reaper of the dead,0,click,Promised Renewal,promised renewal,"(Must Equip), Cast Time: 2.0 seconds, Required Level: 45, Cooldown: 1200 seconds"
+hammackj,Refugee Shroud (Exaltation),refugee shroud (exaltation),0,click,Shrink,shrink,"(Can Equip), Cast Time: 7.3 seconds, Required Level: 15"
+hammackj,Refugee Shroud +3,refugee shroud,3,click,Shrink,shrink,"(Can Equip), Cast Time: 7.3 seconds, Required Level: 15"
+hammackj,Refugee Shroud,refugee shroud,0,click,Shrink,shrink,
+hammackj,Ring of Stealthy Travel,ring of stealthy travel,0,click,Gather Shadows,gather shadows,
+hammackj,Ring of Unholy Conquest,ring of unholy conquest,0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Robe of Asphyxiation,robe of asphyxiation,0,click,Gasping Embrace,gasping embrace,
+hammackj,Robe of the Ishva,robe of the ishva,0,focus,Reanimation Efficiency III,reanimation efficiency iii,
+hammackj,Robe of the Kedge (Exaltation),robe of the kedge (exaltation),0,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Robe of the Kedge +2,robe of the kedge,2,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Robe of the Kedge,robe of the kedge,0,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Rod of Drones,rod of drones,0,charge,Drones of Doom,drones of doom,"(Can Equip), Cast Time: Instant, Charges: 5, Required Level: 35"
+hammackj,Rod of Health,rod of health,0,charge,Word of Health,word of health,"(Can Equip), Cast Time: Instant, Charges: 5, Required Level: 35"
+hammackj,Rod of Infinite Thought (Exaltation),rod of infinite thought (exaltation),0,click,Clarity,clarity,(Can Equip)
+hammackj,Rod of Infinite Thought,rod of infinite thought,0,click,Clarity,clarity,
+hammackj,Rod of Lamentation,rod of lamentation,0,proc,Force,force,
+hammackj,Rod of Malisement +4,rod of malisement,4,charge,Malaisement,malaisement,"(Can Equip), Cast Time: Instant, Charges: 7, Required Level: 35"
+hammackj,Rod of Malisement,rod of malisement,0,charge,Malaisement,malaisement,"(Can Equip), Cast Time: Instant, Charges: 7, Required Level: 35"
+hammackj,Rod of the Protecting Winds,rod of the protecting winds,0,click,Rune III,rune iii,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,Rokyls Channelling Crystal (Exaltation),rokyls channelling crystal (exaltation),0,focus,Extended Enhancement III,extended enhancement iii,
+hammackj,Rokyls Channelling Crystal +1,rokyls channelling crystal,1,focus,Extended Enhancement III,extended enhancement iii,
+hammackj,Rokyls Channelling Crystal,rokyls channelling crystal,0,focus,Extended Enhancement III,extended enhancement iii,
+hammackj,Runed Cowl,runed cowl,0,focus,Reanimation Efficiency II,reanimation efficiency ii,
+hammackj,Runed Mithril Bracer (Exaltation),runed mithril bracer (exaltation),0,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Runed Mithril Bracer +1,runed mithril bracer,1,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Runed Mithril Bracer +2,runed mithril bracer,2,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Runed Mithril Bracer,runed mithril bracer,0,focus,Reagent Conservation III,reagent conservation iii,
+hammackj,Sabertooth Short Bow,sabertooth short bow,0,proc,Knee Shot,knee shot,(Req Level 15)
+hammackj,Sage's Comprehension II 1 Benefit,sage's comprehension ii 1 benefit,0,worn,Intelligence Increase XI,intelligence increase xi,
+hammackj,Sage's Comprehension II 2 Benefit,sage's comprehension ii 2 benefit,0,worn,Intelligence Increase XII,intelligence increase xii,
+hammackj,Sage's Comprehension II Benefit RoS,sage's comprehension ii benefit ros,0,worn,Intelligence Increase XIII,intelligence increase xiii,
+hammackj,Sage's Requital II 1 Benefit,sage's requital ii 1 benefit,0,worn,Wisdom Increase XI,wisdom increase xi,
+hammackj,Sage's Requital II 2 Benefit,sage's requital ii 2 benefit,0,worn,Wisdom Increase XII,wisdom increase xii,
+hammackj,Sage's Requital II Benefit RoS,sage's requital ii benefit ros,0,worn,Wisdom Increase XIII,wisdom increase xiii,
+hammackj,Salvaged Golem Plating (Exaltation),salvaged golem plating (exaltation),0,worn,Golem Plating,golem plating,
+hammackj,Sandals of Alacrity,sandals of alacrity,0,click,Alacrity,alacrity,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 120 seconds"
+hammackj,Sarnak Channeler Staff,sarnak channeler staff,0,click,Summon Lava Diamond,summon lava diamond,
+hammackj,Sarnak Warhammer,sarnak warhammer,0,proc,Stun,stun,
+hammackj,Savant's Cap (Exaltation),savant's cap (exaltation),0,focus,Reagent Conservation II,reagent conservation ii,
+hammackj,Savant's Cap +4,savant's cap,4,focus,Reagent Conservation II,reagent conservation ii,
+hammackj,Savant's Cap,savant's cap,0,focus,Reagent Conservation II,reagent conservation ii,
+hammackj,Scalp of the Ghoul Lord,scalp of the ghoul lord,0,worn,Scalp of the Ghoul Lord,scalp of the ghoul lord,
+hammackj,Schemer's Guise,schemer's guise,0,click,Illusion: Half Dark Elf,illusion: half dark elf,
+hammackj,Scimitar of the Mistwalker (Exaltation),scimitar of the mistwalker (exaltation),0,proc,Mistwalker,mistwalker,(Req Level 50)
+hammackj,Scimitar of the Mistwalker,scimitar of the mistwalker,0,proc,Mistwalker,mistwalker,
+hammackj,Scope of Navigation,scope of navigation,0,click,True North,true north,
+hammackj,Scythe of the Shadowed Soul,scythe of the shadowed soul,0,worn,Shadowed Soul,shadowed soul,
+hammackj,Selo`s Drums of the March (Exaltation),selo's drums of the march (exaltation),0,focus,Percussion Resonance 14,percussion resonance 14,
+hammackj,Selo`s Drums of the March +3,selo's drums of the march,3,focus,Percussion Resonance 14,percussion resonance 14,
+hammackj,Selo`s Drums of the March +4,selo's drums of the march,4,focus,Percussion Resonance 14,percussion resonance 14,
+hammackj,Selo`s Drums of the March,selo's drums of the march,0,focus,Percussion Resonance 14,percussion resonance 14,
+hammackj,Serpentine Bracer (Exaltation),serpentine bracer (exaltation),0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Serpentine Bracer,serpentine bracer,0,focus,Burning Affliction II,burning affliction ii,
+hammackj,Serrated Bone Dirk +1,serrated bone dirk,1,proc,Engulfing Darkness,engulfing darkness,(Req Level 27)
+hammackj,Serrated Bone Dirk,serrated bone dirk,0,proc,Engulfing Darkness,engulfing darkness,(Req Level 27)
+hammackj,Shard of Golem Stone,shard of golem stone,0,consumable,Skin like Rock,skin like rock,
+hammackj,Sharkskin Drum (Exaltation),sharkskin drum (exaltation),0,focus,Percussion Resonance 12,percussion resonance 12,
+hammackj,Sharkskin Drum,sharkskin drum,0,focus,Percussion Resonance 12,percussion resonance 12,
+hammackj,Sharp Claws,sharp claws,0,proc,Laceration,laceration,(Req Level 15)
+hammackj,Shield of Prexus,shield of prexus,0,worn,Enduring Breath,enduring breath,
+hammackj,Shield of the Immaculate (Exaltation),shield of the immaculate (exaltation),0,click,Cure Disease,cure disease,"(Must Equip), Cast Time: Instant, Cooldown: 6 seconds"
+hammackj,Shield of the Immaculate,shield of the immaculate,0,click,Cure Disease,cure disease,"(Must Equip), Cast Time: Instant, Cooldown: 6 seconds"
+hammackj,Shield of the Stalwart Seas +1,shield of the stalwart seas,1,worn,Ultravision,ultravision,
+hammackj,Shield of the Stalwart Seas +2,shield of the stalwart seas,2,worn,Ultravision,ultravision,
+hammackj,Shield of the Stalwart Seas,shield of the stalwart seas,0,worn,Ultravision,ultravision,
+hammackj,Shimmering Orb +1,shimmering orb,1,focus,Summoning Haste I,summoning haste i,
+hammackj,Shimmering Ruby Stiletto (Exaltation),shimmering ruby stiletto (exaltation),0,proc,Ignite,ignite,
+hammackj,Shimmering Ruby Stiletto +3,shimmering ruby stiletto,3,proc,Ignite,ignite,
+hammackj,Shimmering Ruby Stiletto +4,shimmering ruby stiletto,4,proc,Ignite,ignite,
+hammackj,Shimmering Ruby Stiletto,shimmering ruby stiletto,0,proc,Ignite,ignite,
+hammackj,Shining Metallic Robes (Exaltation),shining metallic robes (exaltation),0,focus,Spell Haste II,spell haste ii,
+hammackj,Shining Metallic Robes +1,shining metallic robes,1,focus,Spell Haste II,spell haste ii,
+hammackj,Shining Metallic Robes +2,shining metallic robes,2,focus,Spell Haste II,spell haste ii,
+hammackj,Shining Metallic Robes,shining metallic robes,0,focus,Spell Haste II,spell haste ii,
+hammackj,Shiny Robe of the Underfoot (Exaltation),shiny robe of the underfoot (exaltation),0,focus,Spell Haste II,spell haste ii,
+hammackj,Shiny Robe of the Underfoot +5,shiny robe of the underfoot,5,focus,Spell Haste II,spell haste ii,
+hammackj,Shissar Focus Staff,shissar focus staff,0,click,Alluring Whispers,alluring whispers,
+hammackj,Shiverback-Hide Gloves,shiverback-hide gloves,0,worn,Serpent Sight,serpent sight,
+hammackj,Short Sword of the Ykesha +2,short sword of the ykesha,2,proc,Ykesha,ykesha,(Req Level 37)
+hammackj,Short Sword of the Ykesha,short sword of the ykesha,0,proc,Ykesha,ykesha,(Req Level 37)
+hammackj,Shrieking Ahlspiess,shrieking ahlspiess,0,proc,Yaulp II,yaulp ii,(Req Level 45)
+hammackj,Shroud of Veeshan,shroud of veeshan,0,focus,Improved Healing III,improved healing iii,
+hammackj,Shroud of the Sky,shroud of the sky,0,click,Raging Strength,raging strength,"(Must Equip), Cast Time: 3.5 seconds, Required Level: 46, Cooldown: 120 seconds"
+hammackj,Sigil of the Calendar,sigil of the calendar,0,charge,Color Skew,color skew,
+hammackj,Silken Whip of Ensnaring,silken whip of ensnaring,0,proc,Snare,snare,
+hammackj,Singing Steel Boots,singing steel boots,0,click,Agilmente's Aria of Eagles,agilmente's aria of eagles,
+hammackj,Singing Steel Bracer,singing steel bracer,0,click,Shield of Flame,shield of flame,
+hammackj,Singing Steel Breastplate,singing steel breastplate,0,click,Invigorate,invigorate,
+hammackj,Singing Steel Gauntlets,singing steel gauntlets,0,worn,Enduring Breath,enduring breath,
+hammackj,Singing Steel Greaves,singing steel greaves,0,click,Angstlich's Appalling Screech,angstlich's appalling screech,
+hammackj,Singing Steel Helm,singing steel helm,0,click,Eye of Zomm,eye of zomm,
+hammackj,Singing Steel Vambraces,singing steel vambraces,0,click,Serpent Sight,serpent sight,
+hammackj,Siren Scale Robe,siren scale robe,0,focus,Affliction Haste III,affliction haste iii,
+hammackj,Skull-Engraved Coin,skull-engraved coin,0,charge,Chloroplast,chloroplast,
+hammackj,Sleeves of Wrath,sleeves of wrath,0,click,Endure Cold,endure cold,
+hammackj,Slowstone Amber,slowstone amber,0,charge,Shiftless Deeds,shiftless deeds,"(Can Equip), Cast Time: Instant, Charges: 3, Required Level: 45"
+hammackj,Smoldering Cudgel,smoldering cudgel,0,proc,Blaze,blaze,
+hammackj,Smoldering Robe +1,smoldering robe,1,focus,Minor Improved Damage I,minor improved damage i,
+hammackj,Smoldering Robe,smoldering robe,0,focus,Minor Improved Damage I,minor improved damage i,
+hammackj,Solidate Mithril Ring,solidate mithril ring,0,click,Steelskin,steelskin,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 180 seconds"
+hammackj,"Soul Leech, Dark Sword of Blood (Exaltation)","soul leech, dark sword of blood (exaltation)",0,proc,Soul Leech,soul leech,(Req Level 45)
+hammackj,"Soul Leech, Dark Sword of Blood +1","soul leech, dark sword of blood",1,proc,Soul Leech,soul leech,(Req Level 45)
+hammackj,"Soul Leech, Dark Sword of Blood","soul leech, dark sword of blood",0,proc,Soul Leech,soul leech,(Req Level 45)
+hammackj,Spear of Harmony,spear of harmony,0,proc,Chant of Battle,chant of battle,(Req Level 45)
+hammackj,Sphinx Heart Amulet,sphinx heart amulet,0,worn,Ultravision,ultravision,
+hammackj,Sphinxian Circlet,sphinxian circlet,0,charge,Haste,haste,Cast Time: Instant
+hammackj,Spiky Splintmail (Exaltation),spiky splintmail (exaltation),0,click,Bramblecoat,bramblecoat,"(Can Equip), Cast Time: 2.5 seconds, Required Level: 5"
+hammackj,Spiky Splintmail +4,spiky splintmail,4,click,Bramblecoat,bramblecoat,"(Can Equip), Cast Time: 2.5 seconds, Required Level: 5"
+hammackj,Spiky Splintmail,spiky splintmail,0,click,Bramblecoat,bramblecoat,
+hammackj,Spirit Render,spirit render,0,proc,Sha's Lethargy,sha's lethargy,(Req Level 46)
+hammackj,Spiritual Alacrity 1 Benefit,spiritual alacrity 1 benefit,0,focus,Spell Haste I,spell haste i,
+hammackj,Spiritual Alacrity 10 Benefit,spiritual alacrity 10 benefit,0,focus,Spell Alacrity XI,spell alacrity xi,
+hammackj,Spiritual Alacrity 10 Benefit,spiritual alacrity 10 benefit,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity 2 Benefit,spiritual alacrity 2 benefit,0,focus,Spell Haste II,spell haste ii,
+hammackj,Spiritual Alacrity 3 Benefit,spiritual alacrity 3 benefit,0,focus,Spell Haste III,spell haste iii,
+hammackj,Spiritual Alacrity 3 Benefit,spiritual alacrity 3 benefit,0,worn,Double Attack Tribute I,double attack tribute i,
+hammackj,Spiritual Alacrity 4 Benefit,spiritual alacrity 4 benefit,0,focus,Spell Haste IV,spell haste iv,
+hammackj,Spiritual Alacrity 4 Benefit,spiritual alacrity 4 benefit,0,worn,Double Attack Tribute II,double attack tribute ii,
+hammackj,Spiritual Alacrity 5 Benefit,spiritual alacrity 5 benefit,0,focus,Spell Haste V,spell haste v,
+hammackj,Spiritual Alacrity 5 Benefit,spiritual alacrity 5 benefit,0,worn,Double Attack Tribute III,double attack tribute iii,
+hammackj,Spiritual Alacrity 6 Benefit,spiritual alacrity 6 benefit,0,focus,Spell Alacrity VII,spell alacrity vii,
+hammackj,Spiritual Alacrity 6 Benefit,spiritual alacrity 6 benefit,0,worn,Double Attack Tribute IV,double attack tribute iv,
+hammackj,Spiritual Alacrity 7 Benefit,spiritual alacrity 7 benefit,0,focus,Spell Alacrity VIII,spell alacrity viii,
+hammackj,Spiritual Alacrity 7 Benefit,spiritual alacrity 7 benefit,0,worn,Double Attack Tribute V,double attack tribute v,
+hammackj,Spiritual Alacrity 8 Benefit,spiritual alacrity 8 benefit,0,focus,Spell Alacrity IX,spell alacrity ix,
+hammackj,Spiritual Alacrity 8 Benefit,spiritual alacrity 8 benefit,0,worn,Double Attack Tribute VII,double attack tribute vii,
+hammackj,Spiritual Alacrity 9 Benefit,spiritual alacrity 9 benefit,0,focus,Spell Alacrity X,spell alacrity x,
+hammackj,Spiritual Alacrity 9 Benefit,spiritual alacrity 9 benefit,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity Benefit LS,spiritual alacrity benefit ls,0,focus,Spell Alacrity XVI,spell alacrity xvi,
+hammackj,Spiritual Alacrity Benefit LS,spiritual alacrity benefit ls,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity Benefit SOR,spiritual alacrity benefit sor,0,focus,Spell Alacrity XVII,spell alacrity xvii,
+hammackj,Spiritual Alacrity Benefit SOR,spiritual alacrity benefit sor,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity Benefit ToL,spiritual alacrity benefit tol,0,focus,Spell Alacrity XV,spell alacrity xv,
+hammackj,Spiritual Alacrity Benefit ToL,spiritual alacrity benefit tol,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity Benefit ToV,spiritual alacrity benefit tov,0,focus,Spell Alacrity XIV,spell alacrity xiv,
+hammackj,Spiritual Alacrity Benefit ToV,spiritual alacrity benefit tov,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity II 1 Benefit,spiritual alacrity ii 1 benefit,0,focus,Spell Alacrity XII,spell alacrity xii,
+hammackj,Spiritual Alacrity II 1 Benefit,spiritual alacrity ii 1 benefit,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiritual Alacrity II Benefit RoS,spiritual alacrity ii benefit ros,0,focus,Spell Alacrity XIII,spell alacrity xiii,
+hammackj,Spiritual Alacrity II Benefit RoS,spiritual alacrity ii benefit ros,0,worn,Double Attack Tribute VIII,double attack tribute viii,
+hammackj,Spiroc Beak Earcuff,spiroc beak earcuff,0,click,Vigor of Zehkes,vigor of zehkes,"(Must Equip), Cast Time: Instant, Required Level: 46, Cooldown: 120 seconds"
+hammackj,Spiroc Wingblade,spiroc wingblade,0,click,Serpent Sight,serpent sight,"(Can Equip), Cast Time: Instant, Required Level: 45"
+hammackj,Spring Crystal,spring crystal,0,charge,Summon Drink,summon drink,
+hammackj,Squallsurge Shawl,squallsurge shawl,0,focus,Affliction Efficiency II,affliction efficiency ii,
+hammackj,Staff of Elemental Mastery: Air,staff of elemental mastery: air,0,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Staff of Elemental Mastery: Air,staff of elemental mastery: air,0,focus,Servant of Air,servant of air,
+hammackj,Staff of Elemental Mastery: Earth,staff of elemental mastery: earth,0,click,Reclaim Energy,reclaim energy,
+hammackj,Staff of Elemental Mastery: Earth,staff of elemental mastery: earth,0,focus,Servant of Earth,servant of earth,
+hammackj,Staff of Elemental Mastery: Fire (Exaltation),staff of elemental mastery: fire (exaltation),0,focus,Servant of Fire,servant of fire,
+hammackj,Staff of Elemental Mastery: Fire +1,staff of elemental mastery: fire,1,click,Reclaim Energy,reclaim energy,(Can Equip)
+hammackj,Staff of Elemental Mastery: Fire +1,staff of elemental mastery: fire,1,focus,Servant of Fire,servant of fire,
+hammackj,Staff of Elemental Mastery: Fire,staff of elemental mastery: fire,0,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Staff of Elemental Mastery: Fire,staff of elemental mastery: fire,0,focus,Servant of Fire,servant of fire,
+hammackj,Staff of Elemental Mastery: Water (Exaltation),staff of elemental mastery: water (exaltation),0,focus,Servant of Water,servant of water,
+hammackj,Staff of Elemental Mastery: Water +1,staff of elemental mastery: water,1,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Staff of Elemental Mastery: Water +1,staff of elemental mastery: water,1,focus,Servant of Water,servant of water,
+hammackj,Staff of Elemental Mastery: Water +3,staff of elemental mastery: water,3,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Staff of Elemental Mastery: Water +3,staff of elemental mastery: water,3,focus,Servant of Water,servant of water,
+hammackj,Staff of Elemental Mastery: Water +4,staff of elemental mastery: water,4,click,Reclaim Energy,reclaim energy,"(Can Equip), Cast Time: Instant, Required Level: 40"
+hammackj,Staff of Elemental Mastery: Water +4,staff of elemental mastery: water,4,focus,Servant of Water,servant of water,
+hammackj,Staff of Elemental Mastery: Water,staff of elemental mastery: water,0,click,Reclaim Energy,reclaim energy,
+hammackj,Staff of Elemental Mastery: Water,staff of elemental mastery: water,0,focus,Servant of Water,servant of water,
+hammackj,Staff of Undead Legions (Exaltation),staff of undead legions (exaltation),0,proc,Banish Undead,banish undead,"(Rate +43%, Req Level 46)"
+hammackj,Staff of Undead Legions +3,staff of undead legions,3,proc,Banish Undead,banish undead,"(Rate +43%, Req Level 46)"
+hammackj,Staff of Undead Legions +4,staff of undead legions,4,proc,Banish Undead,banish undead,"(Rate +43%, Req Level 46)"
+hammackj,Staff of Undead Legions,staff of undead legions,0,proc,Banish Undead,banish undead,
+hammackj,Staff of Writhing +1,staff of writhing,1,proc,Chaotic Feedback,chaotic feedback,"(Rate +75%, Req Level 28)"
+hammackj,Staff of Writhing +2,staff of writhing,2,proc,Chaotic Feedback,chaotic feedback,"(Rate +75%, Req Level 28)"
+hammackj,Staff of Writhing,staff of writhing,0,proc,Chaotic Feedback,chaotic feedback,"(Rate +75%, Req Level 28)"
+hammackj,Staff of the Earthcrafter +2,staff of the earthcrafter,2,proc,Drones of Doom,drones of doom,(Req Level 40)
+hammackj,Staff of the Earthcrafter,staff of the earthcrafter,0,proc,Drones of Doom,drones of doom,(Req Level 40)
+hammackj,Staff of the Plaguecaller,staff of the plaguecaller,0,focus,Affliction Haste III,affliction haste iii,
+hammackj,Star of the Guardian,star of the guardian,0,proc,Guard,guard,
+hammackj,Strathbone Antivenom,strathbone antivenom,0,consumable,Abolish Poison,abolish poison,
+hammackj,Sword of Rile,sword of rile,0,proc,Steelskin,steelskin,
+hammackj,Sword of Skyfire,sword of skyfire,0,proc,Rain of Fire,rain of fire,
+hammackj,Sword of the Morning,sword of the morning,0,proc,Tishan's Clash,tishan's clash,
+hammackj,Symphonic Saber,symphonic saber,0,proc,Symphonic Harmony,symphonic harmony,
+hammackj,Symphony of Replenishment 1 Benefit,symphony of replenishment 1 benefit,0,focus,String Resonance 2,string resonance 2,
+hammackj,Symphony of Replenishment 10 Benefit,symphony of replenishment 10 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 2 Benefit,symphony of replenishment 2 benefit,0,focus,String Resonance 4,string resonance 4,
+hammackj,Symphony of Replenishment 3 Benefit,symphony of replenishment 3 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 4 Benefit,symphony of replenishment 4 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 5 Benefit,symphony of replenishment 5 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 6 Benefit,symphony of replenishment 6 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 7 Benefit,symphony of replenishment 7 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment 8 Benefit,symphony of replenishment 8 benefit,0,focus,String Resonance 6,string resonance 6,
+hammackj,Symphony of Replenishment Benefit RoS,symphony of replenishment benefit ros,0,focus,String Resonance 8,string resonance 8,
+hammackj,Symphony of the Rabbit II 1 Benefit,symphony of the rabbit ii 1 benefit,0,worn,Agility Increase XI,agility increase xi,
+hammackj,Symphony of the Rabbit II 2 Benefit,symphony of the rabbit ii 2 benefit,0,worn,Agility Increase XII,agility increase xii,
+hammackj,Symphony of the Rabbit II Benefit RoS,symphony of the rabbit ii benefit ros,0,worn,Agility Increase XIII,agility increase xiii,
+hammackj,Tarnished Ancient Tiara (Exaltation),tarnished ancient tiara (exaltation),0,focus,Mana Preservation I,mana preservation i,
+hammackj,Tarnished Ancient Tiara +4,tarnished ancient tiara,4,focus,Mana Preservation I,mana preservation i,
+hammackj,Tarnished Ancient Tiara,tarnished ancient tiara,0,focus,Mana Preservation I,mana preservation i,
+hammackj,The Jagged Scimitar of Slaying,the jagged scimitar of slaying,0,proc,Spirit Tap,spirit tap,
+hammackj,The Scimitar of Lifestealing,the scimitar of lifestealing,0,proc,Spirit Tap,spirit tap,
+hammackj,The Unbreakable Word,the unbreakable word,0,focus,Mana Preservation III,mana preservation iii,
+hammackj,"Thelvorn, Blade of Light","thelvorn, blade of light",0,proc,Dismiss Summoned,dismiss summoned,(Req Level 45)
+hammackj,Theurgist's Star,theurgist's star,0,proc,Blessing of the Theurgist,blessing of the theurgist,(Req Level 50)
+hammackj,Throneblade of the Ykesha,throneblade of the ykesha,0,proc,Ykesha,ykesha,
+hammackj,Thulian Wand,thulian wand,0,charge,Cazic Temple Portal,cazic temple portal,"(Can Equip), Cast Time: Instant, Charges: 1, Required Level: 45"
+hammackj,Thunderforged Earring (Exaltation),thunderforged earring (exaltation),0,click,Careless Lightning,careless lightning,(Can Equip)
+hammackj,Thunderforged Earring,thunderforged earring,0,click,Careless Lightning,careless lightning,"(Can Equip), Cast Time: 12.0 seconds, Required Level: 45"
+hammackj,Thurible of Efficacy,thurible of efficacy,0,focus,Improved Damage III,improved damage iii,
+hammackj,Thurible of Efficacy,thurible of efficacy,0,focus,Mana Preservation III,mana preservation iii,
+hammackj,Tobrin's Mystical Eyepatch (Exaltation),tobrin's mystical eyepatch (exaltation),0,worn,See Invisible,see invisible,
+hammackj,Tobrin's Mystical Eyepatch +2,tobrin's mystical eyepatch,2,worn,See Invisible,see invisible,
+hammackj,Tobrin's Mystical Eyepatch,tobrin's mystical eyepatch,0,worn,See Invisible,see invisible,
+hammackj,Tolan's Darkwood Boots,tolan's darkwood boots,0,click,Serpent Sight,serpent sight,
+hammackj,Tolan's Darkwood Bracer,tolan's darkwood bracer,0,click,Burning Arrow,burning arrow,
+hammackj,Tolan's Darkwood Breastplate,tolan's darkwood breastplate,0,click,Ring of Faydark,ring of faydark,
+hammackj,Tolan's Darkwood Gauntlets,tolan's darkwood gauntlets,0,click,Snare,snare,
+hammackj,Tolan's Darkwood Greaves,tolan's darkwood greaves,0,click,Cancel Magic,cancel magic,
+hammackj,Tolan's Darkwood Helm,tolan's darkwood helm,0,click,Superior Camouflage,superior camouflage,
+hammackj,Tolan's Darkwood Vambraces,tolan's darkwood vambraces,0,click,Stinging Swarm,stinging swarm,
+hammackj,Ton Po's Eye Patch,ton po's eye patch,0,worn,See Invisible,see invisible,
+hammackj,Torrid Corruptor,torrid corruptor,0,proc,Oathbreaker's Curse,oathbreaker's curse,(Req Level 45)
+hammackj,Torrid Corruptor,torrid corruptor,0,worn,Unrighteous Bash,unrighteous bash,
+hammackj,Torturer's Signature,torturer's signature,0,proc,Laceration,laceration,
+hammackj,Tranquil Staff,tranquil staff,0,proc,One Hundred Blows,one hundred blows,
+hammackj,Trident of the Seven Seas,trident of the seven seas,0,proc,Frost Strike,frost strike,
+hammackj,Trochilic's Skean,trochilic's skean,0,proc,Clockwork Poison,clockwork poison,
+hammackj,Trophy: 5 worn mana regen + 40 healing,trophy: 5 worn mana regen + 40 healing,0,worn,WornManaRegen +5,wornmanaregen +5,
+hammackj,Trophy: 5 worn mana regen + 40 spell damage,trophy: 5 worn mana regen + 40 spell damage,0,worn,WornManaRegen +5,wornmanaregen +5,
+hammackj,Trophy: ATK Cap 20 + Riposte 5 + Healamount 20,trophy: atk cap 20 + riposte 5 + healamount 20,0,worn,ATK Cap 20,atk cap 20,
+hammackj,Trophy: Agility + Cap 10 + AC 12,trophy: agility + cap 10 + ac 12,0,worn,Agility Increase V,agility increase v,
+hammackj,Trophy: Agility + Cap 12 + AC 15,trophy: agility + cap 12 + ac 15,0,worn,Agility Increase VI,agility increase vi,
+hammackj,Trophy: Agility + Cap 14 + AC 17,trophy: agility + cap 14 + ac 17,0,worn,Agility Increase VII,agility increase vii,
+hammackj,Trophy: Agility + Cap 16 + AC 27,trophy: agility + cap 16 + ac 27,0,worn,Agility Increase VIII,agility increase viii,
+hammackj,Trophy: Agility + Cap 18 + AC 30,trophy: agility + cap 18 + ac 30,0,worn,Agility Increase IX,agility increase ix,
+hammackj,Trophy: Block 5 + 10 HPR cap + 400 END,trophy: block 5 + 10 hpr cap + 400 end,0,worn,WornHPRegen +10,wornhpregen +10,
+hammackj,Trophy: ENDR 2 + HPR 10 + FT 5 + Heroic STA 10,trophy: endr 2 + hpr 10 + ft 5 + heroic sta 10,0,worn,HPR 10 + FT 5,hpr 10 + ft 5,
+hammackj,Trophy: FR Cap 5 + ATK Cap 25,trophy: fr cap 5 + atk cap 25,0,worn,ATK Cap 25 + FR Cap 5,atk cap 25 + fr cap 5,
+hammackj,Trophy: H.Str 20 + ATK cap 20,trophy: h.str 20 + atk cap 20,0,worn,ATK Cap 20,atk cap 20,
+hammackj,Trophy: HH 2 + Spell Dmg Inc 5,trophy: hh 2 + spell dmg inc 5,0,focus,Spell Dmg Inc 5,spell dmg inc 5,
+hammackj,Trophy: HH 2 + Spell Dmg Inc 5,trophy: hh 2 + spell dmg inc 5,0,worn,Hundred Hands 2,hundred hands 2,
+hammackj,Trophy: HP 350 + Purple 1500,trophy: hp 350 + purple 1500,0,worn,Purple 1500,purple 1500,
+hammackj,Trophy: Intelligence + Cap 10,trophy: intelligence + cap 10,0,worn,Intelligence Increase V,intelligence increase v,
+hammackj,Trophy: Intelligence + Cap 12,trophy: intelligence + cap 12,0,worn,Intelligence Increase VI,intelligence increase vi,
+hammackj,Trophy: Intelligence + Cap 14,trophy: intelligence + cap 14,0,worn,Intelligence Increase VII,intelligence increase vii,
+hammackj,Trophy: Intelligence + Cap 16,trophy: intelligence + cap 16,0,worn,Intelligence Increase VIII,intelligence increase viii,
+hammackj,Trophy: Intelligence + Cap 18,trophy: intelligence + cap 18,0,worn,Intelligence Increase IX,intelligence increase ix,
+hammackj,Trophy: Mana 250 + PR+DR Cap 5 + Heroic DEX 20,trophy: mana 250 + pr+dr cap 5 + heroic dex 20,0,worn,PR+DR Cap 5,pr+dr cap 5,
+hammackj,Trophy: Metabolism 25,trophy: metabolism 25,0,worn,Metabolism 25,metabolism 25,
+hammackj,Trophy: Spell Resist 1 + MR Cap 5,trophy: spell resist 1 + mr cap 5,0,worn,Spell Resist 1 + MR Cap 5,spell resist 1 + mr cap 5,
+hammackj,Trophy: Spellshield 1% (500) + CR Cap 5,trophy: spellshield 1% (500) + cr cap 5,0,worn,Spellshield 1%,spellshield 1%,(500) + CR Cap 5
+hammackj,Trophy: Stamina + Cap 10,trophy: stamina + cap 10,0,worn,Stamina Increase V,stamina increase v,
+hammackj,Trophy: Stamina + Cap 12,trophy: stamina + cap 12,0,worn,Stamina Increase VI,stamina increase vi,
+hammackj,Trophy: Stamina + Cap 14,trophy: stamina + cap 14,0,worn,Stamina Increase VII,stamina increase vii,
+hammackj,Trophy: Stamina + Cap 16,trophy: stamina + cap 16,0,worn,Stamina Increase VIII,stamina increase viii,
+hammackj,Trophy: Stamina + Cap 18,trophy: stamina + cap 18,0,worn,Stamina Increase IX,stamina increase ix,
+hammackj,Trophy: Strength + Cap 10,trophy: strength + cap 10,0,worn,Strength Increase V,strength increase v,
+hammackj,Trophy: Strength + Cap 12,trophy: strength + cap 12,0,worn,Strength Increase VI,strength increase vi,
+hammackj,Trophy: Strength + Cap 14,trophy: strength + cap 14,0,worn,Strength Increase VII,strength increase vii,
+hammackj,Trophy: Strength + Cap 16,trophy: strength + cap 16,0,worn,Strength Increase VIII,strength increase viii,
+hammackj,Trophy: Strength + Cap 18,trophy: strength + cap 18,0,worn,Strength Increase IX,strength increase ix,
+hammackj,Trophy: Travel Speed 35,trophy: travel speed 35,0,worn,Trophy Speed 35,trophy speed 35,
+hammackj,Trophy: Travel Speed 40,trophy: travel speed 40,0,worn,Trophy Speed 40,trophy speed 40,
+hammackj,Trophy: Travel Speed 45,trophy: travel speed 45,0,worn,Trophy Speed 45,trophy speed 45,
+hammackj,Trophy: Travel Speed 50,trophy: travel speed 50,0,worn,Trophy Speed 50,trophy speed 50,
+hammackj,Trophy: Travel Speed 55,trophy: travel speed 55,0,worn,Trophy Speed 55,trophy speed 55,
+hammackj,Trophy: Trophy of Talendor,trophy: trophy of talendor,0,worn,Critical Damage I,critical damage i,
+hammackj,Trophy: Twinspells 1 + Heroic INT 15 + WIS 15,trophy: twinspells 1 + heroic int 15 + wis 15,0,focus,Twinspells 1,twinspells 1,
+hammackj,Trophy: Twinspells 1 + Heroic INT 20 + WIS 20,trophy: twinspells 1 + heroic int 20 + wis 20,0,focus,Twinspells 1,twinspells 1,
+hammackj,Trophy: Wisdom + Cap 10,trophy: wisdom + cap 10,0,worn,Wisdom Increase V,wisdom increase v,
+hammackj,Trophy: Wisdom + Cap 12,trophy: wisdom + cap 12,0,worn,Wisdom Increase VI,wisdom increase vi,
+hammackj,Trophy: Wisdom + Cap 14,trophy: wisdom + cap 14,0,worn,Wisdom Increase VII,wisdom increase vii,
+hammackj,Trophy: Wisdom + Cap 16,trophy: wisdom + cap 16,0,worn,Wisdom Increase VIII,wisdom increase viii,
+hammackj,Trophy: Wisdom + Cap 18,trophy: wisdom + cap 18,0,worn,Wisdom Increase IX,wisdom increase ix,
+hammackj,Truesight Hammer,truesight hammer,0,proc,Banish Summoned,banish summoned,(Req Level 45)
+hammackj,Truncheon of Doom,truncheon of doom,0,proc,Tepid Deeds,tepid deeds,
+hammackj,Tunic of Wrath,tunic of wrath,0,click,Invigorate,invigorate,
+hammackj,Twinge of Pain Benefit LS,twinge of pain benefit ls,0,focus,Affliction Haste XVI,affliction haste xvi,
+hammackj,Twinge of Pain Benefit SOR,twinge of pain benefit sor,0,focus,Affliction Haste XVII,affliction haste xvii,
+hammackj,Twinge of Pain Benefit ToL,twinge of pain benefit tol,0,focus,Affliction Haste XV,affliction haste xv,
+hammackj,Twinge of Pain Benefit ToV,twinge of pain benefit tov,0,focus,Affliction Haste XIV,affliction haste xiv,
+hammackj,Twinge of Pain II 1 Benefit,twinge of pain ii 1 benefit,0,focus,Affliction Haste XI,affliction haste xi,
+hammackj,Twinge of Pain II 2 Benefit,twinge of pain ii 2 benefit,0,focus,Affliction Haste XII,affliction haste xii,
+hammackj,Twinge of Pain II Benefit RoS,twinge of pain ii benefit ros,0,focus,Affliction Haste XIII,affliction haste xiii,
+hammackj,Unholy Steed,unholy steed,0,click,Death Charger,death charger,"(Can Equip), Cast Time: Instant"
+hammackj,Veldrak's Shortblade,veldrak's shortblade,0,proc,Static Strike,static strike,
+hammackj,Veridix's Shortsword,veridix's shortsword,0,proc,Static Strike,static strike,
+hammackj,Vermilion Sky Ring (Exaltation),vermilion sky ring (exaltation),0,click,Feign Death,feign death,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 300 seconds"
+hammackj,Vermilion Sky Ring,vermilion sky ring,0,click,Feign Death,feign death,"(Must Equip), Cast Time: Instant, Required Level: 45, Cooldown: 300 seconds"
+hammackj,Vial of Egg Whites,vial of egg whites,0,consumable,Enduring Breath,enduring breath,Cast Time: Instant
+hammackj,Vial of Swirling Smoke,vial of swirling smoke,0,consumable,Gate,gate,
+hammackj,Vial of Vampire Blood,vial of vampire blood,0,consumable,Resistance to Magic,resistance to magic,Cast Time: Instant
+hammackj,Vile Substance (Exaltation),vile substance (exaltation),0,proc,Disease,disease,(Req Level 30)
+hammackj,Vile Substance +4,vile substance,4,proc,Disease,disease,(Req Level 30)
+hammackj,Vile Substance,vile substance,0,proc,Disease,disease,
+hammackj,Visions of Command Benefit LS,visions of command benefit ls,0,focus,Summoning Efficiency XVI,summoning efficiency xvi,
+hammackj,Visions of Command Benefit SOR,visions of command benefit sor,0,focus,Summoning Efficiency XVII,summoning efficiency xvii,
+hammackj,Visions of Command Benefit ToL,visions of command benefit tol,0,focus,Summoning Efficiency XV,summoning efficiency xv,
+hammackj,Visions of Command Benefit ToV,visions of command benefit tov,0,focus,Summoning Efficiency XIV,summoning efficiency xiv,
+hammackj,Visions of Command II 1 Benefit,visions of command ii 1 benefit,0,focus,Summoning Efficiency XI,summoning efficiency xi,
+hammackj,Visions of Command II 2 Benefit,visions of command ii 2 benefit,0,focus,Summoning Efficiency XII,summoning efficiency xii,
+hammackj,Visions of Command II Benefit RoS,visions of command ii benefit ros,0,focus,Summoning Efficiency XIII,summoning efficiency xiii,
+hammackj,Visions of Suffering Benefit LS,visions of suffering benefit ls,0,focus,Affliction Efficiency XVI,affliction efficiency xvi,
+hammackj,Visions of Suffering Benefit SOR,visions of suffering benefit sor,0,focus,Affliction Efficiency XVII,affliction efficiency xvii,
+hammackj,Visions of Suffering Benefit ToL,visions of suffering benefit tol,0,focus,Affliction Efficiency XV,affliction efficiency xv,
+hammackj,Visions of Suffering Benefit ToV,visions of suffering benefit tov,0,focus,Affliction Efficiency XIV,affliction efficiency xiv,
+hammackj,Visions of Suffering II 1 Benefit,visions of suffering ii 1 benefit,0,focus,Affliction Efficiency XI,affliction efficiency xi,
+hammackj,Visions of Suffering II 2 Benefit,visions of suffering ii 2 benefit,0,focus,Affliction Efficiency XII,affliction efficiency xii,
+hammackj,Visions of Suffering II Benefit RoS,visions of suffering ii benefit ros,0,focus,Affliction Efficiency XIII,affliction efficiency xiii,
+hammackj,Waistguard of Withering,waistguard of withering,0,focus,Burning Affliction III,burning affliction iii,
+hammackj,Wand of Allure +3,wand of allure,3,charge,Allure,allure,"(Can Equip), Cast Time: Instant, Charges: 3, Required Level: 45"
+hammackj,Wand of Allure,wand of allure,0,charge,Allure,allure,"(Can Equip), Cast Time: Instant, Charges: 3, Required Level: 45"
+hammackj,Wand of Darkness +2,wand of darkness,2,charge,Cascading Darkness,cascading darkness,"(Can Equip), Cast Time: Instant, Charges: 4, Required Level: 45"
+hammackj,Wand of Ice,wand of ice,0,charge,Ice Shock,ice shock,
+hammackj,Wand of Lava,wand of lava,0,charge,Shield of Lava,shield of lava,"(Can Equip), Cast Time: Instant, Charges: 4, Required Level: 45"
+hammackj,Wand of Shadow,wand of shadow,0,charge,Invoke Shadow,invoke shadow,"(Can Equip), Cast Time: Instant, Charges: 5, Required Level: 35"
+hammackj,Wand of Souls,wand of souls,0,charge,Drain Soul,drain soul,"(Can Equip), Cast Time: Instant, Charges: 3, Required Level: 45"
+hammackj,Wand of Swiftness,wand of swiftness,0,charge,Swift Like the Wind,swift like the wind,"(Can Equip), Cast Time: Instant, Charges: 4, Required Level: 45"
+hammackj,Wand of Swords,wand of swords,0,charge,Shock of Swords,shock of swords,"(Can Equip), Cast Time: Instant, Charges: 3, Required Level: 45"
+hammackj,Warhammer of Divine Grace (Exaltation),warhammer of divine grace (exaltation),0,proc,Yaulp III,yaulp iii,(Req Level 40)
+hammackj,Warhammer of Divine Grace +2,warhammer of divine grace,2,proc,Yaulp III,yaulp iii,(Req Level 40)
+hammackj,Warhammer of Divine Grace,warhammer of divine grace,0,proc,Yaulp III,yaulp iii,(Req Level 40)
+hammackj,Warstaff of Hope's Demise,warstaff of hope's demise,0,focus,Improved Damage III,improved damage iii,
+hammackj,Whip of Strangulation,whip of strangulation,0,proc,Choke,choke,
+hammackj,White Dragonscale Cloak (Exaltation),white dragonscale cloak (exaltation),0,focus,Improved Damage III,improved damage iii,
+hammackj,White Dragonscale Cloak,white dragonscale cloak,0,focus,Improved Damage III,improved damage iii,
+hammackj,White Gold Necklace (Exaltation),white gold necklace (exaltation),0,focus,Affliction Efficiency II,affliction efficiency ii,
+hammackj,White Gold Necklace,white gold necklace,0,focus,Affliction Efficiency II,affliction efficiency ii,
+hammackj,Wicked Sallet (Exaltation),wicked sallet (exaltation),0,focus,Mana Preservation I,mana preservation i,
+hammackj,Wicked Sallet,wicked sallet,0,focus,Mana Preservation I,mana preservation i,
+hammackj,Wild Lord's Bracer,wild lord's bracer,0,click,Furious Strength,furious strength,
+hammackj,Wild Lord's Crown,wild lord's crown,0,click,Endure Magic,endure magic,
+hammackj,Wild Lord's Gauntlets,wild lord's gauntlets,0,click,Summon Companion,summon companion,
+hammackj,Wild Lord's Sandals,wild lord's sandals,0,click,Shrink,shrink,
+hammackj,Wild Lord's Sleeves,wild lord's sleeves,0,click,Turtle Skin,turtle skin,
+hammackj,Wild Lord's Trousers,wild lord's trousers,0,click,Health,health,
+hammackj,Wild Lord's Tunic,wild lord's tunic,0,click,Bramblecoat,bramblecoat,
+hammackj,Windstriker (Exaltation),windstriker (exaltation),0,proc,Whinwmd,whinwmd,(Req Level 50)
+hammackj,Wine Thief (Exaltation),wine thief (exaltation),0,focus,Improved Vampirism II,improved vampirism ii,
+hammackj,Wine Thief +1,wine thief,1,focus,Improved Vampirism II,improved vampirism ii,
+hammackj,Wine Thief,wine thief,0,focus,Improved Vampirism II,improved vampirism ii,
+hammackj,Withered Totem of Widdershins (Exaltation),withered totem of widdershins (exaltation),0,proc,Malaisement,malaisement,(Req Level 35)
+hammackj,Withered Totem of Widdershins +4,withered totem of widdershins,4,proc,Malaisement,malaisement,(Req Level 35)
+hammackj,Withered Totem of Widdershins,withered totem of widdershins,0,proc,Malaisement,malaisement,
+hammackj,Wooden Flute,wooden flute,0,focus,Wind Resonance 8,wind resonance 8,
+hammackj,Yunnb's Earring,yunnb's earring,0,focus,Enhancement Haste III,enhancement haste iii,
+hammackj,Zaharn's Coronet,zaharn's coronet,0,focus,Improved Healing I,improved healing i,
+hammackj,Zealot's Incarnadine Sword,zealot's incarnadine sword,0,proc,Soul Bond,soul bond,
+hammackj,Arydryidriyorn,arydryidriyorn,0,proc,Shield of Brambles,shield of brambles,(Req Level 45)
+hammackj,Bladestopper,bladestopper,0,click,Rune IV,rune iv,"(Must Equip), Cast Time: Instant, Required Level: 40, Cooldown: 600 seconds"
+hammackj,Bloodmoon,bloodmoon,0,focus,Improved Vampirism III,improved vampirism iii,
+hammackj,Earthshaker,earthshaker,0,proc,Earthquake,earthquake,(Req Level 45)
+hammackj,Espri,espri,0,proc,Combust,combust,(Req Level 45)
+hammackj,Fangol,fangol,0,proc,Fangol's Breath,fangol's breath,(Req Level 50)
+hammackj,Fleshripper,fleshripper,0,proc,Word of Shadow,word of shadow,(Req Level 35)
+hammackj,Garduk,garduk,0,proc,Tagar's Insects,tagar's insects,
+hammackj,Ghoulbane,ghoulbane,0,proc,Dismiss Undead,dismiss undead,(Req Level 20)
+hammackj,Gladius,gladius,0,proc,Laceration,laceration,(Req Level 15)
+hammackj,Horn,horn,0,focus,Brass Resonance 11,brass resonance 11,
+hammackj,Locustlure,locustlure,0,proc,Walking Sleep,walking sleep,
+hammackj,Lute,lute,0,focus,String Resonance 10,string resonance 10,
+hammackj,Mandolin,mandolin,0,focus,String Resonance 10,string resonance 10,
+hammackj,Painbringer,painbringer,0,proc,Word of Pain,word of pain,(Req Level 35)
+hammackj,Pugius,pugius,0,proc,Rising Dexterity,rising dexterity,(Req Level 15)
+hammackj,Ragebringer,ragebringer,0,worn,Seething Fury,seething fury,
+hammackj,SoulFire,soulfire,0,click,Promised Renewal,promised renewal,"(Must Equip), Cast Time: Instant, Required Level: 40, Cooldown: 900 seconds"
+hammackj,Thornstinger,thornstinger,0,proc,Rampage,rampage,(Req Level 45)
+hammackj,Truvinan,truvinan,0,proc,Dismiss Undead,dismiss undead,(Req Level 45)
+hammackj,Windhowl,windhowl,0,proc,Herikol's Soothing,herikol's soothing,(Req Level 46)
+hammackj,Windstriker,windstriker,0,proc,Whirlwind,whirlwind,(Req Level 50)

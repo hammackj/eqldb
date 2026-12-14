@@ -1,0 +1,87 @@
+{
+ "old": "2026-10-27-pre-patch",
+ "new": "2026-10-27-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6193272,
+   "size_after": 6193272,
+   "said": [
+    "built Oct 26 2026 17:29:50 (was Oct 22 2026 20:49:16)",
+    "14 strings added, 13 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-10-27 00:36 UTC (was 2026-10-23 03:56 UTC)",
+    "2 strings added, 4 removed"
+   ]
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9841667,
+   "size_after": 9843699,
+   "said": [
+    "9 database strings added, 12 changed, 2 removed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15655544,
+   "size_after": 15659128,
+   "said": [
+    "built Oct 26 2026 17:27:14 (was Oct 22 2026 20:46:56)",
+    "120 strings added, 185 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1677944,
+   "size_after": 1677432,
+   "said": [
+    "signed 2026-10-27 00:37 UTC (was 2026-10-23 03:57 UTC)",
+    "36 strings added, 27 removed"
+   ]
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38380222,
+   "size_after": 38380848,
+   "said": [
+    "1 spell added, 8 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5221368,
+   "size_after": 5221768,
+   "said": [
+    "messages written for Healing Touch, Judgement, Rune of Twinning, Rune of Acceleration"
+   ]
+  }
+ ]
+}

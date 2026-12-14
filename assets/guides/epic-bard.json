@@ -1,0 +1,556 @@
+{
+ "name": "Singing Short Sword",
+ "published": true,
+ "series": "Bard Epic",
+ "classes": [
+  "BRD"
+ ],
+ "reward": [
+  "Singing Short Sword"
+ ],
+ "giver": "Baldric Slezaf",
+ "zone": "The Dreadlands",
+ "level": "46+",
+ "story": "Baldric Slezaf wants to stage a symphony in the Dreadlands, but his copy of the Maestro's score is missing pages 24 and 25 and he needs a lute from the gnome instrument maker Forpar Fizfla. You recover the two halves of page 24 (one through a relay race, one through the sad story of the bard Baenar and his daughter Serra), collect page 25 by bringing back three dragon and wurm guts, and then gather the parts Forpar needs to build the Mystical Lute. Baldric trades his sword for the pages and the lute.",
+ "parts": [
+  {
+   "title": "The symphony",
+   "story": "Learn what Baldric needs: both halves of page 24, page 25 and a lute by Forpar Fizfla.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Baldric Slezaf and ask about the symphony, the snags and the missing pages.",
+     "zone": "The Dreadlands",
+     "npc": "Baldric Slezaf",
+     "say": [
+      "What symphony",
+      "What snags",
+      "What pages"
+     ],
+     "note": "He stands inside the westernmost pyramid of the ruined city near the portal area, around +775, +9665."
+    }
+   ]
+  },
+  {
+   "title": "Page 24, top half: the relay race",
+   "story": "Carry a torch across three zones for Konia Swiftfoot's running contest; the prize is the top half of page 24.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Konia Swiftfoot, say you would like to participate, then say you are ready to take the torch.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Konia Swiftfoot",
+     "say": [
+      "I would like to participate",
+      "I am ready"
+     ],
+     "get": [
+      "Torch of Misty"
+     ],
+     "note": "She is in guard tower #4, around -516, -2433. The relay is described as a race against time, so travel straight through."
+    },
+    {
+     "kind": "give",
+     "do": "Hand the Torch of Misty to Fajio Knejo.",
+     "zone": "The Misty Thicket",
+     "npc": "Fajio Knejo",
+     "give": [
+      "Torch of Misty"
+     ],
+     "get": [
+      "Torch of Ro"
+     ],
+     "note": "On the safe side of the wall, near the two guards at the gap, around -250, -250."
+    },
+    {
+     "kind": "give",
+     "do": "Hand the Torch of Ro to Andad Filla.",
+     "zone": "The Southern Desert of Ro",
+     "npc": "Andad Filla",
+     "give": [
+      "Torch of Ro"
+     ],
+     "get": [
+      "Torch of Rathe"
+     ],
+     "note": "He sits near the Innothule Swamp zone line, around -3043, +1243."
+    },
+    {
+     "kind": "give",
+     "do": "Hand the Torch of Rathe to Misty Tekcihta.",
+     "zone": "Lake Rathetear",
+     "npc": "Misty Tekcihta",
+     "give": [
+      "Torch of Rathe"
+     ],
+     "get": [
+      "Proof of Speed"
+     ],
+     "note": "Near the entrance to the Arena."
+    },
+    {
+     "kind": "give",
+     "do": "Return the Proof of Speed ring to Konia Swiftfoot.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Konia Swiftfoot",
+     "give": [
+      "Proof of Speed"
+     ],
+     "get": [
+      "Maestro's Symphony Page 24 Top"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Page 24, bottom half: Serra's doll",
+   "story": "Konia will trade the signed bottom half for Mahlin's Mystical Bongos, which belong to the bard Baenar Swiftsong. Deliver the doll he never gave his daughter Serra and expose her killer.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Baenar Swiftsong about the doll.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Baenar Swiftsong",
+     "say": [
+      "What doll"
+     ],
+     "get": [
+      "Solusek Mining Company Invoice"
+     ],
+     "note": "By a fountain around -19, +96. Optional: a longer story route starts with Serra in Unrest and runs through Belious Naliedin at the Qeynos bard guild (50 platinum for a letter of introduction); it only adds lore and you can skip it."
+    },
+    {
+     "kind": "give",
+     "do": "Give the invoice to Marfen Binkdirple.",
+     "zone": "Solusek's Eye",
+     "npc": "Marfen Binkdirple",
+     "give": [
+      "Solusek Mining Company Invoice"
+     ],
+     "get": [
+      "Mechanical Doll"
+     ],
+     "note": "The gnome merchant who sells the tinker's bag, around -304, -1083."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Mechanical Doll to the ghost child Serra.",
+     "zone": "The Estate of Unrest",
+     "npc": "Serra",
+     "give": [
+      "Mechanical Doll"
+     ],
+     "get": [
+      "Note for Baenar"
+     ],
+     "note": "She is beside the gnome spelunker in the mansion. If he is hostile to you, mesmerize him or bring a group to kill him."
+    },
+    {
+     "kind": "give",
+     "do": "Bring the Note for Baenar back to Baenar Swiftsong.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Baenar Swiftsong",
+     "give": [
+      "Note for Baenar"
+     ],
+     "get": [
+      "Note to Maligar"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hand the Note to Maligar to Maligar; he despawns and his doppleganger attacks.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Maligar",
+     "give": [
+      "Note to Maligar"
+     ],
+     "note": "Maligar is on Karana Bandit faction and is often hostile. Sneak, Mask of Deception, Cinda's Charismatic Carillon or charm can get the note to him."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Maligar's Enraged Doppleganger and loot his head.",
+     "kill": [
+      "Maligar's Enraged Doppleganger"
+     ],
+     "get": [
+      "Maligar's Head"
+     ],
+     "note": "Level 45; a group in the high 40s to low 50s handles it."
+    },
+    {
+     "kind": "give",
+     "do": "Give Maligar's Head to Baenar Swiftsong.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Baenar Swiftsong",
+     "give": [
+      "Maligar's Head"
+     ],
+     "get": [
+      "Mahlin's Mystical Bongos"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Mahlin's Mystical Bongos to Konia Swiftfoot.",
+     "zone": "The Western Plains of Karana",
+     "npc": "Konia Swiftfoot",
+     "give": [
+      "Mahlin's Mystical Bongos"
+     ],
+     "get": [
+      "Maestro's Symphony Page 24 Bottom"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Page 25: three guts",
+   "story": "The bard Kelkim Menkia needs new strings for her ruined lute and will trade page 25 for guts from an onyx drake, a red wurm and a chromodrac.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Kelkim Menkia and ask why her strings are rare and which wurms and drakes they came from.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Kelkim Menkia",
+     "say": [
+      "Why are they so rare",
+      "What wurms and drakes"
+     ],
+     "note": "Around -245, -3650."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Blackwing and loot the Onyx Drake Gut.",
+     "zone": "The Rathe Mountains",
+     "kill": [
+      "Blackwing"
+     ],
+     "get": [
+      "Onyx Drake Gut"
+     ],
+     "note": "Blackwing has its own spawn conditions; see his page."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Nezekezena or Phurzikon and loot the Red Wurm Gut.",
+     "zone": "The Burning Wood",
+     "kill": [
+      "Nezekezena",
+      "Phurzikon"
+     ],
+     "get": [
+      "Red Wurm Gut"
+     ],
+     "note": "Both share a spawn point around -450, -2550; clearing everything there is reported to cycle the spawn about every 90 seconds. Nezekezena may wander along the east and south walls. Phurzikon also drops Burning Embers for the Magician epic."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Eldrig the Old and loot the Chromodrac Gut.",
+     "zone": "The Skyfire Mountains",
+     "kill": [
+      "Eldrig the Old"
+     ],
+     "get": [
+      "Chromodrac Gut"
+     ],
+     "note": "Rare spawn chromodrac."
+    },
+    {
+     "kind": "give",
+     "do": "Give the three guts to Kelkim Menkia.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Kelkim Menkia",
+     "give": [
+      "Onyx Drake Gut",
+      "Red Wurm Gut",
+      "Chromodrac Gut"
+     ],
+     "get": [
+      "Maestro's Symphony Page 25"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mystical Lute Head",
+   "story": "Forpar Fizfla builds the lute in three pieces; the head needs a backbone, a tendril and a petrified skull.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Kill Quag Maelstrom and loot the Alluring Horn.",
+     "zone": "The Ocean of Tears",
+     "kill": [
+      "Quag Maelstrom"
+     ],
+     "get": [
+      "Alluring Horn"
+     ],
+     "note": "Usually on the Seafury cyclops island around 1000, -6000, carrying a horn on his weapon. Level 45, casts mana drain. Required in EQL: the Alluring Horn chain is not optional (hammackj, 9 Dec 2026)."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Alluring Horn to Vedico Windwhisper on the docks.",
+     "zone": "Butcherblock Mountains",
+     "npc": "Vedico Windwhisper",
+     "give": [
+      "Alluring Horn"
+     ],
+     "get": [
+      "Note to Forpar Fizfla"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Note to Forpar Fizfla to Forpar.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Forpar Fizfla",
+     "give": [
+      "Note to Forpar Fizfla"
+     ],
+     "note": "Forpar is usually at the middle windmill."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Phinigel Autropos and loot the Kedge Backbone.",
+     "zone": "Kedge Keep",
+     "kill": [
+      "Phinigel Autropos"
+     ],
+     "get": [
+      "Kedge Backbone"
+     ],
+     "note": "Level 50 wizard with level 51 guardians that can complete heal; he dispels, so watch your Enduring Breath. He can be mesmerized, his guardians cannot."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an Amygdalan warrior and loot an Amygdalan Tendril.",
+     "zone": "The Plane of Fear",
+     "kill": [
+      "Amygdalan warrior"
+     ],
+     "get": [
+      "Amygdalan Tendril"
+     ],
+     "note": "Amygdalan knights drop it rarely too."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Drolvarg Warlord and loot the Petrified Werewolf Skull.",
+     "zone": "Karnor's Castle",
+     "kill": [
+      "Drolvarg Warlord"
+     ],
+     "get": [
+      "Petrified Werewolf Skull"
+     ],
+     "note": "Spawns in the Warlord room."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Forpar Fizfla what components he needs.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Forpar Fizfla",
+     "say": [
+      "What Components"
+     ],
+     "get": [
+      "Forpar's Note to Himself"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Forpar his note and the three components.",
+     "npc": "Forpar Fizfla",
+     "give": [
+      "Forpar's Note to Himself",
+      "Kedge Backbone",
+      "Amygdalan Tendril",
+      "Petrified Werewolf Skull"
+     ],
+     "get": [
+      "Mystical Lute Head"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mystical Lute Body",
+   "story": "The body needs a red dragon's scales, a white dragon's scales and metal bits to hold it together.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Forpar Fizfla about the next pieces.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Forpar Fizfla",
+     "say": [
+      "What next pieces"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lord Nagafen and loot Red Dragon Scales.",
+     "zone": "Nagafen's Lair",
+     "kill": [
+      "Lord Nagafen"
+     ],
+     "get": [
+      "Red Dragon Scales"
+     ],
+     "note": "Also dropped by Zordakalicus Ragefire, by Talendor in The Skyfire Mountains, and by Nortlav the Scalekeeper in The Hole."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Lady Vox and loot White Dragon Scales.",
+     "zone": "Permafrost Keep",
+     "kill": [
+      "Lady Vox"
+     ],
+     "get": [
+      "White Dragon Scales"
+     ],
+     "note": "Alternative: Gorenaire in The Dreadlands."
+    },
+    {
+     "kind": "craft",
+     "do": "Smith one Metal Bits, or have a smith make it for you.",
+     "get": [
+      "Metal Bits"
+     ],
+     "note": "Only one is needed despite the plural name."
+    },
+    {
+     "kind": "give",
+     "do": "Give the scales and the Metal Bits to Forpar Fizfla.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Forpar Fizfla",
+     "give": [
+      "Red Dragon Scales",
+      "White Dragon Scales",
+      "Metal Bits"
+     ],
+     "get": [
+      "Mystical Lute Body"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Undead Dragongut Strings",
+   "story": "The strings come from a triggered copy of Trakanon, summoned by a cursed undead bard in Sebilis; the ordinary Trakanon does not drop them.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail An Undead Bard and talk him through his story until he asks to hold your lute body.",
+     "zone": "The Ruins of Sebilis",
+     "npc": "An Undead Bard",
+     "say": [
+      "I am a minstrel",
+      "Who is Trakanon",
+      "What instrument",
+      "What Magical Lute",
+      "I am on a similar quest",
+      "I will kill it for you",
+      "What last request"
+     ],
+     "note": "Around -2085, -705 in Trakanon's lair. He appears some time after Trakanon is killed (about 18 hours is reported); if the real Trakanon is up it kills him and you must wait for the next spawn."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Mystical Lute Body to An Undead Bard; he hands it back and attacks.",
+     "npc": "An Undead Bard",
+     "give": [
+      "Mystical Lute Body"
+     ],
+     "get": [
+      "Mystical Lute Body"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill An Undead Bard.",
+     "kill": [
+      "An Undead Bard"
+     ],
+     "note": "Level 55."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the triggered Trakanon that spawns on the bard's death and loot the Undead Dragongut Strings.",
+     "kill": [
+      "Trakanon"
+     ],
+     "get": [
+      "Undead Dragongut Strings"
+     ],
+     "note": "A raid encounter: heavy melee and a breath that can wipe groups. This copy always drops the strings."
+    }
+   ]
+  },
+  {
+   "title": "The Mystical Lute and the sword",
+   "story": "Forpar assembles the lute, and Baldric gets everything he asked for.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give the head, body and strings to Forpar Fizfla.",
+     "zone": "The Steamfont Mountains",
+     "npc": "Forpar Fizfla",
+     "give": [
+      "Mystical Lute Head",
+      "Mystical Lute Body",
+      "Undead Dragongut Strings"
+     ],
+     "get": [
+      "Mystical Lute"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give both halves of page 24, page 25 and the Mystical Lute to Baldric Slezaf.",
+     "zone": "The Dreadlands",
+     "npc": "Baldric Slezaf",
+     "give": [
+      "Maestro's Symphony Page 24 Top",
+      "Maestro's Symphony Page 24 Bottom",
+      "Maestro's Symphony Page 25",
+      "Mystical Lute"
+     ],
+     "get": [
+      "Singing Short Sword"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "The eqlwiki page is tagged for the Epics and Kunark eras but records no EQL-specific changes; the walkthrough is classic EverQuest material.",
+  "In classic EverQuest the Undead Bard trigger for Trakanon was added in March 2001; before that the strings came from Trakanon himself. The wiki's checklist uses the Undead Bard route.",
+  "The sword's click is a short group buff (haste, strength, attack and song amplification) and it counts as every instrument type.",
+  "The wiki marks the Quag Maelstrom / Alluring Horn / Vedico / Forpar steps optional; in EQL they are required (hammackj, 9 Dec 2026)."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Bard Epic Quest",
+   "url": "https://eqlwiki.com/Bard_Epic_Quest",
+   "revision": 202477,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Maligar's location: the short walkthrough gives about +1300, -11500 and the dialogue section +179, -10878.",
+  "Spelling of the doppleganger: the quest page writes Doppleganger, the zone checklist Doppelganger; neither is in eqldb.",
+  "Serra's reward: the checklist says the doll yields a Note for Baenar, while one walkthrough paragraph says it yields a Ripped Qeynos Bards Guild Flyer (which belongs to the optional lore route).",
+  "Whether the torch relay has a time limit in EQL, and how long.",
+  "Undead Bard respawn time (about 18 hours after Trakanon dies) is a single report.",
+  "Whether Zordakalicus Ragefire still drops Red Dragon Scales outside the Cleric epic trigger.",
+  "The Hole is not a zone eqldb has."
+ ]
+}

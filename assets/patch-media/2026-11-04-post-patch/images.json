@@ -1,0 +1,210 @@
+{
+ "loose": [
+  {
+   "what": "changed",
+   "icons": {
+    "family": "spell",
+    "cells": [
+     {
+      "icon": 2262,
+      "sheet": 63,
+      "row": 5,
+      "column": 0,
+      "what": "added",
+      "after": "spell-icon-2262-555837d7.png"
+     },
+     {
+      "icon": 2263,
+      "sheet": 63,
+      "row": 5,
+      "column": 1,
+      "what": "added",
+      "after": "spell-icon-2263-679662b2.png"
+     },
+     {
+      "icon": 2264,
+      "sheet": 63,
+      "row": 5,
+      "column": 2,
+      "what": "added",
+      "after": "spell-icon-2264-b4e6f734.png"
+     },
+     {
+      "icon": 2265,
+      "sheet": 63,
+      "row": 5,
+      "column": 3,
+      "what": "added",
+      "after": "spell-icon-2265-a586f0f8.png"
+     },
+     {
+      "icon": 2266,
+      "sheet": 63,
+      "row": 5,
+      "column": 4,
+      "what": "added",
+      "after": "spell-icon-2266-4ee4cac6.png"
+     }
+    ]
+   },
+   "paths": [
+    "Textures/Alternate 1/Spells63.tga",
+    "Textures/Alternate 3/Spells63.tga",
+    "uifiles/default/Spells63.tga",
+    "uifiles/default_light/Spells63.tga"
+   ]
+  },
+  {
+   "what": "changed",
+   "icons": {
+    "family": "spell",
+    "cells": [
+     {
+      "icon": 2259,
+      "sheet": 63,
+      "row": 4,
+      "column": 3,
+      "what": "changed",
+      "before": "spell-icon-2259-before-fdd33fe9.png",
+      "after": "spell-icon-2259-after-94f5d0cf.png"
+     },
+     {
+      "icon": 2262,
+      "sheet": 63,
+      "row": 5,
+      "column": 0,
+      "what": "added",
+      "after": "spell-icon-2262-2e7522d5.png"
+     },
+     {
+      "icon": 2263,
+      "sheet": 63,
+      "row": 5,
+      "column": 1,
+      "what": "added",
+      "after": "spell-icon-2263-3767f709.png"
+     },
+     {
+      "icon": 2264,
+      "sheet": 63,
+      "row": 5,
+      "column": 2,
+      "what": "added",
+      "after": "spell-icon-2264-f19738c4.png"
+     },
+     {
+      "icon": 2265,
+      "sheet": 63,
+      "row": 5,
+      "column": 3,
+      "what": "added",
+      "after": "spell-icon-2265-5dd5f91a.png"
+     },
+     {
+      "icon": 2266,
+      "sheet": 63,
+      "row": 5,
+      "column": 4,
+      "what": "added",
+      "after": "spell-icon-2266-8ab91b1d.png"
+     }
+    ]
+   },
+   "paths": [
+    "uifiles/default_modern/Spells63.tga"
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "what": "changed",
+   "before": "globalhdf-chr-hdfhe0021-bmp-before.png",
+   "before_size": [
+    64,
+    64
+   ],
+   "after": "globalhdf-chr-hdfhe0021-bmp-after.png",
+   "after_size": [
+    64,
+    64
+   ],
+   "archive": "globalhdf_chr.s3d",
+   "name": "hdfhe0021.bmp"
+  },
+  {
+   "what": "changed",
+   "before": "globalhdf-chr-hdfhe0022-bmp-before.png",
+   "before_size": [
+    64,
+    32
+   ],
+   "after": "globalhdf-chr-hdfhe0022-bmp-after.png",
+   "after_size": [
+    64,
+    32
+   ],
+   "archive": "globalhdf_chr.s3d",
+   "name": "hdfhe0022.bmp"
+  },
+  {
+   "what": "added",
+   "after": "nektropos-barrelbot-bmp.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "barrelbot.bmp"
+  },
+  {
+   "what": "added",
+   "after": "nektropos-fp-coverage-ov-dds.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "fp_coverage_ov.dds"
+  },
+  {
+   "what": "removed",
+   "before": "nektropos-ra-inkpot-01-c-bmp.png",
+   "before_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "ra_inkpot_01_c.bmp"
+  },
+  {
+   "what": "added",
+   "after": "nektropos-ra-inkpot-01-c-dds.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "ra_inkpot_01_c.dds"
+  },
+  {
+   "what": "added",
+   "after": "nektropos-rock-ecommon-n-dds.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "rock_ecommon_n.dds"
+  },
+  {
+   "what": "added",
+   "after": "nektropos-yelrug-bmp.png",
+   "after_size": [
+    256,
+    256
+   ],
+   "archive": "nektropos.eqg",
+   "name": "yelrug.bmp"
+  }
+ ]
+}

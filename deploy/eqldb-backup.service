@@ -1,0 +1,17 @@
+[Unit]
+# Takes a verified backup of what cannot be rebuilt. See deploy/backup.sh.
+Description=eqldb backup
+# The workstation is the archive: fetch-uploads.sh removes the server's copy
+# once a file is down, so nothing else holds the contributor uploads.
+Documentation=file:%h/Projects/eqldb/deploy/backup.sh
+
+[Service]
+# %h/Projects/eqldb is where the checkout is assumed to be; change the three
+# paths here if yours is elsewhere. Installing: see deploy/DEPLOY.md, "The timers".
+Type=oneshot
+WorkingDirectory=%h/Projects/eqldb
+ExecStart=%h/Projects/eqldb/deploy/backup.sh
+# The script refuses rather than half-succeeding, so a non-zero exit here is
+# a real failure and worth having in the journal as one.
+StandardOutput=journal
+StandardError=journal

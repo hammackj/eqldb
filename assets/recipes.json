@@ -1,0 +1,3738 @@
+{
+ "note": "Tradeskill recipes for EverQuest Legends, stated by hammackj from playing.\n\nThe recipe book eqlparser embeds is EQTraders' crawl, which documents\nclassic EverQuest: 535 recipes of which exactly one is a Legends recipe.\nThe export drops the other 534 rather than publishing another game's\nrecipes as this one's, which leaves the tradeskill section with almost\nnothing to say. Nothing on this machine holds a Legends ingredient list --\nthe client has no recipe window that can be read out, and a combine\nannounces only what it drew from a depot.\n\nSo these are asserted, not observed. A combine in a log can say what went\nin; only a person can say what a recipe *takes*, and what skill it goes\ntrivial at. Where a recipe here names the same product a log has been seen\nmaking, the two are one row on the page: the observation supplies the\ncounts and this supplies the trivial.\n\nSame shape as eqlparser's own book, so it parses with the same code.\n`trivial` is the skill level at which the combine stops granting skill-ups.\n\nA product can have more than one recipe. Small Brick of High Quality Ore has three, and they do not agree about what goes in or where the ladder ends — 29 for the chisel route, 21 for either sword. So a stated recipe is shown as its own row rather than folded onto the combines, which cannot say which of the three was being run.\n\nThe Alchemy recipes carry a `source` and the ones that name eqlwiki.com are crawled rather than played. They are held as drafts until somebody makes one and the log says so: a recipe read off a wiki is a claim about the game that nobody here has tested, and this file's other entries are not that. Six of them name a product a log has already been seen to make, and those combines carried no components -- a log records a combine, not a recipe -- so the wiki is filling a gap rather than contradicting an observation.",
+ "recipes": [
+  {
+   "product": "Adrenaline Tap",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 170,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Comfrey",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Ant's Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 70,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Celandine Herb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Army Ant Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 187,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Celandine Herb",
+     "qty": 1
+    },
+    {
+     "item": "Feverfew",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Benefit Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 50,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Benefit Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Benefit Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Benefit Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Blood of the Wolf",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 37,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Wolf Blood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Cold Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 50,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Cold Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Cold Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Cold Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Disease Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 50,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Disease Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Disease Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Disease Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Alacrity VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Arnworth",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Celestial Healing VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Gerti Blossom",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Clarity VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Katuka Bark",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Divine Healing VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Tregrum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Replenishment VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Clivers",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Small Vial",
+     "qty": 5
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 41,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Pixie Dust",
+     "qty": 1
+    },
+    {
+     "item": "Thorny Ergot",
+     "qty": 1
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 62,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Red Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Amanita Phalloide",
+     "qty": 1
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 88,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Hellebore",
+     "qty": 1
+    },
+    {
+     "item": "Snakes Head Iris",
+     "qty": 1
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality IX",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 302,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Comfrey",
+     "qty": 1
+    },
+    {
+     "item": "Deepwater Ink",
+     "qty": 1
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Distillate of Spirituality VI",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Black Henbane",
+     "qty": 1
+    },
+    {
+     "item": "Methysticum",
+     "qty": 1
+    },
+    {
+     "item": "Small Vial",
+     "qty": 5
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Elixir of Concentration",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 212,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Violet Tri-Tube Sap",
+     "qty": 1
+    },
+    {
+     "item": "Yerbhimba",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Elixir of Divine Endurance",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 223,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Betherium Bark",
+     "qty": 1
+    },
+    {
+     "item": "Blade Leaf",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Elixir of Greater Concentration",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 244,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Violet Tri-Tube Sap",
+     "qty": 1
+    },
+    {
+     "item": "Duskglow Vine",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Barbarian (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Barbarian Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Dark Elf (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 164,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Dark Elf Parts",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Dwarf (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 171,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Dwarf Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Erudite (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Erudite Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Froglok",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 202,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Wormwood",
+     "qty": 1
+    },
+    {
+     "item": "Green Froglok Skin",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Gnome (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 172,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Gnome Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Gukta (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 167,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Wormwood",
+     "qty": 1
+    },
+    {
+     "item": "Froglok Blood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Half Elf (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 166,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Half Elf Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Halfling (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 170,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Halfling Parts",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of High Elf (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 168,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "High Elf Parts",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Human (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 162,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Wormwood",
+     "qty": 1
+    },
+    {
+     "item": "Human Parts",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Ogre (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 164,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Ogre Meat",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Troll (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 174,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Troll Parts",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Essence of Wood Elf (Wormwood)",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 164,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Wood Elf Parts",
+     "qty": 1
+    },
+    {
+     "item": "Wormwood",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Ethira's Poison Antidote",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 57,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Hyssop",
+     "qty": 1
+    },
+    {
+     "item": "Lady's Mantle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Gate Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 176,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Heliotrope",
+     "qty": 3
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Mystical Infusion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 234,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sickle Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Yerbhimba",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Null Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 156,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Accuracy",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 150,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Adroitness",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 150,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Antibody",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 156,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Maidenhair Fern",
+     "qty": 1
+    },
+    {
+     "item": "Mullein",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Cohesion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 143,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Cold",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 156,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Allspice",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Heat",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 163,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Negation",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 123,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mercury",
+     "qty": 1
+    },
+    {
+     "item": "Mystic Ash",
+     "qty": 2
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Power",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 150,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Purity",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 163,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Stability",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 143,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Greater Potion of Vigor",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 143,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Valerian Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Hawks Eye Tonic",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 191,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Tri-Fern Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Star Reach Clover",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Heat Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 51,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Heat Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Heat Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Heat Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Kilva's Blistering Flesh",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 52,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Clubmoss",
+     "qty": 1
+    },
+    {
+     "item": "Jatamasi",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Kilva's Skin of Flame",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 136,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Clubmoss",
+     "qty": 1
+    },
+    {
+     "item": "Jatamasi",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Kithar's Disease Treatment",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 57,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Echinacea",
+     "qty": 1
+    },
+    {
+     "item": "Lady's Mantle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Magic Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 50,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Magic Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Magic Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Magic Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Minor Null Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 27,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Minor Potion of Antibody",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 27,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Maidenhair Fern",
+     "qty": 1
+    },
+    {
+     "item": "Mullein",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Minor Potion of Cold",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 27,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Allspice",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Minor Potion of Heat",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 32,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Benzoin",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Minor Potion of Purity",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 32,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Night Shade",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Mystical Infusion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 202,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sickle Leaf",
+     "qty": 2
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Null Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 90,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Mandrake Root",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Poison Awareness I",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 50,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Poison Awareness II",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Aloe",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Poison Awareness III",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 196,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Poison Awareness IV",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 228,
+   "containers": [
+    "Reinforced Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Dhea",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    },
+    {
+     "item": "Briar Thistle",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion Skin of Ro",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 52,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Vox's Dust",
+     "qty": 1
+    },
+    {
+     "item": "Fire Drake Scale",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Accuracy",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 83,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Adroitness",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 83,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Antibody",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 90,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Maidenhair Fern",
+     "qty": 1
+    },
+    {
+     "item": "Mullein",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Antiweight",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 52,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Hydrangea",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Aquatic Haunt",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 47,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Jatamasi",
+     "qty": 1
+    },
+    {
+     "item": "Hydrangea",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Charming Deceit",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 22,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mugwart",
+     "qty": 1
+    },
+    {
+     "item": "Undead Froglok Tongue",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Cohesion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 76,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Cold",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 96,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Allspice",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Copal's Demise",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 90,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Horehound",
+     "qty": 1
+    },
+    {
+     "item": "Evil Eye Eyestalk",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Fleeting Languor",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 47,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "White Wolf Skin",
+     "qty": 1
+    },
+    {
+     "item": "Burdock Root",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Frosty Insurgency",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 42,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Polar Bear Skin",
+     "qty": 1
+    },
+    {
+     "item": "Bistort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Gnomish Boils",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 57,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Bat Fur",
+     "qty": 1
+    },
+    {
+     "item": "Eyebright",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Gorging Toxin",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 47,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Giant Wasp Venom Sac",
+     "qty": 1
+    },
+    {
+     "item": "Boneset",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Greater Rejuvenation",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 163,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Agrimony",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Gulon's Impunity",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 83,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lightstone",
+     "qty": 1
+    },
+    {
+     "item": "Ground Figwort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Hathcoat's Spirit",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 163,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Larkspur",
+     "qty": 1
+    },
+    {
+     "item": "Evil Eye Eyestalk",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Heat",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 96,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Benzoin",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Accuracy",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 22,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Adroitness",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 22,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Cohesion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 17,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Power",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 22,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Rejuvenation",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 37,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Yarrow",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Stability",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 17,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Lesser Vigor",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 17,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Mystical Aptitude",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 255,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Yerbhimba",
+     "qty": 1
+    },
+    {
+     "item": "Duskglow Vine",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Negation",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 47,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mercury",
+     "qty": 1
+    },
+    {
+     "item": "Mystic Ash",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Power",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 83,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Fenugreek",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Prince's Root",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 136,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Giant Wasp Venom Sac",
+     "qty": 1
+    },
+    {
+     "item": "Elf Leaf",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Purity",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 103,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Night Shade",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Rejuvenation",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 103,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Figwort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Shumar's Breath",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 103,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Horehound",
+     "qty": 1
+    },
+    {
+     "item": "Vampire Dust",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Spirit Shield",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 110,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Clubmoss",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    },
+    {
+     "item": "Clover",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Stability",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 76,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Sage Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Unlife Awareness",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 42,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Elderberry",
+     "qty": 1
+    },
+    {
+     "item": "Fennel",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Vampiric Spirit",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 116,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Feverfew",
+     "qty": 1
+    },
+    {
+     "item": "Griffon Feathers",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Vigor",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 76,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Lucerne",
+     "qty": 1
+    },
+    {
+     "item": "Birthwort",
+     "qty": 1
+    },
+    {
+     "item": "Blue Vervain Bulb",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Vox's Vitality",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 63,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Froglok Leg",
+     "qty": 1
+    },
+    {
+     "item": "Sea Spirit",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Wolves Blood",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 37,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "High Quality Wolf Skin",
+     "qty": 1
+    },
+    {
+     "item": "Sticklewort",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of Wrackbane",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 123,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mammoth Meat",
+     "qty": 1
+    },
+    {
+     "item": "Woundwart",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of the Frost",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 170,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Heliotrope",
+     "qty": 1
+    },
+    {
+     "item": "Oakmoss",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Potion of the Swamp",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 170,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Heliotrope",
+     "qty": 1
+    },
+    {
+     "item": "Bladderwrack",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Serpent's Conviction",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 63,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Fennel",
+     "qty": 1
+    },
+    {
+     "item": "Eucalyptus Leaf",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Titan Potion",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 180,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Tri-Fern Leaf",
+     "qty": 1
+    },
+    {
+     "item": "Maliak Leaf",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Turtle's Drink",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 63,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Clubmoss",
+     "qty": 1
+    },
+    {
+     "item": "Sumbul",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Vial of Tamed Mercury",
+   "skill": "Alchemy",
+   "game": "everquest-legends",
+   "trivial": 70,
+   "containers": [
+    "Medicine Bag"
+   ],
+   "components": [
+    {
+     "item": "Mercury",
+     "qty": 1
+    },
+    {
+     "item": "Comfrey",
+     "qty": 1
+    }
+   ],
+   "source": "eqlwiki.com/Skill_Alchemy"
+  },
+  {
+   "product": "Bear Steaks",
+   "skill": "Baking",
+   "game": "everquest-legends",
+   "components": [
+    {
+     "item": "Bear Meat"
+    },
+    {
+     "item": "Spices"
+    },
+    {
+     "item": "Jug of Sauces"
+    }
+   ],
+   "notes": [
+    "Stated by Binelen's Succulence, page 3",
+    "The book names its ingredients and states no quantities, no trivial and no container. Only what it says is here."
+   ],
+   "source": "Binelen's Succulence"
+  },
+  {
+   "product": "Beer Braised Bear",
+   "skill": "Baking",
+   "game": "everquest-legends",
+   "components": [
+    {
+     "item": "Bear Meat"
+    },
+    {
+     "item": "Spices"
+    },
+    {
+     "item": "Tall Beer"
+    }
+   ],
+   "notes": [
+    "Stated by Binelen's Succulence, page 7",
+    "The book names its ingredients and states no quantities, no trivial and no container. Only what it says is here."
+   ],
+   "source": "Binelen's Succulence"
+  },
+  {
+   "product": "Beer Braised Wolf",
+   "skill": "Baking",
+   "game": "everquest-legends",
+   "components": [
+    {
+     "item": "Wolf Meat"
+    },
+    {
+     "item": "Spices"
+    },
+    {
+     "item": "Short Beer"
+    }
+   ],
+   "notes": [
+    "Stated by Binelen's Succulence, page 5",
+    "The book names its ingredients and states no quantities, no trivial and no container. Only what it says is here."
+   ],
+   "source": "Binelen's Succulence"
+  },
+  {
+   "product": "Wolf Steaks",
+   "skill": "Baking",
+   "game": "everquest-legends",
+   "components": [
+    {
+     "item": "Wolf Meat"
+    },
+    {
+     "item": "Spices"
+    },
+    {
+     "item": "Jug of Sauces"
+    }
+   ],
+   "notes": [
+    "Stated by Binelen's Succulence, page 1",
+    "The book names its ingredients and states no quantities, no trivial and no container. Only what it says is here."
+   ],
+   "source": "Binelen's Succulence"
+  },
+  {
+   "product": "Banded Gorget",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 92,
+   "components": [
+    {
+     "item": "Sheet Metal",
+     "qty": 1
+    },
+    {
+     "item": "Gorget Mold",
+     "qty": 1
+    },
+    {
+     "item": "Water Flask",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "product": "Metal Bits",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 18
+  },
+  {
+   "product": "Sheet Metal",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 31,
+   "components": [
+    {
+     "item": "Small Brick of Ore",
+     "qty": 2
+    },
+    {
+     "item": "Water Flask",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "product": "Small Brick of High Quality Ore",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 29,
+   "components": [
+    {
+     "item": "Large Brick of High Quality Ore",
+     "qty": 1
+    },
+    {
+     "item": "Smithing Chisel",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "product": "Small Brick of High Quality Ore",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 21,
+   "components": [
+    {
+     "item": "Fine Steel Long Sword",
+     "qty": 1
+    },
+    {
+     "item": "Water Flask",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "product": "Small Brick of High Quality Ore",
+   "skill": "Blacksmithing",
+   "game": "everquest-legends",
+   "trivial": 21,
+   "components": [
+    {
+     "item": "Fine Steel Rapier",
+     "qty": 1
+    },
+    {
+     "item": "Water Flask",
+     "qty": 1
+    }
+   ]
+  }
+ ],
+ "tools": [
+  "Smithing Chisel"
+ ]
+}

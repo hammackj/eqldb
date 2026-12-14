@@ -1,0 +1,166 @@
+contributor,product,product_key,base_key,skill,skill_key,basis,combines,costed,successes,failures,unpriced,skill_ups
+Aldren,Batwing Crunchies,batwing crunchies,batwing crunchies,Baking,baking,combines,52,0,34,18,,45
+Aldren,Bog Juice,bog juice,bog juice,,,combines,3,0,3,0,,0
+Aldren,Coin of Tash,coin of tash,coin of tash,,,combines,1,0,1,0,,0
+Aldren,Crate of Tonic,crate of tonic,crate of tonic,,,combines,1,0,1,0,,0
+Aldren,Cyclops Skull,cyclops skull,cyclops skull,,,combines,5,0,5,0,,0
+Aldren,Edible Goo,edible goo,edible goo,,,combines,2,0,2,0,,0
+Aldren,Elixir of Greater Concentration,elixir of greater concentration,elixir of greater concentration,Alchemy,alchemy,recipe,375,0,91,284,,102
+Aldren,Fish Fillets,fish fillets,fish fillets,Baking,baking,combines,55,0,25,30,,36
+Aldren,Fish Rolls,fish rolls,fish rolls,Baking,baking,combines,50,0,18,32,,25
+Aldren,Kilva's Skin of Flame,kilva's skin of flame,kilva's skin of flame,Alchemy,alchemy,combines,50,0,43,7,,0
+Aldren,Metal Bits,metal bits,metal bits,Blacksmithing,blacksmithing,recipe,300,0,195,105,,17
+Aldren,Potion of Accuracy,potion of accuracy,potion of accuracy,Alchemy,alchemy,combines,100,0,40,60,,82
+Aldren,Short Beer,short beer,short beer,Brewing,brewing,recipe,100,0,72,28,,30
+Aldren,Skull Ale,skull ale,skull ale,Brewing,brewing,combines,72,0,5,67,,56
+Aldren,Tumpy Tonic,tumpy tonic,tumpy tonic,Brewing,brewing,combines,800,0,655,145,,48
+Ashby,Coin of Tash,coin of tash,coin of tash,,,combines,1,0,1,0,,0
+Ashby,Crate of Tonic,crate of tonic,crate of tonic,,,combines,1,0,1,0,,0
+Brannoc,Banded Boots,banded boots,banded boots,Blacksmithing,blacksmithing,combines,50,0,40,10,,27
+Brannoc,Black Sapphire Platinum Necklace,black sapphire platinum necklace,black sapphire platinum necklace,,,combines,1,0,1,0,,0
+Brannoc,Bog Juice,bog juice,bog juice,Brewing,brewing,observed,6,1,4,2,Snake Scales,1
+Brannoc,CLASS 1 Bone Point Arrow,class 1 bone point arrow,class 1 bone point arrow,Fletching,fletching,combines,67,0,48,19,,48
+Brannoc,CLASS 1 Ceramic Point Arrow,class 1 ceramic point arrow,class 1 ceramic point arrow,Fletching,fletching,combines,72,0,63,9,,33
+Brannoc,CLASS 1 Wood Hooked Arrow,class 1 wood hooked arrow,class 1 wood hooked arrow,Fletching,fletching,combines,66,0,54,12,,34
+Brannoc,CLASS 1 Wood Silver Tip Arrow,class 1 wood silver tip arrow,class 1 wood silver tip arrow,Fletching,fletching,combines,195,0,177,18,,47
+Brannoc,CLASS 6 Wood Point Arrow,class 6 wood point arrow,class 6 wood point arrow,Fletching,fletching,combines,189,0,176,13,,20
+Brannoc,Cat Eye Platinum Necklace,cat eye platinum necklace,cat eye platinum necklace,Jewelry Making,jewelry making,combines,103,0,97,6,,8
+Brannoc,Distillate of Alacrity VI,distillate of alacrity vi,distillate of alacrity vi,,,combines,4,0,4,0,,0
+Brannoc,Distillate of Clarity VI,distillate of clarity vi,distillate of clarity vi,,,observed,10,6,10,0,Black Henbane,0
+Brannoc,Edible Goo,edible goo,edible goo,Baking,baking,combines,7,0,5,2,,1
+Brannoc,Electrum Amber Earring,electrum amber earring,electrum amber earring,Jewelry Making,jewelry making,combines,17,0,15,2,,10
+Brannoc,Electrum Malachite Bracelet,electrum malachite bracelet,electrum malachite bracelet,Jewelry Making,jewelry making,combines,72,0,50,22,,54
+Brannoc,Electrum Onyx Pendant,electrum onyx pendant,electrum onyx pendant,Jewelry Making,jewelry making,combines,29,0,25,4,,16
+Brannoc,Electrum Peridot Bracelet,electrum peridot bracelet,electrum peridot bracelet,Jewelry Making,jewelry making,combines,28,0,22,6,,14
+Brannoc,Elixir of Greater Concentration,elixir of greater concentration,elixir of greater concentration,Alchemy,alchemy,observed,417,53,127,290,,108
+Brannoc,Feir`Dal Fletching Kit,feir'dal fletching kit,feir'dal fletching kit,Blacksmithing,blacksmithing,combines,216,0,180,36,,68
+Brannoc,Fire Emerald Golden Bracelet,fire emerald golden bracelet,fire emerald golden bracelet,Jewelry Making,jewelry making,combines,33,0,32,1,,3
+Brannoc,Fish Rolls,fish rolls,fish rolls,Baking,baking,combines,200,0,133,67,,114
+Brannoc,Full Gem Bag,full gem bag,full gem bag,,,combines,1,0,1,0,,0
+Brannoc,Gem Encrusted Casket,gem encrusted casket,gem encrusted casket,,,combines,1,0,1,0,,0
+Brannoc,Gold Malachite Bracelet,gold malachite bracelet,gold malachite bracelet,Jewelry Making,jewelry making,combines,80,0,74,6,,32
+Brannoc,Golden Fire Wedding Ring,golden fire wedding ring,golden fire wedding ring,Jewelry Making,jewelry making,combines,35,0,35,0,,5
+Brannoc,Golden Jaded Bracelet,golden jaded bracelet,golden jaded bracelet,Jewelry Making,jewelry making,combines,76,0,74,2,,14
+Brannoc,Golden Opal Amulet,golden opal amulet,golden opal amulet,Jewelry Making,jewelry making,combines,99,0,94,5,,13
+Brannoc,Golden Star Ruby Ring,golden star ruby ring,golden star ruby ring,Jewelry Making,jewelry making,combines,23,0,22,1,,3
+Brannoc,Jaded Platinum Ring,jaded platinum ring,jaded platinum ring,Jewelry Making,jewelry making,combines,65,0,62,3,,6
+Brannoc,Jasper Gold Earring,jasper gold earring,jasper gold earring,Jewelry Making,jewelry making,combines,121,0,110,11,,18
+Brannoc,Kilva's Skin of Flame,kilva's skin of flame,kilva's skin of flame,Alchemy,alchemy,combines,100,0,96,4,,0
+Brannoc,Large Lantern,large lantern,large lantern,Blacksmithing,blacksmithing,combines,44,0,36,8,,31
+Brannoc,Metal Bits,metal bits,metal bits,Blacksmithing,blacksmithing,recipe,55,0,53,2,,0
+Brannoc,Minotaur Hero's Brew,minotaur hero's brew,minotaur hero's brew,Brewing,brewing,combines,1042,0,843,199,,113
+Brannoc,Mithril Arrow Heads,mithril arrow heads,mithril arrow heads,,,combines,499,0,481,18,,0
+Brannoc,Mithril Bundled Arrow Shafts,mithril bundled arrow shafts,mithril bundled arrow shafts,,,combines,500,0,480,20,,0
+Brannoc,Mithril Champion Arrows,mithril champion arrows,mithril champion arrows,Fletching,fletching,combines,960,0,675,285,,71
+Brannoc,Mithril Fletchings,mithril fletchings,mithril fletchings,,,combines,501,0,496,5,,0
+Brannoc,Mithril Working Knife,mithril working knife,mithril working knife,Blacksmithing,blacksmithing,recipe,496,0,496,0,Dagger Blade Mold,0
+Brannoc,Picnic Basket,picnic basket,picnic basket,Tailoring,tailoring,combines,24,0,16,8,,12
+Brannoc,Platinum Amber Ring,platinum amber ring,platinum amber ring,Jewelry Making,jewelry making,combines,31,0,27,4,,5
+Brannoc,Platinum Carnelian Wedding Ring,platinum carnelian wedding ring,platinum carnelian wedding ring,Jewelry Making,jewelry making,combines,174,0,164,10,,11
+Brannoc,Platinum Diamond Wedding Ring,platinum diamond wedding ring,platinum diamond wedding ring,,,combines,1,0,1,0,,0
+Brannoc,Platinum Lapis Lazuli Necklace,platinum lapis lazuli necklace,platinum lapis lazuli necklace,Jewelry Making,jewelry making,combines,260,0,249,11,,18
+Brannoc,Potion of Accuracy,potion of accuracy,potion of accuracy,Alchemy,alchemy,combines,100,0,56,44,,62
+Brannoc,Short Ale,short ale,short ale,,,combines,2,0,1,1,,0
+Brannoc,Steel Boning,steel boning,steel boning,Blacksmithing,blacksmithing,recipe,29,0,24,5,File,16
+Brannoc,Tumpy Tonic,tumpy tonic,tumpy tonic,Brewing,brewing,observed,2618,1617,2256,362,,114
+Brannoc,Woven Mandrake,woven mandrake,woven mandrake,Tailoring,tailoring,recipe,50,0,31,19,,44
+Brannoc,Bottle,bottle,bottle,,,combines,843,0,843,0,,0
+Brannoc,File,file,file,Blacksmithing,blacksmithing,recipe,986,0,986,0,Metal Bits,1
+Fennick,Antonian Javelin,antonian javelin,antonian javelin,Blacksmithing,blacksmithing,combines,10,0,5,5,,7
+Fennick,Banded Boots,banded boots,banded boots,Blacksmithing,blacksmithing,observed,28,28,21,7,,16
+Fennick,Banded Mask,banded mask,banded mask,Blacksmithing,blacksmithing,observed,15,15,10,5,,11
+Fennick,Coin of Tash,coin of tash,coin of tash,,,combines,1,0,1,0,,0
+Fennick,Embroidered Bag of Bone Necklaces,embroidered bag of bone necklaces,embroidered bag of bone necklaces,,,combines,1,0,1,0,,0
+Fennick,Embroidered Bag of Bronze Symbols,embroidered bag of bronze symbols,embroidered bag of bronze symbols,,,combines,1,0,1,0,,0
+Fennick,Full Gem Bag,full gem bag,full gem bag,,,combines,1,0,1,0,,0
+Fennick,Gem Encrusted Casket,gem encrusted casket,gem encrusted casket,,,combines,1,0,1,0,,0
+Fennick,Gnoll Fur Patch Quarter,gnoll fur patch quarter,gnoll fur patch quarter,,,combines,142,0,136,6,,0
+Fennick,Gnoll Fur Patch,gnoll fur patch,gnoll fur patch,,,observed,591,335,568,23,,0
+Fennick,Large Lantern,large lantern,large lantern,Blacksmithing,blacksmithing,observed,47,47,28,19,,31
+Fennick,Metal Bits,metal bits,metal bits,,,observed,28,28,25,3,,0
+Fennick,Metal Bits,metal bits,metal bits,Blacksmithing,blacksmithing,observed,28,28,25,3,,0
+Fennick,Patched Gnoll Fur Bundle,patched gnoll fur bundle,patched gnoll fur bundle,,,combines,34,0,32,2,,0
+Fennick,Small Piece of Ore,small piece of ore,small piece of ore,,,observed,33,2,26,7,,0
+Fennick,Small Piece of Ore,small piece of ore,small piece of ore,Blacksmithing,blacksmithing,observed,33,2,26,7,,0
+Rowan,Batwing Crunchies,batwing crunchies,batwing crunchies,Baking,baking,combines,52,0,29,23,,45
+Rowan,Bog Juice,bog juice,bog juice,,,combines,3,0,2,1,,0
+Rowan,Edible Goo,edible goo,edible goo,,,combines,3,0,3,0,,0
+Rowan,Elixir of Concentration,elixir of concentration,elixir of concentration,Alchemy,alchemy,combines,250,0,161,89,,37
+Rowan,Elixir of Greater Concentration,elixir of greater concentration,elixir of greater concentration,Alchemy,alchemy,combines,250,0,193,57,,34
+Rowan,Greater Potion of Accuracy,greater potion of accuracy,greater potion of accuracy,Alchemy,alchemy,combines,165,0,105,60,,67
+Rowan,Metal Bits,metal bits,metal bits,Blacksmithing,blacksmithing,combines,150,0,99,51,,17
+Rowan,Potion of Accuracy,potion of accuracy,potion of accuracy,Alchemy,alchemy,combines,97,0,19,78,,82
+Rowan,Potion of Mystical Aptitude,potion of mystical aptitude,potion of mystical aptitude,Alchemy,alchemy,combines,415,0,388,27,,34
+Rowan,Small Brick of High Quality Ore,small brick of high quality ore,small brick of high quality ore,Blacksmithing,blacksmithing,combines,3,0,3,0,,3
+Rowan,Small Piece of High Quality Ore,small piece of high quality ore,small piece of high quality ore,Blacksmithing,blacksmithing,combines,134,0,91,43,,8
+Rowan,Tumpy Tonic,tumpy tonic,tumpy tonic,Brewing,brewing,combines,1350,0,1042,308,,134
+Vance,Kilva's Blistering Flesh,kilva's blistering flesh,kilva's blistering flesh,Alchemy,alchemy,combines,20,0,13,7,,10
+Vance,Minor Null Potion,minor null potion,minor null potion,Alchemy,alchemy,combines,8,0,4,4,,5
+Vance,Minor Potion of Antibody,minor potion of antibody,minor potion of antibody,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Minor Potion of Cold,minor potion of cold,minor potion of cold,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Minor Potion of Purity,minor potion of purity,minor potion of purity,Alchemy,alchemy,combines,14,0,9,5,,5
+Vance,Potion of Antibody,potion of antibody,potion of antibody,Alchemy,alchemy,combines,10,0,10,0,,7
+Vance,Potion of Cold,potion of cold,potion of cold,Alchemy,alchemy,combines,8,0,7,1,,6
+Vance,Potion of Lesser Accuracy,potion of lesser accuracy,potion of lesser accuracy,Alchemy,alchemy,combines,5,0,2,3,,4
+Vance,Potion of Lesser Adroitness,potion of lesser adroitness,potion of lesser adroitness,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Potion of Lesser Cohesion,potion of lesser cohesion,potion of lesser cohesion,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Potion of Lesser Power,potion of lesser power,potion of lesser power,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Potion of Lesser Rejuvenation,potion of lesser rejuvenation,potion of lesser rejuvenation,Alchemy,alchemy,combines,3,0,2,1,,2
+Vance,Potion of Lesser Stability,potion of lesser stability,potion of lesser stability,Alchemy,alchemy,combines,1,0,1,0,,1
+Vance,Potion of Lesser Vigor,potion of lesser vigor,potion of lesser vigor,Alchemy,alchemy,combines,13,0,8,5,,11
+Vance,Potion of Power,potion of power,potion of power,Alchemy,alchemy,combines,20,0,15,5,,13
+Vance,Potion of Rejuvenation,potion of rejuvenation,potion of rejuvenation,Alchemy,alchemy,combines,15,0,9,6,,4
+Vance,Potion of Stability,potion of stability,potion of stability,,,combines,1,0,1,0,,0
+Vance,Potion of Unlife Awareness,potion of unlife awareness,potion of unlife awareness,Alchemy,alchemy,combines,16,0,8,8,,8
+Vance,Serpent's Conviction,serpent's conviction,serpent's conviction,Alchemy,alchemy,combines,17,0,10,7,,11
+Vance,Vial of Tamed Mercury,vial of tamed mercury,vial of tamed mercury,Alchemy,alchemy,combines,20,0,15,5,,7
+hammackj,Adrenaline Tap,adrenaline tap,adrenaline tap,,,combines,1,0,1,0,,0
+hammackj,Ant's Potion,ant's potion,ant's potion,,,combines,1,0,1,0,,0
+hammackj,Army Ant Potion,army ant potion,army ant potion,Alchemy,alchemy,combines,1,0,1,0,,1
+hammackj,Banded Gorget,banded gorget,banded gorget,Blacksmithing,blacksmithing,observed,95,93,47,48,,61
+hammackj,Benefit Awareness I,benefit awareness i,benefit awareness i,,,combines,1,0,1,0,,0
+hammackj,Benefit Awareness II,benefit awareness ii,benefit awareness ii,,,combines,1,0,1,0,,0
+hammackj,Benefit Awareness III,benefit awareness iii,benefit awareness iii,,,combines,1,0,1,0,,0
+hammackj,Benefit Awareness IV,benefit awareness iv,benefit awareness iv,,,combines,1,0,1,0,,0
+hammackj,Black Sapphire Electrum Earring,black sapphire electrum earring,black sapphire electrum earring,,,combines,3,0,2,1,,0
+hammackj,Black Sapphire Platinum Necklace,black sapphire platinum necklace,black sapphire platinum necklace,,,combines,1,0,1,0,,0
+hammackj,Blood of the Wolf,blood of the wolf,blood of the wolf,,,combines,1,0,1,0,,0
+hammackj,Blue Diamond Electrum Earring,blue diamond electrum earring,blue diamond electrum earring,,,combines,1,0,1,0,,0
+hammackj,Cold Awareness I,cold awareness i,cold awareness i,,,combines,1,0,1,0,,0
+hammackj,Cold Awareness II,cold awareness ii,cold awareness ii,,,combines,1,0,1,0,,0
+hammackj,Cold Awareness III,cold awareness iii,cold awareness iii,,,combines,1,0,1,0,,0
+hammackj,Cold Awareness IV,cold awareness iv,cold awareness iv,,,combines,2,0,1,1,,0
+hammackj,Defiled Key to the Peak,defiled key to the peak,defiled key to the peak,,,combines,1,0,1,0,,0
+hammackj,Disease Awareness I,disease awareness i,disease awareness i,,,combines,1,0,1,0,,0
+hammackj,Disease Awareness II,disease awareness ii,disease awareness ii,,,combines,1,0,1,0,,0
+hammackj,Disease Awareness III,disease awareness iii,disease awareness iii,,,combines,1,0,1,0,,0
+hammackj,Disease Awareness IV,disease awareness iv,disease awareness iv,,,combines,1,0,1,0,,0
+hammackj,Drolvarg Disguise,drolvarg disguise,drolvarg disguise,,,combines,1,0,1,0,,0
+hammackj,Electrum Malachite Bracelet,electrum malachite bracelet,electrum malachite bracelet,Jewelry Making,jewelry making,combines,57,0,43,14,,38
+hammackj,Elixir of Greater Concentration,elixir of greater concentration,elixir of greater concentration,Alchemy,alchemy,observed,415,59,129,286,,105
+hammackj,Fire Emerald Golden Bracelet,fire emerald golden bracelet,fire emerald golden bracelet,Jewelry Making,jewelry making,combines,146,0,141,5,,19
+hammackj,Gate Potion,gate potion,gate potion,,,combines,1,0,1,0,,0
+hammackj,Gold Malachite Bracelet,gold malachite bracelet,gold malachite bracelet,Jewelry Making,jewelry making,combines,43,0,34,9,,18
+hammackj,Golden Topaz Earring,golden topaz earring,golden topaz earring,Jewelry Making,jewelry making,combines,276,0,239,37,,59
+hammackj,Hand of Glory,hand of glory,hand of glory,,,combines,1,0,1,0,,0
+hammackj,Jaded Electrum Bracelet,jaded electrum bracelet,jaded electrum bracelet,Jewelry Making,jewelry making,combines,52,0,42,10,,32
+hammackj,Jaded Platinum Ring,jaded platinum ring,jaded platinum ring,Jewelry Making,jewelry making,combines,60,0,56,4,,8
+hammackj,Kilva's Skin of Flame,kilva's skin of flame,kilva's skin of flame,Alchemy,alchemy,observed,100,77,92,8,,0
+hammackj,Kithar's Disease Treatment,kithar's disease treatment,kithar's disease treatment,,,combines,1,0,1,0,,0
+hammackj,Metal Bits,metal bits,metal bits,Blacksmithing,blacksmithing,observed,547,547,388,159,,17
+hammackj,Nektropos Library Key,nektropos library key,nektropos library key,,,combines,1,0,1,0,,0
+hammackj,Platinum Diamond Wedding Ring,platinum diamond wedding ring,platinum diamond wedding ring,,,combines,1,0,1,0,,0
+hammackj,Platinum Peridot Ring,platinum peridot ring,platinum peridot ring,Jewelry Making,jewelry making,combines,93,0,90,3,,6
+hammackj,Potion of Accuracy,potion of accuracy,potion of accuracy,Alchemy,alchemy,observed,98,81,44,54,,62
+hammackj,Potion of Lesser Cohesion,potion of lesser cohesion,potion of lesser cohesion,,,combines,1,0,1,0,,0
+hammackj,Potion of Lesser Stability,potion of lesser stability,potion of lesser stability,,,combines,1,0,1,0,,0
+hammackj,Potion of the Bone Field,potion of the bone field,potion of the bone field,,,observed,10,10,10,0,,0
+hammackj,Potion of the Frost,potion of the frost,potion of the frost,,,observed,15,13,15,0,,0
+hammackj,Potion of the Swamp,potion of the swamp,potion of the swamp,,,observed,11,9,11,0,,0
+hammackj,Rose Platinum Engagement Ring,rose platinum engagement ring,rose platinum engagement ring,Jewelry Making,jewelry making,combines,397,0,370,27,,40
+hammackj,Sheet Metal,sheet metal,sheet metal,Blacksmithing,blacksmithing,observed,50,48,30,20,,11
+hammackj,Short Ale,short ale,short ale,Brewing,brewing,observed,45,44,27,18,,31
+hammackj,Silver Amber Ring,silver amber ring,silver amber ring,Jewelry Making,jewelry making,combines,20,0,16,4,,16
+hammackj,Small Brick of High Quality Ore,small brick of high quality ore,small brick of high quality ore,Blacksmithing,blacksmithing,observed,20,12,20,0,,0
+hammackj,Small Piece of High Quality Ore,small piece of high quality ore,small piece of high quality ore,Blacksmithing,blacksmithing,observed,103,10,100,3,,0
+hammackj,Tumpy Tonic,tumpy tonic,tumpy tonic,Brewing,brewing,observed,1024,1015,820,204,,84

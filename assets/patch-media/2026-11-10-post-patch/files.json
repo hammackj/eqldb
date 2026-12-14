@@ -1,0 +1,198 @@
+{
+ "old": "2026-11-04-post-patch",
+ "new": "2026-11-10-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [
+    "DPVS error during DLL unload:"
+   ],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6194296,
+   "size_after": 6195320,
+   "said": [
+    "built Nov 10 2026 07:57:45 (was Nov 4 2026 05:05:36)",
+    "36 strings added, 23 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-11-10 16:05 UTC (was 2026-11-04 13:12 UTC)",
+    "2 strings added, 6 removed"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 52268,
+   "size_after": 52529,
+   "said": [
+    "16 starting-standing modifiers added, for Host of Nektropos (1883)"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionBaseData.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4325,
+   "size_after": 4397,
+   "said": [
+    "3 factions added: The Everling Dynasty (1878), Nektropos Guard (1879), Host of Nektropos (1883)"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionWindowCategoryAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1521,
+   "size_after": 1548,
+   "said": [
+    "3 factions filed in the faction window: The Everling Dynasty (1878), Nektropos Guard (1879), Host of Nektropos (1883)"
+   ]
+  },
+  {
+   "path": "Resources/ZoneNames.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 20231,
+   "size_after": 20266,
+   "said": [
+    "zone 888 added: Permafrost Keep",
+    "zone 84 renamed Firiona Vie → Tomar's Terrorfields"
+   ]
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9846032,
+   "size_after": 9848977,
+   "said": [
+    "41 database strings added, 5 changed, 2 removed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "%s chance to hit with %s by %s",
+    "%s incoming healing by %s",
+    "(+%s Bonus Chance)",
+    "(+%s Effective Caster Level)",
+    "(Max Level %s)",
+    "Aggro Range",
+    "Applying the queued reset to default UI in this reload.",
+    "Assist Range",
+    "Cancel Magic",
+    "Chance to memory blur. %s",
+    "Charms the target making it your pet. (Max Level %s)",
+    "Cold Resist",
+    "Creates a storm at the targets location causing up to %i waves or %i total hits, whichever is less, of the following effects:",
+    "Disease Resist",
+    "Fire Resist",
+    "Fires a bolt at the target granting the following effects:",
+    "Fires a bolt at the target inflicting the following effects:",
+    "fullscreen exclusive",
+    "Grants the following effects to up to %i targets in",
+    "Has a chance to lower duration of",
+    "Has a chance to remove or lower duration of",
+    "Heal Mod",
+    "Improved Invisibility",
+    "Improved Invisibility to Animals",
+    "Improved Invisibility to Undead",
+    "Inflicts the following effects to up to %i targets in",
+    "InitDevice: no usable display on any adapter (%X), retrying in %u ms",
+    "Iron Maiden",
+    "Magic Resist",
+    "Melee Guard",
+    "Mesmerize. (Max Level %s)",
+    "Poison Resist",
+    "Reusing parsed UI XML, it already matches this character's UI.",
+    "Skill Accuracy",
+    "Spell Guard",
+    "Spell Shield",
+    "Stuns for %i second(s) (Max Level %s).",
+    "You must own Rulers of Kunark to Reincarnate.",
+    "Your strikes against enemies heal for %s"
+   ],
+   "text_removed": [
+    "Resist Cold",
+    "Resist Disease",
+    "Resist Fire",
+    "Resist Magic",
+    "Resist Poison",
+    "Stun for %i second(s)."
+   ],
+   "change": "changed",
+   "size_before": 15676536,
+   "size_after": 15716984,
+   "said": [
+    "built Nov 10 2026 07:55:19 (was Nov 4 2026 05:03:08)",
+    "202 strings added, 142 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [
+    "fullscreen exclusive",
+    "InitDevice: no usable display on any adapter (%X), retrying in %u ms"
+   ],
+   "text_removed": [
+    "invalid string position"
+   ],
+   "change": "changed",
+   "size_before": 1679992,
+   "size_after": 1661560,
+   "said": [
+    "signed 2026-11-10 16:06 UTC (was 2026-11-04 13:13 UTC)",
+    "31 strings added, 38 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 457826,
+   "size_after": 458539,
+   "said": [
+    "1 string added"
+   ]
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38381032,
+   "size_after": 38381991,
+   "said": [
+    "2 spells added, 4 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5222040,
+   "size_after": 5222269,
+   "said": [
+    "messages written for Defiled Rune, Bestial Fury, Improved Ranger Gate",
+    "messages reworded for Rune of Twincast"
+   ]
+  }
+ ]
+}

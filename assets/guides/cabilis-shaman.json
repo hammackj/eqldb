@@ -1,0 +1,891 @@
+{
+ "name": "Skyiron Cudgel of the Ancients",
+ "published": true,
+ "series": "Cabilis Shaman",
+ "classes": [
+  "SHM"
+ ],
+ "reward": [
+  "Skyiron Cudgel of the Ancients"
+ ],
+ "giver": "Hierophant Oxyn",
+ "zone": "Cabilis",
+ "level": "5+; final two parts need a group at 50+",
+ "story": "Skulls of the Iksar ancients have been stolen, scattered and cursed out of the Temple of Terror, and the shaman guild sends each new petitioner to bring them home. Every recovered set earns a better cudgel, from Petitioner through Clairvoyant, Seer, Mystic, Prophet, Channeler and Hierophant. The trail grows from sewer outcasts and goblin camps to Charasis, where a warlock-raised Iksar and finally Venril Sathir stand between you and the Skull of Rile. Reuniting that skull with its spirit forges the Skyiron Cudgel of the Ancients.",
+ "parts": [
+  {
+   "title": "Skull Quest No. 1: The Trilac Skulls",
+   "story": "Recover three stolen skulls of the Trilac Brotherhood for the Temple of Terror and trade up your petitioner's cudgel.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Hierophant Oxyn in the shaman guild hall and ask about the [lost skulls].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Oxyn",
+     "say": [
+      "lost skulls"
+     ],
+     "note": "Classic sources say the Cursed Wafers quest only points you here and is not required. The [iron cudgel of the clairvoyant] keyword leads to the same request."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an iksar outcast in the catacombs beneath the city until you have the Logrin Skull, the Morgl Skull and the Waz Skull.",
+     "npc": "an iksar outcast",
+     "get": [
+      "Logrin Skull",
+      "Morgl Skull",
+      "Waz Skull"
+     ],
+     "kill": [
+      "an iksar outcast"
+     ],
+     "note": "Classic route: swim under the east docks into the tunnel and up into the air-pocket rooms, or drop through the pit in the shaman guild and pass two false walls. An outcast also spawns in The Swamp of No Hope, but that one is much harder at low level."
+    },
+    {
+     "kind": "give",
+     "do": "Give the three skulls and your Iron Cudgel of the Petitioner to Hierophant Oxyn.",
+     "npc": "Hierophant Oxyn",
+     "give": [
+      "Logrin Skull",
+      "Morgl Skull",
+      "Waz Skull",
+      "Iron Cudgel of the Petitioner"
+     ],
+     "get": [
+      "Iron Cudgel of the Clairvoyant"
+     ],
+     "note": "Raises Scaled Mystics and Legion of Cabilis faction."
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 2: The Cleansers of the Outlands",
+   "story": "Two ancient skulls were flung back to where their owners died. Recover one whole and rebuild the other.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Hierophant Oxyn about the [much larger problem], then say you will [assist in collecting the ancient skulls].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Oxyn",
+     "say": [
+      "much larger problem",
+      "assist in collecting the ancient skulls"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a rogue shaman near the Field of Bone side of Warsliks Woods and loot the Jawless Skull and a tattered note.",
+     "zone": "The Warsliks Woods",
+     "npc": "a rogue shaman",
+     "get": [
+      "Jawless Skull"
+     ],
+     "kill": [
+      "a rogue shaman"
+     ],
+     "note": "Classic spawn is near +2815, -2855; iksar brigands and bandits are its placeholders. The note is flavour that points to the other pieces."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a rogue shaman northeast of Kurn's Tower and loot A Mandible.",
+     "zone": "The Field of Bone",
+     "npc": "a rogue shaman",
+     "get": [
+      "A Mandible"
+     ],
+     "kill": [
+      "a rogue shaman"
+     ],
+     "note": "Classic spawn is a wide area around +1100, +400. A scaled wolf tracker hunts iksar here and can kill him first."
+    },
+    {
+     "kind": "forage",
+     "do": "Forage Mendglow Clay.",
+     "zone": "The Burning Wood",
+     "get": [
+      "Mendglow Clay"
+     ],
+     "note": "Tradeable, so it can be bought from another player instead."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Jawless Skull, A Mandible and Mendglow Clay on a pottery wheel to make Skull with II.",
+     "zone": "Cabilis",
+     "give": [
+      "Jawless Skull",
+      "A Mandible",
+      "Mendglow Clay"
+     ],
+     "get": [
+      "Skull with II"
+     ],
+     "note": "Pottery; trivial reported around 21. A failure returns only the Jawless Skull."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a stuffed barracuda over the dome in the middle of the lake and loot Skull with I.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a stuffed barracuda",
+     "get": [
+      "Skull with I"
+     ],
+     "kill": [
+      "a stuffed barracuda"
+     ],
+     "note": "You need water breathing. Stay near the surface and away from bloodgill goblins."
+    },
+    {
+     "kind": "give",
+     "do": "Give Skull with I, Skull with II and your Iron Cudgel of the Clairvoyant to Hierophant Oxyn.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Oxyn",
+     "give": [
+      "Skull with I",
+      "Skull with II",
+      "Iron Cudgel of the Clairvoyant"
+     ],
+     "get": [
+      "Iron Cudgel of the Seer"
+     ],
+     "note": "He then sends you to Hierophant Zand."
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 3: The Caste of Bone Brethren",
+   "story": "Prove yourself to Hierophant Zand, then fill a skull chest for Crusader Quarg at Kurn's Tower.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Hierophant Zand you are [the chosen savior].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Zand",
+     "say": [
+      "the chosen savior"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a goblin hextracer near the lake south of the giant fort and loot A Froglok Hex Doll.",
+     "zone": "The Warsliks Woods",
+     "npc": "a goblin hextracer",
+     "get": [
+      "A Froglok Hex Doll"
+     ],
+     "kill": [
+      "a goblin hextracer"
+     ],
+     "note": "Classic spawn around -2000, +1000; goblin bonecasters are its placeholders."
+    },
+    {
+     "kind": "give",
+     "do": "Give A Froglok Hex Doll to Hierophant Zand and take the note he hands you.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Zand",
+     "give": [
+      "A Froglok Hex Doll"
+     ],
+     "note": "Also pays 5 platinum."
+    },
+    {
+     "kind": "give",
+     "do": "Give Zand's note to Crusader Quarg, who walks among the buildings by the Cabilis gate.",
+     "zone": "The Field of Bone",
+     "npc": "Crusader Quarg",
+     "get": [
+      "A Skull Chest"
+     ],
+     "note": "He asks you for the skulls of the [caste of bone brethren]."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill an undead crusader repeatedly until you hold one leader skull and five caste skulls, all named Iksar Skull with an 'X'.",
+     "zone": "Kurn's Tower",
+     "npc": "an undead crusader",
+     "get": [
+      "Iksar Skull with an 'X' x6"
+     ],
+     "kill": [
+      "an undead crusader"
+     ],
+     "note": "The leader skull is lore and identifies as Leader of Bone Brethren; the five caste skulls are not lore."
+    },
+    {
+     "kind": "craft",
+     "do": "Put the six skulls in A Skull Chest and combine to make the Full C.O.B.B. Chest.",
+     "give": [
+      "A Skull Chest",
+      "Iksar Skull with an 'X' x6"
+     ],
+     "get": [
+      "Full C.O.B.B. Chest"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Full C.O.B.B. Chest and your Iron Cudgel of the Seer to Crusader Quarg.",
+     "zone": "The Field of Bone",
+     "npc": "Crusader Quarg",
+     "give": [
+      "Full C.O.B.B. Chest",
+      "Iron Cudgel of the Seer"
+     ],
+     "get": [
+      "Iron Cudgel of the Mystic"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 4: The Crusaders of Rok Nilok",
+   "story": "Recover the glowing skulls of a lost crusade from the goblins of Warsliks Woods and bring them to Mystic Dovan at the swamp garrison.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Crusader Quarg you will [collect the crusaders of Rok Nilok] and take the second chest.",
+     "npc": "Crusader Quarg",
+     "say": [
+      "collect the crusaders of Rok Nilok"
+     ],
+     "get": [
+      "A Skull Chest"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin bloodtracers at the goblin ruins until you have six Tiny Glowing Skulls: one lore leader skull and five caste skulls.",
+     "zone": "The Warsliks Woods",
+     "npc": "a goblin bloodtracer",
+     "get": [
+      "Tiny Glowing Skull x6"
+     ],
+     "kill": [
+      "a goblin bloodtracer"
+     ],
+     "note": "Goblin battlemasters are the placeholders. The leader skull identifies as Skull of Rok Nolok, the others as Crusader of Rok Nolok."
+    },
+    {
+     "kind": "craft",
+     "do": "Put the six skulls in A Skull Chest and combine to make the Full C.O.R.N. Chest.",
+     "give": [
+      "A Skull Chest",
+      "Tiny Glowing Skull x6"
+     ],
+     "get": [
+      "Full C.O.R.N. Chest"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "At night, give the Full C.O.R.N. Chest and your Iron Cudgel of the Mystic to Mystic Dovan on the roof of the garrison building.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Mystic Dovan",
+     "give": [
+      "Full C.O.R.N. Chest",
+      "Iron Cudgel of the Mystic"
+     ],
+     "get": [
+      "Iron Cudgel of the Prophet"
+     ],
+     "note": "Classic: Dovan replaces Captain Nedar after 9pm at about +2644, +3031. Asking him [what of the crusaders of Rok Nilok] is lore only."
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 5: The Skulls of Di Nozok",
+   "story": "Find the two skulls of the mystic Di Nozok: one worn by a sarnak, one rebuilt from a canopic and a froglok key.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Optional: ask Hierophant Zand about the [skulls of Di Nozok].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Zand",
+     "say": [
+      "skulls of Di Nozok"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak adherents in the sarnak fort until one drops an Iksar Skull Helm.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak adherent",
+     "get": [
+      "Iksar Skull Helm"
+     ],
+     "kill": [
+      "a sarnak adherent"
+     ],
+     "note": "It identifies as Skull of Die Nozok. A fairly common drop."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Overseer Dlubish and loot the Dai Nozok skull canopic.",
+     "zone": "The Mines of Nurga",
+     "npc": "Overseer Dlubish",
+     "get": [
+      "Dai Nozok Skull Canopic"
+     ],
+     "kill": [
+      "Overseer Dlubish"
+     ],
+     "note": "Sources place him in either The Mines of Nurga or The Temple of Droga."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill froglok ton warriors until you have a complete Ton Warrior Totem and the three different Piece of Totem drops.",
+     "zone": "The Swamp of No Hope",
+     "npc": "a froglok ton warrior",
+     "get": [
+      "Ton Warrior Totem",
+      "Piece of Totem x3"
+     ],
+     "kill": [
+      "a froglok ton warrior"
+     ],
+     "note": "The three pieces each identify as a different part of the Dai key."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the three Piece of Totem with Mendglow Clay on a pottery wheel to make a second Ton Warrior Totem.",
+     "give": [
+      "Piece of Totem x3",
+      "Mendglow Clay"
+     ],
+     "get": [
+      "Ton Warrior Totem"
+     ],
+     "note": "Reported as a no-fail combine."
+    },
+    {
+     "kind": "give",
+     "do": "Give both Ton Warrior Totems, the Dai Nozok skull canopic and 400 gold to Galdon Vok Nir.",
+     "zone": "The Overthere",
+     "npc": "Galdon Vok Nir",
+     "give": [
+      "Ton Warrior Totem x2",
+      "Dai Nozok Skull Canopic"
+     ],
+     "get": [
+      "Iksar Skull"
+     ],
+     "note": "The skull identifies as Skull of Dai Nozok. Watch your faction with him; an enchanter may be needed."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Iksar Skull Helm, the Iksar Skull and your Iron Cudgel of the Prophet to Hierophant Zand.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Zand",
+     "give": [
+      "Iksar Skull Helm",
+      "Iksar Skull",
+      "Iron Cudgel of the Prophet"
+     ],
+     "get": [
+      "Iron Cudgel of the Channeler"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 6: The Sisters of Scale",
+   "story": "A channeler named Vagnar went after three skulls of the Sisters of Scale and never came back. Brew the potion he used, then take the three skulls from the people now holding them.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Hierophant Dexl that [Di Nozok sent me].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Dexl",
+     "say": [
+      "Di Nozok sent me"
+     ],
+     "note": "Classic level 45+. He names Vagnar as the channeler who went after the skulls."
+    },
+    {
+     "kind": "talk",
+     "do": "Ask Jaxxtz, the herb vendor, about [Vagnar] and then about the [dragonkin].",
+     "npc": "Jaxxtz",
+     "say": [
+      "Vagnar",
+      "dragonkin"
+     ],
+     "note": "Classic location: the island in West Cabilis."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak adherents in the sarnak fort for the alchemy recipe written in lizardman.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak adherent",
+     "kill": [
+      "a sarnak adherent"
+     ],
+     "note": "The recipe calls for Opal Slush and Dristilate."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak partisans for a Pouch of Dust (Sarnak Nightdust).",
+     "zone": "Frontier Mountains",
+     "get": [
+      "Pouch of Dust"
+     ],
+     "kill": [
+      "a sarnak partisan"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage Gorge Moss.",
+     "zone": "The Gorge of King Xorbb",
+     "get": [
+      "Gorge Moss"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Sponge Mushroom.",
+     "zone": "The Mines of Nurga",
+     "get": [
+      "Sponge Mushroom"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill tan goblin rockchanters for a Slate Chant Rock.",
+     "get": [
+      "Slate Chant Rock"
+     ],
+     "kill": [
+      "a goblin rockchanter"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill drixies for Firiona Drixie Dust.",
+     "zone": "Firiona Vie",
+     "get": [
+      "Firiona Drixie Dust"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill stoneleer cockatrices for a Stoneleer Emerald Plume.",
+     "zone": "The Overthere",
+     "get": [
+      "Stoneleer Emerald Plume"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Brew Opal Slush from the Pouch of Dust, Gorge Moss and Sponge Mushroom with alchemy.",
+     "give": [
+      "Pouch of Dust",
+      "Gorge Moss",
+      "Sponge Mushroom"
+     ],
+     "get": [
+      "Opal Slush"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Brew Dristilate from the Firiona Drixie Dust, Stoneleer Emerald Plume and Slate Chant Rock with alchemy.",
+     "give": [
+      "Firiona Drixie Dust",
+      "Stoneleer Emerald Plume",
+      "Slate Chant Rock"
+     ],
+     "get": [
+      "Dristilate"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Opal Slush and Dristilate into a Potion of Swirling Liquid.",
+     "give": [
+      "Opal Slush",
+      "Dristilate"
+     ],
+     "get": [
+      "Potion of Swirling Liquid"
+     ],
+     "note": "Alchemy is a shaman skill; classic reports put the combine near skill 40 in a medicine bag."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Potion of Swirling Liquid to a coerced channeler on the second floor; Vagnar takes his place, hands you the first skull and attacks.",
+     "zone": "The Crypt of Dalnir",
+     "npc": "a coerced channeler",
+     "give": [
+      "Potion of Swirling Liquid"
+     ],
+     "get": [
+      "Iksar Skull"
+     ],
+     "kill": [
+      "Vagnar"
+     ]
+    },
+    {
+     "kind": "travel",
+     "do": "Get to the top of the east guard tower near the sarnak fort and tell Atheling Plague [give me the skull of the sisters of scale], then agree to help him.",
+     "zone": "The Burning Wood",
+     "npc": "Atheling Plague",
+     "say": [
+      "give me the skull of the sisters of scale"
+     ],
+     "note": "Classic route: levitate and run off a cliff well back from the zone wall onto the tower top."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the iksar slave on the left wall of the lowest southern room of the goblin tunnels and loot the Skull of Digalis (an Iksar Skull).",
+     "zone": "Frontier Mountains",
+     "npc": "an iksar slave",
+     "get": [
+      "Iksar Skull"
+     ],
+     "kill": [
+      "an iksar slave"
+     ],
+     "note": "The slave on the right wall belongs to the monk shackle quest. Older reports give a Cabilis faction hit for this kill."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Skull of Digalis to Atheling Plague, then kill Clerk Doval when he appears and loot the second skull.",
+     "zone": "The Burning Wood",
+     "npc": "Atheling Plague",
+     "give": [
+      "Iksar Skull"
+     ],
+     "get": [
+      "Iksar Skull"
+     ],
+     "kill": [
+      "Clerk Doval"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sarnak dragoons in the sarnak fort for a Sarnak Dragoon Helm.",
+     "zone": "Lake of Ill Omen",
+     "npc": "a sarnak dragoon",
+     "get": [
+      "Sarnak Dragoon Helm"
+     ],
+     "kill": [
+      "a sarnak dragoon"
+     ],
+     "note": "The helm is temporary and vanishes when you log out."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Sarnak Dragoon Helm to Klok Sargin, then kill Bruiser Noz when he appears and loot the third skull.",
+     "npc": "Klok Sargin",
+     "give": [
+      "Sarnak Dragoon Helm"
+     ],
+     "get": [
+      "Iksar Skull"
+     ],
+     "kill": [
+      "Bruiser Noz"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the three skulls and your Iron Cudgel of the Channeler to Hierophant Dexl.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Dexl",
+     "give": [
+      "Iksar Skull x3",
+      "Iron Cudgel of the Channeler"
+     ],
+     "get": [
+      "Iron Cudgel of the Hierophant"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 7: The Arisen",
+   "story": "Restless spirits stir in Charasis. Bring back glowing skulls and lay a warlock-raised Iksar to rest.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Hierophant Granix, the shaman guildmaster, to learn of the spirits in Charasis.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Granix",
+     "note": "Classic level 48+; plan on a group for Charasis and the Arisen Iksar."
+    },
+    {
+     "kind": "loot",
+     "do": "In the south and east wings of Charasis, kill skeletons until you have one Dusty Iksar Skull and four Glowing Iksar Skulls.",
+     "zone": "The Howling Stones",
+     "get": [
+      "Dusty Iksar Skull",
+      "Glowing Iksar Skull x4"
+     ],
+     "note": "Charasis needs its own key quest. Reports favour skeletal undertakers and similar skeletons for the glowing skulls."
+    },
+    {
+     "kind": "give",
+     "do": "Show the Dusty Iksar Skull to Hierophant Granix; he sends you to Oracle Qulin.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Granix",
+     "give": [
+      "Dusty Iksar Skull"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Dusty Iksar Skull to Oracle Qulin on the shore; an Arisen Iksar appears.",
+     "zone": "The Field of Bone",
+     "npc": "Oracle Qulin",
+     "give": [
+      "Dusty Iksar Skull"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the Arisen Iksar and loot the Wet Skull Fragments.",
+     "get": [
+      "Wet Skull Fragments"
+     ],
+     "kill": [
+      "an Arisen Iksar"
+     ],
+     "note": "About level 50. If either NPC despawns mid-fight you need a new Dusty Iksar Skull."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Wet Skull Fragments to Oracle Qulin.",
+     "npc": "Oracle Qulin",
+     "give": [
+      "Wet Skull Fragments"
+     ],
+     "get": [
+      "Note to Granix"
+     ],
+     "note": "Reports say only the oracle you triggered accepts them."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Note to Granix to Hierophant Granix.",
+     "zone": "Cabilis",
+     "npc": "Hierophant Granix",
+     "give": [
+      "Note to Granix"
+     ],
+     "get": [
+      "Ornate Skull Case"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Put the four Glowing Iksar Skulls in the Ornate Skull Case and combine.",
+     "give": [
+      "Ornate Skull Case",
+      "Glowing Iksar Skull x4"
+     ],
+     "get": [
+      "Filled Ornate Skull Case"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Filled Ornate Skull Case and your Iron Cudgel of the Hierophant to Hierophant Granix.",
+     "npc": "Hierophant Granix",
+     "give": [
+      "Filled Ornate Skull Case",
+      "Iron Cudgel of the Hierophant"
+     ],
+     "get": [
+      "Skyiron Cudgel of the Arisen"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Skull Quest No. 8: The Skull of Rile",
+   "story": "Granix dreams of Kaesora. Gather four relics for Oracle Vauris and use them to call out Venril Sathir in Charasis, then reunite the Spirit of Rile with his skull.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Hierophant Granix about his [dreams].",
+     "zone": "Cabilis",
+     "npc": "Hierophant Granix",
+     "say": [
+      "dreams"
+     ],
+     "note": "Classic level 50+."
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Oracle Vauris in the ruins outside Kaesora.",
+     "zone": "The Field of Bone",
+     "npc": "Oracle Vauris"
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Xalgoz in the church and loot the Shrunken Iksar Skull Necklace.",
+     "zone": "Kaesora",
+     "npc": "Xalgoz",
+     "get": [
+      "Shrunken Iksar Skull Necklace"
+     ],
+     "kill": [
+      "Xalgoz"
+     ],
+     "note": "About level 48, roughly a 20-minute respawn."
+    },
+    {
+     "kind": "give",
+     "do": "Give the necklace to Oracle Vauris, then ask him about [Rile] and [what others].",
+     "zone": "The Field of Bone",
+     "npc": "Oracle Vauris",
+     "say": [
+      "Rile",
+      "what others"
+     ],
+     "give": [
+      "Shrunken Iksar Skull Necklace"
+     ],
+     "get": [
+      "Bag of Iksar Skull Dust"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Thuuga Dengible on his rock near the Lake of Ill Omen zone line and loot the Changeling Essence.",
+     "zone": "Frontier Mountains",
+     "npc": "Thuuga Dengible",
+     "get": [
+      "Changeling Essence"
+     ],
+     "kill": [
+      "Thuuga Dengible"
+     ],
+     "note": "Classic: about level 50, near -2100, -2400."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Kaggy Krup in a building in the west of the froglok village and loot the Glowing Kunzar Amulet.",
+     "zone": "The Swamp of No Hope",
+     "npc": "Kaggy Krup",
+     "get": [
+      "Glowing Kunzar Amulet"
+     ],
+     "kill": [
+      "Kaggy Krup"
+     ],
+     "note": "About level 50; three or four level 50s."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Venril Sathir and loot the Blackened Iksar Bones.",
+     "zone": "Karnor's Castle",
+     "npc": "Venril Sathir",
+     "get": [
+      "Blackened Iksar Bones"
+     ],
+     "kill": [
+      "Venril Sathir"
+     ],
+     "note": "Raid encounter; either version drops the bones, and they can be multi-quested."
+    },
+    {
+     "kind": "give",
+     "do": "Give the Changeling Essence, Bag of Iksar Skull Dust, Glowing Kunzar Amulet and Blackened Iksar Bones to Oracle Vauris.",
+     "zone": "The Field of Bone",
+     "npc": "Oracle Vauris",
+     "give": [
+      "Changeling Essence",
+      "Bag of Iksar Skull Dust",
+      "Glowing Kunzar Amulet",
+      "Blackened Iksar Bones"
+     ],
+     "get": [
+      "Iksar Relics"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Iksar Relics to an Iksar Apparition in the south wing of Charasis.",
+     "zone": "The Howling Stones",
+     "npc": "an Iksar Apparition",
+     "give": [
+      "Iksar Relics"
+     ],
+     "note": "It becomes Venril Sathir with four arisen adds. Bring at least a full group of level 55+."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Venril Sathir and his four adds and loot the Skull of Rile.",
+     "get": [
+      "Skull of Rile"
+     ],
+     "kill": [
+      "Venril Sathir"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Skyiron Cudgel of the Arisen and the Skull of Rile to the Spirit of Rile when it appears.",
+     "npc": "Spirit of Rile",
+     "give": [
+      "Skyiron Cudgel of the Arisen",
+      "Skull of Rile"
+     ],
+     "get": [
+      "Skyiron Cudgel of the Ancients"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "EverQuest Legends ties this line to the Shaman class rather than to the Iksar race, so any shaman may do it; non-Iksar must first raise faction with the Cabilis guilds (Scaled Mystics, Legion of Cabilis).",
+  "EverQuest Legends says most players do a penance quest at the guild before it will deal with them. In classic, Hierophant Oxyn's Cursed Wafers quest leads into the skull quests but is not required.",
+  "Cabilis is one city in EverQuest Legends, beneath the new Vekin Palace. Classic directions here say East or West Cabilis; the guild and vendors may have moved.",
+  "Skull quests 1 to 5 follow the EverQuest Legends wiki page (a classic-era text); 6 to 8 follow classic Allakhazam walkthroughs."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Shaman Skull Quests",
+   "url": "https://eqlwiki.com/Shaman_Skull_Quests",
+   "revision": 125233,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Shaman Skull Quest No. 6",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=1249",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Shaman Skull Quest No. 7",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=1724",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Shaman Skull Quest No. 8",
+   "url": "https://everquest.allakhazam.com/db/quest.html?quest=1900",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Which penance quest EverQuest Legends asks for before the shaman guild will start this line, and how much extra faction a non-Iksar needs.",
+  "Where Hierophant Oxyn, Hierophant Zand, Hierophant Dexl, Hierophant Granix and Jaxxtz stand in the rebuilt single-city Cabilis, and whether the sewer/catacomb route to an iksar outcast still exists.",
+  "How a non-Iksar shaman obtains the Iron Cudgel of the Petitioner that part 1 consumes.",
+  "Crusader Quarg's location now that Cabilis has been rebuilt (classic: near the Cabilis gate in The Field of Bone).",
+  "Part 6 item names: the sarnak recipe's name is not given, and all three Sisters of Scale skulls are assumed to be items named Iksar Skull; Hierophant Dexl's reward was once reported as missing.",
+  "Part 6 drop sources for Firiona Drixie Dust, Stoneleer Emerald Plume and Slate Chant Rock are given only as mob types; the alchemy trivials are unconfirmed.",
+  "Part 7: whether Granix keeps or returns the Dusty Iksar Skull when shown it, and the Charasis key quest.",
+  "Part 8: the [dreams] keyword and Oracle Vauris's exact zone (ruins outside Kaesora, assumed The Field of Bone); EverQuest Legends' revamped Kunark zones may move every named spawn.",
+  "Overseer Dlubish's zone (Nurga or Droga) and the Dai Nozok canopic's exact item name.",
+  "Classic level guidance throughout; EverQuest Legends says the line spans almost the whole level range."
+ ]
+}

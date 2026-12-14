@@ -1,0 +1,336 @@
+{
+ "old": "2026-09-09-pre-patch",
+ "new": "2026-09-09-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6175864,
+   "size_after": 6176888,
+   "said": [
+    "built Sep 7 2026 18:42:47 (was Sep 2 2026 08:05:09)",
+    "25 strings added, 26 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-09-08 01:50 UTC (was 2026-09-02 15:12 UTC)",
+    "7 strings added, 8 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 169020,
+   "size_after": 169017,
+   "said": []
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 111473,
+   "size_after": 111441,
+   "said": [
+    "1 row changed"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 51780,
+   "size_after": 52268,
+   "said": [
+    "31 starting-standing modifiers added, for Clan Grikbar (1604)"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionBaseData.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4278,
+   "size_after": 4302,
+   "said": [
+    "1 faction added: Clan Grikbar (1604)"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionWindowCategoryAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1504,
+   "size_after": 1513,
+   "said": [
+    "1 faction filed in the faction window: Clan Grikbar (1604)"
+   ]
+  },
+  {
+   "path": "Resources/actortaginfo.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6618231,
+   "size_after": 6691109,
+   "said": []
+  },
+  {
+   "path": "Resources/requirements.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 958193,
+   "size_after": 958265,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9834940,
+   "size_after": 9831468,
+   "said": [
+    "44 database strings changed, 3 removed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15528056,
+   "size_after": 15534712,
+   "said": [
+    "built Sep 7 2026 18:40:06 (was Sep 2 2026 08:02:11)",
+    "197 strings added, 199 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1676408,
+   "size_after": 1674360,
+   "said": [
+    "signed 2026-09-08 01:51 UTC (was 2026-09-02 15:13 UTC)",
+    "31 strings added, 36 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 456310,
+   "size_after": 456331,
+   "said": [
+    "1 string added"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39579,
+   "size_after": 41387,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39820,
+   "size_after": 41628,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39761,
+   "size_after": 41569,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39676,
+   "size_after": 41484,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39833,
+   "size_after": 41641,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39772,
+   "size_after": 41580,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39689,
+   "size_after": 41497,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39579,
+   "size_after": 41387,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39820,
+   "size_after": 41628,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39761,
+   "size_after": 41569,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39676,
+   "size_after": 41484,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39833,
+   "size_after": 41641,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39772,
+   "size_after": 41580,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_light/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 39689,
+   "size_after": 41497,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 38846,
+   "size_after": 40464,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow1.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40322,
+   "size_after": 41940,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow2.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40318,
+   "size_after": 41936,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow3.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40288,
+   "size_after": 41906,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow4.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40308,
+   "size_after": 41926,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow5.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40396,
+   "size_after": 42014,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_PlayerWindow6.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40419,
+   "size_after": 42037,
+   "said": []
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+label,string_id,sub_id,kind,was,now
+2026-09-01-post-patch,5051,31,changed,You'll earn double experience during Labor Day weekend.,"During Labor Day weekend, Friday Sept. 4 to Monday Sept. 7, enjoy 25% Bonus Experience and a FREE Petamorph Wand: Murderbee! Grab your free pet illusion from the Marketplace before the promotion is over!<br><br>You can open the Marketplace by clicking on the Marketplace Basket Icon, or by selecting Marketplace within the EQL Button Menu."
+2026-09-01-post-patch,5051,33,changed,LDW,LD
+2026-09-09-post-patch,100,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 20%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 20%.
+2026-09-09-post-patch,1018,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 225%.",This toggleable ability extends the radius of your beneficial area songs by 225%.
+2026-09-09-post-patch,11061,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 63%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 63%.
+2026-09-09-post-patch,11062,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 64%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 64%.
+2026-09-09-post-patch,11063,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 65%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 65%.
+2026-09-09-post-patch,13921,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 66%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 66%.
+2026-09-09-post-patch,13922,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 67%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 67%.
+2026-09-09-post-patch,13923,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 68%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 68%.
+2026-09-09-post-patch,19779,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 250%.",This toggleable ability extends the radius of your beneficial area songs by 250%.
+2026-09-09-post-patch,31427,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 260%.",This toggleable ability extends the radius of your beneficial area songs by 260%.
+2026-09-09-post-patch,4767,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 43%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 43%.
+2026-09-09-post-patch,4768,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 46%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 46%.
+2026-09-09-post-patch,4769,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 50%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 50%.
+2026-09-09-post-patch,49901,1,changed,Symphonic Aura: Enabled,Symphonic Aura
+2026-09-09-post-patch,49901,2,changed,Disable,Symphonic Aura
+2026-09-09-post-patch,49901,3,removed,Sym. Aura,
+2026-09-09-post-patch,49901,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows one Bard song to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows one Bard song to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49902,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows two Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows two Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49903,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows three Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows three Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49904,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows four Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows four Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49905,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows five Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows five Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49906,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows six Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows six Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49907,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows seven Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows seven Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,49908,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability allows eight Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards.","This toggleable ability allows eight Bard songs to auto pulse.<br><br>In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song.<br>Any song that meets these critera cannot be played manually while the ability is turned on.<br>This ability chooses the first eligible song, starting from your final spell gem, and working backwards."
+2026-09-09-post-patch,5586,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 53%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 53%.
+2026-09-09-post-patch,5587,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 56%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 56%.
+2026-09-09-post-patch,5588,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 59%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 59%.
+2026-09-09-post-patch,665,1,changed,Reaching Notes: Enabled,Reaching Notes
+2026-09-09-post-patch,665,2,changed,Disable,Reaching Notes
+2026-09-09-post-patch,665,3,removed,R. Notes,
+2026-09-09-post-patch,665,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 10%.",This toggleable ability extends the radius of your beneficial area songs by 10%.
+2026-09-09-post-patch,666,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 15%.",This toggleable ability extends the radius of your beneficial area songs by 15%.
+2026-09-09-post-patch,667,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 25%.",This toggleable ability extends the radius of your beneficial area songs by 25%.
+2026-09-09-post-patch,668,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 55%.",This toggleable ability extends the radius of your beneficial area songs by 55%.
+2026-09-09-post-patch,669,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 60%.",This toggleable ability extends the radius of your beneficial area songs by 60%.
+2026-09-09-post-patch,670,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 65%.",This toggleable ability extends the radius of your beneficial area songs by 65%.
+2026-09-09-post-patch,7584,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 60%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 60%.
+2026-09-09-post-patch,7585,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 61%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 61%.
+2026-09-09-post-patch,7586,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 62%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 62%.
+2026-09-09-post-patch,7612,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 230%.",This toggleable ability extends the radius of your beneficial area songs by 230%.
+2026-09-09-post-patch,7613,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 235%.",This toggleable ability extends the radius of your beneficial area songs by 235%.
+2026-09-09-post-patch,7614,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability extends the radius of your beneficial area songs by 240%.",This toggleable ability extends the radius of your beneficial area songs by 240%.
+2026-09-09-post-patch,98,1,changed,Spell Casting Subtlety: Enabled,Spell Casting Subtlety
+2026-09-09-post-patch,98,2,changed,Disable,Spell Casting Subtlety
+2026-09-09-post-patch,98,3,removed,SCS,
+2026-09-09-post-patch,98,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 5%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 5%.
+2026-09-09-post-patch,99,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability reduces the amount of hate generated from your attacks and spells by 10%.",This toggleable ability reduces the amount of hate generated from your attacks and spells by 10%.
+2026-09-15-post-patch,1259,6,changed,"Grants your body strengthened immunities, increasing disease resistance for up to %z.","Grants your body strengthened immunities, increasing disease resistance, and increases your Charisma for up to %z."
+2026-09-15-post-patch,17,8,added,,"You really enjoy data mining, don't you?"
+2026-09-15-post-patch,18,1,added,,Point Blank Fire
+2026-09-15-post-patch,18,2,added,,Point Blank Fire
+2026-09-15-post-patch,18,4,added,,"This toggleable ability causes your auto attack to prefer your ranged weapons, even in melee range.<br>Additionally allows for double and triple attacks from ranged attacks regardless of toggle state."
+2026-09-15-post-patch,18,8,added,,"You really enjoy data mining, don't you?"
+2026-09-15-post-patch,19,8,added,,"You really enjoy data mining, don't you?"
+2026-09-15-post-patch,691,4,changed,"This passive ability allows you to gain a second specialization. Specialized schools of magic benefit from a reduction in mana cost and fizzle chance.<br><c ""#66CCFF"">After acquiring this ability, the next specialization to go over it's current cap becomes your second specialization.</c>",This passive ability allows you to increase all of your specializations. Specialized schools of magic benefit from a reduction in mana cost and fizzle chance.
+2026-09-15-post-patch,994,11,added,,Data Miner
+2026-09-15-post-patch,994,12,added,,Data Miners (SKU 2)
+2026-09-15-post-patch,995,11,added,,Data Miner
+2026-09-15-post-patch,995,12,added,,Data Miners (SKU 2)
+2026-09-22-post-patch,14,1,added,,Widened Perception
+2026-09-22-post-patch,14,4,added,,This passive ability increases your number of loadout slots by 1.
+2026-09-22-post-patch,17,8,changed,"You really enjoy data mining, don't you?",Half Dark Elves cannot be created on character select. How are you even seeing this???
+2026-09-22-post-patch,18,8,changed,"You really enjoy data mining, don't you?","We're still not ready to reveal this one. Sorry. I know you're looking at the strings each patch, but trust me, it'll be worth the wait."
+2026-09-22-post-patch,994,11,changed,Data Miner,Half Dark Elf
+2026-09-22-post-patch,994,12,changed,Data Miners (SKU 2),Half Dark Elves
+2026-09-22-post-patch,995,11,changed,Data Miner,Metric
+2026-09-22-post-patch,995,12,changed,Data Miners (SKU 2),Imperial
+2026-10-22-post-patch,1556,14,added,,"LUCLIN - GODDESS OF SHADOWS<BR><BR> Followers of Luclin have rejected the standard squabble among the Gods, and have chosen to operate in the shadows. While other mortals on Norrath typically worship the traditional pantheon, Luclin is highly revered by those who manipulate shadows. Mortals who harness shadow magic or operate in total secrecy often pay quiet homage to her as the conceptual embodiment of their power."
+2026-10-22-post-patch,1878,45,changed,Faction1878,The Everling Dynasty
+2026-10-22-post-patch,1879,45,changed,Faction1879,Nektropos Guard
+2026-10-22-post-patch,1880,45,changed,Faction1880,Nerius Trade Association
+2026-10-22-post-patch,1883,45,changed,Faction1883,Host of Nektropos
+2026-10-22-post-patch,21509,6,changed,Summons a froglok that has seen its days pass.,Summons an Undead Froglok
+2026-10-22-post-patch,217,14,added,,"LUCLIN - GODDESS OF SHADOWS<BR><BR> Followers of Luclin have rejected the standard squabble among the Gods, and have chosen to operate in the shadows. While other mortals on Norrath typically worship the traditional pantheon, Luclin is highly revered by those who manipulate shadows. Mortals who harness shadow magic or operate in total secrecy often pay quiet homage to her as the conceptual embodiment of their power."
+2026-10-22-post-patch,21957,6,changed,Summons a festering corpse to your side.,Summons a Zombie
+2026-10-22-post-patch,24,16,changed,(General),(Amplification Exaltation)
+2026-10-22-post-patch,26000,1,added,,Class Reincarnation: Warrior
+2026-10-22-post-patch,26000,2,added,,Thrash
+2026-10-22-post-patch,26000,4,added,,This passive ability reduces incoming melee damage by #1%.
+2026-10-22-post-patch,26002,4,added,,"This ability, when activated, performs two primary slot combat rounds on all creatures within a 40 foot radius.<br>As a passive effect, this ability reduces incoming melee damage by #1%."
+2026-10-22-post-patch,26004,1,added,,Class Reincarnation: Cleric
+2026-10-22-post-patch,26004,2,added,,Divine Wrath
+2026-10-22-post-patch,26004,4,added,,This passive ability reduces the mana cost of all healing spells by #1%.
+2026-10-22-post-patch,26006,4,added,,"This ability, when activated, increases the damage of any cleric usable direct damage spell by 50%, and reduces its cast time by 50%.<br>As a passive effect, this ability reduces the mana cost of all healing spells by #1%."
+2026-10-22-post-patch,26008,1,added,,Class Reincarnation: Paladin
+2026-10-22-post-patch,26008,2,added,,Reincarnation
+2026-10-22-post-patch,26008,3,added,,Paladin
+2026-10-22-post-patch,26008,4,added,,
+2026-10-22-post-patch,26012,1,added,,Class Reincarnation: Ranger
+2026-10-22-post-patch,26012,2,added,,Reincarnation
+2026-10-22-post-patch,26012,3,added,,Ranger
+2026-10-22-post-patch,26012,4,added,,
+2026-10-22-post-patch,26016,1,added,,Class Reincarnation: Shadow Knight
+2026-10-22-post-patch,26016,2,added,,Drain Touch
+2026-10-22-post-patch,26016,4,added,,This passive ability increases the damage of your casted instant duration lifetap spells by #1%.
+2026-10-22-post-patch,26018,4,added,,"This ability, when activated, consumes 50% of your current health and deals 100% of that health as direct damage.<br>As a passive effect, this ability increases the damage of your casted instant duration lifetap spells by #1%."
+2026-10-22-post-patch,26020,1,added,,Class Reincarnation: Druid
+2026-10-22-post-patch,26020,2,added,,Nature's
+2026-10-22-post-patch,26020,3,added,,Revenge
+2026-10-22-post-patch,26020,4,added,,This passive ability reduces the cast time of all spells by #1%.
+2026-10-22-post-patch,26022,4,added,,"This ability, when activated, increases the damage dealt by all thorn-type damage shields on yourself by 100%.<br>As a passive effect, this ability reduces the cast time of all spells by #1%."
+2026-10-22-post-patch,26024,1,added,,Class Reincarnation: Monk
+2026-10-22-post-patch,26024,2,added,,Perfect Self
+2026-10-22-post-patch,26024,4,added,,This passive ability increases your chance to dodge by #1%.
+2026-10-22-post-patch,26026,4,added,,"This ability, when activated, instantly cures you of all detrimental effects, and heals you for 50% of your maximum health.<br>As a passive effect, this ability increases your chance to dodge by #1%."
+2026-10-22-post-patch,26028,1,added,,Class Reincarnation: Bard
+2026-10-22-post-patch,26028,2,added,,Reincarnation
+2026-10-22-post-patch,26028,3,added,,Bard
+2026-10-22-post-patch,26028,4,added,,
+2026-10-22-post-patch,26032,1,added,,Class Reincarnation: Rogue
+2026-10-22-post-patch,26032,2,added,,Preparation
+2026-10-22-post-patch,26032,4,added,,"This passive ability increases the damage of activated skill abilities by #1%. This applies to Backstab, Bash, Cleave, Dragon Punch, Eagle Strike, Flying Kick, Frenzy, Kick, Reave, Round Kick, Smite, and Tiger Claw."
+2026-10-22-post-patch,26034,4,added,,"This ability, when activated, instantly restores 20% of your hit points and endurance.<br>As a passive effect, this ability increases the damage of activated skill abilities by #1%. This applies to Backstab, Bash, Cleave, Dragon Punch, Eagle Strike, Flying Kick, Frenzy, Kick, Reave, Round Kick, Smite, and Tiger Claw."
+2026-10-22-post-patch,26036,1,added,,Class Reincarnation: Shaman
+2026-10-22-post-patch,26036,2,added,,Reincarnation
+2026-10-22-post-patch,26036,3,added,,Shaman
+2026-10-22-post-patch,26036,4,added,,
+2026-10-22-post-patch,26040,1,added,,Class Reincarnation: Necromancer
+2026-10-22-post-patch,26040,2,added,,Reincarnation
+2026-10-22-post-patch,26040,3,added,,Necromancer
+2026-10-22-post-patch,26040,4,added,,
+2026-10-22-post-patch,26044,1,added,,Class Reincarnation: Wizard
+2026-10-22-post-patch,26044,2,added,,Reincarnation
+2026-10-22-post-patch,26044,3,added,,Wizard
+2026-10-22-post-patch,26044,4,added,,
+2026-10-22-post-patch,26048,1,added,,Class Reincarnation: Magician
+2026-10-22-post-patch,26048,2,added,,Reincarnation
+2026-10-22-post-patch,26048,3,added,,Magician
+2026-10-22-post-patch,26048,4,added,,
+2026-10-22-post-patch,26052,1,added,,Class Reincarnation: Enchanter
+2026-10-22-post-patch,26052,2,added,,Reincarnation
+2026-10-22-post-patch,26052,3,added,,Enchanter
+2026-10-22-post-patch,26052,4,added,,
+2026-10-22-post-patch,26056,1,added,,Class Reincarnation: Beastlord
+2026-10-22-post-patch,26056,2,added,,Reincarnation
+2026-10-22-post-patch,26056,3,added,,Beastlord
+2026-10-22-post-patch,26056,4,added,,
+2026-10-22-post-patch,26060,1,added,,Class Reincarnation: Berserker
+2026-10-22-post-patch,26060,2,added,,Reincarnation
+2026-10-22-post-patch,26060,3,added,,Berserker
+2026-10-22-post-patch,26060,4,added,,
+2026-10-22-post-patch,26100,1,added,,Race Reincarnation: Human
+2026-10-22-post-patch,26100,4,added,,This passive ability increases your base stat caps by #1.
+2026-10-22-post-patch,26103,1,added,,Race Reincarnation: Barbarian
+2026-10-22-post-patch,26103,4,added,,This passive ability reduces incoming cold damage by #1%.
+2026-10-22-post-patch,26106,1,added,,Race Reincarnation: Erudite
+2026-10-22-post-patch,26106,4,added,,This passive ability increases your mana regeneration by #1.
+2026-10-22-post-patch,26109,1,added,,Race Reincarnation: Wood Elf
+2026-10-22-post-patch,26109,4,added,,
+2026-10-22-post-patch,26112,1,added,,Race Reincarnation: High Elf
+2026-10-22-post-patch,26112,4,added,,This passive ability reduces incoming magic damage by #1%.
+2026-10-22-post-patch,26115,1,added,,Race Reincarnation: Dark Elf
+2026-10-22-post-patch,26115,4,added,,This passive ability reduces incoming fire damage by #1%.
+2026-10-22-post-patch,26118,1,added,,Race Reincarnation: Half Elf
+2026-10-22-post-patch,26118,4,added,,This passive ability increases your base stat caps and all resists by #1.
+2026-10-22-post-patch,26121,1,added,,Race Reincarnation: Dwarf
+2026-10-22-post-patch,26121,4,added,,This passive ability increases your chance to resist fear spells by #1%.
+2026-10-22-post-patch,26124,1,added,,Race Reincarnation: Troll
+2026-10-22-post-patch,26124,4,added,,This passive ability increases your hitpoint regeneration by #1.
+2026-10-22-post-patch,26127,1,added,,Race Reincarnation: Ogre
+2026-10-22-post-patch,26127,4,added,,This passive ability increases your chance to resist any stun by #1%.
+2026-10-22-post-patch,26130,1,added,,Race Reincarnation: Halfling
+2026-10-22-post-patch,26130,4,added,,
+2026-10-22-post-patch,26133,1,added,,Race Reincarnation: Gnome
+2026-10-22-post-patch,26133,4,added,,This passive ability grants you an additional #1% chance to resist charm and mesmerization spells.
+2026-10-22-post-patch,26136,1,added,,Race Reincarnation: Iksar
+2026-10-22-post-patch,26136,4,added,,This passive ability increases your hitpoint regeneration by #1 and your base armor class by #3.
+2026-10-22-post-patch,26139,1,added,,Race Reincarnation: Kerran
+2026-10-22-post-patch,26139,4,added,,
+2026-10-22-post-patch,26142,1,added,,Race Reincarnation: Froglok
+2026-10-22-post-patch,26142,4,added,,
+2026-10-22-post-patch,26145,1,added,,Race Reincarnation: Drakkin
+2026-10-22-post-patch,26145,4,added,,
+2026-10-22-post-patch,26148,1,added,,Race Reincarnation: Half Dark Elf
+2026-10-22-post-patch,26148,4,added,,
+2026-10-22-post-patch,26151,1,added,,Race Reincarnation: Race 18
+2026-10-22-post-patch,26151,4,added,,
+2026-10-22-post-patch,28,15,added,,"Nektropos Castle's former wine cellar, accessible from Lake Nerius, is where Half Dark Elves primarily gather, if not reside. While being exiled from most of society, they have found friends and family among other outcasts who have settled in the region."
+2026-10-22-post-patch,47431,6,changed,Summons a Vengeful Soloist familiar.,Summons a Skeleton
+2026-10-22-post-patch,48394,6,changed,Summons a Gelatinous Cube familiar.,Summons a Gelatinous Cube
+2026-10-22-post-patch,5052,30,changed,Changes of Fall,Bonuses: Bonuses for the 2026 Halloween Event
+2026-10-22-post-patch,5052,31,changed,"The nights grow longer, and in these dim twilight hours you have cause to reflect. You'll earn additional experience during this time.","During the 2026 Halloween Event, Thursday Oct. 22 to Monday November 2, remember to finish the seasonal quest for a free pet illusion of your choice, and grab your free Werewolf illusion from the Marketplace before the promotion is over!<br><br>You can open the Marketplace by clicking on the Marketplace Basket Icon, or by selecting Marketplace within the EQL Button Menu."
+2026-10-22-post-patch,5052,33,changed,XP,HE
+2026-10-22-post-patch,74101,6,added,,Summons a Vampire Bat
+2026-10-22-post-patch,74102,6,added,,Changes your pet to look like a Vampire Bat
+2026-10-22-post-patch,74103,6,added,,Summons a Spectre
+2026-10-22-post-patch,74104,6,added,,Changes your pet to look like a Zombie
+2026-10-22-post-patch,74105,6,added,,Summons a Mummy
+2026-10-22-post-patch,74106,6,added,,Changes your pet to look like a Mummy
+2026-10-22-post-patch,74107,6,added,,Summons a Darkbone Skeleton
+2026-10-22-post-patch,74108,6,added,,Changes your pet to look like a Darkbone Skeleton
+2026-10-22-post-patch,74109,6,added,,Summons a Icebone Skeleton
+2026-10-22-post-patch,74110,6,added,,Changes your pet to look like an Icebone Skeleton
+2026-10-22-post-patch,74111,6,added,,Changes your pet to look like a Gelatinous Cube
+2026-10-22-post-patch,74112,6,added,,Changes your pet to look like a Spectre
+2026-10-22-post-patch,74113,6,added,,Changes your pet to look like an Undead Froglok
+2026-10-22-post-patch,74114,6,added,,Changes your pet to look like a Skeleton
+2026-10-22-post-patch,74115,6,added,,Summons a Werewolf
+2026-10-22-post-patch,74116,6,added,,Changes your pet to look like a Werewolf
+2026-10-22-post-patch,74124,6,added,,"Throws a pool ball at your target, interrupting their spellcasting."
+2026-10-22-post-patch,74125,6,added,,"Flips the table on all targets in front of you, dealing substantial physical damage."
+2026-10-22-post-patch,74126,6,added,,Smites the target for additional damage.
+2026-10-22-post-patch,74127,6,added,,"Inflicts a grievous wound on your target, dealing heavy damage over time and dramatically reducing the effects of healing."
+2026-10-22-post-patch,74128,6,added,,Strikes every target within 40 feet of you with two primary hand combat rounds.
+2026-10-22-post-patch,74129,6,added,,Increases the damage of your direct damage spells by #1% and reduces their cast time by #6% for %z.
+2026-10-22-post-patch,74132,6,added,,Consumes #1% of the caster's current health and deals $1% of that health as direct damage.
+2026-10-22-post-patch,74133,6,added,,Increases the damage dealt by your thorn-type damage shields by #1% for %z.
+2026-10-22-post-patch,74134,6,added,,"Cures you of up to #1 detrimental effects (excluding charm, fear, resurrection, and revival sickness) and heals you for #2% of your maximum health, up to @2 hit points."
+2026-10-22-post-patch,74136,6,added,,"Instantly restores #1% of your hit points, up to @1, and #2% of your endurance, up to @2."
+2026-10-22-post-patch,900,15,added,,"Nektropos Castle's former wine cellar, accessible from Lake Nerius, is where Half Dark Elves primarily gather, if not reside. While being exiled from most of society, they have found friends and family among other outcasts who have settled in the region."
+2026-10-22-post-patch,902,15,added,,"Nektropos Castle's former wine cellar, accessible from Lake Nerius, is where Half Dark Elves primarily gather, if not reside. While being exiled from most of society, they have found friends and family among other outcasts who have settled in the region."
+2026-10-22-post-patch,994,8,added,,"Half Dark Elves, or Ayr Haeth, now thrive in our timeline, building their society around Lake Nerius. Though some semblance of Innoruuk's curse still carries on with them, making them about as socially accepted as much as a Dark Elf or Ogre could be in Freeport, but still abominations by other pure elf-kind. Dark Elves and other avid followers of Innoruuk also hate them outright. However, some Half Elves have come to mingle with the Ayr Haeth in our timeline, and sharing in the bonds of outcast, are generally welcomed in Ayr Haeth society."
+2026-10-22-post-patch,996,11,added,,Dark Elf Ghost
+2026-10-22-post-patch,996,12,added,,Dark Elf Ghosts
+2026-10-22-post-patch,997,11,added,,Crate Mimic
+2026-10-22-post-patch,997,12,added,,Crate Mimics
+2026-10-27-post-patch,26008,2,changed,Reincarnation,Healing Touch
+2026-10-27-post-patch,26008,3,removed,Paladin,
+2026-10-27-post-patch,26008,4,changed,,This passive ability increases the effectiveness of incoming instant duration healing spells by #1%.
+2026-10-27-post-patch,26010,4,added,,"This ability, when activated, instantly heals a friendly target or an unfriendly target's target for 50% of their total health.<br>As a passive effect, this ability increases the effectiveness of incoming instant duration healing spells by #1%."
+2026-10-27-post-patch,26036,2,changed,Reincarnation,Judgement
+2026-10-27-post-patch,26036,3,removed,Shaman,
+2026-10-27-post-patch,26036,4,changed,,This passive ability reduces the mana cost of all beneficial spells that do not contain a heal component by #1%.
+2026-10-27-post-patch,26038,4,added,,"This ability, when activated, will immediately trigger all remaining damage over time effects that you have on the target, but only if that remaining damage exceeds the remaining hit points of the target.<br>As a passive effect, this ability reduces the mana cost of all beneficial spells that do not contain a heal component by #1%."
+2026-10-27-post-patch,26044,2,changed,Reincarnation,Rune of
+2026-10-27-post-patch,26044,3,changed,Wizard,Twinning
+2026-10-27-post-patch,26044,4,changed,,This passive ability reduces the mana cost of direct damage spells by #1%.
+2026-10-27-post-patch,26046,4,added,,"This ability, when activated, will allow you to twincast the next 2 direct damage spells.<br>As a passive effect, this ability reduces the mana cost of direct damage spells by #1%."
+2026-10-27-post-patch,26052,2,changed,Reincarnation,Rune of
+2026-10-27-post-patch,26052,3,changed,Enchanter,Acceleration
+2026-10-27-post-patch,26052,4,changed,,This passive ability reduces the mana cost of any non-damaging detrimental spell by #1%.
+2026-10-27-post-patch,26054,4,added,,"This ability, when activated, will cause you to instantly cast your next 2 spells. Lasts for 2 Minutes.<br>As a passive effect, this ability reduces the mana cost of any non-damaging detrimental spell by #1%."
+2026-10-27-post-patch,26109,4,changed,,This passive ability will increase the range of your spells and ranged attacks by #1 units.
+2026-10-27-post-patch,26142,4,changed,,This passive ability will increase your jump power by #1% and your hitpoint regeneration by #2.
+2026-10-27-post-patch,74130,6,added,,"Instantly heals a friendly target, or an unfriendly target's target, for #1% of their total health, up to @1 hit points."
+2026-10-27-post-patch,74137,6,added,,"Totals the damage remaining on your damage over time effects on the target. If #1% of it would kill the target, that damage is dealt at once and those effects end."
+2026-10-27-post-patch,74139,6,added,,Allows you to twincast your next %L direct damage spells.
+2026-10-27-post-patch,74141,6,added,,Your next %L spells with a cast time are cast instantly.
+2026-10-27-post-patch,74146,6,added,,Instantly restores #1% of your maximum mana.
+2026-11-04-post-patch,26002,4,changed,"This ability, when activated, performs two primary slot combat rounds on all creatures within a 40 foot radius.<br>As a passive effect, this ability reduces incoming melee damage by #1%.","This ability, when activated, performs four primary slot combat rounds on all creatures within a 40 foot radius.<br>As a passive effect, this ability reduces incoming melee damage by #1%."
+2026-11-04-post-patch,26006,4,changed,"This ability, when activated, increases the damage of any cleric usable direct damage spell by 50%, and reduces its cast time by 50%.<br>As a passive effect, this ability reduces the mana cost of all healing spells by #1%.","This ability, when activated, increases the damage of any cleric or paladin usable direct damage spell by 50%, and reduces its cast time by 50%.<br>As a passive effect, this ability reduces the mana cost of all healing spells by #1%."
+2026-11-04-post-patch,26012,2,changed,Reincarnation,Perfect
+2026-11-04-post-patch,26012,3,changed,Ranger,Technique
+2026-11-04-post-patch,26012,4,changed,,This passive ability increases your chance to hit by #1%.
+2026-11-04-post-patch,26014,4,added,,"This ability, when activated, will double your chance to hit and allow you to always strike through your opponent's defenses.<br>As a passive effect, this ability increases your chance to hit by #1%."
+2026-11-04-post-patch,26028,2,changed,Reincarnation,Fading
+2026-11-04-post-patch,26028,3,changed,Bard,Memories
+2026-11-04-post-patch,26028,4,changed,,This passive ability increases your movement speed by #1%.
+2026-11-04-post-patch,26030,4,added,,"This ability, when activated, allows you to escape combat from NPCs that are 5 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers <c ""#66CCFF"">Evader's Invisibility</c>, which grants permanent standard invisibility.<br>As a passive effect, this ability increases your movement speed by #1%."
+2026-11-04-post-patch,26048,2,changed,Reincarnation,Summoner's
+2026-11-04-post-patch,26048,3,changed,Magician,Rune
+2026-11-04-post-patch,26048,4,changed,,This passive ability increases the damage of your pet by #1%.
+2026-11-04-post-patch,26050,4,added,,"This ability, when activated, will completely restore your pet's hit points, mana, and endurance, and remove all detrimental effects.<br>As a passive effect, this ability increases the damage of your pet by #1%."
+2026-11-04-post-patch,26060,2,changed,Reincarnation,Blood Scar
+2026-11-04-post-patch,26060,3,removed,Berserker,
+2026-11-04-post-patch,26060,4,changed,,This passive ability reduces your endurance costs by #1%.
+2026-11-04-post-patch,26062,4,added,,"This ability, when activated, will grant you a Blood Rune equal to 66% of your missing hit points, replacing any existing Blood Rune. This will allow you to exceed your Blood Rune Cap, but you will not gain any further Blood Runes until you fall back below your cap.<br>As a passive effect, this ability reduces your endurance costs by #1%."
+2026-11-04-post-patch,26130,4,changed,,This passive ability will mitigate the effects of any negative movement speed effect by #1%.
+2026-11-04-post-patch,26139,4,changed,,This passive ability will increase your endurance regeneration by #1 and grants an additional #2 points to your Safe Fall skill.
+2026-11-04-post-patch,26148,4,changed,,This passive ability will increase the range of your tracking and map awareness by #1%.
+2026-11-04-post-patch,74128,6,changed,Strikes every target within 40 feet of you with two primary hand combat rounds.,Strikes every target within 40 feet of you with four primary hand combat rounds.
+2026-11-04-post-patch,74129,6,changed,Increases the damage of your direct damage spells by #1% and reduces their cast time by #6% for %z.,Increases the damage of your cleric and paladin direct damage spells by #1% and reduces their cast time by #6% for %z.
+2026-11-04-post-patch,74131,6,added,,Increases your chance to hit by #1% and gives you a #2% chance to strike through your opponent's defenses for %z.
+2026-11-04-post-patch,74135,6,added,,"Allows you to escape combat from NPCs that are @1 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers *$3%n."
+2026-11-04-post-patch,74140,6,added,,"Restores up to #1 hit points, #2 mana, and #3 endurance to each of your pets near you and cures them of up to #4 detrimental effects."
+2026-11-04-post-patch,74143,6,added,,"Grants you a Blood Rune equal to #1% of your missing hit points, replacing any Blood Rune you have. This can exceed your Blood Rune cap."
+2026-11-10-post-patch,26040,2,changed,Reincarnation,Defiled Rune
+2026-11-10-post-patch,26040,3,removed,Necromancer,
+2026-11-10-post-patch,26040,4,changed,,This passive ability reduces the cost of damage over time spells by #1%.
+2026-11-10-post-patch,26042,4,added,,"This ability, when activated, will cause you to consume your spells' mana cost from your health rather than your mana for 30 seconds.<br>As a passive effect, this ability reduces the cost of damage over time spells by #1%."
+2026-11-10-post-patch,26044,3,changed,Twinning,Twincast
+2026-11-10-post-patch,26056,2,changed,Reincarnation,Bestial Fury
+2026-11-10-post-patch,26056,3,removed,Beastlord,
+2026-11-10-post-patch,26056,4,changed,,This passive ability reduces your pet's attack delay by #1%.
+2026-11-10-post-patch,26058,4,added,,"This ability, when activated, will grant your pet a 100% increase to its ability to proc any effect for 30 seconds.<br>As a passive effect, this ability reduces your pet's attack delay by #1%."
+2026-11-10-post-patch,26200,1,added,,Reincarnation: Completionist
+2026-11-10-post-patch,26200,2,added,,Improved
+2026-11-10-post-patch,26200,3,added,,Ranger Gate
+2026-11-10-post-patch,26200,4,added,,This passive ability increases the damage of your melee by #1%. You can raise your rank in this ability by completing all Class Reincarnations.
+2026-11-10-post-patch,26202,4,added,,"This ability, when activated, will instantly return you to your bind point.... with a twist.<br>As a passive effect, this ability increases the damage of your melee by #1%. You can raise your rank in this ability by completing all Class Reincarnations."
+2026-11-10-post-patch,74138,6,added,,Causes you to consume #1% of your spells' mana cost from your health rather than your mana for %z.
+2026-11-10-post-patch,74142,6,added,,Increases the chance for each of your pets near you to trigger its proc effects by #1% for %z.
+2026-11-10-post-patch,74147,6,added,,Instantly returns you to your bind point.... with a twist.
+2026-11-10-post-patch,74148,6,added,,"The echo of Denon's Desperate Dirge still rings in this creature's ears, and the dirge cannot affect it again until the echo fades."
+2026-11-10-post-patch,90,17,added,,Fragment of Infinitesimal Potential
+2026-11-10-post-patch,90,18,added,,Fragments of Infinitesimal Potential
+2026-11-10-post-patch,90,47,added,,Greatly strengthens the potential of an item up to rank 1
+2026-11-10-post-patch,91,17,added,,Fragment of Minor Potential
+2026-11-10-post-patch,91,18,added,,Fragments of Minor Potential
+2026-11-10-post-patch,91,47,added,,Greatly strengthens the potential of an item up to rank 2
+2026-11-10-post-patch,92,17,added,,Fragment of Lesser Potential
+2026-11-10-post-patch,92,18,added,,Fragments of Lesser Potential
+2026-11-10-post-patch,92,47,added,,Greatly strengthens the potential of an item up to rank 3
+2026-11-10-post-patch,93,17,added,,Fragment of Potential
+2026-11-10-post-patch,93,18,added,,Fragments of Potential
+2026-11-10-post-patch,93,47,added,,Greatly strengthens the potential of an item up to rank 4
+2026-11-10-post-patch,94,17,added,,Fragment of Major Potential
+2026-11-10-post-patch,94,18,added,,Fragments of Major Potential
+2026-11-10-post-patch,94,47,added,,Greatly strengthens the potential of an item up to rank 5
+2026-11-10-post-patch,95,17,added,,Fragment of Greater Potential
+2026-11-10-post-patch,95,18,added,,Fragments of Greater Potential
+2026-11-10-post-patch,95,47,added,,Greatly strengthens the potential of an item up to rank 6
+2026-11-10-post-patch,96,17,added,,Fragment of Superior Potential
+2026-11-10-post-patch,96,18,added,,Fragments of Superior Potential
+2026-11-10-post-patch,96,47,added,,Greatly strengthens the potential of an item up to rank 7
+2026-11-10-post-patch,97,17,added,,Fragment of Grand Potential
+2026-11-10-post-patch,97,18,added,,Fragments of Grand Potential
+2026-11-10-post-patch,97,47,added,,Greatly strengthens the potential of an item up to rank 8
+2026-11-10-post-patch,98,17,added,,Fragment of Ascendant Potential
+2026-11-10-post-patch,98,18,added,,Fragments of Ascendant Potential
+2026-11-10-post-patch,98,47,added,,Greatly strengthens the potential of an item up to rank 9
+2026-11-10-post-patch,99,17,added,,Fragment of Infinite Potential
+2026-11-10-post-patch,99,18,added,,Fragments of Infinite Potential
+2026-11-10-post-patch,99,47,added,,Greatly strengthens the potential of an item up to rank 10
+2026-11-17-post-patch,998,11,added,,Iksar Empress
+2026-11-17-post-patch,998,12,added,,Iksar Empresses
+2026-12-01-post-patch,1,20,changed,Ruins of Kunark,Rulers of Kunark
+2026-12-01-post-patch,1098,1,changed,Project Illusion: Enabled,Project Illusion
+2026-12-01-post-patch,1098,4,changed,"This ability is <c ""#00A000"">ENABLED</c>. Expend the current rank to disable its effects.<br>This passive ability causes your self-only illusion spells to affect your targeted group member.",This toggleable ability causes your self-only illusion spells to affect your targeted group member.
+2026-12-01-post-patch,1172,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 50%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 25%."
+2026-12-01-post-patch,1173,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 55%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 30%."
+2026-12-01-post-patch,1174,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 60%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 35%."
+2026-12-01-post-patch,129,4,changed,"This ability, when activated, revives a slain ally, restoring 100% of their lost experience, hit points, mana, and endurance leaving them with no adverse resurrection effects.","This ability, when activated, instantly revives a slain ally, restoring 100% of their hit points, mana, and endurance leaving them with no adverse resurrection effects."
+2026-12-01-post-patch,181108,43,added,,Choose one class epic weapon to receive as an ornamentation.
+2026-12-01-post-patch,2158261,41,added,,Rulers of Kunark Bundle - A 40-slot container that holds items of any size and reduces the weight of its contents by 100%.
+2026-12-01-post-patch,2158262,41,added,,Rulers of Kunark Bundle - A token that lets you choose a primary class to unlock.
+2026-12-01-post-patch,2158263,41,added,,Rulers of Kunark Bundle - A token that lets you choose a race to unlock.
+2026-12-01-post-patch,2158264,41,added,,Rulers of Kunark Bundle - A token that lets you choose one class epic weapon to receive as an ornamentation.
+2026-12-01-post-patch,2158267,41,added,,"Rulers of Kunark Bundle - A potion that grants a bonus AA point for every AA you earn, for a limited number of AAs."
+2026-12-01-post-patch,2158268,41,added,,Rulers of Kunark Bundle - A voucher used to pay for having Auction House purchases delivered straight to your inventory.
+2026-12-01-post-patch,248,45,changed,Inhabitants of Firiona Vie,Foreign Quarter Inhabitants
+2026-12-01-post-patch,26,47,changed,"Currency for having items purchased through the /bazaar command sent to you directly, rather than parceled to you for platinum. Obtained from the Marketplace.","Currency for having items purchased through the Auction House sent to you directly, rather than parceled to you for platinum. Obtained from the Marketplace."
+2026-12-01-post-patch,26018,4,changed,"This ability, when activated, consumes 50% of your current health and deals 100% of that health as direct damage.<br>As a passive effect, this ability increases the damage of your casted instant duration lifetap spells by #1%.","This ability, when activated, consumes 50% of your current health and deals 100% of that health as direct damage, then heals you for the damage dealt.<br>As a passive effect, this ability increases the damage of your casted instant duration lifetap spells by #1%."
+2026-12-01-post-patch,32451,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 60 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 60 points.
+2026-12-01-post-patch,32452,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 70 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 70 points.
+2026-12-01-post-patch,32453,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 80 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 80 points.
+2026-12-01-post-patch,32454,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 90 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 90 points.
+2026-12-01-post-patch,32455,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 100 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 100 points.
+2026-12-01-post-patch,36787,28,changed,Teleport to Firiona Vie,Teleport to Tomar's Terrorfields
+2026-12-01-post-patch,42192,28,changed,Teleport to West Cabilis,Teleport to Cabilis
+2026-12-01-post-patch,42193,28,changed,Teleport to East Cabilis,Teleport to Cabilis
+2026-12-01-post-patch,426,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 10 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 10 points.
+2026-12-01-post-patch,427,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 20 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 20 points.
+2026-12-01-post-patch,428,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 30 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 30 points.
+2026-12-01-post-patch,429,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 40 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 40 points.
+2026-12-01-post-patch,430,4,changed,Those who have meditated on the Plane of Tranquility find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 50 points.,Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect.<br>This passive ability increases the maximum that your wisdom and intelligence can be raised to by 50 points.
+2026-12-01-post-patch,46843,6,changed,Mystically transports you near the Plane of Knowledge book in Firiona Vie.,Mystically transports you near the Plane of Knowledge book in Tomar's Terrorfields.
+2026-12-01-post-patch,4725,6,changed,"Fills your body with the rage of Keras, increasing your attack speed, armor class, and attack rating.","Fills your body with the rage of Keras, increasing your attack speed.  This increase is cumulative with most other effects that increase attack speed."
+2026-12-01-post-patch,47401,6,changed,Opens a mystical portal that teleports you to the Tower of Death in West Cabilis.,Opens a mystical portal that teleports you to the Tower of Death in Cabilis.
+2026-12-01-post-patch,47402,6,changed,Opens a mystical portal that teleports you to the Tink N Babble in East Cabilis.,Opens a mystical portal that teleports you to the Tink N Babble in Cabilis.
+2026-12-01-post-patch,4798,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 65%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 40%."
+2026-12-01-post-patch,4799,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 70%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 45%."
+2026-12-01-post-patch,4800,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 75%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 50%."
+2026-12-01-post-patch,50,4,changed,This passive ability increases your endurance regeneration by 1 point.,This passive ability increases your endurance regeneration by #1 point.
+2026-12-01-post-patch,5089,31,changed,"Rumors abound that brave adventurers are needed in Kunark!<br><br>Voyage to the Ruins of Kunark, where long-forgotten heroes in <c ""#66CCFF"">Cabilis</c>, <c ""#66CCFF"">Overthere</c>, and <c ""#66CCFF"">Firiona Vie</c> are offering long-forgotten quests.","Rumors abound that brave adventurers are needed in Kunark!<br><br>Voyage to the Rulers of Kunark, where long-forgotten heroes in <c ""#66CCFF"">Cabilis</c>, <c ""#66CCFF"">Overthere</c>, and <c ""#66CCFF"">Tomar's Terrorfields</c> are offering long-forgotten quests."
+2026-12-01-post-patch,5117,30,changed,Agnarr: Ruins of Kunark Unlocks,Agnarr: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5117,31,changed,Ruins of Kunark unlocks today on the Agnarr server!,Rulers of Kunark unlocks today on the Agnarr server!
+2026-12-01-post-patch,5202,30,changed,Coirnav: Ruins of Kunark Unlocks,Coirnav: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5202,31,changed,Ruins of Kunark unlocks today on the Coirnav server!,Rulers of Kunark unlocks today on the Coirnav server!
+2026-12-01-post-patch,5402,30,changed,Selo: Ruins of Kunark Unlocks,Selo: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5402,31,changed,Ruins of Kunark unlocks today on the Selo server!,Rulers of Kunark unlocks today on the Selo server!
+2026-12-01-post-patch,5502,30,changed,Miragul: Ruins of Kunark Unlocks,Miragul: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5502,31,changed,Ruins of Kunark unlocks today on the Miragul server!,Rulers of Kunark unlocks today on the Miragul server!
+2026-12-01-post-patch,5602,30,changed,Mangler: Ruins of Kunark Unlocks,Mangler: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5602,31,changed,Ruins of Kunark unlocks today on the Mangler server!,Rulers of Kunark unlocks today on the Mangler server!
+2026-12-01-post-patch,5702,30,changed,Aradune: Ruins of Kunark Unlocks,Aradune: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5702,31,changed,Ruins of Kunark unlocks today on the Aradune server!,Rulers of Kunark unlocks today on the Aradune server!
+2026-12-01-post-patch,5802,30,changed,Rizlona: Ruins of Kunark Unlocks,Rizlona: Rulers of Kunark Unlocks
+2026-12-01-post-patch,5802,31,changed,Ruins of Kunark unlocks today on the Rizlona server!,Rulers of Kunark unlocks today on the Rizlona server!
+2026-12-01-post-patch,58472,6,changed,Opens a mystical portal that teleports you to an encampment in a Firiona Vie ruin.,Opens a mystical portal that teleports you to an encampment in a Tomar's Terrorfields ruin.
+2026-12-01-post-patch,5902,30,changed,Mischief : The Ruins of Kunark Unlocks,Mischief : The Rulers of Kunark Unlocks
+2026-12-01-post-patch,5902,31,changed,The Ruins of Kunark unlocks today on the Mischief  server!,The Rulers of Kunark unlocks today on the Mischief  server!
+2026-12-01-post-patch,6002,30,changed,Thornblade : The Ruins of Kunark Unlocks,Thornblade : The Rulers of Kunark Unlocks
+2026-12-01-post-patch,6002,31,changed,The Ruins of Kunark unlocks today on the Thornblade  server!,The Rulers of Kunark unlocks today on the Thornblade  server!
+2026-12-01-post-patch,6200,30,changed,Yelinak: The Ruins of Kunark Unlocks,Yelinak: The Rulers of Kunark Unlocks
+2026-12-01-post-patch,6200,31,changed,The Ruins of Kunark unlocks today on the Yelinak server!,The Rulers of Kunark unlocks today on the Yelinak server!
+2026-12-01-post-patch,6300,30,changed,Oakwynd: The Ruins of Kunark Unlocks,Oakwynd: The Rulers of Kunark Unlocks
+2026-12-01-post-patch,6300,31,changed,The Ruins of Kunark unlocks today on the Oakwynd server!,The Rulers of Kunark unlocks today on the Oakwynd server!
+2026-12-01-post-patch,631,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 15%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 10%."
+2026-12-01-post-patch,632,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 30%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 15%."
+2026-12-01-post-patch,633,4,changed,"This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 45%.","This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 20%."
+2026-12-01-post-patch,634,4,changed,This passive ability grants your instant-duration healing and lifetap spells a 3% chance to score an exceptional heal.<br>An exceptional heal doubles the healing value of the spell.,This passive ability increases the amount of damage of lifetaps cast by #1%.
+2026-12-01-post-patch,638,4,changed,This passive ability increases your chance to land a critical hit with your direct damage spells by 11%.,This passive ability increases your chance to land a critical hit with your direct damage spells by 12%.
+2026-12-01-post-patch,639,4,changed,This passive ability increases your chance to land a critical hit with your direct damage spells by 13%.,This passive ability increases your chance to land a critical hit with your direct damage spells by 14%.
+2026-12-01-post-patch,643,1,changed,Project Illusion: Disabled,Project Illusion
+2026-12-01-post-patch,7000,39,changed,This ability is disabled until Ruins of Kunark.,This ability is disabled until Rulers of Kunark.
+2026-12-01-post-patch,74132,6,changed,Consumes #1% of the caster's current health and deals $1% of that health as direct damage.,"Consumes #1% of the caster's current health and deals $1% of that health as direct damage, then heals the caster for the damage dealt."
+2026-12-01-post-patch,74150,6,added,,Your lifetaps deal #1% of their normal damage. All other healing you receive is reduced to $1% of normal; your own lifetaps still heal you in full.
+2026-12-01-post-patch,74151,6,added,,"Converts 200 mana or endurance, whichever you have more of, into 200 health."
+2026-12-01-post-patch,74152,6,added,,Converts 200 endurance into 100 mana.
+2026-12-01-post-patch,74153,6,added,,Converts 200 mana into 100 endurance.
+2026-12-08-post-patch,1056,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 1 point.,This passive ability increases the maximum that your health regeneration can be increased with items by 2 point.
+2026-12-08-post-patch,1057,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 2 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 4 points.
+2026-12-08-post-patch,1058,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 3 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 6 points.
+2026-12-08-post-patch,1059,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 4 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 8 points.
+2026-12-08-post-patch,1060,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 5 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 10 points.
+2026-12-08-post-patch,16414,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 16 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 32 points.
+2026-12-08-post-patch,16415,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 17 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 34 points.
+2026-12-08-post-patch,16416,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 18 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 36 points.
+2026-12-08-post-patch,16417,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 19 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 38 points.
+2026-12-08-post-patch,16418,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 20 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 40 points.
+2026-12-08-post-patch,19037,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 21 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 42 points.
+2026-12-08-post-patch,19038,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 22 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 44 points.
+2026-12-08-post-patch,19039,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 23 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 46 points.
+2026-12-08-post-patch,19040,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 24 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 48 points.
+2026-12-08-post-patch,19041,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 25 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 50 points.
+2026-12-08-post-patch,2600,1,added,,Poison Injection
+2026-12-08-post-patch,2600,4,added,,This passive ability gives you a #1% chance for your active poison abilities to trigger when you backstab.
+2026-12-08-post-patch,26200,1,changed,Reincarnation: Completionist,Reincarnation: Class Completionist
+2026-12-08-post-patch,26203,1,added,,Reincarnation: Race Completionist
+2026-12-08-post-patch,26203,4,added,,This passive ability increases your maximum hitpoints by #1%. You can raise your rank in this ability by completing all Race Reincarnations.
+2026-12-08-post-patch,480,45,changed,Faction480,Cabilisian Visitors
+2026-12-08-post-patch,54991,6,added,,"Mends minor wounds, healing #1 hit points."
+2026-12-08-post-patch,6431,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 6 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 12 points.
+2026-12-08-post-patch,6432,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 7 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 14 points.
+2026-12-08-post-patch,6433,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 8 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 16 points.
+2026-12-08-post-patch,6434,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 9 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 18 points.
+2026-12-08-post-patch,6435,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 10 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 20 points.
+2026-12-08-post-patch,74155,6,added,,Increases your armor by adding salvaged golem plating.
+2026-12-08-post-patch,74156,6,added,,Causes your lifetap spells to deal 50% more damage but all non-lifetap sources of healing are reduced to 0.
+2026-12-08-post-patch,74157,6,added,,Covers all enemies near you in a glowing aura that heals anyone who strikes them.
+2026-12-08-post-patch,74158,6,added,,"Doubles the hit points you lose and the mana you gain each tick from your Otherside line spells (Lich, Demi Lich, Dark Pact, Otherside and their kin)."
+2026-12-08-post-patch,7521,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 11 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 22 points.
+2026-12-08-post-patch,7522,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 12 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 24 points.
+2026-12-08-post-patch,7523,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 13 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 26 points.
+2026-12-08-post-patch,7524,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 14 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 28 points.
+2026-12-08-post-patch,7525,4,changed,This passive ability increases the maximum that your health regeneration can be increased with items by 15 points.,This passive ability increases the maximum that your health regeneration can be increased with items by 30 points.
+2026-12-10-post-patch,74154,6,added,,Shrouds you in a crude disguise that makes you appear to be an Drolvarg.  This effect may not fool the smarter servents of Venril Sathir.

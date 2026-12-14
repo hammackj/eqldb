@@ -1,0 +1,636 @@
+{
+ "old": "2026-12-01-post-patch",
+ "new": "2026-12-08-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [
+    "definition not intact",
+    "entry changed",
+    "EQ Render Worker",
+    "intact, restored",
+    "not intact, replaced by a new definition",
+    "Render optimizations: 0x%02x (eqclient.ini [Defaults] RenderOptimizations / RenderOpt*)"
+   ],
+   "text_removed": [
+    "BCRender::CreateBatchDefinitionRegion() failed."
+   ],
+   "change": "changed",
+   "size_before": 4321400,
+   "size_after": 4380792,
+   "said": [
+    "built Dec 8 2026 04:01:52 (was Nov 30 2026 21:56:42)",
+    "127 strings added, 32 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-12-08 12:09 UTC (was 2026-12-01 06:04 UTC)",
+    "3 strings added, 4 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategoryAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13765,
+   "size_after": 14829,
+   "said": [
+    "3 rows changed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 168927,
+   "size_after": 175101,
+   "said": [
+    "66 rows added, 8 changed, 5 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 112272,
+   "size_after": 119593,
+   "said": [
+    "66 rows added, 2 changed, 5 removed"
+   ]
+  },
+  {
+   "path": "Resources/CollectionBooks.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 91,
+   "size_after": 107,
+   "said": [
+    "2 rows changed"
+   ]
+  },
+  {
+   "path": "Resources/CollectionItems.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13111,
+   "size_after": 13113,
+   "said": [
+    "4 rows changed"
+   ]
+  },
+  {
+   "path": "Resources/CollectionPages.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1531,
+   "size_after": 1915,
+   "said": [
+    "48 rows changed"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 52529,
+   "size_after": 63536,
+   "said": [
+    "734 starting-standing modifiers added, for Horde of Xalgoz (247), Foreign Quarter Inhabitants (248), The Kromdul (250), Frogloks of Kunark (252) and 29 more"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionBaseData.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 4397,
+   "size_after": 5204,
+   "said": [
+    "35 factions added: Horde of Xalgoz (247), Foreign Quarter Inhabitants (248), The Kromdul (250), Frogloks of Kunark (252), Burynai Legion (253), Bloodgills (256), Goblins of Cleaving Tooth (257), Goblins of Mountain Death (259) and 27 more"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionWindowCategories.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 34,
+   "size_after": 83,
+   "said": [
+    "1 row added"
+   ]
+  },
+  {
+   "path": "Resources/Faction/FactionWindowCategoryAssociations.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1548,
+   "size_after": 1834,
+   "said": [
+    "35 factions filed in the faction window: Horde of Xalgoz (247), Foreign Quarter Inhabitants (248), The Kromdul (250), Frogloks of Kunark (252), Burynai Legion (253), Bloodgills (256), Goblins of Cleaving Tooth (257), Goblins of Mountain Death (259) and 27 more"
+   ]
+  },
+  {
+   "path": "Resources/actortaginfo.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6691221,
+   "size_after": 7211212,
+   "said": []
+  },
+  {
+   "path": "Resources/loadscreen.jpg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1711223,
+   "size_after": 210025,
+   "said": []
+  },
+  {
+   "path": "Resources/requirements.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 958808,
+   "size_after": 960453,
+   "said": []
+  },
+  {
+   "path": "cabeast.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 25412593,
+   "size_after": 27971760,
+   "said": []
+  },
+  {
+   "path": "cabeast.zon",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 959859,
+   "size_after": 1005531,
+   "said": []
+  },
+  {
+   "path": "cabeast_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 173,
+   "size_after": 199,
+   "said": []
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9849957,
+   "size_after": 9850821,
+   "said": [
+    "9 database strings added, 27 changed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [
+    "(Merge Preview)",
+    "(Reusable Ornamentation)",
+    "- Complete by clearing %d%% of the zone's creatures and every rare creature.",
+    "Bad MSG_SPELL_CRCS from zone (%u bytes)",
+    "Bad MSG_SPELL_UPDATES from zone (%u bytes)",
+    "Items that can go into a Collections slot will be auto looted to either merge with an existing item or placed in an empty Collections slot",
+    "Merge preview: available after the merge",
+    "min cpu",
+    "min. cpu",
+    "Show Buff Counters",
+    "Show Buff Limit Uses",
+    "Show Buff Timer",
+    "Spell CRCs from zone: %u spells, %u differ",
+    "This ability strikes your current target, dealing damage. Dragon Punch or Tail Rake (Iksar) will double and triple attack based on your skill."
+   ],
+   "text_removed": [
+    "Items that can go into an empty Collections slot will be auto looted to Collections",
+    "This ability dragon punches your current target, dealing damage. Dragon Punch will double and triple attack based on your skill."
+   ],
+   "change": "changed",
+   "size_before": 16028280,
+   "size_after": 16230520,
+   "said": [
+    "built Dec 8 2026 03:57:55 (was Nov 30 2026 21:52:47)",
+    "442 strings added, 285 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1662072,
+   "size_after": 1673848,
+   "said": [
+    "signed 2026-12-08 12:10 UTC (was 2026-12-01 06:05 UTC)",
+    "45 strings added, 31 removed"
+   ]
+  },
+  {
+   "path": "eqstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 462767,
+   "size_after": 465634,
+   "said": [
+    "87 strings added, 2 changed"
+   ]
+  },
+  {
+   "path": "fieldofbone.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5490075,
+   "size_after": 5525364,
+   "said": []
+  },
+  {
+   "path": "firiona_obj.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 3713380,
+   "size_after": 3586868,
+   "said": []
+  },
+  {
+   "path": "global_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 8022921,
+   "size_after": 8022580,
+   "said": []
+  },
+  {
+   "path": "ike_chr.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 828739,
+   "size_after": 407008,
+   "said": []
+  },
+  {
+   "path": "karnor_chr.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 205,
+   "size_after": 216,
+   "said": []
+  },
+  {
+   "path": "kunarkequip.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 45369,
+   "size_after": 46413,
+   "said": []
+  },
+  {
+   "path": "kunarkequip2026.eqg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 137127,
+   "size_after": 894365,
+   "said": []
+  },
+  {
+   "path": "lavastorm.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1052849,
+   "size_after": 1043859,
+   "said": []
+  },
+  {
+   "path": "maps/butcher_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 391,
+   "size_after": 476,
+   "said": []
+  },
+  {
+   "path": "maps/cabeast.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 271083,
+   "size_after": 1121909,
+   "said": []
+  },
+  {
+   "path": "maps/fieldofbone_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 512,
+   "size_after": 514,
+   "said": []
+  },
+  {
+   "path": "maps/oasis_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 244,
+   "size_after": 328,
+   "said": []
+  },
+  {
+   "path": "maps/overthere.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 404714,
+   "size_after": 507180,
+   "said": []
+  },
+  {
+   "path": "maps/timorous_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 923,
+   "size_after": 927,
+   "said": []
+  },
+  {
+   "path": "overthere.s3d",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6040900,
+   "size_after": 5960051,
+   "said": []
+  },
+  {
+   "path": "spells_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 40902331,
+   "size_after": 40905002,
+   "said": [
+    "5 spells added, 116 changed"
+   ]
+  },
+  {
+   "path": "spells_us_str.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 5222566,
+   "size_after": 5222792,
+   "said": [
+    "messages written for Drolvarg Disguise, Nem Ankh's Mark, Shadowed Soul"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 10303,
+   "size_after": 10405,
+   "said": [
+    "2 lines added"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_AdvancedLootWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 17709,
+   "size_after": 17709,
+   "said": [
+    "1 control changed: ADLW_AutoCollectionsCheckbox"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_Animations.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 523999,
+   "size_after": 524237,
+   "said": [
+    "1 control added: A_Alias"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_CharacterListWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 29136,
+   "size_after": 30935,
+   "said": [
+    "2 controls added: CLW_Alias_Selection, CLW_Alias_Title",
+    "1 control changed: CLW_UpgradeHeroicCharacter"
+   ]
+  },
+  {
+   "path": "uifiles/default/EQUI_OptionsWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 167523,
+   "size_after": 176140,
+   "said": [
+    "26 controls added: FCTAnchorsPage, FCTMotionPage, FCTTextPage, FCT_AnchorHint, FCT_AnchorList, FCT_AnchorListLabel and 20 more",
+    "14 controls changed: FCT_GravitySlider, FCT_OtherFontSlider, FCT_OtherTextCombobox, FCT_OtherTextLabel, FCT_SelfFontSlider, FCT_SelfTextCombobox and 8 more",
+    "13 controls removed: FCTOtherPage, FCTSelfPage, FCTYouPage, FCT_LootToggle, FCT_MaxAngleSlider, FCT_MaxVelocitySlider and 7 more"
+   ]
+  },
+  {
+   "path": "uifiles/default/SIDL.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 26367,
+   "size_after": 28660,
+   "said": [
+    "28 lines added"
+   ]
+  },
+  {
+   "path": "uifiles/default/loadscreens/loadscreen01.jpg",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1711223,
+   "size_after": 210025,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/window_pieces08.tga",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 262188,
+   "size_after": 262188,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 10297,
+   "size_after": 10399,
+   "said": [
+    "2 lines added"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_AdvancedLootWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 17835,
+   "size_after": 17835,
+   "said": [
+    "1 control changed: ADLW_AutoCollectionsCheckbox"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_OptionsWindow.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 167523,
+   "size_after": 177571,
+   "said": [
+    "29 controls added: A_RangeSliderThumbActive, A_RangeSliderThumbNormal, A_RangeSliderTrack, FCTAnchorsPage, FCTMotionPage, FCTTextPage and 23 more",
+    "14 controls changed: FCT_GravitySlider, FCT_OtherFontSlider, FCT_OtherTextCombobox, FCT_OtherTextLabel, FCT_SelfFontSlider, FCT_SelfTextCombobox and 8 more",
+    "13 controls removed: FCTOtherPage, FCTSelfPage, FCTYouPage, FCT_LootToggle, FCT_MaxAngleSlider, FCT_MaxVelocitySlider and 7 more"
+   ]
+  },
+  {
+   "path": "uifiles/default_modern/dragitem111.dds",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 65664,
+   "size_after": 32896,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/dragitem375.dds",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 87536,
+   "size_after": 32896,
+   "said": []
+  },
+  {
+   "path": "maps/cabeast_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 549,
+   "said": []
+  },
+  {
+   "path": "maps/lakeofillomen.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1382844,
+   "said": []
+  },
+  {
+   "path": "maps/lakeofillomen_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 281,
+   "said": []
+  },
+  {
+   "path": "maps/overthere_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 293,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_FloatingTextAnchorWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1346,
+   "said": []
+  },
+  {
+   "path": "uifiles/default/EQUI_ValueEntryWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2574,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_FloatingTextAnchorWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1346,
+   "said": []
+  },
+  {
+   "path": "uifiles/default_modern/EQUI_ValueEntryWnd.xml",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 2574,
+   "said": []
+  }
+ ]
+}

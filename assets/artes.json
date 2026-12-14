@@ -1,0 +1,455 @@
+{
+ "shown_on": [
+  "2026-09-22-post-patch",
+  "2026-10-22-post-patch",
+  "2026-11-04-post-patch",
+  "2026-11-10-post-patch",
+  "2026-12-01-post-patch"
+ ],
+ "note": "Stances, invocations and artes, read by tools/import-artes.py: names and messages from eqstr_us.txt, descriptions, icons and command numbers from eqgame.exe. `icon: null` is an ability with no hotbar button.",
+ "entries": [
+  {
+   "kind": "stance",
+   "name": "Offense Stance",
+   "message": "You assume an offensive stance.",
+   "string": 15580,
+   "name_string": 15586,
+   "added": null,
+   "description": [
+    "Outgoing melee damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.",
+    "When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "icon": 2250,
+   "command": 117,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Defense Stance",
+   "message": "You assume a defensive stance.",
+   "string": 15581,
+   "name_string": 15590,
+   "added": null,
+   "description": [
+    "All incoming physical damage is reduced by 50% and incoming magical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill."
+   ],
+   "icon": 2251,
+   "command": 118,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Evasive Stance",
+   "message": "You assume an evasive stance.",
+   "string": 15582,
+   "name_string": 15588,
+   "added": null,
+   "description": [
+    "You have a 95% chance to evade all incoming attacks. Every point of damage evaded consumes 2 endurance, with a reduction based on your strategy skill. Evasion will fail if you have insufficient endurance or while playing dead."
+   ],
+   "icon": 2245,
+   "command": 119,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Mage Hunter",
+   "message": "You assume a mage hunter stance.",
+   "string": 15583,
+   "name_string": 15587,
+   "added": null,
+   "description": [
+    "All incoming magical damage is reduced by 50% and incoming physical damage is reduced by 20%. Every point of damage reduced consumes an equal amount of endurance, with a reduction based on your strategy skill."
+   ],
+   "icon": 2246,
+   "command": 121,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Balanced Stance",
+   "message": "You assume a balanced stance.",
+   "string": 15584,
+   "name_string": 15589,
+   "added": null,
+   "description": [
+    "All incoming damage is reduced by 10% and your chance to hit is increased by 10%. Endurance regen excluding out of combat bonus regen is doubled.",
+    "While out of combat, the regeneration modifier of this stance is active even if this stance is not."
+   ],
+   "icon": 2244,
+   "command": 120,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Striker Stance",
+   "message": "You assume a striker stance.",
+   "string": 15592,
+   "name_string": 15593,
+   "added": null,
+   "description": [
+    "Outgoing weapon skill abilities deal 3x damage and non-weapon skill abilities deal 5x damage, and your chance to hit is increased by 25%. Every point of damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill. When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "icon": 2249,
+   "command": 122,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Berserker Stance",
+   "message": "You assume a berserker stance.",
+   "string": 15595,
+   "name_string": 15596,
+   "added": null,
+   "description": [
+    "Your attack speed and combat skill recharge rate are more than doubled, and both your chance to hit and your combat skill damage are increased by 25%. Every point of damage dealt consumes half that amount in endurance with a reduction based on your strategy skill.",
+    "Your evasion and mitigation loses bonuses from agility while active.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "icon": 2248,
+   "command": 123,
+   "description_changed": "2026-10-22-post-patch"
+  },
+  {
+   "kind": "stance",
+   "name": "Ranged Stance",
+   "message": "You assume a ranged stance.",
+   "string": 15609,
+   "name_string": 15610,
+   "added": null,
+   "description": [
+    "Outgoing ranged damage is increased by 100% and your chance to hit is increased by 25%. Every point of bonus damage dealt consumes an equal amount of endurance, with a reduction based on your strategy skill.",
+    "When below 25% endurance, the chance to hit bonus is reduced based on remaining percent of endurance.",
+    "Bonus damage from critical hits and similar effects do not cost endurance."
+   ],
+   "icon": 2247,
+   "command": 124,
+   "description_changed": "2026-09-22-post-patch"
+  },
+  {
+   "kind": "stance",
+   "name": "Channeler Stance",
+   "message": "You assume a channeler stance.",
+   "string": 15611,
+   "name_string": 15612,
+   "added": null,
+   "description": [
+    "All incoming damage is reduced by 40% and your chance to successfully channel is increased. Half of the mitigated damage is charged to both mana and endurance, with a reduction based on your strategy skill."
+   ],
+   "icon": 2252,
+   "command": 135,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Recover",
+   "message": "You begin reciting the recovery invocation.",
+   "string": 15617,
+   "name_string": 15618,
+   "added": null,
+   "description": [
+    "You regenerate mana twice as fast and spells have a 5% reduced mana cost.",
+    "Out of combat regen is not affected.",
+    "While out of combat, the regeneration modifier of this invocation is active even if this invocation is not."
+   ],
+   "icon": 2258,
+   "command": 125,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Empower",
+   "message": "You begin reciting the empowering invocation.",
+   "string": 15619,
+   "name_string": 15620,
+   "added": null,
+   "description": [
+    "Adds 20% plus 10% per additional non-hybrid casting class to Damage effects at the cost of 20% more mana.",
+    "Adds 10% plus 5% per additional non-hybrid casting class to Healing effects at the cost of 10% more mana."
+   ],
+   "icon": 2253,
+   "command": 126,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Inversion",
+   "message": "You begin reciting the inversion invocation.",
+   "string": 15621,
+   "name_string": 15622,
+   "added": null,
+   "description": [
+    "Shifts two-thirds of spell cast time into the global recovery time and 20% of the mana cost into half as much in endurance cost."
+   ],
+   "icon": 2257,
+   "command": 127,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Spell Blade",
+   "message": "You begin reciting the spellblade invocation.",
+   "string": 15623,
+   "name_string": 15624,
+   "added": null,
+   "description": [
+    "Treats the first spell-gem slot as a proc that consumes both mana and endurance on activation.",
+    "40% of the spells mana cost is paid as mana and 20% as endurance.",
+    "The spell must have a reuse time less than or equal to its cast time within a margin of 2 seconds."
+   ],
+   "icon": 2256,
+   "command": 128,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Over Channel",
+   "message": "You begin reciting the overchannel invocation.",
+   "string": 15625,
+   "name_string": 15626,
+   "added": null,
+   "description": [
+    "Cast spells have a -150 resist adjust plus another -15 for every non-hybrid caster class at a cost of 10% of the mana cost in endurance."
+   ],
+   "icon": 2255,
+   "command": 129,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Inviolable",
+   "message": "You begin reciting the inviolable invocation.",
+   "string": 15627,
+   "name_string": 15628,
+   "added": null,
+   "description": [
+    "Cast spells are uninterruptible at the cost of 100% more mana and the same amount as endurance."
+   ],
+   "icon": 2259,
+   "command": 130,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Divine",
+   "message": "You begin reciting the divine invocation.",
+   "string": 15629,
+   "name_string": 15630,
+   "added": null,
+   "description": [
+    "Spending mana will heal the group member with the lowest hp percentage by that amount.",
+    "For every additional wisdom class, this will repeat with a heal for 33% of the mana spent."
+   ],
+   "icon": 2254,
+   "command": 131,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Chained",
+   "message": "You begin reciting the chained invocation.",
+   "string": 15631,
+   "name_string": 15632,
+   "added": null,
+   "description": [
+    "When a spell is successfully cast then instantly cast the next cheapest spell of the same type that does not have a cooldown at a cost of 66% of the instantly cast spell."
+   ],
+   "icon": null,
+   "command": 132,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Arcane Mastery",
+   "message": "You begin reciting the arcane mastery invocation.",
+   "string": 15633,
+   "name_string": 15634,
+   "added": null,
+   "description": [
+    "Spell cast and recovery times are reduced by 20% plus 10% per additional intelligence class. The mana cost of detrimental spells is reduced by 10% plus 5% per additional intelligence class."
+   ],
+   "icon": 2260,
+   "command": 133,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Unyielding",
+   "message": "You begin reciting the unyielding invocation.",
+   "string": 15635,
+   "name_string": 15636,
+   "added": null,
+   "description": [
+    "Health regen excluding out of combat bonus regen is doubled with a 25% resistance increase to loss of control from fear, mez, and charm.",
+    "While out of combat, the regeneration modifier of this invocation is active even if this invocation is not."
+   ],
+   "icon": 2261,
+   "command": 134,
+   "description_changed": null
+  },
+  {
+   "kind": "arte",
+   "name": "Triumvirate",
+   "message": "You enact the triumvirate arte.",
+   "string": 15642,
+   "name_string": 15643,
+   "added": "2026-11-04-post-patch",
+   "description": [
+    "Increases accuracy by 15%, reduces damage by 15%, reduces detrimental spell resists by -35%, adds 25% chance to resist loss of control effects.",
+    "Doubles HP regeneration when out of combat."
+   ],
+   "icon": 2262,
+   "command": 136,
+   "description_changed": null
+  },
+  {
+   "kind": "arte",
+   "name": "Summoner",
+   "message": "You enact the summoner arte.",
+   "string": 15644,
+   "name_string": 15645,
+   "added": "2026-11-04-post-patch",
+   "description": [
+    "Allows 3 pets, one of which may be charmed. Pets can not be summoned in combat.",
+    "Requires 3 of the necromancer, magician, enchanter and beastlord classes."
+   ],
+   "icon": 2263,
+   "command": 137,
+   "description_changed": "2026-12-01-post-patch"
+  },
+  {
+   "kind": "arte",
+   "name": "Unyielding",
+   "message": "You enact the unyielding defensive arte.",
+   "string": 15646,
+   "name_string": 15647,
+   "added": "2026-11-04-post-patch",
+   "description": [
+    "Reduces damage by 55% and immune to loss of control effects but movement speed reduced by 33%.",
+    "Endurance costs are 5% less than defensive stance."
+   ],
+   "icon": 2264,
+   "command": 138,
+   "description_changed": null
+  },
+  {
+   "kind": "stance",
+   "name": "Weapon Affinity",
+   "message": "You assume a weapon affinity stance.",
+   "string": 15648,
+   "name_string": 15649,
+   "added": "2026-11-04-post-patch",
+   "description": [
+    "Your weapon proc rate is doubled."
+   ],
+   "icon": 2265,
+   "command": 139,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Anchored",
+   "message": "You begin reciting the anchored invocation.",
+   "string": 15650,
+   "name_string": 15651,
+   "added": "2026-11-04-post-patch",
+   "description": [
+    "While casting your position can not change and casting can not be interrupted."
+   ],
+   "icon": 2266,
+   "command": 140,
+   "description_changed": null
+  },
+  {
+   "kind": "invocation",
+   "name": "Bifurcation",
+   "message": "You begin reciting the bifurcation invocation.",
+   "string": 15788,
+   "name_string": 15789,
+   "added": "2026-12-01-post-patch",
+   "description": [
+    "Allows 2 pets. Summoning a pet costs no mana and takes half the cast time.",
+    "Maximum mana is reduced by one third. Pets can not be summoned in combat and charm can not be used.",
+    "Requires 2 of the necromancer, magician, enchanter and beastlord classes."
+   ],
+   "icon": 2267,
+   "command": 141,
+   "description_changed": null
+  }
+ ],
+ "rules": {
+  "stance": [
+   {
+    "string": 15585,
+    "text": "You cannot change stances yet.",
+    "added": null
+   },
+   {
+    "string": 15591,
+    "text": "You begin to change your stance.",
+    "added": null
+   },
+   {
+    "string": 15613,
+    "text": "You exit your stance.",
+    "added": null
+   }
+  ],
+  "invocation": [
+   {
+    "string": 15614,
+    "text": "You cannot switch invocations while casting!",
+    "added": null
+   },
+   {
+    "string": 15615,
+    "text": "You begin to change your invocation.",
+    "added": null
+   },
+   {
+    "string": 15616,
+    "text": "You cannot change invocations yet.",
+    "added": null
+   },
+   {
+    "string": 15637,
+    "text": "You cease reciting an invocation.",
+    "added": null
+   }
+  ],
+  "arte": [
+   {
+    "string": 15638,
+    "text": "You cease the arte.",
+    "added": "2026-11-04-post-patch"
+   },
+   {
+    "string": 15639,
+    "text": "You cannot switch artes while casting!",
+    "added": "2026-11-04-post-patch"
+   },
+   {
+    "string": 15640,
+    "text": "You begin to change your arte.",
+    "added": "2026-11-04-post-patch"
+   },
+   {
+    "string": 15641,
+    "text": "You cannot change artes yet.",
+    "added": "2026-11-04-post-patch"
+   },
+   {
+    "string": 15790,
+    "text": "You cannot have more pets: you have %1, and the Summoner Arte allows %2.",
+    "added": "2026-12-01-post-patch"
+   },
+   {
+    "string": 15793,
+    "text": "You cannot have more pets: you have %1, and you can have %2 (%3 from the Summoner Arte, %4 from your spells and abilities).",
+    "added": "2026-12-01-post-patch"
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+contributor,product_key,skill_key,item,item_key,base_key,per_combine,seen_in
+Aldren,elixir of greater concentration,alchemy,Duskglow Vine,duskglow vine,duskglow vine,1,0
+Aldren,elixir of greater concentration,alchemy,Violet Tri-Tube Sap,violet tri-tube sap,violet tri-tube sap,1,0
+Aldren,metal bits,blacksmithing,Small Piece of Ore,small piece of ore,small piece of ore,2,0
+Aldren,metal bits,blacksmithing,Water Flask,water flask,water flask,1,0
+Aldren,short beer,brewing,Barley,barley,barley,1,0
+Aldren,short beer,brewing,Cask,cask,cask,1,0
+Aldren,short beer,brewing,Hops,hops,hops,1,0
+Aldren,short beer,brewing,Malt,malt,malt,1,0
+Brannoc,bog juice,brewing,Bottle,bottle,bottle,1,1
+Brannoc,distillate of clarity vi,,Katuka Bark,katuka bark,katuka bark,1,6
+Brannoc,distillate of clarity vi,,Small Vial,small vial,small vial,5,6
+Brannoc,distillate of clarity vi,,Mugwart,mugwart,mugwart,1,6
+Brannoc,elixir of greater concentration,alchemy,Duskglow Vine,duskglow vine,duskglow vine,1,53
+Brannoc,elixir of greater concentration,alchemy,Violet Tri-Tube Sap,violet tri-tube sap,violet tri-tube sap,1,53
+Brannoc,metal bits,blacksmithing,Small Piece of Ore,small piece of ore,small piece of ore,2,0
+Brannoc,metal bits,blacksmithing,Water Flask,water flask,water flask,1,0
+Brannoc,mithril working knife,blacksmithing,Hilt Mold,hilt mold,hilt mold,1,0
+Brannoc,mithril working knife,blacksmithing,Small Brick of Mithril,small brick of mithril,small brick of mithril,1,0
+Brannoc,mithril working knife,blacksmithing,Water Flask,water flask,water flask,1,0
+Brannoc,steel boning,blacksmithing,Small Brick of Ore,small brick of ore,small brick of ore,1,0
+Brannoc,steel boning,blacksmithing,Water Flask,water flask,water flask,1,0
+Brannoc,tumpy tonic,brewing,Kiola Nut,kiola nut,kiola nut,1,1617
+Brannoc,tumpy tonic,brewing,Water Flask,water flask,water flask,1,1617
+Brannoc,woven mandrake,tailoring,Mandrake Root,mandrake root,mandrake root,2,0
+Brannoc,file,blacksmithing,File Mold,file mold,file mold,1,0
+Brannoc,file,blacksmithing,Water Flask,water flask,water flask,1,0
+Fennick,banded boots,blacksmithing,Water Flask,water flask,water flask,1,28
+Fennick,banded mask,blacksmithing,Water Flask,water flask,water flask,1,15
+Fennick,gnoll fur patch,,Patch of Gnoll Fur,patch of gnoll fur,patch of gnoll fur,3.991044776119403,335
+Fennick,large lantern,blacksmithing,Water Flask,water flask,water flask,1,47
+Fennick,metal bits,,Small Piece of Ore,small piece of ore,small piece of ore,2,2
+Fennick,metal bits,,Water Flask,water flask,water flask,1,28
+Fennick,metal bits,blacksmithing,Small Piece of Ore,small piece of ore,small piece of ore,2,2
+Fennick,metal bits,blacksmithing,Water Flask,water flask,water flask,1,28
+Fennick,small piece of ore,,Small Brick of Ore,small brick of ore,small brick of ore,1,2
+Fennick,small piece of ore,blacksmithing,Small Brick of Ore,small brick of ore,small brick of ore,1,2
+Rowan,elixir of greater concentration,alchemy,Duskglow Vine,duskglow vine,duskglow vine,1,0
+Rowan,elixir of greater concentration,alchemy,Violet Tri-Tube Sap,violet tri-tube sap,violet tri-tube sap,1,0
+Rowan,metal bits,blacksmithing,Small Piece of Ore,small piece of ore,small piece of ore,2,0
+Rowan,metal bits,blacksmithing,Water Flask,water flask,water flask,1,0
+hammackj,banded gorget,blacksmithing,Gorget Mold,gorget mold,gorget mold,1,93
+hammackj,banded gorget,blacksmithing,Sheet Metal,sheet metal,sheet metal,1,28
+hammackj,banded gorget,blacksmithing,Water Flask,water flask,water flask,1,93
+hammackj,elixir of greater concentration,alchemy,Duskglow Vine,duskglow vine,duskglow vine,1,59
+hammackj,elixir of greater concentration,alchemy,Violet Tri-Tube Sap,violet tri-tube sap,violet tri-tube sap,1,59
+hammackj,kilva's skin of flame,alchemy,Clover,clover,clover,1,77
+hammackj,kilva's skin of flame,alchemy,Clubmoss,clubmoss,clubmoss,1,77
+hammackj,kilva's skin of flame,alchemy,Jatamasi,jatamasi,jatamasi,1,77
+hammackj,metal bits,blacksmithing,Small Piece of Ore,small piece of ore,small piece of ore,2,547
+hammackj,metal bits,blacksmithing,Water Flask,water flask,water flask,1,547
+hammackj,potion of accuracy,alchemy,Blue Vervain Bulb,blue vervain bulb,blue vervain bulb,1,80
+hammackj,potion of accuracy,alchemy,Birthwort,birthwort,birthwort,1,13
+hammackj,potion of accuracy,alchemy,Fenugreek,fenugreek,fenugreek,1,81
+hammackj,potion of the bone field,,Heliotrope,heliotrope,heliotrope,1,10
+hammackj,potion of the frost,,Heliotrope,heliotrope,heliotrope,1,13
+hammackj,potion of the frost,,Oakmoss,oakmoss,oakmoss,1,13
+hammackj,potion of the swamp,,Bladderwrack,bladderwrack,bladderwrack,1,9
+hammackj,potion of the swamp,,Heliotrope,heliotrope,heliotrope,1,9
+hammackj,sheet metal,blacksmithing,Water Flask,water flask,water flask,1,48
+hammackj,short ale,brewing,Water Flask,water flask,water flask,1,44
+hammackj,small brick of high quality ore,blacksmithing,Large Brick of High Quality Ore,large brick of high quality ore,large brick of high quality ore,1,9
+hammackj,small brick of high quality ore,blacksmithing,Water Flask,water flask,water flask,1,3
+hammackj,small piece of high quality ore,blacksmithing,Small Brick of High Quality Ore,small brick of high quality ore,small brick of high quality ore,1,10
+hammackj,tumpy tonic,brewing,Kiola Nut,kiola nut,kiola nut,1,1015
+hammackj,tumpy tonic,brewing,Water Flask,water flask,water flask,1,1015

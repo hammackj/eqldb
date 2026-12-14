@@ -1,0 +1,112 @@
+{
+ "note": "Spells the client's file holds that no character can obtain. The file ships every spell the engine has ever had, including ones cut before release, replaced, or never wired to a merchant, a drop or a trainer — so being in spells_us.txt is not evidence that anybody can learn it. These are kept out of the lists and the search. Their pages still answer, because an id that resolves should keep resolving, and because a spell that becomes obtainable later needs somewhere for its page to have been.\n\nHand-maintained, and short on purpose. A spell belongs here only when there is a reason to believe it is unobtainable rather than merely unattested — 'nobody has reported it' is what an empty page already says.",
+ "source": "hand-maintained; see the reason on each entry",
+ "game": "everquest-legends",
+ "spells": [
+  {
+   "id": 4587,
+   "name": "Fearless Discipline",
+   "why": "Reported as not obtainable. Berserker, Monk, Rogue and Warrior 40 in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 4608,
+   "name": "Provoke",
+   "why": "Reported as not obtainable. Warrior 20 in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 4614,
+   "name": "Phantom Zephyr",
+   "why": "Reported as not obtainable. Monk 35 in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 4659,
+   "name": "Sneak Attack",
+   "why": "Reported as not obtainable. Rogue 20 in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 4683,
+   "name": "Phantom Wind",
+   "why": "Reported as not obtainable. Monk 50 in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 4721,
+   "name": "Focused Will Discipline",
+   "why": "Reported as not obtainable. Level 10 for Berserker, Monk, Rogue and Warrior in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 5225,
+   "name": "Throw Stone",
+   "why": "Reported as not obtainable. Level 1 for Berserker, Monk, Rogue and Warrior in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 22486,
+   "name": "Chant of Magic",
+   "why": "One of six Bard level 1 'Chant of' entries that are not songs any bard can learn, in Legends or in classic EverQuest. Chant of Battle, the real level 1 chant, is listed on eqlwiki and these six are not."
+  },
+  {
+   "id": 22487,
+   "name": "Chant of Flame",
+   "why": "As Chant of Magic."
+  },
+  {
+   "id": 22488,
+   "name": "Chant of Frost",
+   "why": "As Chant of Magic."
+  },
+  {
+   "id": 22489,
+   "name": "Chant of Venom",
+   "why": "As Chant of Magic."
+  },
+  {
+   "id": 22490,
+   "name": "Chant of Plague",
+   "why": "As Chant of Magic."
+  },
+  {
+   "id": 22491,
+   "name": "Chant of Chaos",
+   "why": "As Chant of Magic."
+  },
+  {
+   "id": 25060,
+   "name": "Elbow Strike",
+   "why": "Reported as not obtainable. Level 5 for Berserker, Monk, Rogue and Warrior in the file, and not listed on eqlwiki."
+  },
+  {
+   "id": 74117,
+   "name": "Test Pet Spell 1",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74118,
+   "name": "Test Pet Spell 2",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74119,
+   "name": "Test Pet Spell 3",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74120,
+   "name": "Test Pet Spell 4",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74121,
+   "name": "Test Pet Spell 5",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74122,
+   "name": "Test Pet Spell 6",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  },
+  {
+   "id": 74123,
+   "name": "Test Pet Spell 7",
+   "why": "A developer test entry, added with the 22 Oct 2026 Halloween familiars."
+  }
+ ]
+}

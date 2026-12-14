@@ -1,0 +1,4259 @@
+contributor,npc,npc_key,kills
+Aldren,*Duggin Scumber,*duggin scumber,22
+Aldren,*Guard Willia,*guard willia,2
+Aldren,*Inte Akera,*inte akera,1
+Aldren,Abomination of Ro,abomination of ro,2
+Aldren,Ambassador D`Vinn,ambassador d'vinn,8
+Aldren,Amygdalan knight,amygdalan knight,2
+Aldren,Amygdalan warrior,amygdalan warrior,3
+Aldren,Arisen Thaumaturgist,arisen thaumaturgist,2
+Aldren,Asaka L`Rei,asaka l'rei,17
+Aldren,Ashenbone Broodmaster,ashenbone broodmaster,1
+Aldren,Avatar of Abhorrence,avatar of abhorrence,1
+Aldren,Avatar of Fear,avatar of fear,12
+Aldren,Baron Telyx V`Zher,baron telyx v'zher,21
+Aldren,Bazzt Zzzt,bazzt zzzt,41
+Aldren,Boondin Babbinsbort,boondin babbinsbort,7
+Aldren,Brother Hayle,brother hayle,1
+Aldren,Cleric of Innoruuk,cleric of innoruuk,27
+Aldren,Coercer T`vala,coercer t'vala,4
+Aldren,Efreeti Lord Djarn,efreeti lord djarn,18
+Aldren,Emperor Crush,emperor crush,9
+Aldren,Estrella of Gloomwater,estrella of gloomwater,1
+Aldren,Eye of Veeshan,eye of veeshan,36
+Aldren,Footman of V`Zher,footman of v'zher,21
+Aldren,Giant water moccasin,giant water moccasin,7
+Aldren,Giant wooly spider,giant wooly spider,5
+Aldren,Guard Weleth,guard weleth,1
+Aldren,Gynok Moltor,gynok moltor,26
+Aldren,High Priest M`kari,high priest m'kari,1
+Aldren,High Shaman Drogik,high shaman drogik,1
+Aldren,Hoptor Thaggelum,hoptor thaggelum,10
+Aldren,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",7
+Aldren,Innoruuk`s Chosen,innoruuk's chosen,16
+Aldren,Jailer Mkrarrg,jailer mkrarrg,2
+Aldren,Kahaptra Z`Taj,kahaptra z'taj,15
+Aldren,Keeper of Souls,keeper of souls,8
+Aldren,King Gragnar,king gragnar,1
+Aldren,King Tranix,king tranix,4
+Aldren,Knight V`Tal,knight v'tal,15
+Aldren,Korven Nisere,korven nisere,23
+Aldren,Kurrpok Splitpaw,kurrpok splitpaw,1
+Aldren,Lady Vox,lady vox,6
+Aldren,Lasna Cheroon,lasna cheroon,3
+Aldren,Linara Parlone,linara parlone,1
+Aldren,Lord Darish,lord darish,7
+Aldren,Lord Grimrot,lord grimrot,1
+Aldren,Lord Nagafen,lord nagafen,6
+Aldren,Lord of Ire,lord of ire,6
+Aldren,Lord of Loathing,lord of loathing,2
+Aldren,Lost Crusader,lost crusader,3
+Aldren,Maestro of Rancor,maestro of rancor,7
+Aldren,Magi P`tasa,magi p'tasa,1
+Aldren,Magus Rokyl,magus rokyl,6
+Aldren,Master Brewer,master brewer,2
+Aldren,Master Yael,master yael,7
+Aldren,Master of Spite,master of spite,1
+Aldren,Mistress of Scorn,mistress of scorn,3
+Aldren,Mojax Hikspin,mojax hikspin,1
+Aldren,Noble Dojorn,noble dojorn,22
+Aldren,Officer Grush,officer grush,2
+Aldren,Orc appentice,orc appentice,4
+Aldren,Orc centurion,orc centurion,88
+Aldren,Overseer of Air,overseer of air,15
+Aldren,Phinigel Autropos,phinigel autropos,1
+Aldren,Priest Amiaz,priest amiaz,2
+Aldren,Princess Cherista,princess cherista,1
+Aldren,Protector of Sky,protector of sky,25
+Aldren,Rathyl reincarnate,rathyl reincarnate,1
+Aldren,Refugee Splitpaw,refugee splitpaw,3
+Aldren,Retlon Brenclog,retlon brenclog,1
+Aldren,Royal guard,royal guard,22
+Aldren,Sabertooth Clan Necromancer,sabertooth clan necromancer,1
+Aldren,Sabertooth Overseer,sabertooth overseer,2
+Aldren,Sandgiant Husam,sandgiant husam,1
+Aldren,Sentry Gallius,sentry gallius,1
+Aldren,Sentry Meighan,sentry meighan,1
+Aldren,Shellara Ebbhunter,shellara ebbhunter,1
+Aldren,Sir Lucan D`Lere,sir lucan d'lere,4
+Aldren,Sister of the Spire,sister of the spire,36
+Aldren,Skeleton L`rodd,skeleton l'rodd,12
+Aldren,Slizik the Mighty,slizik the mighty,2
+Aldren,Socho Darkpaw,socho darkpaw,1
+Aldren,Soldier of V`Zher,soldier of v'zher,22
+Aldren,Splitpaw Commander,splitpaw commander,3
+Aldren,Splitpaw Explorer,splitpaw explorer,1
+Aldren,Stonegrinder Minion,stonegrinder minion,1
+Aldren,Stonesoul the Unmoving,stonesoul the unmoving,1
+Aldren,Tae Ew Diviner,tae ew diviner,1
+Aldren,Tae Ew Templar,tae ew templar,1
+Aldren,Tentacle Terror,tentacle terror,1
+Aldren,Tesch Val Deval`Nmak,tesch val deval'nmak,1
+Aldren,Tesch Val Kadvem,tesch val kadvem,1
+Aldren,The Blood Artist,blood artist,3
+Aldren,The Hand of Veeshan,hand of veeshan,15
+Aldren,The Prophet,prophet,15
+Aldren,The Spiroc Guardian,spiroc guardian,55
+Aldren,The Spiroc Lord,spiroc lord,50
+Aldren,The Tenderizer,tenderizer,11
+Aldren,The Widowmistress,widowmistress,1
+Aldren,The froglok shin lord,froglok shin lord,1
+Aldren,Trainer Daxgrr,trainer daxgrr,3
+Aldren,Unbound Flame,unbound flame,3
+Aldren,Verishe Mal Executioner,verishe mal executioner,2
+Aldren,Verishe Mal Judge,verishe mal judge,2
+Aldren,Warlord Skarlon,warlord skarlon,4
+Aldren,a Disciple of Innoruuk,disciple of innoruuk,2
+Aldren,a Lteth Mal Gnoll,lteth mal gnoll,3
+Aldren,a Lteth Mas Gnoll,lteth mas gnoll,11
+Aldren,a Lteth Val Deviant,lteth val deviant,1
+Aldren,a Lteth Val Gnoll,lteth val gnoll,5
+Aldren,a Lteth Val Scribe,lteth val scribe,3
+Aldren,a Nisch Mal Gnoll,nisch mal gnoll,4
+Aldren,a Nisch Mas Gnoll,nisch mas gnoll,1
+Aldren,a Nisch Mas Mender,nisch mas mender,1
+Aldren,a Nisch Val Gnoll,nisch val gnoll,4
+Aldren,a Rosch Mal Gnoll,rosch mal gnoll,39
+Aldren,a Rosch Mas Gnoll,rosch mas gnoll,21
+Aldren,a Rosch Val Gnoll,rosch val gnoll,18
+Aldren,a Teir`Dal priest,teir'dal priest,17
+Aldren,a Teir`Dal priestess,teir'dal priestess,19
+Aldren,a Teir`Dal ranger,teir'dal ranger,77
+Aldren,a Teir`Dal rogue,teir'dal rogue,71
+Aldren,a Teir`Dal shadowknight,teir'dal shadowknight,80
+Aldren,a Tesch Mal Gnoll,tesch mal gnoll,29
+Aldren,a Tesch Mas Gnoll,tesch mas gnoll,31
+Aldren,a Tesch Val Brute,tesch val brute,4
+Aldren,a Tesch Val Gnoll,tesch val gnoll,7
+Aldren,a basilisk,basilisk,2
+Aldren,a bat,bat,1
+Aldren,a black bat,black bat,5
+Aldren,a black wolf,black wolf,2
+Aldren,a blade storm,blade storm,21
+Aldren,a bloodthirsty ghoul,bloodthirsty ghoul,14
+Aldren,a bloody terrorantuling,bloody terrorantuling,1
+Aldren,a boisterous gnoll,boisterous gnoll,4
+Aldren,a bok ghoul knight,bok ghoul knight,15
+Aldren,a bull alligator,bull alligator,8
+Aldren,a bull elephant,bull elephant,2
+Aldren,a burnt zombie,burnt zombie,6
+Aldren,a cracked skeleton,cracked skeleton,23
+Aldren,a crypt mummy,crypt mummy,2
+Aldren,a crystaline cloud,crystaline cloud,2
+Aldren,a dar ghoul knight,dar ghoul knight,119
+Aldren,a dark offerer,dark offerer,3
+Aldren,a dark ritualist,dark ritualist,1
+Aldren,a dark sacrificer,dark sacrificer,3
+Aldren,a deadly black widow,deadly black widow,3
+Aldren,a death beetle,death beetle,19
+Aldren,a deathly harbinger,deathly harbinger,1
+Aldren,a deathly herald,deathly herald,3
+Aldren,a deathly usher,deathly usher,7
+Aldren,a decaying skeleton,decaying skeleton,457
+Aldren,a desert tarantula,desert tarantula,4
+Aldren,a diseased kobold,diseased kobold,2
+Aldren,a dracoliche,dracoliche,5
+Aldren,a dread bone,dread bone,18
+Aldren,a dread skeleton,dread skeleton,10
+Aldren,a dune tarantula,dune tarantula,12
+Aldren,a failed experiment,failed experiment,13
+Aldren,a fierce kobold,fierce kobold,19
+Aldren,a filthy rat,filthy rat,2
+Aldren,a fire beetle,fire beetle,11
+Aldren,a fire elemental,fire elemental,2
+Aldren,a fire giant warrior,fire giant warrior,69
+Aldren,a fire giant wizard,fire giant wizard,5
+Aldren,a flighty fiend,flighty fiend,7
+Aldren,a flouting gargoyle,flouting gargoyle,6
+Aldren,a forsaken revenant,forsaken revenant,65
+Aldren,a fragile pet,fragile pet,2
+Aldren,a frenzied ghoul,frenzied ghoul,7
+Aldren,a frenzied rat,frenzied rat,2
+Aldren,a frightfinger,frightfinger,2
+Aldren,a froglok forager,froglok forager,7
+Aldren,a froglok ghoul,froglok ghoul,3
+Aldren,a froglok outlander,froglok outlander,1
+Aldren,a froglok shin knight,froglok shin knight,4
+Aldren,a froglok shin warrior,froglok shin warrior,2
+Aldren,a froglok tad,froglok tad,2
+Aldren,a froglok tsu shaman,froglok tsu shaman,2
+Aldren,a froglok,froglok,4
+Aldren,a gaduladian widemouth,gaduladian widemouth,1
+Aldren,a ghastish ancille,ghastish ancille,15
+Aldren,a ghoul assassin,ghoul assassin,1
+Aldren,a ghoul cavalier,ghoul cavalier,14
+Aldren,a ghoul executioner,ghoul executioner,2
+Aldren,a ghoul ritualist,ghoul ritualist,1
+Aldren,a ghoul sage,ghoul sage,2
+Aldren,a ghoul savant,ghoul savant,1
+Aldren,a ghoul scribe,ghoul scribe,2
+Aldren,a ghoul supplier,ghoul supplier,1
+Aldren,a ghoul,ghoul,26
+Aldren,a ghoulish ancille,ghoulish ancille,24
+Aldren,a giant black widow,giant black widow,3
+Aldren,a giant fire beetle,giant fire beetle,3
+Aldren,a giant rat,giant rat,4
+Aldren,a glare lord,glare lord,3
+Aldren,a gloomwater mermaid,gloomwater mermaid,1
+Aldren,a glyphed aegis,glyphed aegis,4
+Aldren,a glyphed custodian,glyphed custodian,5
+Aldren,a glyphed familiar,glyphed familiar,19
+Aldren,a glyphed forbidder,glyphed forbidder,2
+Aldren,a glyphed ghoul,glyphed ghoul,4
+Aldren,a glyphed guard,glyphed guard,11
+Aldren,a glyphed sentry,glyphed sentry,13
+Aldren,a glyphed warder,glyphed warder,9
+Aldren,a gnoll bouncer,gnoll bouncer,14
+Aldren,a gnoll brewer,gnoll brewer,2
+Aldren,a gnoll commander,gnoll commander,3
+Aldren,a gnoll elite,gnoll elite,7
+Aldren,a gnoll guardsman,gnoll guardsman,2
+Aldren,a gnoll necromancer,gnoll necromancer,4
+Aldren,a gnoll,gnoll,4
+Aldren,a goblin magician,goblin magician,1
+Aldren,a goblin priest,goblin priest,1
+Aldren,a goblin warrior,goblin warrior,5
+Aldren,a golden haired mermaid,golden haired mermaid,1
+Aldren,a gorgon,gorgon,5
+Aldren,a greater dread bone,greater dread bone,5
+Aldren,a greater kobold shaman,greater kobold shaman,1
+Aldren,a greater kobold,greater kobold,23
+Aldren,a greater mummy,greater mummy,15
+Aldren,a greater shaman,greater shaman,1
+Aldren,a greater skeleton,greater skeleton,64
+Aldren,a greater sphinx,greater sphinx,8
+Aldren,a green snake,green snake,3
+Aldren,a grinning gargoyle,grinning gargoyle,2
+Aldren,a guard officer,guard officer,2
+Aldren,a guk ghoul knight,guk ghoul knight,1
+Aldren,a gust of wind,gust of wind,2
+Aldren,a hardened skeleton,hardened skeleton,37
+Aldren,a haunted chest,haunted chest,34
+Aldren,a hiding gnoll,hiding gnoll,4
+Aldren,a howler,howler,16
+Aldren,a huge kobold,huge kobold,3
+Aldren,a hulking gorilla,hulking gorilla,2
+Aldren,a jack o lantern,jack o lantern,2
+Aldren,a jeering gargoyle,jeering gargoyle,4
+Aldren,a jin ghoul wizard,jin ghoul wizard,1
+Aldren,a jungle spider,jungle spider,3
+Aldren,a jungle spiderling,jungle spiderling,18
+Aldren,a kerran `amir,kerran 'amir,19
+Aldren,a kerran mujahed,kerran mujahed,4
+Aldren,a kerran pasdar,kerran pasdar,8
+Aldren,a kerran puma,kerran puma,2
+Aldren,a kiraikuei,kiraikuei,11
+Aldren,a kobold archer,kobold archer,18
+Aldren,a kobold guard,kobold guard,38
+Aldren,a kobold hunter,kobold hunter,13
+Aldren,a kobold master blacksmith,kobold master blacksmith,2
+Aldren,a kobold noble,kobold noble,1
+Aldren,a kobold outcast,kobold outcast,1
+Aldren,a kobold pit fighter,kobold pit fighter,17
+Aldren,a kobold protector,kobold protector,20
+Aldren,a kobold runt,kobold runt,23
+Aldren,a kobold scout,kobold scout,6
+Aldren,a kobold sentinel,kobold sentinel,8
+Aldren,a kobold sentry,kobold sentry,24
+Aldren,a kobold shaman,kobold shaman,1
+Aldren,a kobold watcher,kobold watcher,4
+Aldren,a kobold,kobold,35
+Aldren,a kor ghoul wizard,kor ghoul wizard,6
+Aldren,a large  kobold,large  kobold,1
+Aldren,a large kobold,large kobold,1
+Aldren,a large plague rat,large plague rat,24
+Aldren,a large rat,large rat,10
+Aldren,a large skeleton,large skeleton,23
+Aldren,a lava beetle,lava beetle,42
+Aldren,a lava duct crawler,lava duct crawler,20
+Aldren,a lava guardian,lava guardian,52
+Aldren,a leering gargoyle,leering gargoyle,5
+Aldren,a lesser kobold,lesser kobold,3
+Aldren,a lesser mummy,lesser mummy,21
+Aldren,a lesser shaman,lesser shaman,7
+Aldren,a lion,lion,2
+Aldren,a lizard judicator,lizard judicator,1
+Aldren,a lizard probationer,lizard probationer,1
+Aldren,a lizard protector,lizard protector,3
+Aldren,a lizard sentinel,lizard sentinel,1
+Aldren,a lizard zealot,lizard zealot,2
+Aldren,a lizardman broodling,lizardman broodling,18
+Aldren,a lizardman forager,lizardman forager,2
+Aldren,a lizardman mystic,lizardman mystic,2
+Aldren,a lizardman scout,lizardman scout,3
+Aldren,a loathling lich,loathling lich,24
+Aldren,a magician,magician,9
+Aldren,a marsh bear cub,marsh bear cub,1
+Aldren,a minotaur,minotaur,2
+Aldren,a mist elemental,mist elemental,6
+Aldren,a necro acolyte,necro acolyte,22
+Aldren,a necro apprentice,necro apprentice,8
+Aldren,a necro initiate,necro initiate,28
+Aldren,a necro neophyte,necro neophyte,55
+Aldren,a necro theurgist pet,necro theurgist pet,2
+Aldren,a necro theurgist,necro theurgist,19
+Aldren,a necromancer,necromancer,7
+Aldren,a nightmare,nightmare,4
+Aldren,a nok ghoul wizard,nok ghoul wizard,2
+Aldren,a noxious spider,noxious spider,4
+Aldren,a one-eyed gnoll,one-eyed gnoll,2
+Aldren,a pack elder,pack elder,4
+Aldren,a pack leader,pack leader,2
+Aldren,a pack rat,pack rat,3
+Aldren,a patrolling gnoll,patrolling gnoll,2
+Aldren,a phantasm,phantasm,1
+Aldren,a plague rat,plague rat,7
+Aldren,a pledge familiar,pledge familiar,49
+Aldren,a priest of Nagafen,priest of nagafen,4
+Aldren,a putrid skeleton,putrid skeleton,42
+Aldren,a rabid kobold,rabid kobold,83
+Aldren,a rambunctious pet,rambunctious pet,3
+Aldren,a ratman warrior,ratman warrior,8
+Aldren,a reanimated hand,reanimated hand,31
+Aldren,a revultant rat,revultant rat,26
+Aldren,a rock golem,rock golem,7
+Aldren,a sarnak ghost,sarnak ghost,1
+Aldren,a scareling,scareling,1
+Aldren,a scorched zombie,scorched zombie,9
+Aldren,a scorn banshee,scorn banshee,10
+Aldren,a scruffy gnoll,scruffy gnoll,1
+Aldren,a shadowknight,shadowknight,14
+Aldren,a shadowy scribe,shadowy scribe,3
+Aldren,a shadowy scrivener,shadowy scrivener,2
+Aldren,a shin ghoul knight,shin ghoul knight,46
+Aldren,a shin ghoul warrior,shin ghoul warrior,3
+Aldren,a shiverback,shiverback,2
+Aldren,a skeletal excavator,skeletal excavator,36
+Aldren,a skeleton,skeleton,11
+Aldren,a snake,snake,1
+Aldren,a sneering gargoyle,sneering gargoyle,4
+Aldren,a sonic bat,sonic bat,23
+Aldren,a soul carrier,soul carrier,10
+Aldren,a soul harvester,soul harvester,13
+Aldren,a soul tamer,soul tamer,12
+Aldren,a spectre,spectre,5
+Aldren,a spiderling,spiderling,1
+Aldren,a spinechiller spider,spinechiller spider,2
+Aldren,a spiritish ancille,spiritish ancille,2
+Aldren,a spiroc arbiter,spiroc arbiter,16
+Aldren,a spiroc banisher,spiroc banisher,14
+Aldren,a spiroc caller,spiroc caller,16
+Aldren,a spiroc expulser,spiroc expulser,30
+Aldren,a spiroc revolter,spiroc revolter,30
+Aldren,a spiroc vanquisher,spiroc vanquisher,23
+Aldren,a spiroc walker,spiroc walker,15
+Aldren,a spite golem,spite golem,10
+Aldren,a sprited harpie,sprited harpie,1
+Aldren,a stone spider,stone spider,3
+Aldren,a stonesnake,stonesnake,5
+Aldren,a sturdy skeleton,sturdy skeleton,14
+Aldren,a swamp alligator,swamp alligator,2
+Aldren,a swirlspine seahorse,swirlspine seahorse,4
+Aldren,a tal ghoul wizard,tal ghoul wizard,8
+Aldren,a thistle snake,thistle snake,1
+Aldren,a thought bleeder,thought bleeder,4
+Aldren,a thunder spirit princess,thunder spirit princess,2
+Aldren,a tomb spiderling,tomb spiderling,4
+Aldren,a tormented dead,tormented dead,3
+Aldren,a trained rat,trained rat,5
+Aldren,a training kobold,training kobold,6
+Aldren,a tsu ghoul wizard,tsu ghoul wizard,7
+Aldren,a turmoil toad,turmoil toad,5
+Aldren,a vampire bat,vampire bat,10
+Aldren,a vampiric ancille,vampiric ancille,5
+Aldren,a venomous spikefish,venomous spikefish,2
+Aldren,a vis ghoul knight,vis ghoul knight,22
+Aldren,a visiting priestess,visiting priestess,1
+Aldren,a wan ghoul knight,wan ghoul knight,117
+Aldren,a watchful guard,watchful guard,6
+Aldren,a water moccasin,water moccasin,3
+Aldren,a widow hatchling,widow hatchling,1
+Aldren,a wild tiger,wild tiger,12
+Aldren,a will sapper,will sapper,1
+Aldren,a willowisp,willowisp,23
+Aldren,a windrider drake,windrider drake,3
+Aldren,a withering skeleton,withering skeleton,13
+Aldren,a worry wraith,worry wraith,2
+Aldren,a young ice goblin,young ice goblin,1
+Aldren,a yun ghoul wizard,yun ghoul wizard,25
+Aldren,a zol ghoul knight,zol ghoul knight,115
+Aldren,a zombie,zombie,4
+Aldren,an Agent of Innoruuk,agent of innoruuk,2
+Aldren,an Evangelist of Hate,evangelist of hate,1
+Aldren,an abhorrent,abhorrent,28
+Aldren,an ashenbone drake,ashenbone drake,4
+Aldren,an avenging gazer,avenging gazer,2
+Aldren,an azarack,azarack,197
+Aldren,an earth elemental,earth elemental,28
+Aldren,an elemental channeler,elemental channeler,9
+Aldren,an elemental crusader,elemental crusader,10
+Aldren,an elemental deceiver,elemental deceiver,2
+Aldren,an elemental harvester,elemental harvester,1
+Aldren,an elemental visier,elemental visier,2
+Aldren,an elemental warrior,elemental warrior,12
+Aldren,an elemental wizard,elemental wizard,2
+Aldren,an elephant calf,elephant calf,3
+Aldren,an elf skeleton,elf skeleton,26
+Aldren,an elite gnoll fighter,elite gnoll fighter,4
+Aldren,an elite gnoll guard,elite gnoll guard,1
+Aldren,an elite gnoll shaman,elite gnoll shaman,4
+Aldren,an elite kobold,elite kobold,1
+Aldren,an essence carrier,essence carrier,33
+Aldren,an essence harvester,essence harvester,7
+Aldren,an essence tamer,essence tamer,36
+Aldren,an ice giant diplomat,ice giant diplomat,2
+Aldren,an ice giant magus,ice giant magus,11
+Aldren,an ice giant priest,ice giant priest,12
+Aldren,an ice giant youth,ice giant youth,1
+Aldren,an ice giant,ice giant,24
+Aldren,an ice goblin runt,ice goblin runt,1
+Aldren,an ice goblin veteran,ice goblin veteran,1
+Aldren,an icy terror,icy terror,15
+Aldren,an iksar ghost,iksar ghost,2
+Aldren,an imp familiar,imp familiar,7
+Aldren,an imp protector,imp protector,185
+Aldren,an initiate familiar,initiate familiar,59
+Aldren,an injured halfling,injured halfling,2
+Aldren,an ire ghast,ire ghast,35
+Aldren,an ogre guard,ogre guard,34
+Aldren,an orc thaumaturgist,orc thaumaturgist,29
+Aldren,an orc warrior,orc warrior,1
+Aldren,an undead cyclops,undead cyclops,1
+Aldren,an undead knight,undead knight,1
+Aldren,an undine spirit,undine spirit,20
+Aldren,an urd ghoul wizard,urd ghoul wizard,17
+Aldren,dark-boned skeleton,dark-boned skeleton,1
+Aldren,dry bones skeleton,dry bones skeleton,1
+Aldren,flame goblin,flame goblin,1
+Aldren,fungus man tracker,fungus man tracker,2
+Aldren,heart harpie,heart harpie,2
+Aldren,ice boned skeleton,ice boned skeleton,44
+Aldren,kerran tiger spahi,kerran tiger spahi,12
+Aldren,orc emissary,orc emissary,9
+Aldren,orc legionnaire,orc legionnaire,94
+Aldren,orc oracle,orc oracle,8
+Aldren,orc pawn,orc pawn,3
+Aldren,orc scoutsman,orc scoutsman,10
+Aldren,orc slaver,orc slaver,14
+Aldren,orc taskmaster,orc taskmaster,23
+Aldren,orc trainee,orc trainee,4
+Aldren,orc trainer,orc trainer,2
+Aldren,orc warlord,orc warlord,8
+Aldren,the ghoul arch magus,ghoul arch magus,3
+Aldren,the gnoll high shaman,gnoll high shaman,1
+Aldren,the guard captain,guard captain,1
+Aldren,the thaumaturgist,thaumaturgist,1
+Aldren,Bazzzazzt,bazzzazzt,50
+Aldren,Bizazzzt,bizazzzt,3
+Aldren,Bizzzzt,bizzzzt,1
+Aldren,Bloodgurgler,bloodgurgler,7
+Aldren,BoneCracker,bonecracker,1
+Aldren,Bonefire,bonefire,10
+Aldren,Bzzazzt,bzzazzt,50
+Aldren,Bzzzt,bzzzt,41
+Aldren,Cazic-Thule,cazic-thule,6
+Aldren,Chokehold,chokehold,5
+Aldren,Dread,dread,6
+Aldren,Drelzna,drelzna,3
+Aldren,Ekeros,ekeros,2
+Aldren,Enynti,enynti,3
+Aldren,Fright,fright,6
+Aldren,Gorgalosk,gorgalosk,30
+Aldren,Hadden,hadden,1
+Aldren,Marrowbane,marrowbane,8
+Aldren,Moosh,moosh,4
+Aldren,Quillmane,quillmane,1
+Aldren,Rathyl,rathyl,1
+Aldren,Ssynthi,ssynthi,1
+Aldren,Terror,terror,6
+Aldren,Trazdon,trazdon,1
+Aldren,Xicotl,xicotl,3
+Ashby,Ambassador D`Vinn,ambassador d'vinn,2
+Ashby,Amygdalan knight,amygdalan knight,53
+Ashby,Amygdalan warrior,amygdalan warrior,47
+Ashby,Arisen Thaumaturgist,arisen thaumaturgist,11
+Ashby,Asaka L`Rei,asaka l'rei,7
+Ashby,Avatar of Abhorrence,avatar of abhorrence,1
+Ashby,Avatar of Fear,avatar of fear,17
+Ashby,Baron Telyx V`Zher,baron telyx v'zher,62
+Ashby,Bazzt Zzzt,bazzt zzzt,36
+Ashby,Cazic Cenobite,cazic cenobite,3
+Ashby,Cleric of Innoruuk,cleric of innoruuk,99
+Ashby,Efreeti Lord Djarn,efreeti lord djarn,24
+Ashby,Emperor Crush,emperor crush,3
+Ashby,Eye of Veeshan,eye of veeshan,60
+Ashby,Footman of V`Zher,footman of v'zher,19
+Ashby,Garanel Rucksif,garanel rucksif,1
+Ashby,Grandmaster R`tal,grandmaster r'tal,3
+Ashby,Guard Bixby,guard bixby,1
+Ashby,Gynok Moltor,gynok moltor,30
+Ashby,Heart harpie,heart harpie,27
+Ashby,Hoptor Thaggelum,hoptor thaggelum,26
+Ashby,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2
+Ashby,Innoruuk`s Chosen,innoruuk's chosen,12
+Ashby,Kahaptra Z`Taj,kahaptra z'taj,46
+Ashby,Keeper of Souls,keeper of souls,22
+Ashby,Khrix Fritchoff,khrix fritchoff,2
+Ashby,King Tranix,king tranix,4
+Ashby,Knight V`Tal,knight v'tal,38
+Ashby,Korven Nisere,korven nisere,63
+Ashby,Lady Vox,lady vox,6
+Ashby,Lasna Cheroon,lasna cheroon,5
+Ashby,Lord Darish,lord darish,3
+Ashby,Lord Elgnub,lord elgnub,1
+Ashby,Lord Nagafen,lord nagafen,4
+Ashby,Lord of Ire,lord of ire,4
+Ashby,Lord of Loathing,lord of loathing,4
+Ashby,Maestro of Rancor,maestro of rancor,2
+Ashby,Magus Rokyl,magus rokyl,4
+Ashby,Master Yael,master yael,5
+Ashby,Master of Spite,master of spite,3
+Ashby,Mistress of Scorn,mistress of scorn,1
+Ashby,Muck covered elemental,muck covered elemental,1
+Ashby,Mynthi Davissi,mynthi davissi,3
+Ashby,Noble Dojorn,noble dojorn,59
+Ashby,Officer Grush,officer grush,1
+Ashby,Orc Warden,orc warden,1
+Ashby,Orc scoutsman,orc scoutsman,3
+Ashby,Orc warlord,orc warlord,4
+Ashby,Overseer of Air,overseer of air,58
+Ashby,Priest Amiaz,priest amiaz,11
+Ashby,Princess Cherista,princess cherista,4
+Ashby,Protector of Sky,protector of sky,21
+Ashby,Raster of Guk,raster of guk,2
+Ashby,Rathyl reincarnate,rathyl reincarnate,1
+Ashby,Sister of the Spire,sister of the spire,56
+Ashby,Slizik the Mighty,slizik the mighty,5
+Ashby,Socho Darkpaw,socho darkpaw,1
+Ashby,Soldier of V`Zher,soldier of v'zher,65
+Ashby,Splitpaw Commander,splitpaw commander,7
+Ashby,Splitpaw Sentry,splitpaw sentry,3
+Ashby,Stonegrinder Minion,stonegrinder minion,3
+Ashby,Stonesoul the Unmoving,stonesoul the unmoving,3
+Ashby,Tae Ew Templar,tae ew templar,1
+Ashby,Targin the Rock,targin the rock,15
+Ashby,The Hand of Veeshan,hand of veeshan,58
+Ashby,The Prophet,prophet,3
+Ashby,The Spiroc Guardian,spiroc guardian,34
+Ashby,The Spiroc Lord,spiroc lord,37
+Ashby,The Tenderizer,tenderizer,2
+Ashby,The gnoll high shaman,gnoll high shaman,1
+Ashby,Torklar Battlemaster,torklar battlemaster,2
+Ashby,Tranixx Darkpaw,tranixx darkpaw,2
+Ashby,Warlord Skarlon,warlord skarlon,4
+Ashby,a Champion of Innoruuk,champion of innoruuk,3
+Ashby,a Disciple of Innoruuk,disciple of innoruuk,3
+Ashby,a Guk ghoul wizard,guk ghoul wizard,1
+Ashby,a Knight of Innoruuk,knight of innoruuk,2
+Ashby,a Lteth Mal Gnoll,lteth mal gnoll,16
+Ashby,a Lteth Mas Gnoll,lteth mas gnoll,19
+Ashby,a Lteth Val Deviant,lteth val deviant,1
+Ashby,a Lteth Val Gnoll,lteth val gnoll,11
+Ashby,a Nisch Mal Gnoll,nisch mal gnoll,9
+Ashby,a Nisch Mas Gnoll,nisch mas gnoll,4
+Ashby,a Nisch Mas Mender,nisch mas mender,4
+Ashby,a Nisch Val Gnoll,nisch val gnoll,2
+Ashby,a Pickclaw Arroweater,pickclaw arroweater,2
+Ashby,a Pickclaw Destroyer,pickclaw destroyer,1
+Ashby,a Pickclaw Foechopper,pickclaw foechopper,1
+Ashby,a Pickclaw Foeseeker,pickclaw foeseeker,2
+Ashby,a Pickclaw Foeslicer,pickclaw foeslicer,2
+Ashby,a Pickclaw Slayspell,pickclaw slayspell,1
+Ashby,a Pickclaw mindripper,pickclaw mindripper,1
+Ashby,a Rosch Mal Gnoll,rosch mal gnoll,16
+Ashby,a Rosch Mas Gnoll,rosch mas gnoll,57
+Ashby,a Rosch Val Gnoll,rosch val gnoll,1
+Ashby,a Sage of Innoruuk,sage of innoruuk,7
+Ashby,a Teir`Dal Spellbinder,teir'dal spellbinder,2
+Ashby,a Teir`Dal priest,teir'dal priest,66
+Ashby,a Teir`Dal priestess,teir'dal priestess,49
+Ashby,a Teir`Dal ranger,teir'dal ranger,312
+Ashby,a Teir`Dal rogue,teir'dal rogue,315
+Ashby,a Teir`Dal shadowknight,teir'dal shadowknight,306
+Ashby,a Tesch Mal Gnoll,tesch mal gnoll,7
+Ashby,a Tesch Mas Gnoll,tesch mas gnoll,72
+Ashby,a Tesch Val Brute,tesch val brute,1
+Ashby,a Troll Greenblood,troll greenblood,2
+Ashby,a Troll Marauder,troll marauder,2
+Ashby,a barbed bone skeleton,barbed bone skeleton,6
+Ashby,a basalt gargoyle,basalt gargoyle,86
+Ashby,a basilisk,basilisk,10
+Ashby,a blade storm,blade storm,60
+Ashby,a bloodthirsty ghoul,bloodthirsty ghoul,30
+Ashby,a bok ghoul knight,bok ghoul knight,28
+Ashby,a boogeyman,boogeyman,22
+Ashby,a burly gnoll,burly gnoll,1
+Ashby,a burnt zombie,burnt zombie,8
+Ashby,a carrion ghoul,carrion ghoul,9
+Ashby,a cauldron hammerhead,cauldron hammerhead,2
+Ashby,a cauldron shark,cauldron shark,3
+Ashby,a clay gargoyle,clay gargoyle,7
+Ashby,a cracked skeleton,cracked skeleton,12
+Ashby,a crazed ghoul,crazed ghoul,4
+Ashby,a crystaline cloud,crystaline cloud,5
+Ashby,a cyclops,cyclops,1
+Ashby,a dar ghoul knight,dar ghoul knight,220
+Ashby,a dark boned skeleton,dark boned skeleton,10
+Ashby,a dark librarian,dark librarian,1
+Ashby,a dark offerer,dark offerer,8
+Ashby,a dark ritualist,dark ritualist,2
+Ashby,a dark sacrificer,dark sacrificer,2
+Ashby,a deadly black widow,deadly black widow,16
+Ashby,a death beetle,death beetle,10
+Ashby,a deathly harbinger,deathly harbinger,5
+Ashby,a deathly herald,deathly herald,11
+Ashby,a deathly usher,deathly usher,14
+Ashby,a decrepit warder,decrepit warder,22
+Ashby,a dracoliche,dracoliche,5
+Ashby,a dread bone,dread bone,14
+Ashby,a dread skeleton,dread skeleton,18
+Ashby,a dry bone skeleton,dry bone skeleton,12
+Ashby,a dusty werebat,dusty werebat,1
+Ashby,a faerie guard,faerie guard,1
+Ashby,a festering hag,festering hag,7
+Ashby,a fetid fiend,fetid fiend,75
+Ashby,a fire giant warrior,fire giant warrior,37
+Ashby,a fire giant wizard,fire giant wizard,7
+Ashby,a flighty fiend,flighty fiend,28
+Ashby,a flouting gargoyle,flouting gargoyle,22
+Ashby,a forsaken revenant,forsaken revenant,150
+Ashby,a frenzied cauldron shark,frenzied cauldron shark,1
+Ashby,a frenzied ghoul,frenzied ghoul,15
+Ashby,a frightfinger,frightfinger,39
+Ashby,a froglok bok knight,froglok bok knight,7
+Ashby,a froglok crusader,froglok crusader,1
+Ashby,a froglok dar knight,froglok dar knight,15
+Ashby,a froglok gaz warrior,froglok gaz warrior,1
+Ashby,a froglok ghoul,froglok ghoul,1
+Ashby,a froglok herbalist,froglok herbalist,1
+Ashby,a froglok kor shaman,froglok kor shaman,6
+Ashby,a froglok noble,froglok noble,5
+Ashby,a froglok nok shaman,froglok nok shaman,1
+Ashby,a froglok shin knight,froglok shin knight,46
+Ashby,a froglok shin warrior,froglok shin warrior,4
+Ashby,a froglok slave,froglok slave,2
+Ashby,a froglok tactician,froglok tactician,3
+Ashby,a froglok tal shaman,froglok tal shaman,1
+Ashby,a froglok ton knight,froglok ton knight,9
+Ashby,a froglok ton shaman,froglok ton shaman,1
+Ashby,a froglok ton warrior,froglok ton warrior,1
+Ashby,a froglok tsu shaman,froglok tsu shaman,6
+Ashby,a froglok urd shaman,froglok urd shaman,14
+Ashby,a froglok vis knight,froglok vis knight,10
+Ashby,a froglok wan knight,froglok wan knight,40
+Ashby,a froglok yun shaman,froglok yun shaman,8
+Ashby,a froglok zol knight,froglok zol knight,19
+Ashby,a ghastish ancille,ghastish ancille,7
+Ashby,a ghoul assassin,ghoul assassin,32
+Ashby,a ghoul cavalier,ghoul cavalier,34
+Ashby,a ghoul executioner,ghoul executioner,37
+Ashby,a ghoul ritualist,ghoul ritualist,37
+Ashby,a ghoul sage,ghoul sage,24
+Ashby,a ghoul savant,ghoul savant,25
+Ashby,a ghoul scribe,ghoul scribe,24
+Ashby,a ghoul supplier,ghoul supplier,32
+Ashby,a ghoul,ghoul,68
+Ashby,a ghoulish ancille,ghoulish ancille,10
+Ashby,a glare lord,glare lord,37
+Ashby,a gloomstalker mermaid,gloomstalker mermaid,1
+Ashby,a glyphed aegis,glyphed aegis,2
+Ashby,a glyphed familiar,glyphed familiar,16
+Ashby,a glyphed forbidder,glyphed forbidder,1
+Ashby,a glyphed ghoul,glyphed ghoul,2
+Ashby,a glyphed guard,glyphed guard,12
+Ashby,a glyphed sentry,glyphed sentry,7
+Ashby,a glyphed warder,glyphed warder,1
+Ashby,a gnoll bouncer,gnoll bouncer,2
+Ashby,a gnoll commander,gnoll commander,1
+Ashby,a gnoll guardsman,gnoll guardsman,3
+Ashby,a gnoll scout,gnoll scout,2
+Ashby,a gnoll,gnoll,10
+Ashby,a gnomish spelunker,gnomish spelunker,1
+Ashby,a golden haired mermaid,golden haired mermaid,1
+Ashby,a gorgalask,gorgalask,2
+Ashby,a gorgon,gorgon,39
+Ashby,a granite gargoyle,granite gargoyle,5
+Ashby,a greater dark bone,greater dark bone,3
+Ashby,a greater dread bone,greater dread bone,13
+Ashby,a greater ice bones,greater ice bones,124
+Ashby,a greater kobold shaman,greater kobold shaman,43
+Ashby,a greater kobold,greater kobold,254
+Ashby,a greater minotaur,greater minotaur,17
+Ashby,a greater mummy,greater mummy,14
+Ashby,a greater skeleton,greater skeleton,34
+Ashby,a greater sphinx,greater sphinx,6
+Ashby,a grinning gargoyle,grinning gargoyle,3
+Ashby,a guano harvester,guano harvester,1
+Ashby,a guard officer,guard officer,1
+Ashby,a guk ghoul knight,guk ghoul knight,2
+Ashby,a gust of wind,gust of wind,9
+Ashby,a gypsy dancer,gypsy dancer,4
+Ashby,a gypsy musician,gypsy musician,6
+Ashby,a hardened skeleton,hardened skeleton,63
+Ashby,a haunted chest,haunted chest,35
+Ashby,a huge water elemental,huge water elemental,5
+Ashby,a hulking gorilla,hulking gorilla,2
+Ashby,a jeering gargoyle,jeering gargoyle,19
+Ashby,a kiraikuei,kiraikuei,25
+Ashby,a kobold champion,kobold champion,17
+Ashby,a kobold king,kobold king,15
+Ashby,a kobold noble,kobold noble,8
+Ashby,a kobold priest,kobold priest,15
+Ashby,a kor ghoul wizard,kor ghoul wizard,24
+Ashby,a large plague rat,large plague rat,13
+Ashby,a lava beetle,lava beetle,33
+Ashby,a lava duct crawler,lava duct crawler,16
+Ashby,a lava guardian,lava guardian,231
+Ashby,a leering gargoyle,leering gargoyle,11
+Ashby,a lesser mummy,lesser mummy,21
+Ashby,a lizard crusader,lizard crusader,3
+Ashby,a lizard defender,lizard defender,8
+Ashby,a lizard fanatic,lizard fanatic,17
+Ashby,a lizard guard,lizard guard,1
+Ashby,a lizard herald,lizard herald,4
+Ashby,a lizard judicator,lizard judicator,7
+Ashby,a lizard justicar,lizard justicar,18
+Ashby,a lizard page,lizard page,6
+Ashby,a lizard probationer,lizard probationer,3
+Ashby,a lizard proselyte,lizard proselyte,2
+Ashby,a lizard protector,lizard protector,26
+Ashby,a lizard sentinel,lizard sentinel,10
+Ashby,a lizard warder,lizard warder,6
+Ashby,a lizard zealot,lizard zealot,19
+Ashby,a loathling lich,loathling lich,53
+Ashby,a lurking mummy,lurking mummy,8
+Ashby,a magician,magician,2
+Ashby,a minotaur elder,minotaur elder,9
+Ashby,a mist elemental,mist elemental,2
+Ashby,a necro acolyte,necro acolyte,47
+Ashby,a necro apprentice,necro apprentice,6
+Ashby,a necro initiate,necro initiate,20
+Ashby,a necro neophyte,necro neophyte,19
+Ashby,a necro theurgist,necro theurgist,40
+Ashby,a necromancer,necromancer,16
+Ashby,a nightmare,nightmare,20
+Ashby,a nok ghoul wizard,nok ghoul wizard,8
+Ashby,a noxious spider,noxious spider,4
+Ashby,a patrolling gnoll,patrolling gnoll,4
+Ashby,a phantasm,phantasm,3
+Ashby,a plague rat,plague rat,7
+Ashby,a pledge familiar,pledge familiar,50
+Ashby,a priest of Nagafen,priest of nagafen,4
+Ashby,a priest of najena,priest of najena,1
+Ashby,a putrid skeleton,putrid skeleton,18
+Ashby,a ratman warrior,ratman warrior,33
+Ashby,a reanimated hand,reanimated hand,6
+Ashby,a revultant rat,revultant rat,57
+Ashby,a rock golem,rock golem,56
+Ashby,a samhain,samhain,21
+Ashby,a scareling,scareling,72
+Ashby,a scorched zombie,scorched zombie,12
+Ashby,a scorn banshee,scorn banshee,31
+Ashby,a seahorse patriarch,seahorse patriarch,1
+Ashby,a shadowknight,shadowknight,58
+Ashby,a shadowy sage,shadowy sage,4
+Ashby,a shadowy scribe,shadowy scribe,2
+Ashby,a shadowy scrivener,shadowy scrivener,7
+Ashby,a shimmering meteor,shimmering meteor,2
+Ashby,a shimmering sailfin,shimmering sailfin,1
+Ashby,a shin ghoul knight,shin ghoul knight,253
+Ashby,a shin ghoul warrior,shin ghoul warrior,20
+Ashby,a shiverback,shiverback,31
+Ashby,a silvered guard,silvered guard,4
+Ashby,a skeletal excavator,skeletal excavator,16
+Ashby,a skeletal monk,skeletal monk,8
+Ashby,a skeleton,skeleton,5
+Ashby,a snow orc shaman,snow orc shaman,1
+Ashby,a sonic bat,sonic bat,66
+Ashby,a soul carrier,soul carrier,13
+Ashby,a soul harvester,soul harvester,22
+Ashby,a soul inveigling,soul inveigling,2
+Ashby,a soul seductress,soul seductress,4
+Ashby,a soul tamer,soul tamer,22
+Ashby,a soul temptress,soul temptress,7
+Ashby,a spectral ancille,spectral ancille,2
+Ashby,a spectre,spectre,2
+Ashby,a spinechiller spider,spinechiller spider,31
+Ashby,a spiroc arbiter,spiroc arbiter,29
+Ashby,a spiroc banisher,spiroc banisher,31
+Ashby,a spiroc expulser,spiroc expulser,11
+Ashby,a spiroc revolter,spiroc revolter,10
+Ashby,a spiroc vanquisher,spiroc vanquisher,29
+Ashby,a spiroc walker,spiroc walker,1
+Ashby,a spite golem,spite golem,50
+Ashby,a stiletto tooth piranha,stiletto tooth piranha,2
+Ashby,a stone spider,stone spider,2
+Ashby,a sturdy skeleton,sturdy skeleton,3
+Ashby,a tal ghoul wizard,tal ghoul wizard,88
+Ashby,a tentacle terror,tentacle terror,2
+Ashby,a tentacle tormentor,tentacle tormentor,31
+Ashby,a thought bleeder,thought bleeder,14
+Ashby,a thought corruptor,thought corruptor,1
+Ashby,a thought defiler,thought defiler,3
+Ashby,a thought spoiler,thought spoiler,4
+Ashby,a thunder spirit princess,thunder spirit princess,24
+Ashby,a thunder spirit,thunder spirit,72
+Ashby,a tormented dead,tormented dead,1
+Ashby,a tsu ghoul wizard,tsu ghoul wizard,19
+Ashby,a turmoil toad,turmoil toad,45
+Ashby,a vampire bat,vampire bat,83
+Ashby,a vampiric ancille,vampiric ancille,1
+Ashby,a vis ghoul knight,vis ghoul knight,155
+Ashby,a visiting priestess,visiting priestess,1
+Ashby,a wan ghoul knight,wan ghoul knight,597
+Ashby,a watchful guard,watchful guard,6
+Ashby,a werebat,werebat,5
+Ashby,a will pillager,will pillager,3
+Ashby,a will ravisher,will ravisher,4
+Ashby,a will sapper,will sapper,10
+Ashby,a willowisp,willowisp,41
+Ashby,a windrider drake,windrider drake,3
+Ashby,a worry wraith,worry wraith,40
+Ashby,a young kodiak,young kodiak,2
+Ashby,a yun ghoul wizard,yun ghoul wizard,57
+Ashby,a zol ghoul knight,zol ghoul knight,347
+Ashby,a zombie of an Unrest noble,zombie of an unrest noble,1
+Ashby,a zombie,zombie,7
+Ashby,an Agent of Innoruuk,agent of innoruuk,6
+Ashby,an abhorrent,abhorrent,66
+Ashby,an acolyte of Elgnub,acolyte of elgnub,2
+Ashby,an alligator,alligator,36
+Ashby,an ashenbone drake,ashenbone drake,21
+Ashby,an avenging caitiff,avenging caitiff,3
+Ashby,an avenging gazer,avenging gazer,2
+Ashby,an azarack,azarack,201
+Ashby,an earth elemental,earth elemental,3
+Ashby,an elemental capturer,elemental capturer,19
+Ashby,an elemental channeler,elemental channeler,35
+Ashby,an elemental crusader,elemental crusader,132
+Ashby,an elemental deceiver,elemental deceiver,19
+Ashby,an elemental harvester,elemental harvester,14
+Ashby,an elemental visier,elemental visier,28
+Ashby,an elemental warrior,elemental warrior,164
+Ashby,an elemental wizard,elemental wizard,18
+Ashby,an elf skeleton,elf skeleton,18
+Ashby,an elite dragoon,elite dragoon,5
+Ashby,an elite gnoll fighter,elite gnoll fighter,2
+Ashby,an elite goblin guard,elite goblin guard,1
+Ashby,an essence carrier,essence carrier,93
+Ashby,an essence harvester,essence harvester,11
+Ashby,an essence tamer,essence tamer,90
+Ashby,an evil eye,evil eye,7
+Ashby,an evil little imp,evil little imp,12
+Ashby,an ice giant diplomat,ice giant diplomat,4
+Ashby,an ice giant magus,ice giant magus,6
+Ashby,an ice giant priest,ice giant priest,3
+Ashby,an ice giant,ice giant,11
+Ashby,an ice goblin,ice goblin,1
+Ashby,an icy terror,icy terror,8
+Ashby,an imp familiar,imp familiar,8
+Ashby,an imp protector,imp protector,680
+Ashby,an initiate familiar,initiate familiar,45
+Ashby,an ire ghast,ire ghast,98
+Ashby,an ogre guard,ogre guard,4
+Ashby,an orc thaumaturgist,orc thaumaturgist,26
+Ashby,an undead barkeep,undead barkeep,1
+Ashby,an undead brewer,undead brewer,2
+Ashby,an undead knight of Unrest,undead knight of unrest,1
+Ashby,an undine spirit,undine spirit,25
+Ashby,an urd ghoul wizard,urd ghoul wizard,122
+Ashby,bejeweled elemental,bejeweled elemental,3
+Ashby,dark-boned skeleton,dark-boned skeleton,2
+Ashby,giant wooly spider,giant wooly spider,5
+Ashby,ice boned skeleton,ice boned skeleton,74
+Ashby,lesser blade fiend,lesser blade fiend,3
+Ashby,orc centurion,orc centurion,77
+Ashby,orc emissary,orc emissary,8
+Ashby,orc legionnaire,orc legionnaire,66
+Ashby,orc slaver,orc slaver,15
+Ashby,orc taskmaster,orc taskmaster,24
+Ashby,reclusive ghoul magus,reclusive ghoul magus,1
+Ashby,royal guard,royal guard,9
+Ashby,skeleton L`rodd,skeleton l'rodd,10
+Ashby,the froglok king,froglok king,4
+Ashby,the froglok shin lord,froglok shin lord,4
+Ashby,the guard captain,guard captain,1
+Ashby,the thaumaturgist,thaumaturgist,2
+Ashby,Ankhnesmerira,ankhnesmerira,1
+Ashby,Auraline,auraline,1
+Ashby,Bazzzazzt,bazzzazzt,20
+Ashby,Bizazzzt,bizazzzt,2
+Ashby,Bloodgurgler,bloodgurgler,4
+Ashby,BoneCracker,bonecracker,1
+Ashby,Bonefire,bonefire,4
+Ashby,Bzzazzt,bzzazzt,13
+Ashby,Bzzzt,bzzzt,12
+Ashby,Cauldronbubble,cauldronbubble,1
+Ashby,Cazic-Thule,cazic-thule,2
+Ashby,Chokehold,chokehold,3
+Ashby,Dread,dread,5
+Ashby,Drelzna,drelzna,7
+Ashby,Fright,fright,5
+Ashby,Gibartik,gibartik,1
+Ashby,Gorgalosk,gorgalosk,45
+Ashby,Marrowbane,marrowbane,4
+Ashby,Moosh,moosh,4
+Ashby,Rathyl,rathyl,1
+Ashby,Rocksoul,rocksoul,1
+Ashby,Serra,serra,1
+Ashby,Ssynthi,ssynthi,1
+Ashby,Terror,terror,5
+Ashby,Xicotl,xicotl,6
+Ashby,phoboplasm,phoboplasm,30
+Brannoc,*Guard Willia,*guard willia,2
+Brannoc,*Inte Akera,*inte akera,1
+Brannoc,*a Tortured Revenant,*a tortured revenant,1
+Brannoc,Abomination of Ro,abomination of ro,1
+Brannoc,Aderius Rhenar,aderius rhenar,1
+Brannoc,Ambassador D`Vinn,ambassador d'vinn,5
+Brannoc,Amygdalan knight,amygdalan knight,32
+Brannoc,Amygdalan warrior,amygdalan warrior,40
+Brannoc,Arisen Thaumaturgist,arisen thaumaturgist,51
+Brannoc,Asaka L`Rei,asaka l'rei,57
+Brannoc,Ashenbone Broodmaster,ashenbone broodmaster,16
+Brannoc,Atdehim Sqonci,atdehim sqonci,19
+Brannoc,Avatar of Abhorrence,avatar of abhorrence,14
+Brannoc,Avatar of Fear,avatar of fear,1
+Brannoc,Baron Telyx V`Zher,baron telyx v'zher,517
+Brannoc,Battlelord Paluk,battlelord paluk,2
+Brannoc,Battlewizard Unak,battlewizard unak,1
+Brannoc,Bazzt Zzzt,bazzt zzzt,52
+Brannoc,Brother Hayle,brother hayle,1
+Brannoc,Brother Zephyl,brother zephyl,1
+Brannoc,Butler Syncall,butler syncall,2
+Brannoc,Cazic Cenobite,cazic cenobite,1
+Brannoc,Chief Goonda,chief goonda,33
+Brannoc,Cleric of Innoruuk,cleric of innoruuk,264
+Brannoc,Coercer T`vala,coercer t'vala,16
+Brannoc,Corrupter of Life,corrupter of life,3
+Brannoc,Dorn B`Dynn,dorn b'dynn,1
+Brannoc,Dzan Amo,dzan amo,10
+Brannoc,Efreeti Lord Djarn,efreeti lord djarn,37
+Brannoc,Emperor Crush,emperor crush,6
+Brannoc,Eye of Veeshan,eye of veeshan,71
+Brannoc,Fire goblin shaman,fire goblin shaman,1
+Brannoc,Flaming Wraith,flaming wraith,1
+Brannoc,Footman of V`Zher,footman of v'zher,16
+Brannoc,Garanel Rucksif,garanel rucksif,6
+Brannoc,Genda Minyte,genda minyte,1
+Brannoc,Grandmaster R`tal,grandmaster r'tal,15
+Brannoc,Grodl Ripclaw,grodl ripclaw,2
+Brannoc,Guard Captain Latorl,guard captain latorl,2
+Brannoc,Guard Tolus,guard tolus,1
+Brannoc,Gynok Moltor,gynok moltor,31
+Brannoc,High Priest M`kari,high priest m'kari,13
+Brannoc,High Shaman Drogik,high shaman drogik,1
+Brannoc,Hoptor Thaggelum,hoptor thaggelum,132
+Brannoc,Imxil T`brow,imxil t'brow,1
+Brannoc,Initiate Xabbis,initiate xabbis,1
+Brannoc,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",54
+Brannoc,Innoruuk`s Chosen,innoruuk's chosen,94
+Brannoc,Jailer Mkrarrg,jailer mkrarrg,1
+Brannoc,Kahaptra Z`Taj,kahaptra z'taj,24
+Brannoc,Keeper of Souls,keeper of souls,23
+Brannoc,Khrix Fritchoff,khrix fritchoff,1
+Brannoc,King Gragnar,king gragnar,1
+Brannoc,King Thex`Ka IV,king thex'ka iv,1
+Brannoc,King Tranix,king tranix,2
+Brannoc,Korven Nisere,korven nisere,487
+Brannoc,Lady Vox,lady vox,32
+Brannoc,Lasna Cheroon,lasna cheroon,7
+Brannoc,Lord Darish,lord darish,5
+Brannoc,Lord Nagafen,lord nagafen,30
+Brannoc,Lord Pickclaw,lord pickclaw,2
+Brannoc,Lord of Ire,lord of ire,30
+Brannoc,Lord of Loathing,lord of loathing,17
+Brannoc,Lorekeeper Roggik,lorekeeper roggik,1
+Brannoc,Lost Crusader,lost crusader,2
+Brannoc,Maestro of Rancor,maestro of rancor,33
+Brannoc,Magi P`tasa,magi p'tasa,14
+Brannoc,Magus Rokyl,magus rokyl,20
+Brannoc,Maid Issis,maid issis,2
+Brannoc,Master Yael,master yael,26
+Brannoc,Master of Spite,master of spite,9
+Brannoc,Meldrath The Malignant,meldrath the malignant,7
+Brannoc,Minotaur Guard,minotaur guard,28
+Brannoc,Minotaur Hero,minotaur hero,4
+Brannoc,Minotaur Lord,minotaur lord,13
+Brannoc,Minotaur Sentry,minotaur sentry,2
+Brannoc,Mistress of Scorn,mistress of scorn,8
+Brannoc,Mortificator Syythrak,mortificator syythrak,1
+Brannoc,Mynthi Davissi,mynthi davissi,1
+Brannoc,Noble Dojorn,noble dojorn,22
+Brannoc,Overseer of Air,overseer of air,20
+Brannoc,Packmaster Dledsh,packmaster dledsh,1
+Brannoc,Phinigel Autropos,phinigel autropos,3
+Brannoc,Phiz Frugrin,phiz frugrin,1
+Brannoc,Priest Amiaz,priest amiaz,51
+Brannoc,Prince Bragnar,prince bragnar,1
+Brannoc,Princess Cherista,princess cherista,5
+Brannoc,Protector of Sky,protector of sky,32
+Brannoc,Refugee Splitpaw,refugee splitpaw,2
+Brannoc,Rikfeer the Arcane,rikfeer the arcane,1
+Brannoc,Sabertooth Overseer,sabertooth overseer,1
+Brannoc,Sir Lucan D`Lere,sir lucan d'lere,4
+Brannoc,Sister of the Spire,sister of the spire,86
+Brannoc,Slizik the Mighty,slizik the mighty,2
+Brannoc,Soldier of V`Zher,soldier of v'zher,524
+Brannoc,Spirit of Dessication,spirit of dessication,1
+Brannoc,Splitpaw Sharpshooter,splitpaw sharpshooter,1
+Brannoc,Stonesoul the Unmoving,stonesoul the unmoving,1
+Brannoc,Swirlspine Guardian,swirlspine guardian,2
+Brannoc,Tae Ew Diviner,tae ew diviner,2
+Brannoc,Tae Ew Templar,tae ew templar,2
+Brannoc,Targin the Rock,targin the rock,42
+Brannoc,The Blood Artist,blood artist,1
+Brannoc,The Muglwump,muglwump,1
+Brannoc,The Prophet,prophet,3
+Brannoc,The Spiroc Guardian,spiroc guardian,52
+Brannoc,The Spiroc Lord,spiroc lord,52
+Brannoc,The Tenderizer,tenderizer,2
+Brannoc,Thetherthag Wakintrob,thetherthag wakintrob,1
+Brannoc,Torklar Battlemaster,torklar battlemaster,4
+Brannoc,Tranixx Darkpaw,tranixx darkpaw,2
+Brannoc,Trolon Lightleer,trolon lightleer,1
+Brannoc,Unbound Flame,unbound flame,3
+Brannoc,Warlord Skarlon,warlord skarlon,2
+Brannoc,a Champion of Innoruuk,champion of innoruuk,9
+Brannoc,a Deathfist pawn,deathfist pawn,2
+Brannoc,a Dervish Cutthroat,dervish cutthroat,2
+Brannoc,a Disciple of Innoruuk,disciple of innoruuk,13
+Brannoc,a Guk ghoul wizard,guk ghoul wizard,6
+Brannoc,a Knight of Innoruuk,knight of innoruuk,22
+Brannoc,a Nisch Mas Mender,nisch mas mender,3
+Brannoc,a Pickclaw Ambushbaiter,pickclaw ambushbaiter,25
+Brannoc,a Pickclaw Arroweater,pickclaw arroweater,41
+Brannoc,a Pickclaw Bladestopper,pickclaw bladestopper,35
+Brannoc,a Pickclaw Crusader,pickclaw crusader,2
+Brannoc,a Pickclaw Destroyer,pickclaw destroyer,19
+Brannoc,a Pickclaw Fleshburner,pickclaw fleshburner,19
+Brannoc,a Pickclaw Foechopper,pickclaw foechopper,51
+Brannoc,a Pickclaw Foeseeker,pickclaw foeseeker,65
+Brannoc,a Pickclaw Foeslicer,pickclaw foeslicer,57
+Brannoc,a Pickclaw Slayspell,pickclaw slayspell,16
+Brannoc,a Pickclaw Thoughtshaper,pickclaw thoughtshaper,18
+Brannoc,a Pickclaw Zekspeaker,pickclaw zekspeaker,11
+Brannoc,a Pickclaw bonemender,pickclaw bonemender,17
+Brannoc,a Pickclaw mindripper,pickclaw mindripper,15
+Brannoc,a Pickclaw veteran,pickclaw veteran,4
+Brannoc,a Sage of Innoruuk,sage of innoruuk,16
+Brannoc,a Sporali Miner,sporali miner,3
+Brannoc,a Sporali Scavenger,sporali scavenger,2
+Brannoc,a Sporali gatherer,sporali gatherer,1
+Brannoc,a Sporali worker,sporali worker,2
+Brannoc,a Teir`Dal Spellbinder,teir'dal spellbinder,73
+Brannoc,a Teir`Dal priest,teir'dal priest,269
+Brannoc,a Teir`Dal priestess,teir'dal priestess,179
+Brannoc,a Teir`Dal ranger,teir'dal ranger,1200
+Brannoc,a Teir`Dal rogue,teir'dal rogue,1148
+Brannoc,a Teir`Dal shadowknight,teir'dal shadowknight,1254
+Brannoc,a Tesch Mas Gnoll,tesch mas gnoll,1
+Brannoc,a Troll Greenblood,troll greenblood,74
+Brannoc,a Troll Marauder,troll marauder,69
+Brannoc,a Vitrified Skeleton,vitrified skeleton,1
+Brannoc,a bandit,bandit,2
+Brannoc,a barbed bone skeleton,barbed bone skeleton,22
+Brannoc,a basalt drake,basalt drake,3
+Brannoc,a basalt gargoyle,basalt gargoyle,9
+Brannoc,a basilisk,basilisk,18
+Brannoc,a bat,bat,9
+Brannoc,a black bat,black bat,9
+Brannoc,a black bear,black bear,22
+Brannoc,a black wolf,black wolf,44
+Brannoc,a blade storm,blade storm,18
+Brannoc,a bloodthirsty ghoul,bloodthirsty ghoul,354
+Brannoc,a bok ghoul knight,bok ghoul knight,208
+Brannoc,a boogeyman,boogeyman,11
+Brannoc,a brittle skeleton,brittle skeleton,3
+Brannoc,a brown bear,brown bear,3
+Brannoc,a bull elephant,bull elephant,3
+Brannoc,a burly gnoll,burly gnoll,1
+Brannoc,a burly kobold,burly kobold,11
+Brannoc,a burnt scalebone,burnt scalebone,3
+Brannoc,a burnt zombie,burnt zombie,33
+Brannoc,a carrion ghoul,carrion ghoul,15
+Brannoc,a cave bat,cave bat,8
+Brannoc,a cistern asp,cistern asp,2
+Brannoc,a clay gargoyle,clay gargoyle,2
+Brannoc,a cloaked dhampyre,cloaked dhampyre,3
+Brannoc,a coyote,coyote,9
+Brannoc,a cracked skeleton,cracked skeleton,130
+Brannoc,a crazed ghoul,crazed ghoul,4
+Brannoc,a crypt mummy,crypt mummy,4
+Brannoc,a crystaline cloud,crystaline cloud,14
+Brannoc,a cyclops,cyclops,5
+Brannoc,a dar ghoul knight,dar ghoul knight,2066
+Brannoc,a dark ass`t librarian,dark ass't librarian,2
+Brannoc,a dark boned skeleton,dark boned skeleton,13
+Brannoc,a dark elf noble,dark elf noble,1
+Brannoc,a dark librarian,dark librarian,4
+Brannoc,a dark offerer,dark offerer,9
+Brannoc,a dark ritualist,dark ritualist,5
+Brannoc,a dark sacrificer,dark sacrificer,2
+Brannoc,a dark terror,dark terror,3
+Brannoc,a darkweed snake,darkweed snake,8
+Brannoc,a deadly black widow,deadly black widow,2
+Brannoc,a death beetle,death beetle,42
+Brannoc,a deathly harbinger,deathly harbinger,11
+Brannoc,a deathly herald,deathly herald,12
+Brannoc,a deathly usher,deathly usher,29
+Brannoc,a decaying dwarf skeleton,decaying dwarf skeleton,3
+Brannoc,a decaying gnome skeleton,decaying gnome skeleton,15
+Brannoc,a decaying skeleton,decaying skeleton,305
+Brannoc,a decrepit warder,decrepit warder,18
+Brannoc,a desert madman,desert madman,2
+Brannoc,a desert spiderling,desert spiderling,5
+Brannoc,a desert tarantula,desert tarantula,1
+Brannoc,a diseased kobold,diseased kobold,6
+Brannoc,a dracoliche,dracoliche,15
+Brannoc,a drake,drake,9
+Brannoc,a dread bone,dread bone,105
+Brannoc,a dread skeleton,dread skeleton,7
+Brannoc,a dry bone skeleton,dry bone skeleton,36
+Brannoc,a dry bones skeleton,dry bones skeleton,5
+Brannoc,a dune spiderling,dune spiderling,12
+Brannoc,a dune tarantula,dune tarantula,1
+Brannoc,a dusty werebat,dusty werebat,1
+Brannoc,a failed experiment,failed experiment,4
+Brannoc,a fallen noble,fallen noble,3
+Brannoc,a fatestealer drake,fatestealer drake,1
+Brannoc,a female rat,female rat,1
+Brannoc,a ferocious hammerhead,ferocious hammerhead,1
+Brannoc,a festering hag,festering hag,17
+Brannoc,a fetid fiend,fetid fiend,55
+Brannoc,a fierce kobold,fierce kobold,27
+Brannoc,a filthy rat,filthy rat,8
+Brannoc,a fire beetle,fire beetle,30
+Brannoc,a fire drake,fire drake,2
+Brannoc,a fire elemental,fire elemental,3
+Brannoc,a fire giant warrior,fire giant warrior,58
+Brannoc,a fire giant wizard,fire giant wizard,5
+Brannoc,a fire goblin scout,fire goblin scout,8
+Brannoc,a flighty fiend,flighty fiend,24
+Brannoc,a flouting gargoyle,flouting gargoyle,20
+Brannoc,a forsaken revenant,forsaken revenant,476
+Brannoc,a frenzied ghoul,frenzied ghoul,180
+Brannoc,a frenzied rat,frenzied rat,2
+Brannoc,a frightfinger,frightfinger,13
+Brannoc,a froglok bok knight,froglok bok knight,1
+Brannoc,a froglok crusader,froglok crusader,1
+Brannoc,a froglok dar knight,froglok dar knight,1
+Brannoc,a froglok ghoul,froglok ghoul,1
+Brannoc,a froglok noble,froglok noble,3
+Brannoc,a froglok nok shaman,froglok nok shaman,1
+Brannoc,a froglok scryer,froglok scryer,1
+Brannoc,a froglok shin knight,froglok shin knight,22
+Brannoc,a froglok shin shaman,froglok shin shaman,1
+Brannoc,a froglok shin warrior,froglok shin warrior,15
+Brannoc,a froglok slave,froglok slave,2
+Brannoc,a froglok tal shaman,froglok tal shaman,6
+Brannoc,a froglok ton knight,froglok ton knight,22
+Brannoc,a froglok ton warrior,froglok ton warrior,6
+Brannoc,a froglok tsu shaman,froglok tsu shaman,1
+Brannoc,a froglok urd shaman,froglok urd shaman,2
+Brannoc,a froglok vis knight,froglok vis knight,1
+Brannoc,a froglok vis shaman,froglok vis shaman,4
+Brannoc,a froglok wan knight,froglok wan knight,4
+Brannoc,a froglok yun shaman,froglok yun shaman,1
+Brannoc,a frothing kobold,frothing kobold,4
+Brannoc,a ghastish ancille,ghastish ancille,5
+Brannoc,a ghoul assassin,ghoul assassin,36
+Brannoc,a ghoul cavalier,ghoul cavalier,28
+Brannoc,a ghoul executioner,ghoul executioner,23
+Brannoc,a ghoul ritualist,ghoul ritualist,40
+Brannoc,a ghoul sage,ghoul sage,21
+Brannoc,a ghoul savant,ghoul savant,26
+Brannoc,a ghoul scribe,ghoul scribe,21
+Brannoc,a ghoul sentinel,ghoul sentinel,169
+Brannoc,a ghoul supplier pet,ghoul supplier pet,5
+Brannoc,a ghoul supplier,ghoul supplier,36
+Brannoc,a ghoul,ghoul,238
+Brannoc,a ghoulish ancille,ghoulish ancille,5
+Brannoc,a giant bat,giant bat,2
+Brannoc,a giant briar snake,giant briar snake,1
+Brannoc,a giant cave bat,giant cave bat,8
+Brannoc,a giant fire beetle,giant fire beetle,1
+Brannoc,a giant heart spider,giant heart spider,2
+Brannoc,a giant polar bear,giant polar bear,11
+Brannoc,a giant rat,giant rat,1
+Brannoc,a giant rattlesnake,giant rattlesnake,2
+Brannoc,a giant skeleton,giant skeleton,3
+Brannoc,a giant spider,giant spider,16
+Brannoc,a giant thistle snake,giant thistle snake,1
+Brannoc,a giant widow,giant widow,1
+Brannoc,a giant wooly spider,giant wooly spider,29
+Brannoc,a giant yellow recluse,giant yellow recluse,1
+Brannoc,a gila monster,gila monster,1
+Brannoc,a glare lord,glare lord,58
+Brannoc,a glyphed aegis,glyphed aegis,2
+Brannoc,a glyphed custodian,glyphed custodian,1
+Brannoc,a glyphed familiar,glyphed familiar,1
+Brannoc,a glyphed forbidder,glyphed forbidder,1
+Brannoc,a glyphed ghoul,glyphed ghoul,1
+Brannoc,a glyphed guard,glyphed guard,3
+Brannoc,a glyphed sentry,glyphed sentry,4
+Brannoc,a glyphed warder,glyphed warder,1
+Brannoc,a gnoll elite,gnoll elite,7
+Brannoc,a gnoll guard,gnoll guard,2
+Brannoc,a gnoll prisoner,gnoll prisoner,4
+Brannoc,a gnoll pup,gnoll pup,3
+Brannoc,a gnome skeleton,gnome skeleton,5
+Brannoc,a gnomish spelunker,gnomish spelunker,1
+Brannoc,a goblin evoker,goblin evoker,1
+Brannoc,a goblin mendicant,goblin mendicant,1
+Brannoc,a goblin neophyte,goblin neophyte,2
+Brannoc,a goblin peon,goblin peon,6
+Brannoc,a goblin priest,goblin priest,1
+Brannoc,a goblin runt,goblin runt,5
+Brannoc,a goblin scavenger,goblin scavenger,5
+Brannoc,a goblin trainee,goblin trainee,4
+Brannoc,a goblin warrior,goblin warrior,3
+Brannoc,a gorgalask,gorgalask,11
+Brannoc,a gorgon,gorgon,25
+Brannoc,a gorilla,gorilla,1
+Brannoc,a gray wolf,gray wolf,2
+Brannoc,a greater dark bone,greater dark bone,16
+Brannoc,a greater dread bone,greater dread bone,21
+Brannoc,a greater ice bones,greater ice bones,76
+Brannoc,a greater kobold shaman,greater kobold shaman,119
+Brannoc,a greater kobold,greater kobold,697
+Brannoc,a greater minotaur,greater minotaur,1
+Brannoc,a greater mummy,greater mummy,24
+Brannoc,a greater shaman,greater shaman,12
+Brannoc,a greater skeleton,greater skeleton,180
+Brannoc,a greater sphinx,greater sphinx,4
+Brannoc,a griffawn,griffawn,1
+Brannoc,a griffin,griffin,2
+Brannoc,a grikbar kobold,grikbar kobold,33
+Brannoc,a grikbar shaman,grikbar shaman,2
+Brannoc,a grinning gargoyle,grinning gargoyle,2
+Brannoc,a grizzly bear,grizzly bear,3
+Brannoc,a guano harvester,guano harvester,1
+Brannoc,a guk ghoul knight,guk ghoul knight,22
+Brannoc,a gust of wind,gust of wind,19
+Brannoc,a gypsy ambassador,gypsy ambassador,1
+Brannoc,a gypsy dancer,gypsy dancer,3
+Brannoc,a gypsy musician,gypsy musician,2
+Brannoc,a hardened skeleton,hardened skeleton,351
+Brannoc,a harpy,harpy,2
+Brannoc,a haunted chest,haunted chest,229
+Brannoc,a heart spider,heart spider,22
+Brannoc,a heartsbane drake,heartsbane drake,5
+Brannoc,a hemo enologist,hemo enologist,3
+Brannoc,a highland lion,highland lion,1
+Brannoc,a hill giant,hill giant,4
+Brannoc,a howler,howler,19
+Brannoc,a huge kobold,huge kobold,4
+Brannoc,a huge water elemental,huge water elemental,1
+Brannoc,a hulking gorilla,hulking gorilla,4
+Brannoc,a hunting kobold,hunting kobold,5
+Brannoc,a jack o lantern,jack o lantern,2
+Brannoc,a jeering gargoyle,jeering gargoyle,12
+Brannoc,a jin ghoul wizard,jin ghoul wizard,9
+Brannoc,a jungle spider,jungle spider,7
+Brannoc,a jungle spiderling,jungle spiderling,5
+Brannoc,a jungle spiritling,jungle spiritling,2
+Brannoc,a kejek leopard,kejek leopard,8
+Brannoc,a king snake,king snake,1
+Brannoc,a kiraikuei,kiraikuei,127
+Brannoc,a kobold archer,kobold archer,25
+Brannoc,a kobold champion,kobold champion,42
+Brannoc,a kobold enforcer,kobold enforcer,2
+Brannoc,a kobold fisherman,kobold fisherman,4
+Brannoc,a kobold guard,kobold guard,44
+Brannoc,a kobold hunter,kobold hunter,1
+Brannoc,a kobold king,kobold king,41
+Brannoc,a kobold noble,kobold noble,35
+Brannoc,a kobold outcast,kobold outcast,7
+Brannoc,a kobold pit fighter,kobold pit fighter,12
+Brannoc,a kobold priest,kobold priest,42
+Brannoc,a kobold protector,kobold protector,39
+Brannoc,a kobold runt,kobold runt,52
+Brannoc,a kobold scout,kobold scout,25
+Brannoc,a kobold sentinel,kobold sentinel,11
+Brannoc,a kobold sentry,kobold sentry,45
+Brannoc,a kobold spiritslaver,kobold spiritslaver,1
+Brannoc,a kobold wanderer,kobold wanderer,2
+Brannoc,a kobold watcher,kobold watcher,15
+Brannoc,a kobold,kobold,47
+Brannoc,a kodiak bear,kodiak bear,1
+Brannoc,a kodiak,kodiak,1
+Brannoc,a kor ghoul wizard,kor ghoul wizard,189
+Brannoc,a krag chick,krag chick,3
+Brannoc,a krag elder,krag elder,1
+Brannoc,a krag warrior,krag warrior,2
+Brannoc,a large  kobold,large  kobold,4
+Brannoc,a large briar snake,large briar snake,2
+Brannoc,a large fire beetle,large fire beetle,1
+Brannoc,a large king snake,large king snake,2
+Brannoc,a large kobold,large kobold,6
+Brannoc,a large plague rat,large plague rat,92
+Brannoc,a large rat,large rat,61
+Brannoc,a large rattlesnake,large rattlesnake,6
+Brannoc,a large skeleton,large skeleton,16
+Brannoc,a large spider,large spider,3
+Brannoc,a large widow,large widow,1
+Brannoc,a large wood spider,large wood spider,1
+Brannoc,a large yellow recluse,large yellow recluse,5
+Brannoc,a lava beetle,lava beetle,164
+Brannoc,a lava duct crawler,lava duct crawler,82
+Brannoc,a lava guardian,lava guardian,305
+Brannoc,a leering gargoyle,leering gargoyle,19
+Brannoc,a lesser kobold shaman,lesser kobold shaman,2
+Brannoc,a lesser kobold,lesser kobold,1
+Brannoc,a lesser mummy,lesser mummy,154
+Brannoc,a lesser shaman,lesser shaman,27
+Brannoc,a lion,lion,9
+Brannoc,a lioness,lioness,17
+Brannoc,a lizard broodling,lizard broodling,7
+Brannoc,a lizard crusader,lizard crusader,1
+Brannoc,a lizard defender,lizard defender,17
+Brannoc,a lizard fanatic,lizard fanatic,11
+Brannoc,a lizard guard,lizard guard,2
+Brannoc,a lizard herald,lizard herald,5
+Brannoc,a lizard judicator,lizard judicator,1
+Brannoc,a lizard justicar,lizard justicar,3
+Brannoc,a lizard man scout,lizard man scout,2
+Brannoc,a lizard page,lizard page,3
+Brannoc,a lizard proselyte,lizard proselyte,1
+Brannoc,a lizard protector,lizard protector,18
+Brannoc,a lizard ritualist,lizard ritualist,1
+Brannoc,a lizard sentinel,lizard sentinel,10
+Brannoc,a lizard warder,lizard warder,6
+Brannoc,a lizard warrior,lizard warrior,8
+Brannoc,a lizard zealot,lizard zealot,2
+Brannoc,a lizardman healer,lizardman healer,1
+Brannoc,a lizardman mystic,lizardman mystic,2
+Brannoc,a lizardman scout,lizardman scout,2
+Brannoc,a lizardman warrior,lizardman warrior,9
+Brannoc,a lizardman watcher,lizardman watcher,1
+Brannoc,a loathling lich,loathling lich,163
+Brannoc,a lurking mummy,lurking mummy,12
+Brannoc,a madman,madman,1
+Brannoc,a magician,magician,12
+Brannoc,a mammoth calf,mammoth calf,6
+Brannoc,a marsh bear,marsh bear,6
+Brannoc,a minor scarab,minor scarab,1
+Brannoc,a minotaur elder,minotaur elder,3
+Brannoc,a minotaur slaver,minotaur slaver,251
+Brannoc,a mist elemental,mist elemental,5
+Brannoc,a mist wolf,mist wolf,2
+Brannoc,a mortuary fungus,mortuary fungus,4
+Brannoc,a moss snake,moss snake,16
+Brannoc,a mountain lion,mountain lion,1
+Brannoc,a necro acolyte,necro acolyte,189
+Brannoc,a necro apprentice,necro apprentice,43
+Brannoc,a necro initiate,necro initiate,146
+Brannoc,a necro neophyte,necro neophyte,197
+Brannoc,a necro theurgist,necro theurgist,150
+Brannoc,a necromancer,necromancer,12
+Brannoc,a negotiator,negotiator,1
+Brannoc,a nightfall giant,nightfall giant,1
+Brannoc,a nightmare,nightmare,29
+Brannoc,a nok ghoul wizard,nok ghoul wizard,4
+Brannoc,a noxious spider,noxious spider,16
+Brannoc,a one-eyed gnoll,one-eyed gnoll,1
+Brannoc,a pack elder,pack elder,14
+Brannoc,a pack leader,pack leader,5
+Brannoc,a pack rat,pack rat,6
+Brannoc,a phantasm,phantasm,13
+Brannoc,a plague rat,plague rat,54
+Brannoc,a plains cat,plains cat,13
+Brannoc,a plains lion,plains lion,3
+Brannoc,a pledge familiar,pledge familiar,14
+Brannoc,a polar bear cub,polar bear cub,19
+Brannoc,a priest of Nagafen,priest of nagafen,32
+Brannoc,a priest of najena,priest of najena,1
+Brannoc,a puma,puma,41
+Brannoc,a putrid skeleton,putrid skeleton,200
+Brannoc,a rabid kobold,rabid kobold,91
+Brannoc,a raging kobold savage,raging kobold savage,2
+Brannoc,a ratman warrior,ratman warrior,7
+Brannoc,a rattlesnake,rattlesnake,10
+Brannoc,a reanimated hand,reanimated hand,28
+Brannoc,a revultant rat,revultant rat,144
+Brannoc,a rock dervish,rock dervish,2
+Brannoc,a rock golem,rock golem,17
+Brannoc,a samhain,samhain,22
+Brannoc,a sand giant,sand giant,3
+Brannoc,a sand scarab hatchling,sand scarab hatchling,1
+Brannoc,a sand scarab,sand scarab,5
+Brannoc,a sarnak ghost,sarnak ghost,2
+Brannoc,a savage kobold,savage kobold,1
+Brannoc,a scareling,scareling,81
+Brannoc,a scorched zombie,scorched zombie,26
+Brannoc,a scorn banshee,scorn banshee,79
+Brannoc,a scrawny gnoll guard,scrawny gnoll guard,1
+Brannoc,a seahorse patriarch,seahorse patriarch,1
+Brannoc,a shadow wolf,shadow wolf,11
+Brannoc,a shadowknight,shadowknight,92
+Brannoc,a shadowy sage,shadowy sage,1
+Brannoc,a shadowy scribe,shadowy scribe,4
+Brannoc,a shadowy scrivener,shadowy scrivener,5
+Brannoc,a shin ghoul knight,shin ghoul knight,191
+Brannoc,a shin ghoul warrior,shin ghoul warrior,15
+Brannoc,a shiverback,shiverback,43
+Brannoc,a shriveled mummy,shriveled mummy,1
+Brannoc,a skeletal excavator,skeletal excavator,130
+Brannoc,a skeletal monk,skeletal monk,22
+Brannoc,a skeleton,skeleton,22
+Brannoc,a skunk,skunk,1
+Brannoc,a sludge guppy,sludge guppy,1
+Brannoc,a small coyote,small coyote,4
+Brannoc,a small mountain lion,small mountain lion,2
+Brannoc,a snake,snake,5
+Brannoc,a sneering gargoyle,sneering gargoyle,2
+Brannoc,a snow leopard,snow leopard,5
+Brannoc,a snow orc trooper,snow orc trooper,6
+Brannoc,a sonic bat,sonic bat,52
+Brannoc,a soothebrine seahorse,soothebrine seahorse,1
+Brannoc,a soul carrier,soul carrier,9
+Brannoc,a soul harvester,soul harvester,10
+Brannoc,a soul inveigling,soul inveigling,5
+Brannoc,a soul seductress,soul seductress,8
+Brannoc,a soul tamer,soul tamer,10
+Brannoc,a soul temptress,soul temptress,10
+Brannoc,a spectre,spectre,24
+Brannoc,a spiderling,spiderling,42
+Brannoc,a spinechiller spider,spinechiller spider,42
+Brannoc,a spiritish ancille,spiritish ancille,2
+Brannoc,a spiroc arbiter,spiroc arbiter,46
+Brannoc,a spiroc banisher,spiroc banisher,48
+Brannoc,a spiroc caller,spiroc caller,5
+Brannoc,a spiroc expulser,spiroc expulser,5
+Brannoc,a spiroc revolter,spiroc revolter,5
+Brannoc,a spiroc vanquisher,spiroc vanquisher,13
+Brannoc,a spiroc walker,spiroc walker,5
+Brannoc,a spite golem,spite golem,106
+Brannoc,a sprited harpie,sprited harpie,11
+Brannoc,a steam elemental,steam elemental,1
+Brannoc,a steel golem,steel golem,1
+Brannoc,a stone golem,stone golem,2
+Brannoc,a stone spider,stone spider,11
+Brannoc,a stonesnake,stonesnake,18
+Brannoc,a sturdy skeleton,sturdy skeleton,53
+Brannoc,a swirlspine seahorse,swirlspine seahorse,8
+Brannoc,a tal ghoul wizard,tal ghoul wizard,123
+Brannoc,a tentacle terror,tentacle terror,8
+Brannoc,a tentacle tormentor,tentacle tormentor,46
+Brannoc,a terrorantuling,terrorantuling,2
+Brannoc,a thought bleeder,thought bleeder,19
+Brannoc,a thought corruptor,thought corruptor,5
+Brannoc,a thought defiler,thought defiler,3
+Brannoc,a thought spoiler,thought spoiler,5
+Brannoc,a thunder spirit princess,thunder spirit princess,30
+Brannoc,a thunder spirit,thunder spirit,222
+Brannoc,a tomb spiderling,tomb spiderling,7
+Brannoc,a tormented dead,tormented dead,3
+Brannoc,a trained rat,trained rat,1
+Brannoc,a training kobold,training kobold,2
+Brannoc,a treant,treant,1
+Brannoc,a tree snake,tree snake,1
+Brannoc,a tsu ghoul wizard,tsu ghoul wizard,12
+Brannoc,a turmoil toad,turmoil toad,32
+Brannoc,a vampire bat,vampire bat,41
+Brannoc,a vampire noble,vampire noble,1
+Brannoc,a vampire oracle,vampire oracle,1
+Brannoc,a vampiric ancille,vampiric ancille,2
+Brannoc,a vis ghoul knight,vis ghoul knight,161
+Brannoc,a wan ghoul knight pet,wan ghoul knight pet,48
+Brannoc,a wan ghoul knight,wan ghoul knight,1226
+Brannoc,a watchful guard,watchful guard,27
+Brannoc,a werebat,werebat,5
+Brannoc,a werewolf gypsy,werewolf gypsy,2
+Brannoc,a werewolf,werewolf,5
+Brannoc,a white wolf,white wolf,30
+Brannoc,a widow hatchling,widow hatchling,1
+Brannoc,a wightish ancille,wightish ancille,1
+Brannoc,a will pillager,will pillager,13
+Brannoc,a will ravisher,will ravisher,6
+Brannoc,a will sapper,will sapper,23
+Brannoc,a willowisp,willowisp,133
+Brannoc,a windrider drake,windrider drake,2
+Brannoc,a withering skeleton,withering skeleton,3
+Brannoc,a woodland lion,woodland lion,5
+Brannoc,a woodland lioness,woodland lioness,3
+Brannoc,a wooly mammoth calf,wooly mammoth calf,11
+Brannoc,a wooly mammoth,wooly mammoth,10
+Brannoc,a wooly spiderling,wooly spiderling,18
+Brannoc,a worry wraith,worry wraith,29
+Brannoc,a young ebon drake,young ebon drake,2
+Brannoc,a young gila monster,young gila monster,4
+Brannoc,a young ice goblin,young ice goblin,1
+Brannoc,a young kodiak,young kodiak,11
+Brannoc,a young plains cat,young plains cat,8
+Brannoc,a young puma,young puma,14
+Brannoc,a young water moccasin,young water moccasin,1
+Brannoc,a yun ghoul wizard,yun ghoul wizard,280
+Brannoc,a zol ghoul knight,zol ghoul knight,2647
+Brannoc,a zombie of an Unrest noble,zombie of an unrest noble,7
+Brannoc,a zombie,zombie,45
+Brannoc,abandoned heretic pet,abandoned heretic pet,1
+Brannoc,an Agent of Innoruuk,agent of innoruuk,20
+Brannoc,an Evangelist of Hate,evangelist of hate,9
+Brannoc,an abhorrent,abhorrent,201
+Brannoc,an adult elephant,adult elephant,14
+Brannoc,an alligator,alligator,25
+Brannoc,an ancille cook,ancille cook,2
+Brannoc,an armadillo,armadillo,3
+Brannoc,an ashenbone drake,ashenbone drake,47
+Brannoc,an asp,asp,1
+Brannoc,an avenging caitiff,avenging caitiff,1
+Brannoc,an avenging gazer,avenging gazer,6
+Brannoc,an azarack,azarack,270
+Brannoc,an earth elemental,earth elemental,14
+Brannoc,an ebon drake,ebon drake,2
+Brannoc,an ebon drakeling,ebon drakeling,2
+Brannoc,an elemental capturer,elemental capturer,2
+Brannoc,an elemental channeler,elemental channeler,26
+Brannoc,an elemental crusader,elemental crusader,25
+Brannoc,an elemental deceiver,elemental deceiver,4
+Brannoc,an elemental harvester,elemental harvester,2
+Brannoc,an elemental visier,elemental visier,3
+Brannoc,an elemental warrior,elemental warrior,48
+Brannoc,an elemental wizard,elemental wizard,1
+Brannoc,an elephant calf,elephant calf,10
+Brannoc,an elf skeleton,elf skeleton,17
+Brannoc,an elite dragoon,elite dragoon,23
+Brannoc,an elite gnoll fighter,elite gnoll fighter,1
+Brannoc,an elite gnoll shaman,elite gnoll shaman,1
+Brannoc,an elite goblin guard,elite goblin guard,1
+Brannoc,an elite kobold,elite kobold,3
+Brannoc,an emerald adder,emerald adder,5
+Brannoc,an emerald sailfin,emerald sailfin,1
+Brannoc,an escaped Splitpaw gnoll,escaped splitpaw gnoll,1
+Brannoc,an essence carrier,essence carrier,30
+Brannoc,an essence harvester,essence harvester,6
+Brannoc,an essence tamer,essence tamer,29
+Brannoc,an evil eye,evil eye,5
+Brannoc,an evil little imp,evil little imp,32
+Brannoc,an ice giant diplomat,ice giant diplomat,25
+Brannoc,an ice giant magus,ice giant magus,35
+Brannoc,an ice giant priest,ice giant priest,7
+Brannoc,an ice giant youth,ice giant youth,6
+Brannoc,an ice giant,ice giant,51
+Brannoc,an ice goblin runt,ice goblin runt,4
+Brannoc,an ice goblin scout,ice goblin scout,1
+Brannoc,an ice goblin veteran,ice goblin veteran,6
+Brannoc,an ice goblin whelp,ice goblin whelp,7
+Brannoc,an ice goblin,ice goblin,6
+Brannoc,an icy orc,icy orc,4
+Brannoc,an icy terror,icy terror,34
+Brannoc,an iksar ghost,iksar ghost,3
+Brannoc,an imp familiar,imp familiar,1
+Brannoc,an imp protector,imp protector,914
+Brannoc,an infected rat,infected rat,1
+Brannoc,an initiate familiar,initiate familiar,8
+Brannoc,an ire ghast,ire ghast,307
+Brannoc,an obsidian drake,obsidian drake,8
+Brannoc,an ogre guard,ogre guard,76
+Brannoc,an ogre priestess,ogre priestess,9
+Brannoc,an ogre shaman,ogre shaman,44
+Brannoc,an ogre shamaness,ogre shamaness,10
+Brannoc,an onyx drake,onyx drake,2
+Brannoc,an orc centurion,orc centurion,336
+Brannoc,an orc cleric,orc cleric,4
+Brannoc,an orc priest,orc priest,7
+Brannoc,an orc raider,orc raider,1
+Brannoc,an orc thaumaturgist,orc thaumaturgist,11
+Brannoc,an orc warrior,orc warrior,37
+Brannoc,an orcish mountaineer,orcish mountaineer,2
+Brannoc,an undead barkeep,undead barkeep,4
+Brannoc,an undead brewer,undead brewer,3
+Brannoc,an undead cyclops,undead cyclops,1
+Brannoc,an undead knight of Unrest,undead knight of unrest,4
+Brannoc,an undead knight,undead knight,1
+Brannoc,an undead rat,undead rat,1
+Brannoc,an undine spirit,undine spirit,55
+Brannoc,an urd ghoul wizard,urd ghoul wizard,246
+Brannoc,aviak avocet,aviak avocet,3
+Brannoc,aviak darter,aviak darter,5
+Brannoc,aviak egret,aviak egret,1
+Brannoc,aviak harrier,aviak harrier,3
+Brannoc,aviak rook,aviak rook,5
+Brannoc,bejeweled elemental,bejeweled elemental,1
+Brannoc,blazing elemental,blazing elemental,3
+Brannoc,cave bat lord,cave bat lord,1
+Brannoc,centaur archer,centaur archer,3
+Brannoc,centaur foal,centaur foal,2
+Brannoc,centaur sheltie,centaur sheltie,4
+Brannoc,dread wolf,dread wolf,2
+Brannoc,dreaded wolf,dreaded wolf,1
+Brannoc,enraged dread wolf,enraged dread wolf,1
+Brannoc,fire goblin wizard,fire goblin wizard,2
+Brannoc,fire goblin,fire goblin,14
+Brannoc,flame goblin wizard,flame goblin wizard,2
+Brannoc,flame goblin,flame goblin,10
+Brannoc,fungus man tracker,fungus man tracker,1
+Brannoc,heart harpie,heart harpie,30
+Brannoc,ice boned skeleton,ice boned skeleton,296
+Brannoc,inferno goblin shaman,inferno goblin shaman,1
+Brannoc,inferno goblin,inferno goblin,2
+Brannoc,lesser blade fiend,lesser blade fiend,3
+Brannoc,muck covered elemental,muck covered elemental,1
+Brannoc,orc apprentice,orc apprentice,26
+Brannoc,orc emissary,orc emissary,4
+Brannoc,orc legionnaire,orc legionnaire,57
+Brannoc,orc oracle,orc oracle,44
+Brannoc,orc pawn,orc pawn,4
+Brannoc,orc scoutsman,orc scoutsman,2
+Brannoc,orc slaver,orc slaver,3
+Brannoc,orc taskmaster,orc taskmaster,18
+Brannoc,orc warlord,orc warlord,7
+Brannoc,reclusive ghoul magus,reclusive ghoul magus,4
+Brannoc,rogue cleaner,rogue cleaner,1
+Brannoc,rogue clockwork,rogue clockwork,1
+Brannoc,royal guard,royal guard,3
+Brannoc,runaway clockwork,runaway clockwork,2
+Brannoc,skeleton L`rodd,skeleton l'rodd,64
+Brannoc,the Hand of Veeshan,hand of veeshan,16
+Brannoc,the froglok king,froglok king,2
+Brannoc,the froglok shin lord,froglok shin lord,6
+Brannoc,the ghoul arch magus,ghoul arch magus,114
+Brannoc,the goblin sage,goblin sage,1
+Brannoc,the thaumaturgist,thaumaturgist,23
+Brannoc,*Miragul,*miragul,1
+Brannoc,Bazzzazzt,bazzzazzt,50
+Brannoc,Bloodgurgler,bloodgurgler,1
+Brannoc,Bonefire,bonefire,5
+Brannoc,Borxx,borxx,1
+Brannoc,Bzzazzt,bzzazzt,52
+Brannoc,Bzzzt,bzzzt,52
+Brannoc,Cazic-Thule,cazic-thule,14
+Brannoc,Chokehold,chokehold,2
+Brannoc,Dread,dread,15
+Brannoc,Drelzna,drelzna,7
+Brannoc,Enynti,enynti,1
+Brannoc,Fright,fright,16
+Brannoc,Gorehorn,gorehorn,1
+Brannoc,Gorgalosk,gorgalosk,83
+Brannoc,Koajin,koajin,1
+Brannoc,Kujanko,kujanko,1
+Brannoc,Marrowbane,marrowbane,6
+Brannoc,Mooto,mooto,1
+Brannoc,Najena,najena,4
+Brannoc,Owakanji,owakanji,1
+Brannoc,Petrifin,petrifin,1
+Brannoc,Redwind,redwind,1
+Brannoc,Ssynthi,ssynthi,1
+Brannoc,Terror,terror,16
+Brannoc,Xicotl,xicotl,7
+Brannoc,phoboplasm,phoboplasm,25
+Fennick,*a Tortured Revenant,*a tortured revenant,1
+Fennick,Amygdalan knight,amygdalan knight,1
+Fennick,Arisen Thaumaturgist,arisen thaumaturgist,15
+Fennick,Asaka L`Rei,asaka l'rei,21
+Fennick,Ashenbone Broodmaster,ashenbone broodmaster,1
+Fennick,Avatar of Abhorrence,avatar of abhorrence,4
+Fennick,Avatar of Fear,avatar of fear,21
+Fennick,Baron Telyx V`Zher,baron telyx v'zher,32
+Fennick,Bazzt Zzzt,bazzt zzzt,71
+Fennick,Boondin Babbinsbort,boondin babbinsbort,1
+Fennick,Butler Syncall,butler syncall,1
+Fennick,Cazic Cenobite,cazic cenobite,5
+Fennick,Cleric of Innoruuk,cleric of innoruuk,12
+Fennick,Coercer T`vala,coercer t'vala,6
+Fennick,Coralyn Kelpmaiden,coralyn kelpmaiden,11
+Fennick,Corrupted seahorse,corrupted seahorse,4
+Fennick,Dimlore Stormhammer,dimlore stormhammer,1
+Fennick,E`lial B`rook,e'lial b'rook,3
+Fennick,Efreeti Lord Djarn,efreeti lord djarn,22
+Fennick,Emperor Crush,emperor crush,12
+Fennick,Estrella of Gloomwater,estrella of gloomwater,5
+Fennick,Eye of Veeshan,eye of veeshan,75
+Fennick,Fang Tooth,fang tooth,1
+Fennick,Footman of V`Zher,footman of v'zher,22
+Fennick,Frebin Tinderhue,frebin tinderhue,6
+Fennick,Ghoul Messenger,ghoul messenger,1
+Fennick,Gnasher Furgutt,gnasher furgutt,1
+Fennick,Grandmaster R`tal,grandmaster r'tal,5
+Fennick,Guard Erabb,guard erabb,4
+Fennick,Gynok Moltor,gynok moltor,15
+Fennick,Heart harpie,heart harpie,35
+Fennick,High Chief Ferilsars,high chief ferilsars,1
+Fennick,High Priest M`kari,high priest m'kari,2
+Fennick,High Shaman Drogik,high shaman drogik,34
+Fennick,Hoptor Thaggelum,hoptor thaggelum,5
+Fennick,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",5
+Fennick,Innoruuk`s Chosen,innoruuk's chosen,33
+Fennick,Kahaptra Z`Taj,kahaptra z'taj,11
+Fennick,Keeper of Souls,keeper of souls,14
+Fennick,King Gragnar,king gragnar,38
+Fennick,King Thex`Ka IV,king thex'ka iv,3
+Fennick,King Tranix,king tranix,11
+Fennick,Knight V`Tal,knight v'tal,45
+Fennick,Korven Nisere,korven nisere,39
+Fennick,Lady Vox,lady vox,11
+Fennick,Lasna Cheroon,lasna cheroon,6
+Fennick,Lord Darish,lord darish,28
+Fennick,Lord Elgnub,lord elgnub,2
+Fennick,Lord Nagafen,lord nagafen,11
+Fennick,Lord of Ire,lord of ire,2
+Fennick,Lord of Loathing,lord of loathing,3
+Fennick,Lorekeeper Roggik,lorekeeper roggik,2
+Fennick,Lost Crusader,lost crusader,28
+Fennick,Maestro of Rancor,maestro of rancor,5
+Fennick,Magi P`tasa,magi p'tasa,4
+Fennick,Magus Rokyl,magus rokyl,11
+Fennick,Mannan of the Sabertooth,mannan of the sabertooth,261
+Fennick,Master Brewer,master brewer,42
+Fennick,Master Yael,master yael,18
+Fennick,Master of Spite,master of spite,4
+Fennick,Meldrath The Malignant,meldrath the malignant,1
+Fennick,Minotaur Guard,minotaur guard,2
+Fennick,Minotaur Lord,minotaur lord,1
+Fennick,Mistress of Scorn,mistress of scorn,7
+Fennick,Noble Dojorn,noble dojorn,16
+Fennick,Officer Grush,officer grush,2
+Fennick,Oobnopterbevny Biddilets,oobnopterbevny biddilets,4
+Fennick,Orc Warden,orc warden,1
+Fennick,Orc centurion,orc centurion,480
+Fennick,Orc legionnaire,orc legionnaire,617
+Fennick,Orc trainee,orc trainee,169
+Fennick,Orc weaponsmith,orc weaponsmith,1
+Fennick,Overseer of Air,overseer of air,12
+Fennick,Phiz Frugrin,phiz frugrin,8
+Fennick,Priest Amiaz,priest amiaz,8
+Fennick,Princess Cherista,princess cherista,2
+Fennick,Protector of Sky,protector of sky,37
+Fennick,Raster of Guk,raster of guk,2
+Fennick,Rathyl reincarnate,rathyl reincarnate,5
+Fennick,Refugee Splitpaw,refugee splitpaw,52
+Fennick,Rikfeer the Arcane,rikfeer the arcane,12
+Fennick,Sabertooth Clan Necromancer,sabertooth clan necromancer,19
+Fennick,Sabertooth Overseer,sabertooth overseer,152
+Fennick,Sentinel Creot,sentinel creot,1
+Fennick,Shellara Ebbhunter,shellara ebbhunter,13
+Fennick,Shondo Billin,shondo billin,5
+Fennick,Sister of the Spire,sister of the spire,68
+Fennick,Slizik the Mighty,slizik the mighty,29
+Fennick,Socho Darkpaw,socho darkpaw,20
+Fennick,Soldier of V`Zher,soldier of v'zher,32
+Fennick,Splitpaw Commander,splitpaw commander,11
+Fennick,Splitpaw Explorer,splitpaw explorer,10
+Fennick,Splitpaw Sentry,splitpaw sentry,851
+Fennick,Splitpaw Sharpshooter,splitpaw sharpshooter,116
+Fennick,Stonegrinder Minion,stonegrinder minion,1
+Fennick,Stonesoul the Unmoving,stonesoul the unmoving,1
+Fennick,Tae Ew Diviner,tae ew diviner,1
+Fennick,The Blood Artist,blood artist,6
+Fennick,The Hand of Veeshan,hand of veeshan,12
+Fennick,The Prophet,prophet,24
+Fennick,The Spiroc Guardian,spiroc guardian,52
+Fennick,The Spiroc Lord,spiroc lord,52
+Fennick,The Tenderizer,tenderizer,24
+Fennick,The Widowmistress,widowmistress,2
+Fennick,Tranixx Darkpaw,tranixx darkpaw,941
+Fennick,Unbound Flame,unbound flame,26
+Fennick,Warlord Drrig,warlord drrig,1
+Fennick,Warlord Skarlon,warlord skarlon,11
+Fennick,Winex Kloktik,winex kloktik,3
+Fennick,Yymp the infernal,yymp the infernal,1
+Fennick,Zombie trooper,zombie trooper,3
+Fennick,a Deathfist legionnaire,deathfist legionnaire,6
+Fennick,a Deathfist pawn,deathfist pawn,8
+Fennick,a Disciple of Innoruuk,disciple of innoruuk,2
+Fennick,a Teir`Dal priest,teir'dal priest,10
+Fennick,a Teir`Dal priestess,teir'dal priestess,16
+Fennick,a Teir`Dal ranger,teir'dal ranger,117
+Fennick,a Teir`Dal rogue,teir'dal rogue,110
+Fennick,a Teir`Dal shadowknight,teir'dal shadowknight,112
+Fennick,a barbed bone skeleton,barbed bone skeleton,5
+Fennick,a basalt gargoyle,basalt gargoyle,33
+Fennick,a basilisk,basilisk,1
+Fennick,a bat,bat,1
+Fennick,a black bat,black bat,5
+Fennick,a black bear,black bear,1
+Fennick,a black wolf,black wolf,2
+Fennick,a blade storm,blade storm,32
+Fennick,a bloodthirsty ghoul,bloodthirsty ghoul,8
+Fennick,a boisterous gnoll,boisterous gnoll,127
+Fennick,a bok ghoul knight,bok ghoul knight,6
+Fennick,a brown bear,brown bear,6
+Fennick,a burly gnoll,burly gnoll,860
+Fennick,a burnt zombie,burnt zombie,7
+Fennick,a carrion ghoul,carrion ghoul,9
+Fennick,a cauldron hammerhead,cauldron hammerhead,6
+Fennick,a cauldron shark,cauldron shark,11
+Fennick,a clay gargoyle,clay gargoyle,3
+Fennick,a cloaked dhampyre,cloaked dhampyre,14
+Fennick,a cobalt sailfin,cobalt sailfin,1
+Fennick,a coyote,coyote,41
+Fennick,a cracked skeleton,cracked skeleton,2
+Fennick,a crypt mummy,crypt mummy,927
+Fennick,a crystaline cloud,crystaline cloud,33
+Fennick,a dar ghoul knight,dar ghoul knight,26
+Fennick,a dark librarian,dark librarian,1
+Fennick,a dark offerer,dark offerer,5
+Fennick,a dark ritualist,dark ritualist,1
+Fennick,a dark sacrificer,dark sacrificer,2
+Fennick,a dark terror,dark terror,2
+Fennick,a darkwater piranha,darkwater piranha,9
+Fennick,a death beetle,death beetle,1
+Fennick,a deathly harbinger,deathly harbinger,6
+Fennick,a deathly herald,deathly herald,9
+Fennick,a deathly usher,deathly usher,19
+Fennick,a decaying dwarf skeleton,decaying dwarf skeleton,1
+Fennick,a decaying gnome skeleton,decaying gnome skeleton,1
+Fennick,a decaying skeleton,decaying skeleton,214
+Fennick,a deepwater goblin,deepwater goblin,18
+Fennick,a desert madman,desert madman,3
+Fennick,a desert spiderling,desert spiderling,46
+Fennick,a desert tarantula,desert tarantula,1187
+Fennick,a diseased kobold,diseased kobold,1
+Fennick,a dracoliche,dracoliche,3
+Fennick,a dread bone,dread bone,19
+Fennick,a dread corpse,dread corpse,21
+Fennick,a dread skeleton,dread skeleton,24
+Fennick,a dry bone skeleton,dry bone skeleton,4
+Fennick,a dune spiderling,dune spiderling,844
+Fennick,a dune tarantula,dune tarantula,1
+Fennick,a dusty werebat,dusty werebat,1
+Fennick,a dwarven slave,dwarven slave,1
+Fennick,a faerie noble,faerie noble,1
+Fennick,a fallen noble,fallen noble,18
+Fennick,a ferocious hammerhead,ferocious hammerhead,11
+Fennick,a festering hag,festering hag,7
+Fennick,a fetid fiend,fetid fiend,3
+Fennick,a fierce impaler,fierce impaler,16
+Fennick,a fierce kobold,fierce kobold,37
+Fennick,a filthy rat,filthy rat,3
+Fennick,a fire beetle,fire beetle,73
+Fennick,a fire drake,fire drake,1
+Fennick,a fire elemental,fire elemental,9
+Fennick,a fire giant warrior,fire giant warrior,173
+Fennick,a fire giant wizard,fire giant wizard,23
+Fennick,a flighty fiend,flighty fiend,30
+Fennick,a flouting gargoyle,flouting gargoyle,10
+Fennick,a forsaken revenant,forsaken revenant,27
+Fennick,a fragile pet,fragile pet,33
+Fennick,a frenzied cauldron shark,frenzied cauldron shark,7
+Fennick,a frenzied ghoul,frenzied ghoul,8
+Fennick,a frenzied rat,frenzied rat,2
+Fennick,a frightfinger,frightfinger,1
+Fennick,a froglok bok knight,froglok bok knight,21
+Fennick,a froglok crusader,froglok crusader,2
+Fennick,a froglok dar knight,froglok dar knight,9
+Fennick,a froglok gaz knight,froglok gaz knight,1
+Fennick,a froglok gaz squire,froglok gaz squire,2
+Fennick,a froglok gaz warrior,froglok gaz warrior,1
+Fennick,a froglok ghoul,froglok ghoul,5
+Fennick,a froglok herbalist,froglok herbalist,1
+Fennick,a froglok kor shaman,froglok kor shaman,15
+Fennick,a froglok noble,froglok noble,4
+Fennick,a froglok nok shaman,froglok nok shaman,2
+Fennick,a froglok sentinel,froglok sentinel,1
+Fennick,a froglok sentry,froglok sentry,1
+Fennick,a froglok shin knight,froglok shin knight,5
+Fennick,a froglok shin warrior,froglok shin warrior,9
+Fennick,a froglok tactician,froglok tactician,11
+Fennick,a froglok tad,froglok tad,37
+Fennick,a froglok tal shaman,froglok tal shaman,1
+Fennick,a froglok ton knight,froglok ton knight,14
+Fennick,a froglok ton warrior,froglok ton warrior,7
+Fennick,a froglok urd shaman,froglok urd shaman,8
+Fennick,a froglok vis knight,froglok vis knight,2
+Fennick,a froglok vis shaman,froglok vis shaman,1
+Fennick,a froglok wan knight,froglok wan knight,15
+Fennick,a froglok yun priest,froglok yun priest,2
+Fennick,a froglok yun shaman,froglok yun shaman,4
+Fennick,a froglok zol knight,froglok zol knight,10
+Fennick,a fungus ancient,fungus ancient,2
+Fennick,a fungus drone,fungus drone,2
+Fennick,a ghoul assassin,ghoul assassin,12
+Fennick,a ghoul cavalier,ghoul cavalier,19
+Fennick,a ghoul executioner,ghoul executioner,5
+Fennick,a ghoul ritualist,ghoul ritualist,1
+Fennick,a ghoul sage,ghoul sage,9
+Fennick,a ghoul savant,ghoul savant,2
+Fennick,a ghoul scribe,ghoul scribe,6
+Fennick,a ghoul supplier,ghoul supplier,12
+Fennick,a ghoul,ghoul,25
+Fennick,a giant bat,giant bat,2
+Fennick,a giant black widow,giant black widow,4
+Fennick,a giant dire wolf,giant dire wolf,1
+Fennick,a giant plague rat,giant plague rat,52
+Fennick,a giant polar bear,giant polar bear,9
+Fennick,a giant rat,giant rat,6
+Fennick,a giant rattlesnake,giant rattlesnake,1
+Fennick,a giant snake,giant snake,9
+Fennick,a giant spider,giant spider,8
+Fennick,a giant widow,giant widow,1
+Fennick,a gila monster hatchling,gila monster hatchling,34
+Fennick,a glare lord,glare lord,1
+Fennick,a gloomstalker mermaid,gloomstalker mermaid,32
+Fennick,a gloomwater mermaid,gloomwater mermaid,37
+Fennick,a glyphed aegis,glyphed aegis,1
+Fennick,a glyphed ghoul,glyphed ghoul,2
+Fennick,a glyphed warder,glyphed warder,1
+Fennick,a gnoll bouncer pet,gnoll bouncer pet,29
+Fennick,a gnoll bouncer,gnoll bouncer,399
+Fennick,a gnoll brawler,gnoll brawler,1
+Fennick,a gnoll brewer,gnoll brewer,39
+Fennick,a gnoll commander,gnoll commander,14
+Fennick,a gnoll elite,gnoll elite,695
+Fennick,a gnoll guardsman,gnoll guardsman,61
+Fennick,a gnoll necromancer pet,gnoll necromancer pet,18
+Fennick,a gnoll necromancer,gnoll necromancer,28
+Fennick,a gnoll pup,gnoll pup,5
+Fennick,a gnoll scout,gnoll scout,643
+Fennick,a gnoll shaman,gnoll shaman,338
+Fennick,a gnoll,gnoll,1770
+Fennick,a goblin alchemist,goblin alchemist,3
+Fennick,a goblin archaeologist,goblin archaeologist,1
+Fennick,a goblin evoker,goblin evoker,21
+Fennick,a goblin magician,goblin magician,1
+Fennick,a goblin mendicant,goblin mendicant,3
+Fennick,a goblin patriarch,goblin patriarch,11
+Fennick,a goblin prelate,goblin prelate,11
+Fennick,a goblin priest,goblin priest,24
+Fennick,a goblin scryer,goblin scryer,3
+Fennick,a goblin wizard,goblin wizard,7
+Fennick,a goblin worker,goblin worker,1
+Fennick,a goblin,goblin,1
+Fennick,a golden haired mermaid,golden haired mermaid,1
+Fennick,a gopher snake,gopher snake,2
+Fennick,a gorgalask,gorgalask,12
+Fennick,a gorgon,gorgon,3
+Fennick,a granite gargoyle,granite gargoyle,1
+Fennick,a gray wolf,gray wolf,4
+Fennick,a greater dark bone,greater dark bone,6
+Fennick,a greater dread bone,greater dread bone,6
+Fennick,a greater ice bones,greater ice bones,15
+Fennick,a greater kobold shaman,greater kobold shaman,3
+Fennick,a greater kobold,greater kobold,11
+Fennick,a greater minotaur,greater minotaur,28
+Fennick,a greater mummy,greater mummy,4
+Fennick,a greater shaman,greater shaman,20
+Fennick,a greater skeleton,greater skeleton,98
+Fennick,a greater sphinx,greater sphinx,26
+Fennick,a grizzly bear,grizzly bear,3
+Fennick,a guano harvester,guano harvester,3
+Fennick,a guard officer,guard officer,2
+Fennick,a gust of wind,gust of wind,34
+Fennick,a hardened skeleton,hardened skeleton,34
+Fennick,a hatchling,hatchling,1
+Fennick,a haunted chest,haunted chest,31
+Fennick,a hemo enologist,hemo enologist,2
+Fennick,a howler,howler,88
+Fennick,a huge kobold,huge kobold,31
+Fennick,a huge water elemental,huge water elemental,1
+Fennick,a hulking gorilla,hulking gorilla,2
+Fennick,a jackal,jackal,300
+Fennick,a jeering gargoyle,jeering gargoyle,5
+Fennick,a jungle spider,jungle spider,3
+Fennick,a jungle spiderling,jungle spiderling,2
+Fennick,a kerran `amir,kerran 'amir,76
+Fennick,a kerran mujahed,kerran mujahed,31
+Fennick,a kerran pasdar,kerran pasdar,55
+Fennick,a kerran puma,kerran puma,2
+Fennick,a kiraikuei,kiraikuei,2
+Fennick,a klicnik drone,klicnik drone,3
+Fennick,a klicnik worker,klicnik worker,1
+Fennick,a kobold archer,kobold archer,17
+Fennick,a kobold enforcer,kobold enforcer,2
+Fennick,a kobold fisherman,kobold fisherman,2
+Fennick,a kobold guard,kobold guard,23
+Fennick,a kobold noble,kobold noble,4
+Fennick,a kobold protector,kobold protector,8
+Fennick,a kobold runt,kobold runt,11
+Fennick,a kobold scout,kobold scout,4
+Fennick,a kobold sentinel,kobold sentinel,4
+Fennick,a kobold sentry,kobold sentry,13
+Fennick,a kobold shaman,kobold shaman,5
+Fennick,a kobold watcher,kobold watcher,121
+Fennick,a kobold,kobold,63
+Fennick,a kor ghoul wizard,kor ghoul wizard,2
+Fennick,a lancer swordfish,lancer swordfish,30
+Fennick,a large  kobold,large  kobold,30
+Fennick,a large field rat,large field rat,6
+Fennick,a large king snake,large king snake,1
+Fennick,a large kobold,large kobold,1
+Fennick,a large plague rat,large plague rat,4
+Fennick,a large rat,large rat,30
+Fennick,a large rattlesnake,large rattlesnake,887
+Fennick,a large skeleton,large skeleton,13
+Fennick,a large spider,large spider,1
+Fennick,a large wood spider,large wood spider,4
+Fennick,a lava beetle,lava beetle,6
+Fennick,a lava crawler,lava crawler,1
+Fennick,a lava duct crawler,lava duct crawler,8
+Fennick,a lava guardian,lava guardian,38
+Fennick,a leering gargoyle,leering gargoyle,5
+Fennick,a lesser mummy,lesser mummy,33
+Fennick,a lesser shaman,lesser shaman,70
+Fennick,a lizard fanatic,lizard fanatic,3
+Fennick,a lizard justicar,lizard justicar,1
+Fennick,a lizard protector,lizard protector,4
+Fennick,a lizard sentinel,lizard sentinel,1
+Fennick,a lizardman watcher,lizardman watcher,1
+Fennick,a loathling lich,loathling lich,21
+Fennick,a lurking mummy,lurking mummy,4
+Fennick,a madman,madman,525
+Fennick,a magician,magician,20
+Fennick,a mangy rat,mangy rat,1
+Fennick,a marsh bear cub,marsh bear cub,1
+Fennick,a marsh bear,marsh bear,3
+Fennick,a mimic,mimic,3
+Fennick,a minotaur elder,minotaur elder,4
+Fennick,a minotaur patriarch,minotaur patriarch,2
+Fennick,a minotaur slaver,minotaur slaver,17
+Fennick,a mist elemental,mist elemental,6
+Fennick,a mortuary fungus,mortuary fungus,4
+Fennick,a moss snake,moss snake,20
+Fennick,a necro acolyte,necro acolyte,20
+Fennick,a necro apprentice,necro apprentice,12
+Fennick,a necro initiate,necro initiate,7
+Fennick,a necro theurgist,necro theurgist,12
+Fennick,a necromancer,necromancer,18
+Fennick,a nightmare,nightmare,1
+Fennick,a nok ghoul wizard,nok ghoul wizard,1
+Fennick,a noxious spider,noxious spider,3
+Fennick,a pack elder,pack elder,52
+Fennick,a pack leader,pack leader,50
+Fennick,a pack rat,pack rat,24
+Fennick,a patrolling gnoll,patrolling gnoll,28
+Fennick,a phantasm,phantasm,3
+Fennick,a piercer swordfish,piercer swordfish,5
+Fennick,a piranha,piranha,2
+Fennick,a plague ratling,plague ratling,37
+Fennick,a plains cat,plains cat,1
+Fennick,a pledge familiar,pledge familiar,8
+Fennick,a priest of Nagafen,priest of nagafen,10
+Fennick,a puma,puma,812
+Fennick,a putrid skeleton,putrid skeleton,19
+Fennick,a rabid grizzly,rabid grizzly,1
+Fennick,a rabid kobold,rabid kobold,62
+Fennick,a rambunctious pet,rambunctious pet,51
+Fennick,a ratman warrior,ratman warrior,128
+Fennick,a rattlesnake,rattlesnake,91
+Fennick,a reanimated hand,reanimated hand,4
+Fennick,a rebel clockwork,rebel clockwork,1
+Fennick,a restless skeleton,restless skeleton,29
+Fennick,a revultant rat,revultant rat,36
+Fennick,a river rat,river rat,2
+Fennick,a rock dervish,rock dervish,2
+Fennick,a rock golem,rock golem,68
+Fennick,a samhain,samhain,3
+Fennick,a sand giant,sand giant,8
+Fennick,a sand scarab hatchling,sand scarab hatchling,636
+Fennick,a sand scarab,sand scarab,1705
+Fennick,a scareling,scareling,1
+Fennick,a scorched zombie,scorched zombie,2
+Fennick,a scorn banshee,scorn banshee,8
+Fennick,a scrawny gnoll guard,scrawny gnoll guard,2
+Fennick,a scruffy gnoll,scruffy gnoll,10
+Fennick,a seahorse matriarch,seahorse matriarch,4
+Fennick,a seahorse patriarch,seahorse patriarch,11
+Fennick,a shadow wolf,shadow wolf,6
+Fennick,a shadowknight,shadowknight,61
+Fennick,a shadowy sage,shadowy sage,1
+Fennick,a shadowy scribe,shadowy scribe,4
+Fennick,a shadowy scrivener,shadowy scrivener,1
+Fennick,a shimmering sailfin,shimmering sailfin,11
+Fennick,a shin ghoul knight,shin ghoul knight,24
+Fennick,a shiverback,shiverback,2
+Fennick,a shriveled mummy,shriveled mummy,1756
+Fennick,a silvered guard,silvered guard,2
+Fennick,a skeletal excavator,skeletal excavator,4
+Fennick,a skeletal monk,skeletal monk,8
+Fennick,a skeleton,skeleton,568
+Fennick,a skunk,skunk,2
+Fennick,a sonic bat,sonic bat,17
+Fennick,a soothebrine seahorse,soothebrine seahorse,14
+Fennick,a soul carrier,soul carrier,5
+Fennick,a soul harvester,soul harvester,2
+Fennick,a soul inveigling,soul inveigling,3
+Fennick,a soul seductress,soul seductress,5
+Fennick,a soul tamer,soul tamer,2
+Fennick,a soul temptress,soul temptress,4
+Fennick,a spectre,spectre,169
+Fennick,a spiderling,spiderling,6
+Fennick,a spinereef seahorse,spinereef seahorse,19
+Fennick,a spiroc arbiter,spiroc arbiter,14
+Fennick,a spiroc banisher,spiroc banisher,25
+Fennick,a spiroc caller,spiroc caller,8
+Fennick,a spiroc expulser,spiroc expulser,14
+Fennick,a spiroc revolter,spiroc revolter,15
+Fennick,a spiroc vanquisher,spiroc vanquisher,37
+Fennick,a spiroc walker,spiroc walker,18
+Fennick,a spite golem,spite golem,17
+Fennick,a sprited harpie,sprited harpie,6
+Fennick,a squallsurge seahorse,squallsurge seahorse,19
+Fennick,a stiletto fang piranha,stiletto fang piranha,3
+Fennick,a stiletto tooth piranha,stiletto tooth piranha,3
+Fennick,a stingtooth piranha,stingtooth piranha,73
+Fennick,a stone spider,stone spider,1
+Fennick,a sturdy skeleton,sturdy skeleton,2
+Fennick,a swamp alligator,swamp alligator,1
+Fennick,a swirlspine seahorse,swirlspine seahorse,4
+Fennick,a tal ghoul wizard,tal ghoul wizard,8
+Fennick,a tentacle terror,tentacle terror,5
+Fennick,a tentacle tormentor,tentacle tormentor,2
+Fennick,a thought bleeder,thought bleeder,6
+Fennick,a thought corruptor,thought corruptor,2
+Fennick,a thought spoiler,thought spoiler,3
+Fennick,a thunder spirit princess,thunder spirit princess,1
+Fennick,a trained rat,trained rat,9
+Fennick,a turmoil toad,turmoil toad,2
+Fennick,a vampire bat,vampire bat,2
+Fennick,a vis ghoul knight,vis ghoul knight,10
+Fennick,a wan ghoul knight,wan ghoul knight,57
+Fennick,a watchful guard,watchful guard,42
+Fennick,a werebat,werebat,2
+Fennick,a werewolf,werewolf,3
+Fennick,a whiskered bat,whiskered bat,1
+Fennick,a wild tiger,wild tiger,6
+Fennick,a will pillager,will pillager,9
+Fennick,a will ravisher,will ravisher,1
+Fennick,a will sapper,will sapper,8
+Fennick,a willowisp,willowisp,14
+Fennick,a windrider drake,windrider drake,3
+Fennick,a woodland lion,woodland lion,2
+Fennick,a woodland lioness,woodland lioness,2
+Fennick,a worry wraith,worry wraith,2
+Fennick,a young gila monster,young gila monster,562
+Fennick,a young ice goblin,young ice goblin,10
+Fennick,a young kodiak,young kodiak,1
+Fennick,a young puma,young puma,86
+Fennick,a yun ghoul wizard,yun ghoul wizard,4
+Fennick,a zol ghoul knight,zol ghoul knight,23
+Fennick,a zombie,zombie,669
+Fennick,abandoned heretic pet,abandoned heretic pet,2
+Fennick,an Evangelist of Hate,evangelist of hate,5
+Fennick,an abhorrent,abhorrent,9
+Fennick,an acolyte of Elgnub,acolyte of elgnub,4
+Fennick,an armadillo,armadillo,232
+Fennick,an ashenbone drake,ashenbone drake,11
+Fennick,an avenging gazer,avenging gazer,36
+Fennick,an azarack,azarack,331
+Fennick,an earth elemental,earth elemental,25
+Fennick,an elemental capturer,elemental capturer,21
+Fennick,an elemental channeler,elemental channeler,35
+Fennick,an elemental crusader,elemental crusader,63
+Fennick,an elemental deceiver,elemental deceiver,8
+Fennick,an elemental harvester,elemental harvester,11
+Fennick,an elemental visier,elemental visier,17
+Fennick,an elemental warrior,elemental warrior,44
+Fennick,an elemental wizard,elemental wizard,11
+Fennick,an elf skeleton,elf skeleton,16
+Fennick,an elite dragoon,elite dragoon,5
+Fennick,an elite gnoll fighter,elite gnoll fighter,152
+Fennick,an elite gnoll guard,elite gnoll guard,746
+Fennick,an elite gnoll shaman,elite gnoll shaman,76
+Fennick,an elite goblin guard,elite goblin guard,37
+Fennick,an elite honor guard,elite honor guard,1
+Fennick,an elite kobold,elite kobold,10
+Fennick,an elven slave,elven slave,160
+Fennick,an essence carrier,essence carrier,26
+Fennick,an essence harvester,essence harvester,1
+Fennick,an essence tamer,essence tamer,27
+Fennick,an evil eye,evil eye,5
+Fennick,an evil little imp,evil little imp,1
+Fennick,an ice giant diplomat,ice giant diplomat,11
+Fennick,an ice giant magus,ice giant magus,22
+Fennick,an ice giant priest,ice giant priest,26
+Fennick,an ice giant,ice giant,98
+Fennick,an ice goblin veteran,ice goblin veteran,163
+Fennick,an ice goblin,ice goblin,59
+Fennick,an icy goblin,icy goblin,1
+Fennick,an icy terror,icy terror,46
+Fennick,an imp protector,imp protector,157
+Fennick,an impaler swordfish,impaler swordfish,4
+Fennick,an initiate familiar,initiate familiar,8
+Fennick,an ire ghast,ire ghast,35
+Fennick,an ogre guard,ogre guard,43
+Fennick,an ogre shaman,ogre shaman,9
+Fennick,an ogre shamaness,ogre shamaness,2
+Fennick,an orc apprentice,orc apprentice,6
+Fennick,an orc raider,orc raider,272
+Fennick,an orc shaman,orc shaman,1
+Fennick,an orc thaumaturgist,orc thaumaturgist,416
+Fennick,an undead knight,undead knight,1
+Fennick,an undead rat,undead rat,1
+Fennick,an undine spirit,undine spirit,42
+Fennick,an urd ghoul wizard,urd ghoul wizard,15
+Fennick,bejeweled elemental,bejeweled elemental,2
+Fennick,cinder goblin shaman,cinder goblin shaman,1
+Fennick,cinder goblin,cinder goblin,3
+Fennick,dark-boned skeleton,dark-boned skeleton,2
+Fennick,decaying commander,decaying commander,3
+Fennick,decaying officer,decaying officer,1
+Fennick,decaying warrior,decaying warrior,3
+Fennick,dread wolf,dread wolf,1
+Fennick,dry bones skeleton,dry bones skeleton,2
+Fennick,giant wooly spider,giant wooly spider,13
+Fennick,ice boned skeleton,ice boned skeleton,21
+Fennick,kerran tiger spahi,kerran tiger spahi,95
+Fennick,orc appentice,orc appentice,20
+Fennick,orc emissary,orc emissary,35
+Fennick,orc oracle,orc oracle,41
+Fennick,orc pawn,orc pawn,43
+Fennick,orc scoutsman,orc scoutsman,16
+Fennick,orc slaver,orc slaver,435
+Fennick,orc taskmaster,orc taskmaster,363
+Fennick,orc trainer,orc trainer,58
+Fennick,orc warlord,orc warlord,31
+Fennick,revenging knight,revenging knight,3
+Fennick,rotting knight,rotting knight,3
+Fennick,royal guard,royal guard,223
+Fennick,skeleton L`rodd,skeleton l'rodd,24
+Fennick,skeleton advisor,skeleton advisor,1
+Fennick,skeleton trooper,skeleton trooper,3
+Fennick,tainted seahorse,tainted seahorse,4
+Fennick,the froglok king,froglok king,11
+Fennick,the froglok shin lord,froglok shin lord,9
+Fennick,the froglok warden,froglok warden,2
+Fennick,the ghoul arch magus,ghoul arch magus,8
+Fennick,the gnoll high shaman,gnoll high shaman,16
+Fennick,the goblin sage,goblin sage,12
+Fennick,the guard captain,guard captain,2
+Fennick,the thaumaturgist,thaumaturgist,4
+Fennick,tormented corporal,tormented corporal,1
+Fennick,tortured healer,tortured healer,1
+Fennick,vengeful composer,vengeful composer,1
+Fennick,wandering warrior,wandering warrior,1
+Fennick,wharf rat,wharf rat,3
+Fennick,young goblin,young goblin,4
+Fennick,zombie infantry,zombie infantry,4
+Fennick,Arthikus,arthikus,5
+Fennick,Bazzzazzt,bazzzazzt,82
+Fennick,Bizazzzt,bizazzzt,4
+Fennick,Bloodgurgler,bloodgurgler,172
+Fennick,BoneCracker,bonecracker,2
+Fennick,Bonefire,bonefire,41
+Fennick,Bzzazzt,bzzazzt,76
+Fennick,Bzzzt,bzzzt,70
+Fennick,Cauldronboil,cauldronboil,1
+Fennick,Cauldronbubble,cauldronbubble,1
+Fennick,Cazic-Thule,cazic-thule,3
+Fennick,Chokehold,chokehold,16
+Fennick,Dread,dread,3
+Fennick,Drelzna,drelzna,7
+Fennick,Ekeros,ekeros,5
+Fennick,Fright,fright,3
+Fennick,Gibartik,gibartik,1
+Fennick,Gorgalosk,gorgalosk,37
+Fennick,Hadden,hadden,1
+Fennick,Marrowbane,marrowbane,186
+Fennick,Moosh,moosh,2
+Fennick,Najena,najena,5
+Fennick,Pyzjn,pyzjn,2
+Fennick,Rahotep,rahotep,124
+Fennick,Rathyl,rathyl,5
+Fennick,Rocksoul,rocksoul,3
+Fennick,Scruffy,scruffy,1
+Fennick,Terror,terror,3
+Fennick,Trazdon,trazdon,1
+Fennick,Undertow,undertow,4
+Fennick,Xicotl,xicotl,8
+Fennick,phoboplasm,phoboplasm,1
+Rowan,*Duggin Scumber,*duggin scumber,133
+Rowan,*Guard Willia,*guard willia,2
+Rowan,*Inte Akera,*inte akera,1
+Rowan,*Krazen Loosh,*krazen loosh,1
+Rowan,Aderius Rhenar,aderius rhenar,1
+Rowan,Amygdalan knight,amygdalan knight,4
+Rowan,Amygdalan warrior,amygdalan warrior,4
+Rowan,Arisen Thaumaturgist,arisen thaumaturgist,4
+Rowan,Atdehim Sqonci,atdehim sqonci,10
+Rowan,Bazzt Zzzt,bazzt zzzt,48
+Rowan,Brother Jentry,brother jentry,16
+Rowan,Butler Syncall,butler syncall,1
+Rowan,CWG Model CA,cwg model ca,1
+Rowan,Chief Goonda,chief goonda,1
+Rowan,Cleaner X,cleaner x,3
+Rowan,Cleric of Innoruuk,cleric of innoruuk,3
+Rowan,Clockwork IVB,clockwork ivb,1
+Rowan,Clockwork MM,clockwork mm,226
+Rowan,Clockwork VIIX,clockwork viix,1
+Rowan,Clockwork XE,clockwork xe,13
+Rowan,Clockwork XIB,clockwork xib,13
+Rowan,Clockwork XIE,clockwork xie,10
+Rowan,Clockwork XIIB,clockwork xiib,14
+Rowan,Clockwork XIIC,clockwork xiic,12
+Rowan,Clockwork XIIE,clockwork xiie,5
+Rowan,Clockwork XIIIB,clockwork xiiib,10
+Rowan,Clockwork XIVB,clockwork xivb,10
+Rowan,Clockwork XIXA,clockwork xixa,9
+Rowan,Clockwork XVD,clockwork xvd,13
+Rowan,Clockwork XVE,clockwork xve,13
+Rowan,Clockwork XVIIA,clockwork xviia,12
+Rowan,Clockwork XVIIC,clockwork xviic,11
+Rowan,Clockwork XXA,clockwork xxa,13
+Rowan,Clockwork XXB,clockwork xxb,10
+Rowan,Clockwork XXD,clockwork xxd,13
+Rowan,Clockwork XXIB,clockwork xxib,10
+Rowan,Clockwork XXID,clockwork xxid,8
+Rowan,Clockwork XXIXB,clockwork xxixb,1
+Rowan,Clockwork XXVIIB,clockwork xxviib,12
+Rowan,Clockwork XXVIIC,clockwork xxviic,14
+Rowan,Clockwork XXVIIIB,clockwork xxviiib,12
+Rowan,Clockwork XXXD,clockwork xxxd,1
+Rowan,Coralyn Kelpmaiden,coralyn kelpmaiden,1
+Rowan,Derena Leflor,derena leflor,1
+Rowan,Donlix Bonkle,donlix bonkle,1
+Rowan,Dragoon Szorn,dragoon szorn,1
+Rowan,Duster V,duster v,1
+Rowan,Dzan Amo,dzan amo,10
+Rowan,Elia Athrex,elia athrex,4
+Rowan,Ernax the Scholar,ernax the scholar,1
+Rowan,Estrella of Gloomwater,estrella of gloomwater,1
+Rowan,Eye of Veeshan,eye of veeshan,57
+Rowan,Fire goblin bartender,fire goblin bartender,2
+Rowan,Foodmaster Rargnar,foodmaster rargnar,3
+Rowan,Footman of V`Zher,footman of v'zher,1
+Rowan,Garton Viswin,garton viswin,1
+Rowan,Goblin merchant,goblin merchant,2
+Rowan,Grandmaster R`tal,grandmaster r'tal,3
+Rowan,Grodl Ripclaw,grodl ripclaw,1
+Rowan,Guard Abbilash,guard abbilash,1
+Rowan,Guard Abrebla,guard abrebla,2
+Rowan,Guard Ackin,guard ackin,2
+Rowan,Guard Allmayn,guard allmayn,1
+Rowan,Guard Buldoral,guard buldoral,2
+Rowan,Guard Captain Latorl,guard captain latorl,2
+Rowan,Guard Drazden,guard drazden,15
+Rowan,Guard Exclorpt,guard exclorpt,2
+Rowan,Guard Ezrothe,guard ezrothe,2
+Rowan,Guard Fikus,guard fikus,2
+Rowan,Guard Fralldo,guard fralldo,2
+Rowan,Guard Greedin,guard greedin,3
+Rowan,Guard Heridion,guard heridion,1
+Rowan,Guard Hetorzuz,guard hetorzuz,2
+Rowan,Guard Hiron,guard hiron,1
+Rowan,Guard Hutian,guard hutian,1
+Rowan,Guard Ishvlor,guard ishvlor,2
+Rowan,Guard Jassong,guard jassong,1
+Rowan,Guard Jup,guard jup,1
+Rowan,Guard K`roon,guard k'roon,2
+Rowan,Guard Kellolonren,guard kellolonren,1
+Rowan,Guard Kiston,guard kiston,1
+Rowan,Guard Korlack,guard korlack,1
+Rowan,Guard Lecknar,guard lecknar,1
+Rowan,Guard Legver,guard legver,1
+Rowan,Guard Lehlufa,guard lehlufa,2
+Rowan,Guard Lelton,guard lelton,1
+Rowan,Guard Lesunra,guard lesunra,2
+Rowan,Guard Lidozarnn,guard lidozarnn,2
+Rowan,Guard Lomanres,guard lomanres,2
+Rowan,Guard Lovayn,guard lovayn,1
+Rowan,Guard Meadom,guard meadom,1
+Rowan,Guard Mertanor,guard mertanor,2
+Rowan,Guard Mystan,guard mystan,1
+Rowan,Guard Nextloxtl,guard nextloxtl,1
+Rowan,Guard Notzxatl,guard notzxatl,2
+Rowan,Guard Ogo,guard ogo,3
+Rowan,Guard Pendleir,guard pendleir,1
+Rowan,Guard Perelin,guard perelin,2
+Rowan,Guard Polzdurn,guard polzdurn,2
+Rowan,Guard Pomnares,guard pomnares,2
+Rowan,Guard Potren,guard potren,2
+Rowan,Guard Rireboln,guard rireboln,1
+Rowan,Guard Settine,guard settine,1
+Rowan,Guard Sheltuin,guard sheltuin,2
+Rowan,Guard Trerun,guard trerun,1
+Rowan,Guard Tynaryn,guard tynaryn,1
+Rowan,Guard Wisnyw,guard wisnyw,1
+Rowan,Guard Yerlash,guard yerlash,3
+Rowan,Guide I,guide i,12
+Rowan,Guide II,guide ii,13
+Rowan,Guide III,guide iii,12
+Rowan,Guide V,guide v,12
+Rowan,Guide VI,guide vi,10
+Rowan,Gynok Moltor,gynok moltor,1
+Rowan,High Shaman Drogik,high shaman drogik,4
+Rowan,Hoptor Thaggelum,hoptor thaggelum,1
+Rowan,Huntmaster Furgrl,huntmaster furgrl,1
+Rowan,Inferno goblin wizard,inferno goblin wizard,4
+Rowan,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",20
+Rowan,Innoruuk`s Chosen,innoruuk's chosen,72
+Rowan,Jailer Mkrarrg,jailer mkrarrg,2
+Rowan,Jibble Blexnik,jibble blexnik,1
+Rowan,Kahaptra Z`Taj,kahaptra z'taj,2
+Rowan,Keeper of Souls,keeper of souls,10
+Rowan,Keeshla Levlora,keeshla levlora,1
+Rowan,Khrix Fritchoff,khrix fritchoff,2
+Rowan,King Gragnar,king gragnar,4
+Rowan,King Tranix,king tranix,2
+Rowan,Korven Nisere,korven nisere,9
+Rowan,Kozyn Gigglephizz,kozyn gigglephizz,6
+Rowan,Krode the Diviner,krode the diviner,1
+Rowan,Lady Vox,lady vox,12
+Rowan,Lasna Cheroon,lasna cheroon,3
+Rowan,Librarian Kesler,librarian kesler,1
+Rowan,Linara Parlone,linara parlone,53
+Rowan,Lord Nagafen,lord nagafen,10
+Rowan,Lord Shin Ree,lord shin ree,2
+Rowan,Lord of Ire,lord of ire,2
+Rowan,Lorekeeper Roggik,lorekeeper roggik,3
+Rowan,Lynada the exiled,lynada the exiled,1
+Rowan,Maestro of Rancor,maestro of rancor,20
+Rowan,Magus Rokyl,magus rokyl,9
+Rowan,Maid Issis,maid issis,1
+Rowan,Master Yael,master yael,10
+Rowan,Medoris Flalzm,medoris flalzm,1
+Rowan,Meldrath The Malignant,meldrath the malignant,4
+Rowan,Minotaur Guard,minotaur guard,15
+Rowan,Minotaur Hero,minotaur hero,2
+Rowan,Minotaur Lord,minotaur lord,7
+Rowan,Minotaur Sentry,minotaur sentry,3
+Rowan,Mynthi Davissi,mynthi davissi,1
+Rowan,Ninna Flalzm,ninna flalzm,1
+Rowan,Noble Dojorn,noble dojorn,29
+Rowan,Officer Grush,officer grush,1
+Rowan,Overlord Virate Manaar,overlord virate manaar,1
+Rowan,Overseer of Air,overseer of air,30
+Rowan,Packmaster Dledsh,packmaster dledsh,1
+Rowan,Phiz Frugrin,phiz frugrin,1
+Rowan,Priest Amiaz,priest amiaz,4
+Rowan,Priestess Llandra,priestess llandra,1
+Rowan,Prince Bragnar,prince bragnar,2
+Rowan,Princess Cherista,princess cherista,11
+Rowan,Protector of Sky,protector of sky,12
+Rowan,Rikfeer the Arcane,rikfeer the arcane,1
+Rowan,Royal Guard Sheltuin,royal guard sheltuin,1
+Rowan,Sanfyrd Featherhead,sanfyrd featherhead,1
+Rowan,Scrubber IV,scrubber iv,1
+Rowan,Shellara Ebbhunter,shellara ebbhunter,2
+Rowan,Silox Azrix,silox azrix,1
+Rowan,Sir Lucan D`Lere,sir lucan d'lere,4
+Rowan,Sister of the Spire,sister of the spire,58
+Rowan,Slizik the Mighty,slizik the mighty,2
+Rowan,Smithy Rrarrgin,smithy rrarrgin,3
+Rowan,Solusek champion,solusek champion,20
+Rowan,Solusek goblin,solusek goblin,25
+Rowan,Solusek mage,solusek mage,8
+Rowan,Solusek priest,solusek priest,13
+Rowan,Talloth Vara,talloth vara,1
+Rowan,Teir`Dal Elite,teir'dal elite,4
+Rowan,Teir`Dal Prophet,teir'dal prophet,1
+Rowan,The Hand of Veeshan,hand of veeshan,30
+Rowan,The Mighty Bear Paw,mighty bear paw,1
+Rowan,The Muglwump,muglwump,1
+Rowan,The Spiroc Guardian,spiroc guardian,46
+Rowan,The Spiroc Lord,spiroc lord,47
+Rowan,The Tenderizer,tenderizer,2
+Rowan,Tolkar Parlone,tolkar parlone,1
+Rowan,Torklar Battlemaster,torklar battlemaster,1
+Rowan,Trainer Daxgrr,trainer daxgrr,1
+Rowan,Velana Kelmuza,velana kelmuza,1
+Rowan,Verolk Kishneal,verolk kishneal,1
+Rowan,Warlord Drrig,warlord drrig,2
+Rowan,Warlord Skarlon,warlord skarlon,2
+Rowan,X`Ta Tempi,x'ta tempi,3
+Rowan,X`Ta Timpi,x'ta timpi,3
+Rowan,X`Ta Tompi,x'ta tompi,3
+Rowan,Zapho the Ancient,zapho the ancient,1
+Rowan,a Deathfist legionnaire,deathfist legionnaire,20
+Rowan,a Deathfist templar,deathfist templar,1
+Rowan,a Guk ghoul wizard,guk ghoul wizard,1
+Rowan,a Klaknak warrior,klaknak warrior,3
+Rowan,a Nisch Mas Mender,nisch mas mender,2
+Rowan,a Teir`Dal priest,teir'dal priest,8
+Rowan,a Teir`Dal priestess,teir'dal priestess,1
+Rowan,a Teir`Dal ranger,teir'dal ranger,28
+Rowan,a Teir`Dal rogue,teir'dal rogue,18
+Rowan,a Teir`Dal shadowknight,teir'dal shadowknight,22
+Rowan,a bandit,bandit,9
+Rowan,a bat,bat,15
+Rowan,a batling spiritchanneler,batling spiritchanneler,3
+Rowan,a bixie drone,bixie drone,27
+Rowan,a bixie,bixie,43
+Rowan,a black bear,black bear,67
+Rowan,a black wolf,black wolf,1828
+Rowan,a blade storm,blade storm,30
+Rowan,a bloodthirsty ghoul,bloodthirsty ghoul,15
+Rowan,a bok ghoul knight,bok ghoul knight,1
+Rowan,a boogeyman,boogeyman,2
+Rowan,a burnt zombie,burnt zombie,1
+Rowan,a carrion ghoul,carrion ghoul,1
+Rowan,a carrion spider,carrion spider,3
+Rowan,a cauldron hammerhead,cauldron hammerhead,3
+Rowan,a cauldron shark,cauldron shark,5
+Rowan,a cave bat,cave bat,2
+Rowan,a cloaked dhampyre,cloaked dhampyre,3
+Rowan,a cracked skeleton,cracked skeleton,6
+Rowan,a crag spider,crag spider,3
+Rowan,a crystaline cloud,crystaline cloud,12
+Rowan,a dar ghoul knight,dar ghoul knight,75
+Rowan,a dark librarian,dark librarian,3
+Rowan,a dark offerer,dark offerer,3
+Rowan,a dark ritualist,dark ritualist,1
+Rowan,a dark sacrificer,dark sacrificer,3
+Rowan,a darkweed snake,darkweed snake,21
+Rowan,a death beetle,death beetle,1
+Rowan,a deathly harbinger,deathly harbinger,8
+Rowan,a deathly herald,deathly herald,13
+Rowan,a deathly usher,deathly usher,14
+Rowan,a decaying gnome skeleton,decaying gnome skeleton,1
+Rowan,a decaying skeleton,decaying skeleton,364
+Rowan,a diseased kobold,diseased kobold,4
+Rowan,a diseased rat,diseased rat,7
+Rowan,a dracoliche,dracoliche,8
+Rowan,a dread bone,dread bone,10
+Rowan,a dry bone skeleton,dry bone skeleton,1
+Rowan,a fallen noble,fallen noble,5
+Rowan,a fatestealer drake,fatestealer drake,1
+Rowan,a ferocious hammerhead,ferocious hammerhead,1
+Rowan,a fetid fiend,fetid fiend,1
+Rowan,a fierce impaler,fierce impaler,1
+Rowan,a fierce kobold,fierce kobold,28
+Rowan,a filthy rat,filthy rat,4
+Rowan,a fire beetle,fire beetle,157
+Rowan,a fire elemental,fire elemental,1
+Rowan,a fire giant warrior,fire giant warrior,35
+Rowan,a fire giant wizard,fire giant wizard,7
+Rowan,a flighty fiend,flighty fiend,10
+Rowan,a flouting gargoyle,flouting gargoyle,36
+Rowan,a forsaken revenant,forsaken revenant,3
+Rowan,a frenzied cauldron shark,frenzied cauldron shark,1
+Rowan,a frenzied ghoul,frenzied ghoul,8
+Rowan,a frenzied rat,frenzied rat,1
+Rowan,a frightfinger,frightfinger,3
+Rowan,a frothing kobold,frothing kobold,3
+Rowan,a ghastish ancille,ghastish ancille,5
+Rowan,a ghoul assassin,ghoul assassin,1
+Rowan,a ghoul cavalier,ghoul cavalier,3
+Rowan,a ghoul executioner,ghoul executioner,1
+Rowan,a ghoul sage,ghoul sage,1
+Rowan,a ghoul savant,ghoul savant,1
+Rowan,a ghoul scribe,ghoul scribe,1
+Rowan,a ghoul sentinel,ghoul sentinel,3
+Rowan,a ghoul supplier,ghoul supplier,1
+Rowan,a ghoul,ghoul,13
+Rowan,a ghoulish ancille,ghoulish ancille,6
+Rowan,a giant fruit bat,giant fruit bat,1
+Rowan,a giant rattlesnake,giant rattlesnake,11
+Rowan,a giant spider,giant spider,1
+Rowan,a giant thicket rat,giant thicket rat,5
+Rowan,a glare lord,glare lord,6
+Rowan,a gloomstalker mermaid,gloomstalker mermaid,10
+Rowan,a gloomwater mermaid,gloomwater mermaid,11
+Rowan,a glyphed custodian,glyphed custodian,1
+Rowan,a glyphed familiar,glyphed familiar,2
+Rowan,a glyphed ghoul,glyphed ghoul,1
+Rowan,a glyphed guard,glyphed guard,7
+Rowan,a glyphed sentry,glyphed sentry,4
+Rowan,a glyphed warder,glyphed warder,1
+Rowan,a gnoll prisoner,gnoll prisoner,4
+Rowan,a goblin patriarch,goblin patriarch,1
+Rowan,a goblin worker,goblin worker,1
+Rowan,a gorgalask,gorgalask,6
+Rowan,a gorgon,gorgon,9
+Rowan,a greater kobold shaman,greater kobold shaman,2
+Rowan,a greater kobold,greater kobold,6
+Rowan,a greater mummy,greater mummy,2
+Rowan,a greater shaman,greater shaman,11
+Rowan,a greater skeleton,greater skeleton,21
+Rowan,a greater sphinx,greater sphinx,34
+Rowan,a griffin,griffin,1
+Rowan,a gust of wind,gust of wind,17
+Rowan,a gypsy musician,gypsy musician,2
+Rowan,a halfling skeleton,halfling skeleton,2
+Rowan,a hardened skeleton,hardened skeleton,16
+Rowan,a haunted chest,haunted chest,30
+Rowan,a heartsbane drake,heartsbane drake,3
+Rowan,a hemo enologist,hemo enologist,2
+Rowan,a hill giant,hill giant,2
+Rowan,a howler,howler,34
+Rowan,a huge kobold,huge kobold,11
+Rowan,a jeering gargoyle,jeering gargoyle,16
+Rowan,a kiraikuei,kiraikuei,3
+Rowan,a kobold archer,kobold archer,53
+Rowan,a kobold enforcer,kobold enforcer,2
+Rowan,a kobold fisherman,kobold fisherman,2
+Rowan,a kobold guard,kobold guard,82
+Rowan,a kobold hunter,kobold hunter,4
+Rowan,a kobold master blacksmith,kobold master blacksmith,4
+Rowan,a kobold noble,kobold noble,1
+Rowan,a kobold outcast,kobold outcast,3
+Rowan,a kobold pit fighter,kobold pit fighter,20
+Rowan,a kobold protector,kobold protector,51
+Rowan,a kobold runt,kobold runt,56
+Rowan,a kobold scout,kobold scout,27
+Rowan,a kobold sentinel,kobold sentinel,11
+Rowan,a kobold sentry,kobold sentry,79
+Rowan,a kobold watcher,kobold watcher,10
+Rowan,a kobold,kobold,49
+Rowan,a kor ghoul wizard,kor ghoul wizard,10
+Rowan,a lancer swordfish,lancer swordfish,5
+Rowan,a large  kobold,large  kobold,4
+Rowan,a large bat,large bat,2
+Rowan,a large fire beetle,large fire beetle,16
+Rowan,a large fruit bat,large fruit bat,4
+Rowan,a large kobold,large kobold,10
+Rowan,a large plague rat,large plague rat,7
+Rowan,a large rat,large rat,46
+Rowan,a large rattlesnake,large rattlesnake,4
+Rowan,a large skeleton,large skeleton,11
+Rowan,a large spider,large spider,1
+Rowan,a large thicket rat,large thicket rat,11
+Rowan,a large wood spider,large wood spider,8
+Rowan,a large yellowjacket,large yellowjacket,3
+Rowan,a lava beetle,lava beetle,4
+Rowan,a lava duct crawler,lava duct crawler,5
+Rowan,a lava guardian,lava guardian,23
+Rowan,a leaf scarab,leaf scarab,47
+Rowan,a leering gargoyle,leering gargoyle,17
+Rowan,a lesser mummy,lesser mummy,11
+Rowan,a lesser shaman,lesser shaman,28
+Rowan,a loathling lich,loathling lich,1
+Rowan,a magician,magician,2
+Rowan,a mechanic,mechanic,12
+Rowan,a minotaur slaver,minotaur slaver,179
+Rowan,a mischievous batling,mischievous batling,2
+Rowan,a mist elemental,mist elemental,1
+Rowan,a mist wolf,mist wolf,2
+Rowan,a moss snake,moss snake,227
+Rowan,a necro acolyte,necro acolyte,7
+Rowan,a necro apprentice,necro apprentice,4
+Rowan,a necro initiate,necro initiate,6
+Rowan,a necro neophyte,necro neophyte,4
+Rowan,a necro theurgist,necro theurgist,4
+Rowan,a nightmare,nightmare,2
+Rowan,a noxious spider,noxious spider,1
+Rowan,a pack elder,pack elder,13
+Rowan,a pack leader,pack leader,16
+Rowan,a phantasm,phantasm,10
+Rowan,a piercer swordfish,piercer swordfish,3
+Rowan,a plague rat,plague rat,3
+Rowan,a pledge familiar,pledge familiar,10
+Rowan,a priest of Nagafen,priest of nagafen,12
+Rowan,a puma,puma,1
+Rowan,a putrid skeleton,putrid skeleton,8
+Rowan,a rabid kobold,rabid kobold,195
+Rowan,a ratman warrior,ratman warrior,8
+Rowan,a reanimated hand,reanimated hand,1
+Rowan,a revultant rat,revultant rat,2
+Rowan,a rock snake,rock snake,2
+Rowan,a rock spider,rock spider,1
+Rowan,a rotting citizen,rotting citizen,1
+Rowan,a samhain,samhain,1
+Rowan,a scareling,scareling,4
+Rowan,a scorched zombie,scorched zombie,2
+Rowan,a scorn banshee,scorn banshee,2
+Rowan,a seahorse matriarch,seahorse matriarch,1
+Rowan,a seahorse patriarch,seahorse patriarch,1
+Rowan,a shadow wolf,shadow wolf,24
+Rowan,a shadowknight,shadowknight,3
+Rowan,a shadowy sage,shadowy sage,2
+Rowan,a shadowy scribe,shadowy scribe,3
+Rowan,a shadowy scrivener,shadowy scrivener,7
+Rowan,a shin ghoul knight,shin ghoul knight,4
+Rowan,a skeletal excavator,skeletal excavator,9
+Rowan,a skeletal monk,skeletal monk,1
+Rowan,a skeleton,skeleton,1
+Rowan,a snake,snake,6
+Rowan,a sneering gargoyle,sneering gargoyle,2
+Rowan,a sonic bat,sonic bat,5
+Rowan,a soothebrine seahorse,soothebrine seahorse,2
+Rowan,a soul carrier,soul carrier,2
+Rowan,a soul harvester,soul harvester,2
+Rowan,a soul inveigling,soul inveigling,2
+Rowan,a soul seductress,soul seductress,5
+Rowan,a soul tamer,soul tamer,2
+Rowan,a soul temptress,soul temptress,8
+Rowan,a spectral ancille,spectral ancille,1
+Rowan,a spectre,spectre,1
+Rowan,a spiderling,spiderling,259
+Rowan,a spinechiller spider,spinechiller spider,2
+Rowan,a spinereef seahorse,spinereef seahorse,2
+Rowan,a spirit chanter,spirit chanter,8
+Rowan,a spiroc arbiter,spiroc arbiter,46
+Rowan,a spiroc banisher,spiroc banisher,47
+Rowan,a spite golem,spite golem,1
+Rowan,a sprited harpie,sprited harpie,6
+Rowan,a squallsurge seahorse,squallsurge seahorse,4
+Rowan,a stiletto fang piranha,stiletto fang piranha,1
+Rowan,a stiletto tooth piranha,stiletto tooth piranha,2
+Rowan,a stingtooth piranha,stingtooth piranha,9
+Rowan,a stone spider,stone spider,1
+Rowan,a sturdy skeleton,sturdy skeleton,1
+Rowan,a swirlspine seahorse,swirlspine seahorse,1
+Rowan,a tal ghoul wizard,tal ghoul wizard,6
+Rowan,a tentacle tormentor,tentacle tormentor,3
+Rowan,a thorn drakeling,thorn drakeling,5
+Rowan,a thought bleeder,thought bleeder,6
+Rowan,a thought corruptor,thought corruptor,4
+Rowan,a thought spoiler,thought spoiler,3
+Rowan,a thunder spirit princess,thunder spirit princess,2
+Rowan,a thunder spirit,thunder spirit,18
+Rowan,a trained rat,trained rat,6
+Rowan,a training kobold,training kobold,4
+Rowan,a turmoil toad,turmoil toad,4
+Rowan,a vis ghoul knight,vis ghoul knight,12
+Rowan,a wan ghoul knight,wan ghoul knight,91
+Rowan,a watchful guard,watchful guard,25
+Rowan,a werewolf,werewolf,1
+Rowan,a will pillager,will pillager,14
+Rowan,a will ravisher,will ravisher,3
+Rowan,a will sapper,will sapper,19
+Rowan,a willowisp,willowisp,6
+Rowan,a windrider drake,windrider drake,5
+Rowan,a woodland lion,woodland lion,3
+Rowan,a woodland lioness,woodland lioness,2
+Rowan,a worry wraith,worry wraith,7
+Rowan,a young ice goblin,young ice goblin,2
+Rowan,a young kodiak,young kodiak,6
+Rowan,a young plains cat,young plains cat,138
+Rowan,a yun ghoul wizard,yun ghoul wizard,10
+Rowan,a zol ghoul knight,zol ghoul knight,143
+Rowan,a zombie,zombie,5
+Rowan,an abhorrent,abhorrent,4
+Rowan,an avenging caitiff,avenging caitiff,1
+Rowan,an avenging gazer,avenging gazer,5
+Rowan,an azarack,azarack,73
+Rowan,an earth elemental,earth elemental,7
+Rowan,an elemental channeler,elemental channeler,9
+Rowan,an elemental warrior,elemental warrior,10
+Rowan,an elf skeleton,elf skeleton,1
+Rowan,an elite goblin guard,elite goblin guard,3
+Rowan,an elite kobold,elite kobold,2
+Rowan,an essence carrier,essence carrier,2
+Rowan,an essence harvester,essence harvester,1
+Rowan,an essence tamer,essence tamer,1
+Rowan,an ice goblin veteran,ice goblin veteran,6
+Rowan,an ice goblin,ice goblin,4
+Rowan,an imp familiar,imp familiar,1
+Rowan,an imp protector,imp protector,88
+Rowan,an impaler swordfish,impaler swordfish,2
+Rowan,an initiate familiar,initiate familiar,17
+Rowan,an ire ghast,ire ghast,3
+Rowan,an ogre guard,ogre guard,9
+Rowan,an ogre shaman,ogre shaman,2
+Rowan,an old shark,old shark,1
+Rowan,an orc legionnaire,orc legionnaire,78
+Rowan,an orc warrior,orc warrior,1
+Rowan,an undead knight,undead knight,1
+Rowan,an undertow skeleton,undertow skeleton,1
+Rowan,an undine spirit,undine spirit,40
+Rowan,an urd ghoul wizard,urd ghoul wizard,17
+Rowan,cave bat lord,cave bat lord,1
+Rowan,cinder goblin shaman,cinder goblin shaman,2
+Rowan,cinder goblin,cinder goblin,18
+Rowan,clockwork cleaner,clockwork cleaner,6
+Rowan,clockwork scrubber,clockwork scrubber,39
+Rowan,dark-boned skeleton,dark-boned skeleton,5
+Rowan,fire goblin shaman,fire goblin shaman,11
+Rowan,fire goblin wizard,fire goblin wizard,5
+Rowan,fire goblin,fire goblin,108
+Rowan,flame goblin foreman,flame goblin foreman,1
+Rowan,flame goblin shaman,flame goblin shaman,2
+Rowan,flame goblin,flame goblin,22
+Rowan,gnomish miner,gnomish miner,1
+Rowan,goblin drunkard,goblin drunkard,1
+Rowan,goblin high shaman,goblin high shaman,1
+Rowan,heart harpie,heart harpie,43
+Rowan,ice boned skeleton,ice boned skeleton,10
+Rowan,inferno goblin shaman,inferno goblin shaman,13
+Rowan,inferno goblin,inferno goblin,79
+Rowan,large fire goblin,large fire goblin,2
+Rowan,library assistant,library assistant,1
+Rowan,obsolete model,obsolete model,1
+Rowan,orc apprentice,orc apprentice,103
+Rowan,orc centurion,orc centurion,1163
+Rowan,orc oracle,orc oracle,155
+Rowan,orc pawn,orc pawn,118
+Rowan,orc weaponsmith,orc weaponsmith,19
+Rowan,skeleton L`rodd,skeleton l'rodd,3
+Rowan,the goblin sage,goblin sage,1
+Rowan,the thaumaturgist,thaumaturgist,1
+Rowan,young goblin shaman,young goblin shaman,3
+Rowan,young goblin wizard,young goblin wizard,2
+Rowan,young goblin,young goblin,15
+Rowan,*Miragul,*miragul,1
+Rowan,Bazzzazzt,bazzzazzt,48
+Rowan,Bzzazzt,bzzazzt,47
+Rowan,Bzzzt,bzzzt,48
+Rowan,Cauldronboil,cauldronboil,1
+Rowan,Cazic-Thule,cazic-thule,7
+Rowan,Choon,choon,1
+Rowan,Dread,dread,7
+Rowan,Enynti,enynti,1
+Rowan,Fright,fright,8
+Rowan,Gorgalosk,gorgalosk,62
+Rowan,Moosh,moosh,10
+Rowan,Ssynthi,ssynthi,1
+Rowan,Terror,terror,8
+Rowan,Trazdon,trazdon,1
+Rowan,Undertow,undertow,1
+Rowan,Xicotl,xicotl,4
+Rowan,Yulcabis,yulcabis,1
+Rowan,phoboplasm,phoboplasm,2
+Sterling,Amygdalan knight,amygdalan knight,44
+Sterling,Amygdalan warrior,amygdalan warrior,55
+Sterling,Bazzt Zzzt,bazzt zzzt,44
+Sterling,Cleric of Innoruuk,cleric of innoruuk,15
+Sterling,Eye of Veeshan,eye of veeshan,61
+Sterling,Grandmaster R`tal,grandmaster r'tal,12
+Sterling,Heart harpie,heart harpie,14
+Sterling,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",6
+Sterling,Innoruuk`s Chosen,innoruuk's chosen,19
+Sterling,Keeper of Souls,keeper of souls,12
+Sterling,King Tranix,king tranix,4
+Sterling,Lady Vox,lady vox,4
+Sterling,Lord Nagafen,lord nagafen,4
+Sterling,Lord of Ire,lord of ire,1
+Sterling,Maestro of Rancor,maestro of rancor,6
+Sterling,Magus Rokyl,magus rokyl,4
+Sterling,Master of Spite,master of spite,1
+Sterling,Mistress of Scorn,mistress of scorn,1
+Sterling,Noble Dojorn,noble dojorn,24
+Sterling,Overseer of Air,overseer of air,22
+Sterling,Protector of Sky,protector of sky,23
+Sterling,Sister of the Spire,sister of the spire,58
+Sterling,The Hand of Veeshan,hand of veeshan,21
+Sterling,The Spiroc Guardian,spiroc guardian,89
+Sterling,The Spiroc Lord,spiroc lord,86
+Sterling,Warlord Skarlon,warlord skarlon,3
+Sterling,a Disciple of Innoruuk,disciple of innoruuk,1
+Sterling,a Knight of Innoruuk,knight of innoruuk,3
+Sterling,a Sage of Innoruuk,sage of innoruuk,2
+Sterling,a blade storm,blade storm,19
+Sterling,a boogeyman,boogeyman,2
+Sterling,a crystaline cloud,crystaline cloud,6
+Sterling,a decrepit warder,decrepit warder,3
+Sterling,a dracoliche,dracoliche,4
+Sterling,a fatestealer drake,fatestealer drake,8
+Sterling,a fetid fiend,fetid fiend,19
+Sterling,a fire giant warrior,fire giant warrior,22
+Sterling,a fire giant wizard,fire giant wizard,1
+Sterling,a forsaken revenant,forsaken revenant,30
+Sterling,a frightfinger,frightfinger,5
+Sterling,a glare lord,glare lord,8
+Sterling,a gorgalask,gorgalask,6
+Sterling,a greater sphinx,greater sphinx,26
+Sterling,a gust of wind,gust of wind,11
+Sterling,a haunted chest,haunted chest,73
+Sterling,a heartsbane drake,heartsbane drake,3
+Sterling,a kiraikuei,kiraikuei,2
+Sterling,a loathling lich,loathling lich,11
+Sterling,a nightmare,nightmare,4
+Sterling,a phantasm,phantasm,3
+Sterling,a revultant rat,revultant rat,30
+Sterling,a samhain,samhain,4
+Sterling,a scareling,scareling,22
+Sterling,a scorn banshee,scorn banshee,4
+Sterling,a shimmering meteor,shimmering meteor,3
+Sterling,a shiverback,shiverback,16
+Sterling,a sonic bat,sonic bat,1
+Sterling,a soul carrier,soul carrier,27
+Sterling,a soul harvester,soul harvester,26
+Sterling,a soul tamer,soul tamer,24
+Sterling,a spinechiller spider,spinechiller spider,7
+Sterling,a spiroc arbiter,spiroc arbiter,42
+Sterling,a spiroc banisher,spiroc banisher,44
+Sterling,a spiroc caller,spiroc caller,10
+Sterling,a spiroc expulser,spiroc expulser,42
+Sterling,a spiroc revolter,spiroc revolter,48
+Sterling,a spiroc vanquisher,spiroc vanquisher,66
+Sterling,a spiroc walker,spiroc walker,8
+Sterling,a spite golem,spite golem,18
+Sterling,a sprited harpie,sprited harpie,4
+Sterling,a tentacle tormentor,tentacle tormentor,7
+Sterling,a thought bleeder,thought bleeder,1
+Sterling,a thunder spirit princess,thunder spirit princess,7
+Sterling,a thunder spirit,thunder spirit,3
+Sterling,a turmoil toad,turmoil toad,7
+Sterling,a watchful guard,watchful guard,9
+Sterling,a windrider drake,windrider drake,9
+Sterling,a worry wraith,worry wraith,3
+Sterling,an Agent of Innoruuk,agent of innoruuk,3
+Sterling,an abhorrent,abhorrent,6
+Sterling,an ashenbone drake,ashenbone drake,15
+Sterling,an avenging gazer,avenging gazer,1
+Sterling,an azarack,azarack,263
+Sterling,an elite dragoon,elite dragoon,2
+Sterling,an essence carrier,essence carrier,69
+Sterling,an essence harvester,essence harvester,18
+Sterling,an essence tamer,essence tamer,62
+Sterling,an evil little imp,evil little imp,4
+Sterling,an ice giant diplomat,ice giant diplomat,4
+Sterling,an ice giant magus,ice giant magus,2
+Sterling,an ice giant priest,ice giant priest,2
+Sterling,an ice giant,ice giant,8
+Sterling,an icy terror,icy terror,4
+Sterling,an ire ghast,ire ghast,28
+Sterling,an undine spirit,undine spirit,18
+Sterling,giant wooly spider,giant wooly spider,4
+Sterling,Bazzzazzt,bazzzazzt,66
+Sterling,Bizazzzt,bizazzzt,5
+Sterling,Bizzzzt,bizzzzt,1
+Sterling,Bzzazzt,bzzazzt,70
+Sterling,Bzzzt,bzzzt,47
+Sterling,Cazic-Thule,cazic-thule,4
+Sterling,Dread,dread,4
+Sterling,Fright,fright,4
+Sterling,Gorgalosk,gorgalosk,62
+Sterling,Hadden,hadden,1
+Sterling,Phoboplasm,phoboplasm,3
+Sterling,Terror,terror,4
+Vance,Amygdalan knight,amygdalan knight,6
+Vance,Amygdalan warrior,amygdalan warrior,12
+Vance,Asaka L`Rei,asaka l'rei,4
+Vance,Bazzt Zzzt,bazzt zzzt,2
+Vance,Boondin Babbinsbort,boondin babbinsbort,4
+Vance,Cleric of Innoruuk,cleric of innoruuk,10
+Vance,Coercer T`vala,coercer t'vala,2
+Vance,Footman of V`Zher,footman of v'zher,5
+Vance,Grandmaster R`tal,grandmaster r'tal,1
+Vance,Gynok Moltor,gynok moltor,7
+Vance,Heart harpie,heart harpie,4
+Vance,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1
+Vance,Innoruuk`s Chosen,innoruuk's chosen,10
+Vance,Kahaptra Z`Taj,kahaptra z'taj,8
+Vance,Keeper of Souls,keeper of souls,2
+Vance,Knight V`Tal,knight v'tal,2
+Vance,Korven Nisere,korven nisere,4
+Vance,Lady Vox,lady vox,2
+Vance,Lord of Ire,lord of ire,1
+Vance,Lord of Loathing,lord of loathing,1
+Vance,Maestro of Rancor,maestro of rancor,1
+Vance,Master Yael,master yael,2
+Vance,Master of Spite,master of spite,2
+Vance,Mistress of Scorn,mistress of scorn,1
+Vance,Protector of Sky,protector of sky,6
+Vance,Sister of the Spire,sister of the spire,1
+Vance,The Spiroc Guardian,spiroc guardian,3
+Vance,The Spiroc Lord,spiroc lord,2
+Vance,a Dervish Cutthroat,dervish cutthroat,1
+Vance,a Knight of Innoruuk,knight of innoruuk,1
+Vance,a Teir`Dal priest,teir'dal priest,2
+Vance,a Teir`Dal priestess,teir'dal priestess,7
+Vance,a Teir`Dal ranger,teir'dal ranger,29
+Vance,a Teir`Dal rogue,teir'dal rogue,30
+Vance,a Teir`Dal shadowknight,teir'dal shadowknight,34
+Vance,a barbed bone skeleton,barbed bone skeleton,2
+Vance,a basilisk hatchling,basilisk hatchling,1
+Vance,a bixie,bixie,1
+Vance,a black bear,black bear,1
+Vance,a boogeyman,boogeyman,11
+Vance,a burnt zombie,burnt zombie,2
+Vance,a carrion ghoul,carrion ghoul,2
+Vance,a cracked skeleton,cracked skeleton,14
+Vance,a crystaline cloud,crystaline cloud,6
+Vance,a dark boned skeleton,dark boned skeleton,7
+Vance,a death beetle,death beetle,3
+Vance,a decrepit warder,decrepit warder,7
+Vance,a dracoliche,dracoliche,1
+Vance,a dread bone,dread bone,13
+Vance,a drowned citizen,drowned citizen,4
+Vance,a dry bone skeleton,dry bone skeleton,2
+Vance,a fetid fiend,fetid fiend,26
+Vance,a flighty fiend,flighty fiend,2
+Vance,a forsaken revenant,forsaken revenant,18
+Vance,a frightfinger,frightfinger,11
+Vance,a ghastish ancille,ghastish ancille,4
+Vance,a ghoul,ghoul,9
+Vance,a ghoulish ancille,ghoulish ancille,10
+Vance,a giant spider,giant spider,4
+Vance,a giant wasp drone,giant wasp drone,1
+Vance,a glare lord,glare lord,2
+Vance,a glyphed aegis,glyphed aegis,1
+Vance,a glyphed custodian,glyphed custodian,2
+Vance,a glyphed familiar,glyphed familiar,7
+Vance,a glyphed forbidder,glyphed forbidder,1
+Vance,a glyphed ghoul,glyphed ghoul,6
+Vance,a glyphed guard,glyphed guard,9
+Vance,a glyphed sentry,glyphed sentry,6
+Vance,a gorgalask,gorgalask,5
+Vance,a gorgon,gorgon,10
+Vance,a greater dread bone,greater dread bone,3
+Vance,a greater mummy,greater mummy,2
+Vance,a greater skeleton,greater skeleton,31
+Vance,a grinning gargoyle,grinning gargoyle,6
+Vance,a hardened skeleton,hardened skeleton,9
+Vance,a haunted chest,haunted chest,20
+Vance,a jack o lantern,jack o lantern,1
+Vance,a kiraikuei,kiraikuei,4
+Vance,a kodiak,kodiak,1
+Vance,a large plague rat,large plague rat,14
+Vance,a lesser mummy,lesser mummy,28
+Vance,a loathling lich,loathling lich,6
+Vance,a lurking mummy,lurking mummy,4
+Vance,a monarch fae drake,monarch fae drake,1
+Vance,a necro acolyte,necro acolyte,12
+Vance,a necro apprentice,necro apprentice,4
+Vance,a necro initiate pet,necro initiate pet,1
+Vance,a necro initiate,necro initiate,23
+Vance,a necro neophyte,necro neophyte,19
+Vance,a necro theurgist,necro theurgist,2
+Vance,a nightmare,nightmare,1
+Vance,a plague rat,plague rat,13
+Vance,a pledge familiar,pledge familiar,51
+Vance,a priest of Nagafen,priest of nagafen,2
+Vance,a puma,puma,2
+Vance,a putrid skeleton,putrid skeleton,25
+Vance,a revultant rat,revultant rat,12
+Vance,a samhain,samhain,9
+Vance,a scareling,scareling,30
+Vance,a scorched zombie,scorched zombie,4
+Vance,a scorn banshee,scorn banshee,4
+Vance,a shadowknight,shadowknight,7
+Vance,a shiverback,shiverback,12
+Vance,a skeletal excavator,skeletal excavator,32
+Vance,a skeletal monk,skeletal monk,3
+Vance,a skeleton,skeleton,5
+Vance,a sneering gargoyle,sneering gargoyle,2
+Vance,a soul carrier,soul carrier,3
+Vance,a soul temptress,soul temptress,2
+Vance,a spectral ancille,spectral ancille,2
+Vance,a spectre,spectre,2
+Vance,a spinechiller spider,spinechiller spider,18
+Vance,a spiritish ancille,spiritish ancille,1
+Vance,a spiroc arbiter,spiroc arbiter,4
+Vance,a spiroc banisher,spiroc banisher,4
+Vance,a spiroc caller,spiroc caller,4
+Vance,a spiroc expulser,spiroc expulser,5
+Vance,a spiroc revolter,spiroc revolter,4
+Vance,a spiroc vanquisher,spiroc vanquisher,6
+Vance,a spiroc walker,spiroc walker,3
+Vance,a spite golem,spite golem,7
+Vance,a sprited harpie,sprited harpie,5
+Vance,a sturdy skeleton,sturdy skeleton,10
+Vance,a tentacle tormentor,tentacle tormentor,15
+Vance,a thought bleeder,thought bleeder,3
+Vance,a thunder spirit princess,thunder spirit princess,3
+Vance,a thunder spirit,thunder spirit,33
+Vance,a tormented dead,tormented dead,1
+Vance,a turmoil toad,turmoil toad,19
+Vance,a watchful guard,watchful guard,6
+Vance,a widow hatchling,widow hatchling,1
+Vance,a will pillager,will pillager,1
+Vance,a will sapper,will sapper,1
+Vance,a willowisp,willowisp,10
+Vance,a worry wraith,worry wraith,12
+Vance,a wraithish ancille,wraithish ancille,1
+Vance,a young ice goblin,young ice goblin,1
+Vance,a young kodiak,young kodiak,2
+Vance,a zombie,zombie,9
+Vance,an Evangelist of Hate,evangelist of hate,2
+Vance,an abhorrent,abhorrent,19
+Vance,an ashenbone drake,ashenbone drake,2
+Vance,an asp,asp,1
+Vance,an avenging gazer,avenging gazer,2
+Vance,an azarack,azarack,45
+Vance,an elemental channeler,elemental channeler,2
+Vance,an elemental warrior,elemental warrior,2
+Vance,an elf skeleton,elf skeleton,7
+Vance,an elite dragoon,elite dragoon,3
+Vance,an essence carrier,essence carrier,3
+Vance,an essence harvester,essence harvester,4
+Vance,an essence tamer,essence tamer,2
+Vance,an evil little imp,evil little imp,1
+Vance,an ice giant diplomat,ice giant diplomat,2
+Vance,an ice goblin runt,ice goblin runt,1
+Vance,an imp familiar,imp familiar,1
+Vance,an initiate familiar,initiate familiar,47
+Vance,an ire ghast,ire ghast,22
+Vance,an orc centurion,orc centurion,82
+Vance,an orc footman,orc footman,2
+Vance,an orc thaumaturgist,orc thaumaturgist,2
+Vance,an undead brewer,undead brewer,1
+Vance,an undead knight,undead knight,1
+Vance,ice boned skeleton,ice boned skeleton,6
+Vance,lesser blade fiend,lesser blade fiend,2
+Vance,orc legionnaire,orc legionnaire,15
+Vance,orc oracle,orc oracle,1
+Vance,orc pawn,orc pawn,4
+Vance,orc runner,orc runner,1
+Vance,orc scoutsman,orc scoutsman,3
+Vance,orc slaver,orc slaver,5
+Vance,orc taskmaster,orc taskmaster,3
+Vance,royal guard,royal guard,1
+Vance,skeleton L`rodd,skeleton l'rodd,9
+Vance,the thaumaturgist,thaumaturgist,3
+Vance,Bazzzazzt,bazzzazzt,2
+Vance,Bzzazzt,bzzazzt,3
+Vance,Bzzzt,bzzzt,2
+Vance,Dread,dread,1
+Vance,Fright,fright,1
+Vance,Gorgalosk,gorgalosk,5
+Vance,Ssynthi,ssynthi,3
+Vance,Terror,terror,1
+hammackj,Abomination of Ro,abomination of ro,7
+hammackj,Aderius Rhenar,aderius rhenar,1
+hammackj,Advisor Sh`Orok,advisor sh'orok,1
+hammackj,Alexa Everling,alexa everling,1
+hammackj,Ambassador D`Vinn,ambassador d'vinn,1
+hammackj,Amygdalan knight,amygdalan knight,27
+hammackj,Amygdalan warrior,amygdalan warrior,29
+hammackj,Arch Duke Latol,arch duke latol,2
+hammackj,Arisen Thaumaturgist,arisen thaumaturgist,18
+hammackj,Asaka L`Rei,asaka l'rei,38
+hammackj,Ashenbone Broodmaster,ashenbone broodmaster,5
+hammackj,Atdehim Sqonci,atdehim sqonci,9
+hammackj,Atrox Protector,atrox protector,1
+hammackj,Avatar of Abhorrence,avatar of abhorrence,6
+hammackj,Avatar of Fear,avatar of fear,14
+hammackj,Barma Dunfire,barma dunfire,1
+hammackj,Baron Telyx V`Zher,baron telyx v'zher,81
+hammackj,Baron Yosig,baron yosig,9
+hammackj,Battlewizard Unak,battlewizard unak,1
+hammackj,Bazzt Zzzt,bazzt zzzt,47
+hammackj,Boondin Babbinsbort,boondin babbinsbort,2
+hammackj,Butler Syncall,butler syncall,5
+hammackj,CWG Model CA,cwg model ca,47
+hammackj,CWG Model CB,cwg model cb,11
+hammackj,CWG Model CC,cwg model cc,7
+hammackj,CWG Model CX,cwg model cx,5
+hammackj,CWG Model EXG,cwg model exg,6
+hammackj,CWG Model MA,cwg model ma,62
+hammackj,CWG Model MB,cwg model mb,10
+hammackj,CWG Model MC,cwg model mc,12
+hammackj,CWG Model XA,cwg model xa,18
+hammackj,CWG Model XB,cwg model xb,6
+hammackj,CWG Model XC,cwg model xc,7
+hammackj,CWS Model SX,cws model sx,3
+hammackj,Captain Bipnubble,captain bipnubble,1
+hammackj,Cazic Cenobite,cazic cenobite,13
+hammackj,Chancellor of Di`Zok,chancellor of di'zok,2
+hammackj,Chief Goonda,chief goonda,1
+hammackj,Chief RokGus,chief rokgus,5
+hammackj,Cleric of Innoruuk,cleric of innoruuk,199
+hammackj,Coercer T`vala,coercer t'vala,6
+hammackj,Commander Grimsnarl,commander grimsnarl,1
+hammackj,Coralyn Kelpmaiden,coralyn kelpmaiden,27
+hammackj,Corrupted Kedgespawn,corrupted kedgespawn,1
+hammackj,Corrupter of Life,corrupter of life,1
+hammackj,Crysta Everling,crysta everling,1
+hammackj,Deirdre Everling,deirdre everling,2
+hammackj,Derena Leflor,derena leflor,2
+hammackj,Dorn B`Dynn,dorn b'dynn,2
+hammackj,Drolvarg Brute,drolvarg brute,2
+hammackj,Drolvarg Mender,drolvarg mender,2
+hammackj,Drolvarg Scoundrel,drolvarg scoundrel,1
+hammackj,Drolvarg Shocktrooper,drolvarg shocktrooper,2
+hammackj,Drolvarg Tracker,drolvarg tracker,1
+hammackj,Drusella Sathir,drusella sathir,1
+hammackj,Dzan Amo,dzan amo,9
+hammackj,Efreeti Lord Djarn,efreeti lord djarn,34
+hammackj,Elia Athrex,elia athrex,2
+hammackj,Elise Everling,elise everling,1
+hammackj,Elmion Hendrys,elmion hendrys,1
+hammackj,Embalming Fluid,embalming fluid,1
+hammackj,Emperor Chottal,emperor chottal,8
+hammackj,Emperor Crush,emperor crush,3
+hammackj,Enraged Pawbuster,enraged pawbuster,1
+hammackj,Ernax the Scholar,ernax the scholar,2
+hammackj,Estrella of Gloomwater,estrella of gloomwater,28
+hammackj,Eye of Veeshan,eye of veeshan,62
+hammackj,Faerie of Dismay,faerie of dismay,1
+hammackj,Flaming Wraith,flaming wraith,32
+hammackj,Foodmaster Rargnar,foodmaster rargnar,1
+hammackj,Footman of V`Zher,footman of v'zher,29
+hammackj,Gabbie Mardoddle,gabbie mardoddle,2
+hammackj,Garanel Rucksif,garanel rucksif,10
+hammackj,Garton Viswin,garton viswin,3
+hammackj,Ghilanbiddle Nylwadil,ghilanbiddle nylwadil,1
+hammackj,Glynda Smeltpot,glynda smeltpot,1
+hammackj,Glynn Smeltpot,glynn smeltpot,1
+hammackj,Grandmaster R`tal,grandmaster r'tal,40
+hammackj,Grodl Ripclaw,grodl ripclaw,3
+hammackj,Guard Abbilash,guard abbilash,1
+hammackj,Guard Abrebla,guard abrebla,2
+hammackj,Guard Ackin,guard ackin,3
+hammackj,Guard Captain Ga`Vin,guard captain ga'vin,1
+hammackj,Guard Captain Latorl,guard captain latorl,4
+hammackj,Guard Colin,guard colin,1
+hammackj,Guard Exclorpt,guard exclorpt,3
+hammackj,Guard Ezrothe,guard ezrothe,2
+hammackj,Guard Hetorzuz,guard hetorzuz,1
+hammackj,Guard Ishvlor,guard ishvlor,3
+hammackj,Guard Kellolonren,guard kellolonren,1
+hammackj,Guard Lehlufa,guard lehlufa,2
+hammackj,Guard Lelton,guard lelton,1
+hammackj,Guard Lesunra,guard lesunra,3
+hammackj,Guard Lidozarnn,guard lidozarnn,1
+hammackj,Guard Lomanres,guard lomanres,3
+hammackj,Guard Mertanor,guard mertanor,3
+hammackj,Guard Nextloxtl,guard nextloxtl,3
+hammackj,Guard Notzxatl,guard notzxatl,2
+hammackj,Guard Pendleir,guard pendleir,1
+hammackj,Guard Perelin,guard perelin,2
+hammackj,Guard Pomnares,guard pomnares,2
+hammackj,Guard Potren,guard potren,3
+hammackj,Guard Ranlan,guard ranlan,1
+hammackj,Guard Rireboln,guard rireboln,1
+hammackj,Guard Sheltuin,guard sheltuin,3
+hammackj,Guard Tolus,guard tolus,1
+hammackj,Guard Valon,guard valon,1
+hammackj,Guard Yerlash,guard yerlash,2
+hammackj,Guardian Golem,guardian golem,9
+hammackj,Gurleg Bribgok,gurleg bribgok,1
+hammackj,Gynok Moltor,gynok moltor,25
+hammackj,Harbinger Freglor,harbinger freglor,1
+hammackj,Head Chef Vy`zen,head chef vy'zen,2
+hammackj,Hierophant Prime Grekal,hierophant prime grekal,10
+hammackj,High Chief Ferilsars,high chief ferilsars,1
+hammackj,High Priest M`kari,high priest m'kari,6
+hammackj,High Priest Zaharn,high priest zaharn,1
+hammackj,High Shaman Drogik,high shaman drogik,3
+hammackj,Hoptor Thaggelum,hoptor thaggelum,23
+hammackj,Howling Spectre,howling spectre,1
+hammackj,Imperial Crypt Guardian,imperial crypt guardian,20
+hammackj,Initiate of Rodcet,initiate of rodcet,1
+hammackj,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",48
+hammackj,Innoruuk`s Chosen,innoruuk's chosen,87
+hammackj,Inquisitor of Ulkorruuk,inquisitor of ulkorruuk,3
+hammackj,Investigator Zeroszh,investigator zeroszh,1
+hammackj,Jailer Mkrarrg,jailer mkrarrg,1
+hammackj,Jenni Everling,jenni everling,2
+hammackj,Kahaptra Z`Taj,kahaptra z'taj,41
+hammackj,Keeper of Souls,keeper of souls,16
+hammackj,Keeshla Levlora,keeshla levlora,2
+hammackj,Keldyn Dunfire,keldyn dunfire,1
+hammackj,King Gragnar,king gragnar,3
+hammackj,King Thex`Ka IV,king thex'ka iv,3
+hammackj,King Tranix,king tranix,29
+hammackj,Knight V`Tal,knight v'tal,45
+hammackj,Korven Nisere,korven nisere,91
+hammackj,Krode the Diviner,krode the diviner,1
+hammackj,Lady Sileniu Everling,lady sileniu everling,1
+hammackj,Lady Vox,lady vox,30
+hammackj,Lasna Cheroon,lasna cheroon,26
+hammackj,Lava elemental,lava elemental,1
+hammackj,Leatherfoot Scout,leatherfoot scout,1
+hammackj,Librarian Kesler,librarian kesler,2
+hammackj,Lord Darish,lord darish,3
+hammackj,Lord Elgnub,lord elgnub,2
+hammackj,Lord Gimblox,lord gimblox,1
+hammackj,Lord Nagafen,lord nagafen,33
+hammackj,Lord Rikantus Everling,lord rikantus everling,1
+hammackj,Lord of Ire,lord of ire,41
+hammackj,Lord of Loathing,lord of loathing,5
+hammackj,Lorekeeper Roggik,lorekeeper roggik,2
+hammackj,Lost Crusader,lost crusader,1
+hammackj,Lynada the exiled,lynada the exiled,3
+hammackj,Maestro of Rancor,maestro of rancor,42
+hammackj,Magi P`tasa,magi p'tasa,5
+hammackj,Magus Rokyl,magus rokyl,33
+hammackj,Maid Issis,maid issis,4
+hammackj,Mannan of the Sabertooth,mannan of the sabertooth,1
+hammackj,Marfen Binkdirple,marfen binkdirple,1
+hammackj,Master Brewer,master brewer,10
+hammackj,Master Yael,master yael,37
+hammackj,Master of Spite,master of spite,11
+hammackj,Medoris Flalzm,medoris flalzm,1
+hammackj,Melanie Everling,melanie everling,2
+hammackj,Mistress of Scorn,mistress of scorn,13
+hammackj,Mynthi Davissi,mynthi davissi,10
+hammackj,Noble Dojorn,noble dojorn,22
+hammackj,Nyrien Lyrdarniel,nyrien lyrdarniel,1
+hammackj,Officer Grush,officer grush,1
+hammackj,Overlord Virate Manaar,overlord virate manaar,1
+hammackj,Overseer of Air,overseer of air,17
+hammackj,Packmaster Dledsh,packmaster dledsh,1
+hammackj,Phara Dar,phara dar,1
+hammackj,Phinigel Autropos,phinigel autropos,6
+hammackj,Plague Caller of Sathir,plague caller of sathir,1
+hammackj,Praesidium Protector,praesidium protector,1
+hammackj,Priest Amiaz,priest amiaz,18
+hammackj,Priestess of Ulkorruuk,priestess of ulkorruuk,6
+hammackj,Prince Bragnar,prince bragnar,1
+hammackj,Princess Cherista,princess cherista,21
+hammackj,Princess Klaknak,princess klaknak,1
+hammackj,Protector of Sky,protector of sky,47
+hammackj,Raster of Guk,raster of guk,2
+hammackj,Rathyl reincarnate,rathyl reincarnate,1
+hammackj,Refugee Splitpaw,refugee splitpaw,15
+hammackj,Rikfeer the Arcane,rikfeer the arcane,1
+hammackj,Royal Guard Sheltuin,royal guard sheltuin,1
+hammackj,Sabertooth Clan Necromancer,sabertooth clan necromancer,4
+hammackj,Sabertooth Overseer,sabertooth overseer,25
+hammackj,Sandgiant Husam,sandgiant husam,1
+hammackj,Scorpikis Guardian,scorpikis guardian,1
+hammackj,Sentient Bile,sentient bile,1
+hammackj,Sergeant Slate,sergeant slate,1
+hammackj,Sergeant Tvyn,sergeant tvyn,5
+hammackj,Sheila Everling,sheila everling,1
+hammackj,Shellara Ebbhunter,shellara ebbhunter,28
+hammackj,Sister of the Spire,sister of the spire,64
+hammackj,Skeletal Channeler,skeletal channeler,1
+hammackj,Skeletal Procurator,skeletal procurator,1
+hammackj,Slizik the Mighty,slizik the mighty,1
+hammackj,Smithy Rrarrgin,smithy rrarrgin,1
+hammackj,Socho Darkpaw,socho darkpaw,1
+hammackj,Soldier of V`Zher,soldier of v'zher,81
+hammackj,Solusek champion,solusek champion,19
+hammackj,Solusek goblin king,solusek goblin king,4
+hammackj,Solusek goblin,solusek goblin,27
+hammackj,Solusek mage,solusek mage,6
+hammackj,Solusek priest,solusek priest,9
+hammackj,Spirit of Dessication,spirit of dessication,33
+hammackj,Splitpaw Commander,splitpaw commander,5
+hammackj,Splitpaw Explorer,splitpaw explorer,2
+hammackj,Splitpaw Sentry,splitpaw sentry,3
+hammackj,Splitpaw Sharpshooter,splitpaw sharpshooter,22
+hammackj,Swirlspine Guardian,swirlspine guardian,1
+hammackj,Tae Ew Archon,tae ew archon,2
+hammackj,Tae Ew Diviner,tae ew diviner,16
+hammackj,Tae Ew Templar,tae ew templar,16
+hammackj,Talloth Vara,talloth vara,2
+hammackj,Targin the Rock,targin the rock,36
+hammackj,Telan Buvare,telan buvare,2
+hammackj,The Crypt Excavator,crypt excavator,1
+hammackj,The Crypt Feaster,crypt feaster,1
+hammackj,The Crypt Keeper,crypt keeper,1
+hammackj,The Crypt Spectre,crypt spectre,1
+hammackj,The Crypt Wurm,crypt wurm,1
+hammackj,The Game Master,game master,8
+hammackj,The Golem Master,golem master,1
+hammackj,The Juggernaught,juggernaught,2
+hammackj,The Muglwump,muglwump,3
+hammackj,The Prophet,prophet,4
+hammackj,The Skeleton Sepulcher,skeleton sepulcher,1
+hammackj,The Spectre Sepulcher,spectre sepulcher,1
+hammackj,The Spectre Spiritualist,spectre spiritualist,1
+hammackj,The Spiroc Guardian,spiroc guardian,90
+hammackj,The Spiroc Lord,spiroc lord,86
+hammackj,The Sporali Moldmaster,sporali moldmaster,2
+hammackj,The Tenderizer,tenderizer,3
+hammackj,The Undertaker Lord,undertaker lord,1
+hammackj,Torklar Battlemaster,torklar battlemaster,6
+hammackj,Tormentor Utzain,tormentor utzain,6
+hammackj,Trakanasaurus Rex,trakanasaurus rex,1
+hammackj,Tranixx Darkpaw,tranixx darkpaw,2
+hammackj,Unbound Flame,unbound flame,2
+hammackj,Velana Kelmuza,velana kelmuza,2
+hammackj,Venril`s Left Hand,venril's left hand,1
+hammackj,Verolk Kishneal,verolk kishneal,2
+hammackj,Vessel Fryn,vessel fryn,1
+hammackj,Wallin Slyfoot,wallin slyfoot,1
+hammackj,Warlord Drrig,warlord drrig,2
+hammackj,Warlord Skarlon,warlord skarlon,17
+hammackj,Watch Captain Troveg,watch captain troveg,1
+hammackj,Weaponsmith Ko`zirr,weaponsmith ko'zirr,1
+hammackj,Zigg Flin,zigg flin,1
+hammackj,a Champion of Innoruuk,champion of innoruuk,22
+hammackj,a Deathfist legionnaire,deathfist legionnaire,40
+hammackj,a Deathfist pawn,deathfist pawn,3
+hammackj,a Deathfist templar,deathfist templar,2
+hammackj,a Deathfist warrior,deathfist warrior,2
+hammackj,a Dervish Cutthroat,dervish cutthroat,31
+hammackj,a Disciple of Innoruuk,disciple of innoruuk,27
+hammackj,a Greenblood Emissary,greenblood emissary,2
+hammackj,a Guk ghoul wizard,guk ghoul wizard,1
+hammackj,a Klaknak drone,klaknak drone,2
+hammackj,a Knight of Innoruuk,knight of innoruuk,24
+hammackj,a Nektulos spiderling,nektulos spiderling,2
+hammackj,a Nektulos widow,nektulos widow,2
+hammackj,a Pickclaw Ambushbaiter,pickclaw ambushbaiter,35
+hammackj,a Pickclaw Arroweater pet,pickclaw arroweater pet,6
+hammackj,a Pickclaw Arroweater,pickclaw arroweater,70
+hammackj,a Pickclaw Bladestopper,pickclaw bladestopper,71
+hammackj,a Pickclaw Crusader,pickclaw crusader,7
+hammackj,a Pickclaw Destroyer,pickclaw destroyer,7
+hammackj,a Pickclaw Fleshburner,pickclaw fleshburner,65
+hammackj,a Pickclaw Foechopper,pickclaw foechopper,31
+hammackj,a Pickclaw Foeseeker,pickclaw foeseeker,51
+hammackj,a Pickclaw Foeslicer,pickclaw foeslicer,36
+hammackj,a Pickclaw Slayspell,pickclaw slayspell,8
+hammackj,a Pickclaw Thoughtshaper,pickclaw thoughtshaper,30
+hammackj,a Pickclaw Zekspeaker,pickclaw zekspeaker,12
+hammackj,a Pickclaw bonemender,pickclaw bonemender,31
+hammackj,a Pickclaw mindripper,pickclaw mindripper,32
+hammackj,a Pickclaw veteran,pickclaw veteran,4
+hammackj,a Sage of Innoruuk,sage of innoruuk,36
+hammackj,a Spectral Handmaiden,spectral handmaiden,9
+hammackj,a Sporali Defender,sporali defender,21
+hammackj,a Sporali Miner,sporali miner,19
+hammackj,a Sporali Scavenger pet,sporali scavenger pet,2
+hammackj,a Sporali Scavenger,sporali scavenger,31
+hammackj,a Sporali gatherer,sporali gatherer,7
+hammackj,a Sporali worker pet,sporali worker pet,1
+hammackj,a Sporali worker,sporali worker,19
+hammackj,a Teir`Dal priest,teir'dal priest,46
+hammackj,a Teir`Dal priestess,teir'dal priestess,41
+hammackj,a Teir`Dal ranger,teir'dal ranger,265
+hammackj,a Teir`Dal rogue,teir'dal rogue,268
+hammackj,a Teir`Dal shadowknight,teir'dal shadowknight,269
+hammackj,a Vitrified Skeleton,vitrified skeleton,8
+hammackj,a bandit,bandit,6
+hammackj,a barbed bone skeleton,barbed bone skeleton,69
+hammackj,a basalt gargoyle,basalt gargoyle,30
+hammackj,a basilisk,basilisk,17
+hammackj,a bat,bat,22
+hammackj,a batling spiritchanneler,batling spiritchanneler,7
+hammackj,a bile golem,bile golem,13
+hammackj,a bixie drone,bixie drone,2
+hammackj,a bixie,bixie,15
+hammackj,a black bear,black bear,84
+hammackj,a black wolf,black wolf,42
+hammackj,a blade storm,blade storm,22
+hammackj,a blighted cook,blighted cook,2
+hammackj,a bloodthirsty ghoul,bloodthirsty ghoul,37
+hammackj,a boisterous gnoll,boisterous gnoll,20
+hammackj,a bok ghoul knight,bok ghoul knight,31
+hammackj,a boogeyman,boogeyman,18
+hammackj,a borer beetle,borer beetle,5
+hammackj,a bottomless devourer,bottomless devourer,4
+hammackj,a bottomless feaster,bottomless feaster,3
+hammackj,a bottomless gnawer,bottomless gnawer,3
+hammackj,a briar snake,briar snake,2
+hammackj,a brown bear,brown bear,6
+hammackj,a burly gnoll,burly gnoll,6
+hammackj,a burnt scalebone,burnt scalebone,29
+hammackj,a burnt zombie,burnt zombie,15
+hammackj,a carrion ghoul,carrion ghoul,94
+hammackj,a carrion spider,carrion spider,1
+hammackj,a cauldron hammerhead,cauldron hammerhead,14
+hammackj,a cauldron shark,cauldron shark,13
+hammackj,a cave bat,cave bat,6
+hammackj,a cellar rat,cellar rat,4
+hammackj,a cerulean sailfin,cerulean sailfin,9
+hammackj,a chasm crawler,chasm crawler,1
+hammackj,a cistern asp,cistern asp,2
+hammackj,a clay gargoyle,clay gargoyle,4
+hammackj,a clay golem,clay golem,2
+hammackj,a cloaked dhampyre,cloaked dhampyre,22
+hammackj,a cobalt sailfin,cobalt sailfin,12
+hammackj,a coyote,coyote,2
+hammackj,a cracked skeleton,cracked skeleton,77
+hammackj,a crag spider,crag spider,4
+hammackj,a crazed ghoul,crazed ghoul,18
+hammackj,a crimson sailfin,crimson sailfin,7
+hammackj,a crypt guardian,crypt guardian,1
+hammackj,a crypt mummy,crypt mummy,6
+hammackj,a crystaline cloud,crystaline cloud,14
+hammackj,a cyclops,cyclops,8
+hammackj,a dar ghoul knight,dar ghoul knight,289
+hammackj,a dark boned skeleton,dark boned skeleton,54
+hammackj,a dark elf noble,dark elf noble,1
+hammackj,a dark librarian,dark librarian,7
+hammackj,a dark offerer,dark offerer,47
+hammackj,a dark ritualist,dark ritualist,12
+hammackj,a dark sacrificer,dark sacrificer,52
+hammackj,a dark terror,dark terror,3
+hammackj,a darkweed snake,darkweed snake,22
+hammackj,a deadly black widow,deadly black widow,32
+hammackj,a death beetle,death beetle,63
+hammackj,a deathly harbinger,deathly harbinger,40
+hammackj,a deathly herald,deathly herald,99
+hammackj,a deathly usher,deathly usher,161
+hammackj,a decaying dwarf skeleton,decaying dwarf skeleton,19
+hammackj,a decaying gnome skeleton,decaying gnome skeleton,3
+hammackj,a decaying skeleton,decaying skeleton,138
+hammackj,a decomposing servant,decomposing servant,4
+hammackj,a decrepit warder,decrepit warder,9
+hammackj,a desecrated clerk,desecrated clerk,4
+hammackj,a desert madman,desert madman,8
+hammackj,a desert spiderling,desert spiderling,4
+hammackj,a desert tarantula,desert tarantula,13
+hammackj,a discarded defiler,discarded defiler,2
+hammackj,a diseased kobold,diseased kobold,6
+hammackj,a diseased rat,diseased rat,3
+hammackj,a dracoliche pet,dracoliche pet,28
+hammackj,a dracoliche,dracoliche,28
+hammackj,a drake,drake,1
+hammackj,a dread bone,dread bone,64
+hammackj,a dread corpse,dread corpse,1
+hammackj,a dread skeleton,dread skeleton,6
+hammackj,a drolvarg defector,drolvarg defector,1
+hammackj,a drolvarg guardian,drolvarg guardian,10
+hammackj,a drolvarg sentry,drolvarg sentry,6
+hammackj,a drolvarg soldier,drolvarg soldier,6
+hammackj,a dry bone skeleton,dry bone skeleton,129
+hammackj,a dune spiderling,dune spiderling,10
+hammackj,a dune tarantula,dune tarantula,7
+hammackj,a dusty werebat,dusty werebat,8
+hammackj,a dwarf skeleton,dwarf skeleton,11
+hammackj,a faceless throatcutter,faceless throatcutter,2
+hammackj,a fae drake hatchling,fae drake hatchling,4
+hammackj,a fae drake,fae drake,2
+hammackj,a faerie courtier,faerie courtier,1
+hammackj,a faerie guard,faerie guard,1
+hammackj,a faerie maiden,faerie maiden,3
+hammackj,a failed experiment,failed experiment,32
+hammackj,a fallen noble,fallen noble,23
+hammackj,a fatestealer drake,fatestealer drake,2
+hammackj,a ferocious hammerhead,ferocious hammerhead,7
+hammackj,a festering hag,festering hag,66
+hammackj,a fetid fiend,fetid fiend,27
+hammackj,a fierce impaler,fierce impaler,6
+hammackj,a fierce kobold,fierce kobold,18
+hammackj,a filthy rat,filthy rat,10
+hammackj,a fire beetle,fire beetle,51
+hammackj,a fire drake,fire drake,2
+hammackj,a fire elemental,fire elemental,3
+hammackj,a fire giant warrior pet,fire giant warrior pet,10
+hammackj,a fire giant warrior,fire giant warrior,274
+hammackj,a fire giant wizard,fire giant wizard,37
+hammackj,a fire goblin scout,fire goblin scout,3
+hammackj,a flighty fiend,flighty fiend,36
+hammackj,a flouting gargoyle,flouting gargoyle,133
+hammackj,a forest drakeling,forest drakeling,2
+hammackj,a forsaken revenant,forsaken revenant,135
+hammackj,a fragile pet,fragile pet,12
+hammackj,a frenzied cauldron shark,frenzied cauldron shark,5
+hammackj,a frenzied ghoul,frenzied ghoul,19
+hammackj,a frenzied gnawer,frenzied gnawer,4
+hammackj,a frenzied rat,frenzied rat,2
+hammackj,a frightfinger,frightfinger,16
+hammackj,a froglok apprentice,froglok apprentice,4
+hammackj,a froglok bok knight,froglok bok knight,68
+hammackj,a froglok crusader,froglok crusader,7
+hammackj,a froglok dar knight,froglok dar knight,148
+hammackj,a froglok forager,froglok forager,1
+hammackj,a froglok gaz knight,froglok gaz knight,20
+hammackj,a froglok gaz shaman,froglok gaz shaman,9
+hammackj,a froglok gaz squire,froglok gaz squire,3
+hammackj,a froglok gaz warrior,froglok gaz warrior,19
+hammackj,a froglok guard,froglok guard,34
+hammackj,a froglok herbalist,froglok herbalist,13
+hammackj,a froglok hunter,froglok hunter,1
+hammackj,a froglok idealist,froglok idealist,2
+hammackj,a froglok jin shaman,froglok jin shaman,92
+hammackj,a froglok kor shaman,froglok kor shaman,42
+hammackj,a froglok neophyte,froglok neophyte,7
+hammackj,a froglok noble,froglok noble,6
+hammackj,a froglok nok shaman,froglok nok shaman,2
+hammackj,a froglok novice,froglok novice,2
+hammackj,a froglok priest,froglok priest,1
+hammackj,a froglok realist,froglok realist,2
+hammackj,a froglok scryer,froglok scryer,2
+hammackj,a froglok sentinel,froglok sentinel,10
+hammackj,a froglok sentry,froglok sentry,16
+hammackj,a froglok shin knight,froglok shin knight,16
+hammackj,a froglok shin shaman,froglok shin shaman,4
+hammackj,a froglok shin warrior,froglok shin warrior,13
+hammackj,a froglok slave,froglok slave,2
+hammackj,a froglok summoner,froglok summoner,1
+hammackj,a froglok tactician,froglok tactician,14
+hammackj,a froglok tad,froglok tad,5
+hammackj,a froglok tal shaman,froglok tal shaman,3
+hammackj,a froglok ton knight,froglok ton knight,39
+hammackj,a froglok ton shaman,froglok ton shaman,8
+hammackj,a froglok ton warrior,froglok ton warrior,18
+hammackj,a froglok tonta knight,froglok tonta knight,2
+hammackj,a froglok tsu shaman,froglok tsu shaman,8
+hammackj,a froglok tuk knight,froglok tuk knight,12
+hammackj,a froglok tuk shaman,froglok tuk shaman,2
+hammackj,a froglok tuk warrior,froglok tuk warrior,17
+hammackj,a froglok urd shaman,froglok urd shaman,12
+hammackj,a froglok vis knight,froglok vis knight,9
+hammackj,a froglok vis shaman,froglok vis shaman,7
+hammackj,a froglok wan knight,froglok wan knight,43
+hammackj,a froglok witch doctor,froglok witch doctor,5
+hammackj,a froglok yun priest,froglok yun priest,7
+hammackj,a froglok yun shaman,froglok yun shaman,10
+hammackj,a froglok zol knight,froglok zol knight,47
+hammackj,a frothing kobold,frothing kobold,3
+hammackj,a fungus ancient,fungus ancient,2
+hammackj,a fungus drone,fungus drone,2
+hammackj,a fungus mutant,fungus mutant,1
+hammackj,a fungus soldier,fungus soldier,2
+hammackj,a ghastish ancille,ghastish ancille,19
+hammackj,a ghost gill,ghost gill,2
+hammackj,a ghostly ancille,ghostly ancille,5
+hammackj,a ghoul assassin,ghoul assassin,27
+hammackj,a ghoul cavalier,ghoul cavalier,28
+hammackj,a ghoul executioner,ghoul executioner,27
+hammackj,a ghoul ritualist,ghoul ritualist,17
+hammackj,a ghoul sage,ghoul sage,21
+hammackj,a ghoul savant,ghoul savant,28
+hammackj,a ghoul scribe,ghoul scribe,21
+hammackj,a ghoul sentinel,ghoul sentinel,16
+hammackj,a ghoul supplier,ghoul supplier,27
+hammackj,a ghoul,ghoul,134
+hammackj,a ghoulish ancille,ghoulish ancille,36
+hammackj,a giant bat,giant bat,12
+hammackj,a giant briar snake,giant briar snake,1
+hammackj,a giant cave bat,giant cave bat,4
+hammackj,a giant fire beetle,giant fire beetle,14
+hammackj,a giant heart spider,giant heart spider,1
+hammackj,a giant leaf scarab,giant leaf scarab,11
+hammackj,a giant plague rat,giant plague rat,2
+hammackj,a giant polar bear,giant polar bear,10
+hammackj,a giant rat,giant rat,3
+hammackj,a giant rattlesnake,giant rattlesnake,13
+hammackj,a giant scarab,giant scarab,19
+hammackj,a giant skeleton,giant skeleton,17
+hammackj,a giant snake,giant snake,7
+hammackj,a giant spider,giant spider,70
+hammackj,a giant thicket rat,giant thicket rat,11
+hammackj,a giant thistle snake,giant thistle snake,1
+hammackj,a giant wasp drone,giant wasp drone,1
+hammackj,a giant widow,giant widow,1
+hammackj,a giant wood spider,giant wood spider,2
+hammackj,a giant wooly spider,giant wooly spider,40
+hammackj,a giant yellowjacket,giant yellowjacket,2
+hammackj,a gigantic wooly spider,gigantic wooly spider,2
+hammackj,a gila monster,gila monster,2
+hammackj,a glare lord,glare lord,30
+hammackj,a gloomstalker mermaid,gloomstalker mermaid,117
+hammackj,a gloomwater mermaid,gloomwater mermaid,132
+hammackj,a glyphed aegis,glyphed aegis,9
+hammackj,a glyphed custodian,glyphed custodian,13
+hammackj,a glyphed familiar,glyphed familiar,37
+hammackj,a glyphed forbidder,glyphed forbidder,12
+hammackj,a glyphed ghoul,glyphed ghoul,21
+hammackj,a glyphed guard,glyphed guard,46
+hammackj,a glyphed sentry,glyphed sentry,49
+hammackj,a glyphed warder,glyphed warder,13
+hammackj,a gnoll bouncer,gnoll bouncer,62
+hammackj,a gnoll brewer,gnoll brewer,11
+hammackj,a gnoll commander,gnoll commander,1
+hammackj,a gnoll elite,gnoll elite,121
+hammackj,a gnoll guard,gnoll guard,1
+hammackj,a gnoll guardsman,gnoll guardsman,26
+hammackj,a gnoll necromancer,gnoll necromancer,6
+hammackj,a gnoll pup,gnoll pup,2
+hammackj,a gnoll scout,gnoll scout,13
+hammackj,a gnoll shaman,gnoll shaman,4
+hammackj,a gnoll,gnoll,72
+hammackj,a gnomish spelunker,gnomish spelunker,3
+hammackj,a goblin adept,goblin adept,12
+hammackj,a goblin alchemist,goblin alchemist,1
+hammackj,a goblin blightcaller,goblin blightcaller,1
+hammackj,a goblin bodyguard,goblin bodyguard,7
+hammackj,a goblin boneslaver,goblin boneslaver,3
+hammackj,a goblin cavehunter,goblin cavehunter,10
+hammackj,a goblin depredator,goblin depredator,18
+hammackj,a goblin dirtcaller,goblin dirtcaller,1
+hammackj,a goblin dirtscriber,goblin dirtscriber,6
+hammackj,a goblin diviner,goblin diviner,3
+hammackj,a goblin flamedrowser,goblin flamedrowser,11
+hammackj,a goblin grunt,goblin grunt,1
+hammackj,a goblin janitor,goblin janitor,2
+hammackj,a goblin legate,goblin legate,7
+hammackj,a goblin mendicant,goblin mendicant,2
+hammackj,a goblin mosstrooper,goblin mosstrooper,3
+hammackj,a goblin neophyte,goblin neophyte,13
+hammackj,a goblin patriarch,goblin patriarch,7
+hammackj,a goblin peon,goblin peon,28
+hammackj,a goblin prelate,goblin prelate,2
+hammackj,a goblin priest,goblin priest,6
+hammackj,a goblin runt,goblin runt,27
+hammackj,a goblin scavenger,goblin scavenger,26
+hammackj,a goblin sentry,goblin sentry,1
+hammackj,a goblin slinker,goblin slinker,1
+hammackj,a goblin taskmaster,goblin taskmaster,21
+hammackj,a goblin trainee,goblin trainee,23
+hammackj,a goblin veteran,goblin veteran,1
+hammackj,a goblin warrior,goblin warrior,39
+hammackj,a goblin whelp,goblin whelp,13
+hammackj,a goblin whipcracker,goblin whipcracker,8
+hammackj,a goblin wizard,goblin wizard,2
+hammackj,a goblin worker,goblin worker,3
+hammackj,a goblin,goblin,12
+hammackj,a golden haired mermaid,golden haired mermaid,1
+hammackj,a gorgalask,gorgalask,7
+hammackj,a gorge hound,gorge hound,3
+hammackj,a gorgon,gorgon,30
+hammackj,a granite gargoyle,granite gargoyle,10
+hammackj,a greater dark bone,greater dark bone,52
+hammackj,a greater dread bone,greater dread bone,11
+hammackj,a greater ice bones,greater ice bones,95
+hammackj,a greater kobold shaman,greater kobold shaman,71
+hammackj,a greater kobold,greater kobold,498
+hammackj,a greater minotaur,greater minotaur,6
+hammackj,a greater mummy,greater mummy,15
+hammackj,a greater plaguebone,greater plaguebone,4
+hammackj,a greater shaman,greater shaman,4
+hammackj,a greater skeleton,greater skeleton,116
+hammackj,a greater sphinx,greater sphinx,16
+hammackj,a greater war boned skeleton,greater war boned skeleton,7
+hammackj,a green snake,green snake,3
+hammackj,a griffawn,griffawn,12
+hammackj,a griffenne,griffenne,2
+hammackj,a griffin,griffin,1
+hammackj,a grikbar kobold,grikbar kobold,22
+hammackj,a grinning gargoyle,grinning gargoyle,11
+hammackj,a grizzly bear,grizzly bear,5
+hammackj,a guano harvester,guano harvester,11
+hammackj,a guard officer,guard officer,1
+hammackj,a guk ghoul knight,guk ghoul knight,7
+hammackj,a gust of wind,gust of wind,8
+hammackj,a gypsy ambassador,gypsy ambassador,2
+hammackj,a gypsy dancer,gypsy dancer,16
+hammackj,a gypsy musician,gypsy musician,21
+hammackj,a halfling skeleton,halfling skeleton,2
+hammackj,a hamal skeleton,hamal skeleton,2
+hammackj,a hardened skeleton,hardened skeleton,87
+hammackj,a haunted chest,haunted chest,50
+hammackj,a haunted coffer,haunted coffer,4
+hammackj,a heart spider,heart spider,17
+hammackj,a heartsbane drake,heartsbane drake,1
+hammackj,a helot skeleton,helot skeleton,5
+hammackj,a helot spectre,helot spectre,12
+hammackj,a helot spirit,helot spirit,3
+hammackj,a hemo enologist,hemo enologist,24
+hammackj,a hexbone skeleton,hexbone skeleton,12
+hammackj,a highland lion,highland lion,3
+hammackj,a hill giant,hill giant,69
+hammackj,a howler,howler,24
+hammackj,a huge kobold,huge kobold,11
+hammackj,a huge water elemental,huge water elemental,1
+hammackj,a hulking gorilla,hulking gorilla,32
+hammackj,a jack o lantern,jack o lantern,8
+hammackj,a jackal,jackal,11
+hammackj,a jeering gargoyle,jeering gargoyle,86
+hammackj,a jin ghoul wizard,jin ghoul wizard,2
+hammackj,a jungle spider,jungle spider,6
+hammackj,a jungle spiderling,jungle spiderling,9
+hammackj,a kiraikuei,kiraikuei,75
+hammackj,a kobold archer,kobold archer,31
+hammackj,a kobold champion,kobold champion,38
+hammackj,a kobold enforcer,kobold enforcer,1
+hammackj,a kobold fisherman,kobold fisherman,3
+hammackj,a kobold guard,kobold guard,38
+hammackj,a kobold king,kobold king,35
+hammackj,a kobold noble,kobold noble,14
+hammackj,a kobold outcast,kobold outcast,14
+hammackj,a kobold pit fighter,kobold pit fighter,6
+hammackj,a kobold priest,kobold priest,36
+hammackj,a kobold protector,kobold protector,15
+hammackj,a kobold runt,kobold runt,42
+hammackj,a kobold scout,kobold scout,19
+hammackj,a kobold sentinel,kobold sentinel,7
+hammackj,a kobold sentry,kobold sentry,39
+hammackj,a kobold shaman,kobold shaman,2
+hammackj,a kobold watcher,kobold watcher,13
+hammackj,a kobold,kobold,25
+hammackj,a kodiak,kodiak,15
+hammackj,a kor ghoul wizard,kor ghoul wizard,23
+hammackj,a krag chick,krag chick,6
+hammackj,a lancer swordfish,lancer swordfish,27
+hammackj,a lantern beetle,lantern beetle,3
+hammackj,a large bat,large bat,5
+hammackj,a large briar snake,large briar snake,1
+hammackj,a large field rat,large field rat,1
+hammackj,a large fire beetle,large fire beetle,4
+hammackj,a large heart spider,large heart spider,1
+hammackj,a large kobold,large kobold,1
+hammackj,a large leaf scarab,large leaf scarab,1
+hammackj,a large piranha,large piranha,4
+hammackj,a large plague rat,large plague rat,57
+hammackj,a large rat,large rat,12
+hammackj,a large rattlesnake,large rattlesnake,10
+hammackj,a large skeleton,large skeleton,25
+hammackj,a large skunk,large skunk,10
+hammackj,a large snake,large snake,12
+hammackj,a large spider,large spider,19
+hammackj,a large thicket rat,large thicket rat,7
+hammackj,a large widow,large widow,3
+hammackj,a large wood spider,large wood spider,9
+hammackj,a large wooly spider,large wooly spider,3
+hammackj,a large yellowjacket,large yellowjacket,2
+hammackj,a lava beetle,lava beetle,121
+hammackj,a lava duct crawler,lava duct crawler,115
+hammackj,a lava guardian,lava guardian,121
+hammackj,a lead explorer,lead explorer,1
+hammackj,a leaf scarab,leaf scarab,1
+hammackj,a leering gargoyle,leering gargoyle,65
+hammackj,a leprous scarab,leprous scarab,12
+hammackj,a lesser kobold,lesser kobold,2
+hammackj,a lesser mummy,lesser mummy,104
+hammackj,a lesser scarab,lesser scarab,2
+hammackj,a lesser shaman,lesser shaman,14
+hammackj,a lion patriarch,lion patriarch,1
+hammackj,a lion,lion,8
+hammackj,a lioness matriarch,lioness matriarch,1
+hammackj,a lioness,lioness,3
+hammackj,a lizard broodling,lizard broodling,13
+hammackj,a lizard crusader,lizard crusader,2
+hammackj,a lizard defender,lizard defender,30
+hammackj,a lizard fanatic,lizard fanatic,47
+hammackj,a lizard guard,lizard guard,3
+hammackj,a lizard herald,lizard herald,24
+hammackj,a lizard judicator,lizard judicator,13
+hammackj,a lizard justicar,lizard justicar,18
+hammackj,a lizard man scout,lizard man scout,1
+hammackj,a lizard page,lizard page,22
+hammackj,a lizard probationer,lizard probationer,5
+hammackj,a lizard protector,lizard protector,82
+hammackj,a lizard ritualist,lizard ritualist,1
+hammackj,a lizard sentinel,lizard sentinel,79
+hammackj,a lizard warder,lizard warder,14
+hammackj,a lizard warrior,lizard warrior,12
+hammackj,a lizard zealot,lizard zealot,29
+hammackj,a lizardman broodling,lizardman broodling,22
+hammackj,a lizardman forager,lizardman forager,2
+hammackj,a lizardman mystic,lizardman mystic,13
+hammackj,a lizardman scout,lizardman scout,9
+hammackj,a lizardman warrior,lizardman warrior,26
+hammackj,a lizardman watcher,lizardman watcher,1
+hammackj,a loathling lich,loathling lich,90
+hammackj,a lowland basilisk,lowland basilisk,7
+hammackj,a lurking mummy,lurking mummy,24
+hammackj,a madman,madman,12
+hammackj,a magician,magician,4
+hammackj,a marsh bear cub,marsh bear cub,2
+hammackj,a marsh bear,marsh bear,1
+hammackj,a minor scarab,minor scarab,2
+hammackj,a minotaur elder,minotaur elder,4
+hammackj,a minotaur patriarch,minotaur patriarch,1
+hammackj,a minotaur slaver,minotaur slaver,10
+hammackj,a mischievous batling,mischievous batling,10
+hammackj,a mist elemental,mist elemental,5
+hammackj,a monarch fae drake,monarch fae drake,1
+hammackj,a mortiferous golem,mortiferous golem,2
+hammackj,a mortuary fungus,mortuary fungus,10
+hammackj,a moss snake,moss snake,30
+hammackj,a mountain lion,mountain lion,1
+hammackj,a mutilated attendant,mutilated attendant,9
+hammackj,a necro acolyte,necro acolyte,72
+hammackj,a necro apprentice,necro apprentice,31
+hammackj,a necro initiate,necro initiate,63
+hammackj,a necro neophyte,necro neophyte,89
+hammackj,a necro theurgist,necro theurgist,56
+hammackj,a necromancer,necromancer,4
+hammackj,a necrosis scarab,necrosis scarab,27
+hammackj,a negotiator,negotiator,1
+hammackj,a nightmare,nightmare,22
+hammackj,a nok ghoul wizard,nok ghoul wizard,1
+hammackj,a noxious spider,noxious spider,30
+hammackj,a pack elder,pack elder,13
+hammackj,a pack leader,pack leader,12
+hammackj,a parched zombie,parched zombie,5
+hammackj,a patrolling gnoll,patrolling gnoll,23
+hammackj,a phantasm,phantasm,25
+hammackj,a piercer swordfish,piercer swordfish,21
+hammackj,a pincer beetle,pincer beetle,4
+hammackj,a pixie prankster,pixie prankster,7
+hammackj,a pixie trickster,pixie trickster,2
+hammackj,a pixie,pixie,1
+hammackj,a plague rat,plague rat,36
+hammackj,a plague ratling,plague ratling,4
+hammackj,a plains cat,plains cat,26
+hammackj,a plains lion,plains lion,4
+hammackj,a pledge familiar,pledge familiar,199
+hammackj,a polar bear cub,polar bear cub,9
+hammackj,a polar bear,polar bear,1
+hammackj,a pox scarab,pox scarab,11
+hammackj,a priest of Nagafen,priest of nagafen,21
+hammackj,a priest of najena,priest of najena,5
+hammackj,a pulsating bile,pulsating bile,4
+hammackj,a puma,puma,59
+hammackj,a putrid skeleton,putrid skeleton,98
+hammackj,a pyre golem,pyre golem,27
+hammackj,a rabid kobold,rabid kobold,95
+hammackj,a racnar,racnar,1
+hammackj,a rambunctious pet,rambunctious pet,18
+hammackj,a rancid shambler,rancid shambler,3
+hammackj,a ratman warrior,ratman warrior,6
+hammackj,a rattlesnake,rattlesnake,12
+hammackj,a reanimated castle guard,reanimated castle guard,13
+hammackj,a reanimated chaplain,reanimated chaplain,2
+hammackj,a reanimated hand,reanimated hand,23
+hammackj,a reanimated scholar,reanimated scholar,6
+hammackj,a reanimated servant,reanimated servant,24
+hammackj,a reconstructed justiciar,reconstructed justiciar,3
+hammackj,a revultant rat,revultant rat,109
+hammackj,a rock dervish,rock dervish,1
+hammackj,a rock golem,rock golem,18
+hammackj,a rock spiderling,rock spiderling,2
+hammackj,a rotting servant,rotting servant,4
+hammackj,a samhain,samhain,13
+hammackj,a sand giant,sand giant,4
+hammackj,a sand scarab hatchling,sand scarab hatchling,10
+hammackj,a sand scarab,sand scarab,16
+hammackj,a sarnak adherent,sarnak adherent,30
+hammackj,a sarnak chancellor,sarnak chancellor,3
+hammackj,a sarnak dragoon,sarnak dragoon,3
+hammackj,a sarnak gem oracle,sarnak gem oracle,1
+hammackj,a sarnak ghost,sarnak ghost,38
+hammackj,a sarnak legionnaire,sarnak legionnaire,4
+hammackj,a sarnak messenger,sarnak messenger,2
+hammackj,a sarnak recruit,sarnak recruit,84
+hammackj,a sarnak revealer,sarnak revealer,5
+hammackj,a sarnak revenant,sarnak revenant,13
+hammackj,a scalded rat,scalded rat,1
+hammackj,a scareling,scareling,33
+hammackj,a scorched zombie,scorched zombie,14
+hammackj,a scorn banshee,scorn banshee,69
+hammackj,a scorpikis,scorpikis,7
+hammackj,a scruffy gnoll,scruffy gnoll,4
+hammackj,a scythe beetle,scythe beetle,1
+hammackj,a seahorse matriarch,seahorse matriarch,25
+hammackj,a seahorse patriarch,seahorse patriarch,8
+hammackj,a sebilite golem,sebilite golem,26
+hammackj,a sepulcher skeleton,sepulcher skeleton,47
+hammackj,a sepulcher spectre,sepulcher spectre,4
+hammackj,a sepulcher spirit,sepulcher spirit,5
+hammackj,a shadow wolf,shadow wolf,26
+hammackj,a shadowed man,shadowed man,12
+hammackj,a shadowknight,shadowknight,92
+hammackj,a shadowy sage,shadowy sage,20
+hammackj,a shadowy scribe,shadowy scribe,44
+hammackj,a shadowy scrivener,shadowy scrivener,39
+hammackj,a shimmering sailfin,shimmering sailfin,8
+hammackj,a shin ghoul knight,shin ghoul knight,124
+hammackj,a shin ghoul warrior,shin ghoul warrior,16
+hammackj,a shissar revenant,shissar revenant,3
+hammackj,a shiverback,shiverback,17
+hammackj,a shriveled mummy,shriveled mummy,6
+hammackj,a silvermist wolf,silvermist wolf,4
+hammackj,a skeletal excavator,skeletal excavator,71
+hammackj,a skeletal monk,skeletal monk,114
+hammackj,a skeletal patrol,skeletal patrol,2
+hammackj,a skeleton,skeleton,119
+hammackj,a skunk,skunk,2
+hammackj,a slime elemental,slime elemental,5
+hammackj,a sludge guppy,sludge guppy,3
+hammackj,a small coyote,small coyote,2
+hammackj,a small mountain lion,small mountain lion,1
+hammackj,a snake,snake,5
+hammackj,a sneering gargoyle,sneering gargoyle,9
+hammackj,a snow leopard,snow leopard,26
+hammackj,a snow orc shaman,snow orc shaman,13
+hammackj,a snow orc trooper,snow orc trooper,16
+hammackj,a sonic bat,sonic bat,41
+hammackj,a soothebrine seahorse,soothebrine seahorse,48
+hammackj,a soul carrier,soul carrier,15
+hammackj,a soul harvester,soul harvester,24
+hammackj,a soul inveigling,soul inveigling,12
+hammackj,a soul seductress,soul seductress,16
+hammackj,a soul tamer,soul tamer,24
+hammackj,a soul temptress,soul temptress,22
+hammackj,a spectral ancille,spectral ancille,1
+hammackj,a spectre,spectre,8
+hammackj,a spiderling,spiderling,131
+hammackj,a spinechiller spider,spinechiller spider,11
+hammackj,a spinereef seahorse,spinereef seahorse,43
+hammackj,a spirit chanter,spirit chanter,8
+hammackj,a spiritish ancille,spiritish ancille,2
+hammackj,a spiroc arbiter,spiroc arbiter,47
+hammackj,a spiroc banisher,spiroc banisher,47
+hammackj,a spiroc caller,spiroc caller,29
+hammackj,a spiroc expulser,spiroc expulser,18
+hammackj,a spiroc revolter,spiroc revolter,19
+hammackj,a spiroc vanquisher,spiroc vanquisher,40
+hammackj,a spiroc walker,spiroc walker,28
+hammackj,a spite golem,spite golem,80
+hammackj,a sporeling,sporeling,13
+hammackj,a sprited harpie,sprited harpie,7
+hammackj,a squallsurge seahorse,squallsurge seahorse,64
+hammackj,a steel golem,steel golem,1
+hammackj,a stiletto fang piranha,stiletto fang piranha,4
+hammackj,a stiletto tooth piranha,stiletto tooth piranha,16
+hammackj,a stingtooth piranha,stingtooth piranha,136
+hammackj,a stone golem,stone golem,14
+hammackj,a stone spider,stone spider,19
+hammackj,a stonesnake,stonesnake,2
+hammackj,a sturdy skeleton,sturdy skeleton,27
+hammackj,a swamp alligator,swamp alligator,1
+hammackj,a swampwater crocodile,swampwater crocodile,5
+hammackj,a swirlspine seahorse,swirlspine seahorse,27
+hammackj,a tal ghoul wizard,tal ghoul wizard,60
+hammackj,a tarnished steward,tarnished steward,2
+hammackj,a tentacle terror,tentacle terror,14
+hammackj,a tentacle tormentor,tentacle tormentor,22
+hammackj,a thistle snake,thistle snake,1
+hammackj,a thorn drakeling,thorn drakeling,8
+hammackj,a thought bleeder,thought bleeder,17
+hammackj,a thought corruptor,thought corruptor,18
+hammackj,a thought defiler,thought defiler,12
+hammackj,a thought spoiler,thought spoiler,26
+hammackj,a thunder spirit princess,thunder spirit princess,32
+hammackj,a thunder spirit,thunder spirit,96
+hammackj,a tomb protector,tomb protector,1
+hammackj,a tomb spiderling,tomb spiderling,17
+hammackj,a tormented dead,tormented dead,25
+hammackj,a trained rat,trained rat,2
+hammackj,a tree snake,tree snake,4
+hammackj,a tsu ghoul wizard,tsu ghoul wizard,12
+hammackj,a turmoil toad,turmoil toad,18
+hammackj,a vampire bat,vampire bat,58
+hammackj,a vampiric ancille,vampiric ancille,12
+hammackj,a vile boneguard,vile boneguard,1
+hammackj,a vis ghoul knight,vis ghoul knight,83
+hammackj,a visiting priestess,visiting priestess,1
+hammackj,a wan ghoul knight,wan ghoul knight,534
+hammackj,a wandering rodent,wandering rodent,2
+hammackj,a wasp sentinel,wasp sentinel,5
+hammackj,a wasp soldier,wasp soldier,4
+hammackj,a watchful guard,watchful guard,8
+hammackj,a werebat,werebat,38
+hammackj,a werewolf gypsy,werewolf gypsy,5
+hammackj,a werewolf,werewolf,12
+hammackj,a white wolf,white wolf,12
+hammackj,a widow hatchling,widow hatchling,6
+hammackj,a wightish ancille,wightish ancille,6
+hammackj,a will pillager,will pillager,54
+hammackj,a will ravisher,will ravisher,22
+hammackj,a will sapper,will sapper,77
+hammackj,a willowisp,willowisp,100
+hammackj,a windrider drake,windrider drake,6
+hammackj,a withering skeleton,withering skeleton,35
+hammackj,a woodland lion,woodland lion,20
+hammackj,a woodland lioness,woodland lioness,14
+hammackj,a wooly mammoth calf,wooly mammoth calf,5
+hammackj,a wooly mammoth,wooly mammoth,3
+hammackj,a wooly spiderling,wooly spiderling,8
+hammackj,a worker scarab,worker scarab,2
+hammackj,a worry wraith,worry wraith,34
+hammackj,a wraithish ancille,wraithish ancille,2
+hammackj,a wyvern,wyvern,1
+hammackj,a young coyote,young coyote,1
+hammackj,a young ebon drake,young ebon drake,1
+hammackj,a young gila monster,young gila monster,3
+hammackj,a young ice goblin,young ice goblin,17
+hammackj,a young kodiak,young kodiak,57
+hammackj,a young plains cat,young plains cat,16
+hammackj,a young plains lion,young plains lion,2
+hammackj,a young plains lioness,young plains lioness,1
+hammackj,a young puma,young puma,5
+hammackj,a yun ghoul wizard,yun ghoul wizard,50
+hammackj,a zol ghoul knight,zol ghoul knight,335
+hammackj,a zombie of an Unrest noble,zombie of an unrest noble,28
+hammackj,a zombie,zombie,37
+hammackj,an Agent of Innoruuk,agent of innoruuk,25
+hammackj,an Evil Eye prisoner,evil eye prisoner,8
+hammackj,an Undead Annalkeeper,undead annalkeeper,1
+hammackj,an abhorrent,abhorrent,86
+hammackj,an acolyte of Elgnub,acolyte of elgnub,4
+hammackj,an air elemental,air elemental,3
+hammackj,an alligator,alligator,39
+hammackj,an amputated reaver,amputated reaver,4
+hammackj,an ancient croc,ancient croc,1
+hammackj,an ancille cook,ancille cook,6
+hammackj,an armadillo,armadillo,11
+hammackj,an ashenbone drake,ashenbone drake,71
+hammackj,an asp,asp,5
+hammackj,an avenging caitiff,avenging caitiff,8
+hammackj,an avenging gazer,avenging gazer,3
+hammackj,an azarack,azarack,357
+hammackj,an earth elemental,earth elemental,18
+hammackj,an ebon drakeling,ebon drakeling,1
+hammackj,an elemental capturer,elemental capturer,8
+hammackj,an elemental channeler,elemental channeler,34
+hammackj,an elemental crusader,elemental crusader,19
+hammackj,an elemental deceiver,elemental deceiver,3
+hammackj,an elemental harvester,elemental harvester,5
+hammackj,an elemental visier,elemental visier,5
+hammackj,an elemental warrior,elemental warrior,49
+hammackj,an elemental wizard,elemental wizard,6
+hammackj,an elementalbone skeleton,elementalbone skeleton,6
+hammackj,an elf skeleton,elf skeleton,32
+hammackj,an elite dragoon,elite dragoon,25
+hammackj,an elite gnoll fighter,elite gnoll fighter,25
+hammackj,an elite gnoll guard,elite gnoll guard,4
+hammackj,an elite gnoll shaman,elite gnoll shaman,19
+hammackj,an elite goblin guard,elite goblin guard,21
+hammackj,an elite kobold,elite kobold,2
+hammackj,an embalmed registrar,embalmed registrar,2
+hammackj,an embalmed vicar,embalmed vicar,2
+hammackj,an emerald sailfin,emerald sailfin,12
+hammackj,an essence carrier,essence carrier,73
+hammackj,an essence harvester,essence harvester,13
+hammackj,an essence tamer,essence tamer,73
+hammackj,an evil eye,evil eye,14
+hammackj,an evil little imp,evil little imp,18
+hammackj,an expedition guard,expedition guard,2
+hammackj,an explorer,explorer,5
+hammackj,an ice giant diplomat,ice giant diplomat,30
+hammackj,an ice giant magus,ice giant magus,36
+hammackj,an ice giant priest,ice giant priest,9
+hammackj,an ice giant youth,ice giant youth,5
+hammackj,an ice giant,ice giant,74
+hammackj,an ice goblin runt,ice goblin runt,39
+hammackj,an ice goblin scout,ice goblin scout,2
+hammackj,an ice goblin veteran,ice goblin veteran,50
+hammackj,an ice goblin whelp,ice goblin whelp,10
+hammackj,an ice goblin,ice goblin,17
+hammackj,an icy orc,icy orc,8
+hammackj,an icy terror,icy terror,35
+hammackj,an iksar ghost,iksar ghost,52
+hammackj,an imp familiar,imp familiar,25
+hammackj,an imp protector,imp protector,315
+hammackj,an impaler swordfish,impaler swordfish,8
+hammackj,an imperial escort,imperial escort,3
+hammackj,an infected rat,infected rat,2
+hammackj,an initiate familiar,initiate familiar,187
+hammackj,an injured halfling,injured halfling,1
+hammackj,an ire ghast,ire ghast,122
+hammackj,an ogre guard,ogre guard,17
+hammackj,an orc arsonist,orc arsonist,1
+hammackj,an orc cleric,orc cleric,1
+hammackj,an orc priest,orc priest,4
+hammackj,an orc raider,orc raider,9
+hammackj,an orc scoutsman,orc scoutsman,6
+hammackj,an orc shaman,orc shaman,2
+hammackj,an orc thaumaturgist,orc thaumaturgist,17
+hammackj,an orc warrior,orc warrior,45
+hammackj,an orcish mountaineer,orcish mountaineer,4
+hammackj,an undead barkeep,undead barkeep,25
+hammackj,an undead brewer,undead brewer,9
+hammackj,an undead knight of Unrest,undead knight of unrest,25
+hammackj,an undead oblation,undead oblation,4
+hammackj,an undead pawn,undead pawn,5
+hammackj,an undertaker skeleton,undertaker skeleton,12
+hammackj,an undertow skeleton,undertow skeleton,1
+hammackj,an undine spirit,undine spirit,44
+hammackj,an unstable arcanist,unstable arcanist,1
+hammackj,an urd ghoul wizard,urd ghoul wizard,123
+hammackj,aqua goblin bosun,aqua goblin bosun,1
+hammackj,aqua goblin marauder,aqua goblin marauder,20
+hammackj,aqua goblin shaman,aqua goblin shaman,1
+hammackj,blazing elemental,blazing elemental,3
+hammackj,blood of chottal,blood of chottal,8
+hammackj,briarweb spider,briarweb spider,3
+hammackj,bristleweb spider,bristleweb spider,1
+hammackj,brownie scout,brownie scout,2
+hammackj,cinder goblin shaman,cinder goblin shaman,6
+hammackj,cinder goblin wizard,cinder goblin wizard,11
+hammackj,cinder goblin,cinder goblin,88
+hammackj,corrupted hill giant,corrupted hill giant,1
+hammackj,corrupted seahorse,corrupted seahorse,9
+hammackj,crypt caretaker,crypt caretaker,10
+hammackj,dark-boned skeleton,dark-boned skeleton,2
+hammackj,dry bones skeleton,dry bones skeleton,2
+hammackj,fire goblin bartender,fire goblin bartender,3
+hammackj,fire goblin shaman,fire goblin shaman,18
+hammackj,fire goblin wizard,fire goblin wizard,13
+hammackj,fire goblin,fire goblin,153
+hammackj,flame goblin foreman,flame goblin foreman,1
+hammackj,flame goblin shaman,flame goblin shaman,12
+hammackj,flame goblin wizard,flame goblin wizard,12
+hammackj,flame goblin,flame goblin,79
+hammackj,frenzied pox scarab,frenzied pox scarab,7
+hammackj,froglok armorer,froglok armorer,6
+hammackj,froglok armsman,froglok armsman,6
+hammackj,froglok bartender,froglok bartender,6
+hammackj,froglok bok shaman,froglok bok shaman,59
+hammackj,froglok bok wizard,froglok bok wizard,37
+hammackj,froglok chef,froglok chef,6
+hammackj,froglok commander,froglok commander,7
+hammackj,froglok ilis knight,froglok ilis knight,6
+hammackj,froglok ilis shaman,froglok ilis shaman,4
+hammackj,froglok ilis wizard,froglok ilis wizard,1
+hammackj,froglok jin wizard,froglok jin wizard,38
+hammackj,froglok krup knight pet,froglok krup knight pet,3
+hammackj,froglok krup knight,froglok krup knight,77
+hammackj,froglok krup shaman,froglok krup shaman,39
+hammackj,froglok krup wizard,froglok krup wizard,19
+hammackj,froglok ostiary,froglok ostiary,7
+hammackj,froglok pickler,froglok pickler,7
+hammackj,froglok reet knight,froglok reet knight,1
+hammackj,froglok reet shaman,froglok reet shaman,3
+hammackj,froglok repairer,froglok repairer,6
+hammackj,fungus man tracker,fungus man tracker,1
+hammackj,gnomish conjurer,gnomish conjurer,10
+hammackj,gnomish curator,gnomish curator,14
+hammackj,gnomish miner,gnomish miner,88
+hammackj,goblin drunkard,goblin drunkard,3
+hammackj,goblin high shaman,goblin high shaman,2
+hammackj,guardian of Xalgoz,guardian of xalgoz,6
+hammackj,guardian wurm,guardian wurm,3
+hammackj,heart harpie,heart harpie,41
+hammackj,ice boned skeleton pet,ice boned skeleton pet,7
+hammackj,ice boned skeleton,ice boned skeleton,75
+hammackj,inferno goblin captain,inferno goblin captain,4
+hammackj,inferno goblin shaman,inferno goblin shaman,14
+hammackj,inferno goblin torturer,inferno goblin torturer,2
+hammackj,inferno goblin wizard,inferno goblin wizard,10
+hammackj,inferno goblin,inferno goblin,115
+hammackj,kobold predator,kobold predator,2
+hammackj,krup ghoul knight,krup ghoul knight,20
+hammackj,large fire goblin,large fire goblin,4
+hammackj,lava drake,lava drake,3
+hammackj,lesser blade fiend,lesser blade fiend,11
+hammackj,library assistant,library assistant,2
+hammackj,minion of Xalgoz,minion of xalgoz,5
+hammackj,myconid adept,myconid adept,2
+hammackj,myconid priest,myconid priest,8
+hammackj,myconid reaver,myconid reaver,6
+hammackj,myconid spore king,myconid spore king,6
+hammackj,myconid warrior,myconid warrior,7
+hammackj,orc apprentice,orc apprentice,1
+hammackj,orc centurion,orc centurion,44
+hammackj,orc chief,orc chief,1
+hammackj,orc emissary,orc emissary,3
+hammackj,orc legionnaire,orc legionnaire,3
+hammackj,orc oracle,orc oracle,1
+hammackj,orc pawn,orc pawn,62
+hammackj,orc runner,orc runner,2
+hammackj,orc slaver,orc slaver,9
+hammackj,orc taskmaster,orc taskmaster,17
+hammackj,orc warlord,orc warlord,3
+hammackj,orc weaponsmith,orc weaponsmith,1
+hammackj,reckless efreeti,reckless efreeti,2
+hammackj,reclusive ghoul magus,reclusive ghoul magus,19
+hammackj,rogue clockwork,rogue clockwork,1
+hammackj,royal guard,royal guard,12
+hammackj,sebilite guardian,sebilite guardian,10
+hammackj,sebilite juggernaut,sebilite juggernaut,70
+hammackj,sebilite protector,sebilite protector,1
+hammackj,skeletal champion,skeletal champion,28
+hammackj,skeletal crusader,skeletal crusader,8
+hammackj,skeletal duke,skeletal duke,7
+hammackj,skeletal guardian,skeletal guardian,4
+hammackj,skeletal harbinger,skeletal harbinger,8
+hammackj,skeletal warder,skeletal warder,2
+hammackj,skeletal warlord,skeletal warlord,5
+hammackj,skeleton L`rodd,skeleton l'rodd,37
+hammackj,spectral commander,spectral commander,8
+hammackj,spectral duke,spectral duke,3
+hammackj,spectral guardian,spectral guardian,10
+hammackj,spectral keeper,spectral keeper,1
+hammackj,spectral revenant,spectral revenant,4
+hammackj,strathbone spider,strathbone spider,6
+hammackj,tainted hill giant,tainted hill giant,1
+hammackj,tainted seahorse,tainted seahorse,9
+hammackj,the Hand of Veeshan,hand of veeshan,11
+hammackj,the froglok king,froglok king,15
+hammackj,the froglok shin lord,froglok shin lord,10
+hammackj,the froglok warden,froglok warden,2
+hammackj,the ghoul arch magus,ghoul arch magus,25
+hammackj,the gnoll high shaman,gnoll high shaman,1
+hammackj,the goblin sage,goblin sage,10
+hammackj,the guard captain,guard captain,1
+hammackj,the thaumaturgist,thaumaturgist,17
+hammackj,vengeful soloist,vengeful soloist,1
+hammackj,young goblin shaman,young goblin shaman,9
+hammackj,young goblin wizard,young goblin wizard,6
+hammackj,young goblin,young goblin,84
+hammackj,Ankhetperure,ankhetperure,1
+hammackj,Ankhnesmerira,ankhnesmerira,1
+hammackj,Auraline,auraline,17
+hammackj,Bazzzazzt,bazzzazzt,66
+hammackj,Bizazzzt,bizazzzt,13
+hammackj,Bloodgurgler,bloodgurgler,4
+hammackj,BoneCracker,bonecracker,1
+hammackj,Bonefire,bonefire,3
+hammackj,Borxx,borxx,2
+hammackj,Brogg,brogg,7
+hammackj,Bzzazzt,bzzazzt,59
+hammackj,Bzzzt,bzzzt,47
+hammackj,Cauldronboil,cauldronboil,4
+hammackj,Cauldronbubble,cauldronbubble,2
+hammackj,Cazic-Thule,cazic-thule,26
+hammackj,Chokehold,chokehold,4
+hammackj,Cyndreela,cyndreela,2
+hammackj,Dread,dread,28
+hammackj,Drelzna,drelzna,1
+hammackj,Ekeros,ekeros,1
+hammackj,Enynti,enynti,4
+hammackj,Fright,fright,28
+hammackj,Froggy,froggy,6
+hammackj,Gorehorn,gorehorn,2
+hammackj,Gorenaire,gorenaire,1
+hammackj,Gorgalosk,gorgalosk,47
+hammackj,Gruplinort,gruplinort,7
+hammackj,Gundl,gundl,1
+hammackj,Hadden,hadden,1
+hammackj,Hoshkar,hoshkar,1
+hammackj,Kindle,kindle,3
+hammackj,Koajin,koajin,1
+hammackj,Marrowbane,marrowbane,5
+hammackj,Moosh,moosh,2
+hammackj,Mooto,mooto,1
+hammackj,Nexona,nexona,1
+hammackj,Radiant,radiant,2
+hammackj,Rahotep,rahotep,3
+hammackj,Rathyl,rathyl,1
+hammackj,Redwind,redwind,2
+hammackj,Severilous,severilous,1
+hammackj,Singe,singe,6
+hammackj,Ssynthi,ssynthi,2
+hammackj,Talendor,talendor,1
+hammackj,Terror,terror,28
+hammackj,Tolapumj,tolapumj,1
+hammackj,Trakanon,trakanon,1
+hammackj,Undertow,undertow,25
+hammackj,Xalgoz,xalgoz,1
+hammackj,Xicotl,xicotl,34
+hammackj,phoboplasm,phoboplasm,25

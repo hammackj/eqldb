@@ -1,0 +1,168 @@
+{
+ "old": "2026-09-09-post-patch",
+ "new": "2026-09-15-post-patch",
+ "files": [
+  {
+   "path": "EQGraphics.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 6176888,
+   "size_after": 6176888,
+   "said": [
+    "built Sep 14 2026 14:11:22 (was Sep 7 2026 18:42:47)",
+    "13 strings added, 12 removed"
+   ]
+  },
+  {
+   "path": "OptionsEditor.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 2860152,
+   "size_after": 2860152,
+   "said": [
+    "signed 2026-09-14 21:17 UTC (was 2026-09-08 01:50 UTC)",
+    "3 strings added, 2 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementCategoryAssociationsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 13660,
+   "size_after": 13586,
+   "said": []
+  },
+  {
+   "path": "Resources/Achievements/AchievementComponentsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 169017,
+   "size_after": 168045,
+   "said": [
+    "2 rows changed, 4 removed"
+   ]
+  },
+  {
+   "path": "Resources/Achievements/AchievementsClient.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 111441,
+   "size_after": 111003,
+   "said": [
+    "4 rows removed"
+   ]
+  },
+  {
+   "path": "dbstr_us.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 9831468,
+   "size_after": 9831885,
+   "said": [
+    "10 database strings added, 2 changed"
+   ]
+  },
+  {
+   "path": "eqgame.exe",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 15534712,
+   "size_after": 15535224,
+   "said": [
+    "built Sep 14 2026 14:08:49 (was Sep 7 2026 18:40:06)",
+    "188 strings added, 177 removed"
+   ]
+  },
+  {
+   "path": "eqmain.dll",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 1674360,
+   "size_after": 1675896,
+   "said": [
+    "signed 2026-09-14 21:18 UTC (was 2026-09-08 01:51 UTC)",
+    "29 strings added, 21 removed"
+   ]
+  },
+  {
+   "path": "maps/rathemtn.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 352743,
+   "size_after": 1521422,
+   "said": []
+  },
+  {
+   "path": "maps/rathemtn_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 3252,
+   "size_after": 135,
+   "said": []
+  },
+  {
+   "path": "racedata.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "changed",
+   "size_before": 158066,
+   "size_after": 158168,
+   "said": []
+  },
+  {
+   "path": "maps/hateplane.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1073226,
+   "said": []
+  },
+  {
+   "path": "maps/hole.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 1895290,
+   "said": []
+  },
+  {
+   "path": "maps/hole_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 286,
+   "said": []
+  },
+  {
+   "path": "maps/runnyeye.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 560148,
+   "said": []
+  },
+  {
+   "path": "maps/runnyeye_1.txt",
+   "text_added": [],
+   "text_removed": [],
+   "change": "added",
+   "size_before": null,
+   "size_after": 140,
+   "said": []
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "name": "Celestial Fists",
+ "published": true,
+ "series": "Monk Epic",
+ "classes": [
+  "MNK"
+ ],
+ "reward": [
+  "Celestial Fists"
+ ],
+ "giver": "Tomekeeper Danl",
+ "zone": "Erudin",
+ "level": "46+",
+ "story": "A rare book called Immortals leads you from the Erudin library to Lheao, who guards a dangerous text about the Celestial Fists, four elemental masters, but will only part with it to a proven master of the lost Whistling Fists order. With the book in hand you seek out the old monk Kaiaren, then challenge and defeat each Fist in turn, fire, air, earth and water, ending with their master Xenevorash. Kaiaren sews the demon's fangs into the Celestial Fists hand wraps.",
+ "parts": [
+  {
+   "title": "Robe of the Lost Circle",
+   "story": "Earn the robe of the Whistling Fists' forerunners by gathering a needle and a pattern from two brothers of the order and sewing it yourself.",
+   "steps": [
+    {
+     "kind": "kill",
+     "do": "Optional: instead of this part, kill Brother Zephyl or Brother Qwinn and loot a Robe of the Lost Circle.",
+     "get": [
+      "Robe of the Lost Circle"
+     ],
+     "kill": [
+      "Brother Zephyl",
+      "Brother Qwinn"
+     ],
+     "note": "The source lists this as an alternative to the sub-quest without details."
+    },
+    {
+     "kind": "camp",
+     "do": "Complete the monk headband quests to earn a Purple Headband.",
+     "get": [
+      "Purple Headband"
+     ]
+    },
+    {
+     "kind": "camp",
+     "do": "Complete the monk sash quests to earn a Red Sash of Order.",
+     "get": [
+      "Red Sash of Order"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Kill Targin the Rock in the king's room and loot the Code of Zan Fi.",
+     "zone": "Nagafen's Lair",
+     "get": [
+      "Code of Zan Fi"
+     ],
+     "kill": [
+      "Targin the Rock"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Kill Raster of Guk in lower Guk and loot The Idol.",
+     "zone": "The Ruins of Old Guk",
+     "get": [
+      "The Idol"
+     ],
+     "kill": [
+      "Raster of Guk"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Brother Qwinn the headband and the code.",
+     "zone": "The Southern Plains of Karana",
+     "npc": "Brother Qwinn",
+     "give": [
+      "Purple Headband",
+      "Code of Zan Fi"
+     ],
+     "get": [
+      "Needle of the Void"
+     ],
+     "note": "This hand-in can be multi-quested."
+    },
+    {
+     "kind": "give",
+     "do": "Give Brother Zephyl the sash and the idol.",
+     "zone": "The Rathe Mountains",
+     "npc": "Brother Zephyl",
+     "give": [
+      "Red Sash of Order",
+      "The Idol"
+     ],
+     "get": [
+      "Rare Robe Pattern"
+     ],
+     "note": "This hand-in cannot be multi-quested; both items must come from you."
+    },
+    {
+     "kind": "buy",
+     "do": "Collect a Shadow Wolf Pelt, a Silk Swatch, a Spell: Gather Shadows and a Song: Jonthan's Whistling Warsong.",
+     "get": [
+      "Shadow Wolf Pelt",
+      "Silk Swatch",
+      "Spell: Gather Shadows",
+      "Song: Jonthan's Whistling Warsong"
+     ],
+     "note": "Vendor and trade supplies rather than quest drops."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the pelt, swatch and Gather Shadows scroll in a sewing kit.",
+     "give": [
+      "Shadow Wolf Pelt",
+      "Silk Swatch",
+      "Spell: Gather Shadows"
+     ],
+     "get": [
+      "Shadow Silk"
+     ],
+     "note": "Tailoring combine with a trivial of 36."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the Shadow Silk, needle, pattern and warsong in a sewing kit.",
+     "give": [
+      "Shadow Silk",
+      "Needle of the Void",
+      "Rare Robe Pattern",
+      "Song: Jonthan's Whistling Warsong"
+     ],
+     "get": [
+      "Robe of the Lost Circle"
+     ],
+     "note": "No skill check."
+    }
+   ]
+  },
+  {
+   "title": "Robe of the Whistling Fists",
+   "story": "Two metal pipes, one from Chardok and one from Karnor's Castle, prove you to Brother Balatin, who upgrades your robe.",
+   "steps": [
+    {
+     "kind": "loot",
+     "do": "Kill iksar betrayers and loot the Fi pipe.",
+     "zone": "Chardok",
+     "get": [
+      "Metal Pipe"
+     ],
+     "kill": [
+      "an iksar betrayer"
+     ],
+     "note": "The pipe reads Fi."
+    },
+    {
+     "kind": "loot",
+     "do": "Kill drolvarg pawbusters and loot the Zan pipe.",
+     "zone": "Karnor's Castle",
+     "get": [
+      "Metal Pipe"
+     ],
+     "kill": [
+      "a drolvarg pawbuster"
+     ],
+     "note": "The pipe reads Zan."
+    },
+    {
+     "kind": "give",
+     "do": "Give Brother Balatin both pipes and the Robe of the Lost Circle.",
+     "zone": "The Dreadlands",
+     "npc": "Brother Balatin",
+     "give": [
+      "Metal Pipe x2",
+      "Robe of the Lost Circle"
+     ],
+     "get": [
+      "Robe of the Whistling Fists"
+     ],
+     "note": "He must not be aggressive toward you. Charm or Sneak works; Pacify does not."
+    }
+   ]
+  },
+  {
+   "title": "The Book of the Celestial Fists",
+   "story": "Trade a rare book for a librarian's referral, then prove to his retired predecessor that you are a master of the order.",
+   "steps": [
+    {
+     "kind": "loot",
+     "do": "Kill named creatures in the Skyfire Mountains until one drops Immortals.",
+     "zone": "The Skyfire Mountains",
+     "get": [
+      "Immortals"
+     ],
+     "kill": [
+      "Guardian of Felia",
+      "a lava walker",
+      "a wandering wurm",
+      "Black Scar"
+     ],
+     "note": "Any named in the zone can drop it; these four are the ones the source names."
+    },
+    {
+     "kind": "give",
+     "do": "Give Tomekeeper Danl, on the second floor of the library nearest Toxxulia Forest, the Immortals book.",
+     "zone": "Erudin",
+     "npc": "Tomekeeper Danl",
+     "give": [
+      "Immortals"
+     ],
+     "get": [
+      "Danl's Reference"
+     ],
+     "note": "Do not hand in while feigned death, or he keeps the book without a reward. Ask him who Lheao is for the lead."
+    },
+    {
+     "kind": "talk",
+     "do": "Find Lheao in the hidden cove and tell him you have found the book.",
+     "zone": "Timorous Deep",
+     "npc": "Lheao",
+     "say": [
+      "I have found the book Immortals",
+      "I will take this responsibility"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give Lheao the reference and your robe.",
+     "npc": "Lheao",
+     "give": [
+      "Danl's Reference",
+      "Robe of the Whistling Fists"
+     ],
+     "get": [
+      "Celestial Fists (book)"
+     ],
+     "note": "The robe is lost here, so you may leave this hand-in until you are ready for the final steps. The book is illegible; do not lose it, because it is the only way to spawn sane Kaiaren."
+    }
+   ]
+  },
+  {
+   "title": "The Four Fists",
+   "story": "Call out each elemental master in turn; each one's remains lead to the next, and the last fight brings out their master.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Find a fire sprite and issue a challenge to Eejag.",
+     "zone": "The Lavastorm Mountains",
+     "npc": "a fire sprite",
+     "say": [
+      "I challenge Eejag"
+     ],
+     "note": "A zone shout confirms the spawn; no shout means Eejag is already up."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Eejag in the lava pit by the Solusek A and B entrances, about halfway down under the middle smoke plume.",
+     "get": [
+      "Charred Scale"
+     ],
+     "kill": [
+      "Eejag"
+     ],
+     "note": "He cannot be pulled out of the lava."
+    },
+    {
+     "kind": "give",
+     "do": "Give the scale to a presence on Noble Dojorn's island (Island 1.5).",
+     "zone": "The Plane of Sky",
+     "npc": "a presence",
+     "give": [
+      "Charred Scale"
+     ],
+     "note": "Gwan replaces it; say you are prepared, or simply engage him."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Gwan.",
+     "get": [
+      "Breath of Gwan"
+     ],
+     "kill": [
+      "Gwan"
+     ],
+     "note": "His Fist of Air proc knocks you back; stay away from the island's edge."
+    },
+    {
+     "kind": "give",
+     "do": "Give a sleeping ogre the Breath of Gwan.",
+     "zone": "The Mines of Nurga",
+     "npc": "a sleeping ogre",
+     "give": [
+      "Breath of Gwan"
+     ],
+     "note": "He is kill-on-sight; sneak up from behind so he is indifferent, or have an enchanter charm him. Trunt spawns immediately."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Trunt.",
+     "get": [
+      "Trunt's Head"
+     ],
+     "kill": [
+      "Trunt"
+     ],
+     "note": "A level 59 ogre immune to magic; tougher than the first two."
+    },
+    {
+     "kind": "give",
+     "do": "Optional: give the head to Deep, a dark elf in the underwater caverns.",
+     "zone": "Lake Rathetear",
+     "npc": "Deep",
+     "give": [
+      "Trunt's Head"
+     ],
+     "get": [
+      "Trunt's Head"
+     ],
+     "note": "She returns it and despawns."
+    },
+    {
+     "kind": "give",
+     "do": "Find Astral Projection at the bottom of the scorpion chasm (about +3830, -3545) and give him the head.",
+     "zone": "The Overthere",
+     "npc": "Astral Projection",
+     "say": [
+      "Yes",
+      "I am the one"
+     ],
+     "give": [
+      "Trunt's Head"
+     ],
+     "get": [
+      "Eye of Kaiaren"
+     ],
+     "note": "Answer his questions after the hand-in; he gives the eye and despawns. No fight here."
+    },
+    {
+     "kind": "give",
+     "do": "Give the eye to Astral Projection on the shore (not the platform) between the windmill and the Frontier Mountains zone line, about -1900, -950.",
+     "zone": "Lake of Ill Omen",
+     "npc": "Astral Projection",
+     "give": [
+      "Eye of Kaiaren"
+     ],
+     "note": "Deep and Vorash spawn, both kill-on-sight and hitting for about 170, with no loot."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Deep and Vorash.",
+     "kill": [
+      "Deep",
+      "Vorash"
+     ],
+     "note": "Vorash's death spawns Xenevorash on the platform wherever Vorash dies."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Xenevorash and loot the fangs.",
+     "get": [
+      "Demon Fangs"
+     ],
+     "kill": [
+      "Xenevorash"
+     ],
+     "note": "He hits for about 250 and procs a 500-point stun."
+    }
+   ]
+  },
+  {
+   "title": "Kaiaren",
+   "story": "Show the book to the mad Kaiaren, which draws out his sane self, who exchanges it and makes the fists.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "With the Demon Fangs already in hand, give the book to mad Kaiaren in the undead ruins near Sebilis (about -1609, -2679).",
+     "zone": "Trakanon's Teeth",
+     "npc": "Kaiaren",
+     "give": [
+      "Celestial Fists (book)"
+     ],
+     "get": [
+      "Celestial Fists (book)"
+     ],
+     "note": "He returns the book and attacks; kill him or feign death to drop aggro. Doing this spawns sane Kaiaren, who despawns after a while, so only do it when ready."
+    },
+    {
+     "kind": "give",
+     "do": "Find sane Kaiaren in an empty hut by the lake (about +300, +2400) and give him the book alone.",
+     "npc": "Kaiaren",
+     "give": [
+      "Celestial Fists (book)"
+     ],
+     "get": [
+      "Book of Celestial Fists"
+     ],
+     "note": "Indifferent to all. Hand only the book: the version he returns has a different name."
+    },
+    {
+     "kind": "give",
+     "do": "Give sane Kaiaren the Book of Celestial Fists and the Demon Fangs.",
+     "npc": "Kaiaren",
+     "give": [
+      "Book of Celestial Fists",
+      "Demon Fangs"
+     ],
+     "get": [
+      "Celestial Fists"
+     ],
+     "note": "If you handed in the fangs with the first book, give him the new book alone and he completes the quest."
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Never hand final items to mad Kaiaren: he eats them.",
+  "Lose the Celestial Fists book and you can no longer spawn sane Kaiaren yourself; you would need another monk to spawn him.",
+  "Celestial Fists require level 46 to equip and 50 to click, and set both hand-to-hand fists to 9 damage / 16 delay.",
+  "Kaiaren's dialogue before the Eejag challenge is lore only; the challenge does not require it, and talking to him early risks spawning the timed sane Kaiaren too soon.",
+  "The source page is the eqlwiki copy of the classic walkthrough; it records no Legends-specific changes to this quest."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Monk Epic Quest",
+   "url": "https://eqlwiki.com/Monk_Epic_Quest",
+   "revision": 162924,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Epic 1.0 Checklist by Zones",
+   "url": "https://eqlwiki.com/Epic_1.0_Checklist_by_Zones",
+   "revision": 202544,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Robe of the Whistling Fists",
+   "url": "https://eqlwiki.com/Robe_of_the_Whistling_Fists",
+   "revision": 161712,
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Drolvarg pawbuster pipe zone: the quest page says Karnor's Castle; the checklist lists it under both Karnor's Castle and The Dreadlands.",
+  "Loot alternative: the source says Brother Zephyl or Brother Qwinn can be killed for a Robe of the Lost Circle, with no details; not confirmed for EQL.",
+  "The headband and sash prerequisite quests are only linked, not described; their steps are not in this guide.",
+  "Coordinates differ between sections: Lake of Ill Omen projection -1900,-950 vs -1900,-900; sane Kaiaren +305,+2470 vs +300,+2400.",
+  "The book item is named Celestial Fists in game, the same as the reward; the source disambiguates it as Celestial Fists (book).",
+  "How long sane Kaiaren stays up: the checklist says within 30 minutes, the walkthrough several hours.",
+  "Multi-quest notes (Qwinn MQ dated 2024-09-14, petition advice) appear to come from another server's history, not EQL."
+ ]
+}

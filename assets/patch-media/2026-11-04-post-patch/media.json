@@ -1,0 +1,96 @@
+{
+ "groups": [
+  {
+   "title": "New and changed spell icons",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "spell-icon-2259-before-fdd33fe9.png",
+     "title": "Icon 2259: Inviolable invocation",
+     "note": "before (default_modern)"
+    },
+    {
+     "file": "spell-icon-2259-after-94f5d0cf.png",
+     "title": "Icon 2259: Inviolable invocation",
+     "note": "after (default_modern)"
+    },
+    {
+     "file": "spell-icon-2262-555837d7.png",
+     "title": "Icon 2262: Triumvirate arte",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2262-2e7522d5.png",
+     "title": "Icon 2262: Triumvirate arte",
+     "note": "new (default_modern)"
+    },
+    {
+     "file": "spell-icon-2263-679662b2.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2263-3767f709.png",
+     "title": "Icon 2263: Summoner arte",
+     "note": "new (default_modern)"
+    },
+    {
+     "file": "spell-icon-2264-b4e6f734.png",
+     "title": "Icon 2264: Unyielding arte",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2264-f19738c4.png",
+     "title": "Icon 2264: Unyielding arte",
+     "note": "new (default_modern)"
+    },
+    {
+     "file": "spell-icon-2265-a586f0f8.png",
+     "title": "Icon 2265: Weapon Affinity stance",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2265-5dd5f91a.png",
+     "title": "Icon 2265: Weapon Affinity stance",
+     "note": "new (default_modern)"
+    },
+    {
+     "file": "spell-icon-2266-4ee4cac6.png",
+     "title": "Icon 2266: Anchored invocation",
+     "note": "new (Alternate 1, Alternate 3, default, default_light)"
+    },
+    {
+     "file": "spell-icon-2266-8ab91b1d.png",
+     "title": "Icon 2266: Anchored invocation",
+     "note": "new (default_modern)"
+    }
+   ]
+  },
+  {
+   "title": "Textures in globalhdf_chr.s3d",
+   "source": "image-diff",
+   "items": [
+    {
+     "file": "globalhdf-chr-hdfhe0021-bmp-before.png",
+     "title": "hdfhe0021.bmp",
+     "note": "before"
+    },
+    {
+     "file": "globalhdf-chr-hdfhe0021-bmp-after.png",
+     "title": "hdfhe0021.bmp",
+     "note": "after"
+    },
+    {
+     "file": "globalhdf-chr-hdfhe0022-bmp-before.png",
+     "title": "hdfhe0022.bmp",
+     "note": "before"
+    },
+    {
+     "file": "globalhdf-chr-hdfhe0022-bmp-after.png",
+     "title": "hdfhe0022.bmp",
+     "note": "after"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+# /etc/fail2ban/jail.d/eqldb.local
+#
+# A ceiling on how fast one address may pull from eqldb. The site runs on one
+# SQLite connection behind one mutex, so a client going flat out is felt by
+# everybody else.
+#
+# This one is about volume rather than about credentials. It used to say there
+# was nothing here to authenticate, and that stopped being true in 0.5 when
+# the write endpoints went live — see the `eqldb-auth` jail
+# below, which counts refusals rather than requests.
+#
+# The threshold is set from measurement rather than taste. Browsing costs
+# tens of requests a minute: a page, the stylesheet, and a handful of 40x40
+# icon sheets. The expensive route is the spell-list search, which scans
+# 71,000 rows at about 49ms and tops out near 22 requests a second on this
+# box. 600 a minute is ten a second — far above anybody reading, well below
+# anybody mirroring, and slow enough that the box stays responsive while an
+# offender is still inside the limit.
+#
+# Fifteen minutes is deliberately short. The likeliest thing to trip this is
+# a badly written scraper or one of our own scripts, not an attack, and an
+# hour-long ban on a reader who did nothing wrong is a worse outcome than a
+# few more minutes of load.
+
+#
+# @IGNOREIP@ is the workstation the site is built and verified from.
+# tools/check-released-links.py crawls 8,400+ pages serially with no delay,
+# which is the exact shape of the flood jail; without this line the
+# post-deploy check bans the person running it, and the ban covers reading
+# the site as well as writing to it. It is a residential address and may
+# change -- if a deploy verification suddenly cannot reach the site, check
+# whether it still matches before looking anywhere else.
+
+[eqldb-flood]
+enabled  = true
+filter   = eqldb-flood
+logpath  = /var/log/caddy/@DOMAIN@.log
+backend  = auto
+
+maxretry = 600
+findtime = 60
+bantime  = 900
+
+port     = http,https
+action   = iptables-multiport[name=eqldb, port="http,https"]
+
+# The blog builds its spell tooltips by fetching this API a few hundred times
+# in a run, which is exactly the shape this jail is looking for. Add the
+# address that build runs from — otherwise the first full seeding run bans
+# the person who owns the site.
+#
+# 127.0.0.1/8 and ::1 cover anything running on the droplet itself.
+ignoreip = 127.0.0.1/8 ::1 @IGNOREIP@
+
+
+# ---------------------------------------------------------------------------
+# Refused writes.
+#
+# Separate from the flood jail because the two are about different things and
+# want very different thresholds. A reader making 600 requests a minute is a
+# scraper; an address making 20 *rejected* write attempts is not doing anything
+# a contributor does.
+#
+# Twenty, because a person pasting a key that has expired will try it two or
+# three times and may reload the page between attempts. Twenty leaves room for
+# that and for a script with a stale token retrying, while a flood reaches it
+# in under a second.
+#
+# An hour rather than the flood jail's fifteen minutes. The likeliest cause of
+# tripping the flood jail is one of our own scripts; the likeliest cause of
+# tripping this one is not.
+[eqldb-auth]
+enabled  = true
+filter   = eqldb-auth
+logpath  = /var/log/caddy/@DOMAIN@.log
+backend  = auto
+maxretry = 20
+findtime = 300
+bantime  = 3600

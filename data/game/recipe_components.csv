@@ -1,0 +1,907 @@
+contributor,recipe_id,item,item_key,qty,vendor,base_key,tier
+hammackj,036d9502be5cff8c,Comfrey,comfrey,1,0,comfrey,0
+hammackj,036d9502be5cff8c,Mercury,mercury,1,0,mercury,0
+hammackj,07ad9748ae1c152a,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,07ad9748ae1c152a,Birthwort,birthwort,1,0,birthwort,0
+hammackj,07ad9748ae1c152a,Figwort,figwort,1,0,figwort,0
+hammackj,086365200ed83e75,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,086365200ed83e75,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,086365200ed83e75,Small Vial,small vial,5,0,small vial,0
+hammackj,086365200ed83e75,Comfrey,comfrey,1,0,comfrey,0
+hammackj,08eabd9b7b1b18c2,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,08eabd9b7b1b18c2,Agrimony,agrimony,1,0,agrimony,0
+hammackj,08eabd9b7b1b18c2,Benzoin,benzoin,1,0,benzoin,0
+hammackj,08eabd9b7b1b18c2,Clover,clover,1,0,clover,0
+hammackj,08eabd9b7b1b18c2,Dhea,dhea,1,0,dhea,0
+hammackj,09363f35ea89b045,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,09363f35ea89b045,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+hammackj,09363f35ea89b045,Mullein,mullein,1,0,mullein,0
+hammackj,0b96e3b9acac6247,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,0b96e3b9acac6247,Small Vial,small vial,5,0,small vial,0
+hammackj,0b96e3b9acac6247,Comfrey,comfrey,1,0,comfrey,0
+hammackj,0b96e3b9acac6247,Methysticum,methysticum,1,0,methysticum,0
+hammackj,0c558908ab409745,Elf Leaf,elf leaf,1,0,elf leaf,0
+hammackj,0c558908ab409745,Giant Wasp Venom Sac,giant wasp venom sac,1,0,giant wasp venom sac,0
+hammackj,0f4eb86d3377169f,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,0f4eb86d3377169f,Small Vial,small vial,5,0,small vial,0
+hammackj,0f4eb86d3377169f,Comfrey,comfrey,1,0,comfrey,0
+hammackj,0f4eb86d3377169f,Tregrum,tregrum,1,0,tregrum,0
+hammackj,0fde613d5f6d589f,Betherium Bark,betherium bark,1,0,betherium bark,0
+hammackj,0fde613d5f6d589f,Blade Leaf,blade leaf,1,0,blade leaf,0
+hammackj,10ebe21e7d89ce1d,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,10ebe21e7d89ce1d,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,10ebe21e7d89ce1d,Small Vial,small vial,5,0,small vial,0
+hammackj,10ebe21e7d89ce1d,Arnworth,arnworth,1,0,arnworth,0
+hammackj,11078086235d14b1,Evil Eye Eyestalk,evil eye eyestalk,1,0,evil eye eyestalk,0
+hammackj,11078086235d14b1,Larkspur,larkspur,1,0,larkspur,0
+hammackj,127a74c059367a11,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,127a74c059367a11,Allspice,allspice,1,0,allspice,0
+hammackj,127a74c059367a11,Birthwort,birthwort,1,0,birthwort,0
+hammackj,139c2b423a5c41b3,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,139c2b423a5c41b3,Small Vial,small vial,5,0,small vial,0
+hammackj,139c2b423a5c41b3,Arnworth,arnworth,1,0,arnworth,0
+hammackj,139c2b423a5c41b3,Mugwart,mugwart,1,0,mugwart,0
+hammackj,13ec8261dda9d56d,Mystic Ash,mystic ash,1,0,mystic ash,0
+hammackj,13ec8261dda9d56d,Mercury,mercury,1,0,mercury,0
+hammackj,17409389fd3f668c,High Quality Wolf Skin,high quality wolf skin,1,0,high quality wolf skin,0
+hammackj,17409389fd3f668c,Sticklewort,sticklewort,1,0,sticklewort,0
+hammackj,1798fedc6bf49221,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,1798fedc6bf49221,Lucerne,lucerne,1,0,lucerne,0
+hammackj,17dea449ad367b55,Halfling Parts,halfling parts,1,0,halfling parts,0
+hammackj,17dea449ad367b55,Wormwood,wormwood,1,0,wormwood,0
+hammackj,18fb3374a3a5db7a,Sickle Leaf,sickle leaf,1,0,sickle leaf,0
+hammackj,18fb3374a3a5db7a,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+hammackj,191581df20f6c2aa,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,191581df20f6c2aa,Small Vial,small vial,5,0,small vial,0
+hammackj,191581df20f6c2aa,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,191581df20f6c2aa,Arnworth,arnworth,1,0,arnworth,0
+hammackj,19d7f4d732d94080,Evil Eye Eyestalk,evil eye eyestalk,1,0,evil eye eyestalk,0
+hammackj,19d7f4d732d94080,Horehound,horehound,1,0,horehound,0
+hammackj,19f6658d4a80959b,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,19f6658d4a80959b,Small Vial,small vial,5,0,small vial,0
+hammackj,19f6658d4a80959b,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,19f6658d4a80959b,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,1a201c76d4fb8780,Vampire Dust,vampire dust,1,0,vampire dust,0
+hammackj,1a201c76d4fb8780,Horehound,horehound,1,0,horehound,0
+hammackj,1a2e4974426bfdb8,Duskglow Vine,duskglow vine,1,0,duskglow vine,0
+hammackj,1a2e4974426bfdb8,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+hammackj,1c9d63b551b9232b,Bladderwrack,bladderwrack,1,0,bladderwrack,0
+hammackj,1c9d63b551b9232b,Heliotrope,heliotrope,1,0,heliotrope,0
+hammackj,1d0dced337abad66,Erudite Meat,erudite meat,1,0,erudite meat,0
+hammackj,1d0dced337abad66,Wormwood,wormwood,1,0,wormwood,0
+hammackj,1e4e027ba26f6771,Small Vial,small vial,5,0,small vial,0
+hammackj,1e4e027ba26f6771,Tregrum,tregrum,1,0,tregrum,0
+hammackj,1facea6115f84066,Ground Figwort,ground figwort,1,0,ground figwort,0
+hammackj,1facea6115f84066,Lightstone,lightstone,1,0,lightstone,0
+hammackj,205dc671277d2454,Birthwort,birthwort,1,0,birthwort,0
+hammackj,205dc671277d2454,Lucerne,lucerne,1,0,lucerne,0
+hammackj,211544ae00ecd12c,Sickle Leaf,sickle leaf,2,0,sickle leaf,0
+hammackj,215fb46cabc83f01,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,215fb46cabc83f01,Birthwort,birthwort,1,0,birthwort,0
+hammackj,215fb46cabc83f01,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,21d1abd9dc12fecd,Giant Wasp Venom Sac,giant wasp venom sac,1,0,giant wasp venom sac,0
+hammackj,21d1abd9dc12fecd,Boneset,boneset,1,0,boneset,0
+hammackj,240c26d67ecf362b,Allspice,allspice,1,0,allspice,0
+hammackj,240c26d67ecf362b,Birthwort,birthwort,1,0,birthwort,0
+hammackj,248574f689e84bba,Celandine Herb,celandine herb,1,0,celandine herb,0
+hammackj,248574f689e84bba,Sumbul,sumbul,1,0,sumbul,0
+hammackj,248a7d705c2f8075,Small Vial,small vial,5,0,small vial,0
+hammackj,248a7d705c2f8075,Arnworth,arnworth,1,0,arnworth,0
+hammackj,27d31e47144e8910,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,27d31e47144e8910,Aloe,aloe,1,0,aloe,0
+hammackj,27d31e47144e8910,Sumbul,sumbul,1,0,sumbul,0
+hammackj,27f717ec1c2067e1,Night Shade,night shade,1,0,night shade,0
+hammackj,27f717ec1c2067e1,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,27f717ec1c2067e1,Lucerne,lucerne,1,0,lucerne,0
+hammackj,285f0e8c744abce5,Violet Tri-Tube Sap,violet tri-tube sap,1,0,violet tri-tube sap,0
+hammackj,285f0e8c744abce5,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+hammackj,29c94f0324cb706c,Polar Bear Skin,polar bear skin,1,0,polar bear skin,0
+hammackj,29c94f0324cb706c,Bistort,bistort,1,0,bistort,0
+hammackj,2b3bb232eb40c50e,Barbarian Meat,barbarian meat,1,0,barbarian meat,0
+hammackj,2b3bb232eb40c50e,Wormwood,wormwood,1,0,wormwood,0
+hammackj,2be08b11300b414e,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,2be08b11300b414e,Small Vial,small vial,5,0,small vial,0
+hammackj,2be08b11300b414e,Clivers,clivers,1,0,clivers,0
+hammackj,2be08b11300b414e,Comfrey,comfrey,1,0,comfrey,0
+hammackj,2df0b4deddc927a3,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,2df0b4deddc927a3,Benzoin,benzoin,1,0,benzoin,0
+hammackj,2e0d488805e9f6ad,Maliak Leaf,maliak leaf,1,0,maliak leaf,0
+hammackj,2e0d488805e9f6ad,Tri-Fern Leaf,tri-fern leaf,1,0,tri-fern leaf,0
+hammackj,2f35a4cee04b3321,Lady's Mantle,lady's mantle,1,0,lady's mantle,0
+hammackj,2f35a4cee04b3321,Hyssop,hyssop,1,0,hyssop,0
+hammackj,2fb50fa367fd7b97,High Elf Parts,high elf parts,1,0,high elf parts,0
+hammackj,2fb50fa367fd7b97,Wormwood,wormwood,1,0,wormwood,0
+hammackj,3003189e4dbf9cc1,Dwarf Meat,dwarf meat,1,0,dwarf meat,0
+hammackj,3003189e4dbf9cc1,Wormwood,wormwood,1,0,wormwood,0
+hammackj,33900ab5557cee1c,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,33900ab5557cee1c,Small Vial,small vial,5,0,small vial,0
+hammackj,35128450867d68d0,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,35128450867d68d0,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,35128450867d68d0,Small Vial,small vial,5,0,small vial,0
+hammackj,35128450867d68d0,Clivers,clivers,1,0,clivers,0
+hammackj,356beb1e3931340a,Clover,clover,1,0,clover,0
+hammackj,356beb1e3931340a,Clubmoss,clubmoss,1,0,clubmoss,0
+hammackj,356beb1e3931340a,Jatamasi,jatamasi,1,0,jatamasi,0
+hammackj,3577a9bdd9e1f38a,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,3577a9bdd9e1f38a,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,3577a9bdd9e1f38a,Small Vial,small vial,5,0,small vial,0
+hammackj,3577a9bdd9e1f38a,Tregrum,tregrum,1,0,tregrum,0
+hammackj,35b869b985e34d85,Ogre Meat,ogre meat,1,0,ogre meat,0
+hammackj,35b869b985e34d85,Wormwood,wormwood,1,0,wormwood,0
+hammackj,364686ad37d686e2,Aloe,aloe,1,0,aloe,0
+hammackj,364686ad37d686e2,Elderberry,elderberry,1,0,elderberry,0
+hammackj,364686ad37d686e2,Lucerne,lucerne,1,0,lucerne,0
+hammackj,373c4e2fbf665304,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,373c4e2fbf665304,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,373c4e2fbf665304,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,3866e99e63a6a603,Small Vial,small vial,5,0,small vial,0
+hammackj,3866e99e63a6a603,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,3866e99e63a6a603,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,3866e99e63a6a603,Tregrum,tregrum,1,0,tregrum,0
+hammackj,3cfd7fde309f8e2e,Fire Drake Scale,fire drake scale,1,0,fire drake scale,0
+hammackj,3cfd7fde309f8e2e,Vox's Dust,vox's dust,1,0,vox's dust,0
+hammackj,400cfd4244e397f5,Aloe,aloe,1,0,aloe,0
+hammackj,400cfd4244e397f5,Benzoin,benzoin,1,0,benzoin,0
+hammackj,400cfd4244e397f5,Sumbul,sumbul,1,0,sumbul,0
+hammackj,4053c28dcf1c3c84,Heliotrope,heliotrope,1,0,heliotrope,0
+hammackj,4053c28dcf1c3c84,Oakmoss,oakmoss,1,0,oakmoss,0
+hammackj,43472965dd437aa3,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,43472965dd437aa3,Night Shade,night shade,1,0,night shade,0
+hammackj,43472965dd437aa3,Agrimony,agrimony,1,0,agrimony,0
+hammackj,43472965dd437aa3,Clover,clover,1,0,clover,0
+hammackj,43472965dd437aa3,Dhea,dhea,1,0,dhea,0
+hammackj,473ebec674fdafc0,Bat Fur,bat fur,1,0,bat fur,0
+hammackj,473ebec674fdafc0,Eyebright,eyebright,1,0,eyebright,0
+hammackj,487e8ec028bb8193,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,487e8ec028bb8193,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,487e8ec028bb8193,Lucerne,lucerne,1,0,lucerne,0
+hammackj,49e835a4b5a14413,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+hammackj,49e835a4b5a14413,Mullein,mullein,1,0,mullein,0
+hammackj,4d8355c2ebad282c,Froglok Blood,froglok blood,1,0,froglok blood,0
+hammackj,4d8355c2ebad282c,Wormwood,wormwood,1,0,wormwood,0
+hammackj,50304c842efb5b9e,Star Reach Clover,star reach clover,1,0,star reach clover,0
+hammackj,50304c842efb5b9e,Tri-Fern Leaf,tri-fern leaf,1,0,tri-fern leaf,0
+hammackj,50e778eb788ec5e2,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,50e778eb788ec5e2,Aloe,aloe,1,0,aloe,0
+hammackj,50e778eb788ec5e2,Sumbul,sumbul,1,0,sumbul,0
+hammackj,54dc6a1026910824,Burdock Root,burdock root,1,0,burdock root,0
+hammackj,54dc6a1026910824,White Wolf Skin,white wolf skin,1,0,white wolf skin,0
+hammackj,5663e6e1cb673383,Night Shade,night shade,1,0,night shade,0
+hammackj,5663e6e1cb673383,Aloe,aloe,1,0,aloe,0
+hammackj,5663e6e1cb673383,Sumbul,sumbul,1,0,sumbul,0
+hammackj,5cfedf3023d73cf5,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,5cfedf3023d73cf5,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,5d5049c7292c2adb,Clover,clover,1,0,clover,0
+hammackj,5d5049c7292c2adb,Clubmoss,clubmoss,1,0,clubmoss,0
+hammackj,5d5049c7292c2adb,Sumbul,sumbul,1,0,sumbul,0
+hammackj,5ea2d804b6350edd,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,5ea2d804b6350edd,Night Shade,night shade,1,0,night shade,0
+hammackj,5ea2d804b6350edd,Figwort,figwort,1,0,figwort,0
+hammackj,60efac86e1b87fba,Small Vial,small vial,5,0,small vial,0
+hammackj,60efac86e1b87fba,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,60efac86e1b87fba,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,60efac86e1b87fba,Arnworth,arnworth,1,0,arnworth,0
+hammackj,6360eda36094f096,Small Vial,small vial,5,0,small vial,0
+hammackj,6360eda36094f096,Clivers,clivers,1,0,clivers,0
+hammackj,65c1070c30a191a0,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,65c1070c30a191a0,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,65c1070c30a191a0,Small Vial,small vial,5,0,small vial,0
+hammackj,65c1070c30a191a0,Mugwart,mugwart,1,0,mugwart,0
+hammackj,666de473c105bf89,Aloe,aloe,1,0,aloe,0
+hammackj,666de473c105bf89,Birthwort,birthwort,1,0,birthwort,0
+hammackj,666de473c105bf89,Elderberry,elderberry,1,0,elderberry,0
+hammackj,670218de14113304,Hydrangea,hydrangea,1,0,hydrangea,0
+hammackj,670218de14113304,Jatamasi,jatamasi,1,0,jatamasi,0
+hammackj,67b3a31e6659faff,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,67b3a31e6659faff,Allspice,allspice,1,0,allspice,0
+hammackj,67b3a31e6659faff,Birthwort,birthwort,1,0,birthwort,0
+hammackj,67fb9869c7210ed3,Short Beer,short beer,1,0,short beer,0
+hammackj,67fb9869c7210ed3,Wolf Meat,wolf meat,1,0,wolf meat,0
+hammackj,67fb9869c7210ed3,Spices,spices,1,0,spices,0
+hammackj,692546a2c2755ca3,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,692546a2c2755ca3,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,692546a2c2755ca3,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,6b02ea7403125c25,Gorget Mold,gorget mold,1,0,gorget mold,0
+hammackj,6b02ea7403125c25,Sheet Metal,sheet metal,1,0,sheet metal,0
+hammackj,6b02ea7403125c25,Water Flask,water flask,1,0,water flask,0
+hammackj,6e16720d73892855,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,6e16720d73892855,Small Vial,small vial,5,0,small vial,0
+hammackj,6e16720d73892855,Mugwart,mugwart,1,0,mugwart,0
+hammackj,6e16720d73892855,Tregrum,tregrum,1,0,tregrum,0
+hammackj,6e36b5348c2240f6,Bear Meat,bear meat,1,0,bear meat,0
+hammackj,6e36b5348c2240f6,Tall Beer,tall beer,1,0,tall beer,0
+hammackj,6e36b5348c2240f6,Spices,spices,1,0,spices,0
+hammackj,6f751944639e3b4b,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,6f751944639e3b4b,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,6f751944639e3b4b,Small Vial,small vial,5,0,small vial,0
+hammackj,6f751944639e3b4b,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,6f84ec71afa85627,Griffon Feathers,griffon feathers,1,0,griffon feathers,0
+hammackj,6f84ec71afa85627,Feverfew,feverfew,1,0,feverfew,0
+hammackj,739d1918c9bb306b,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,739d1918c9bb306b,Small Vial,small vial,5,0,small vial,0
+hammackj,739d1918c9bb306b,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,739d1918c9bb306b,Tregrum,tregrum,1,0,tregrum,0
+hammackj,73e33459a2421df8,Froglok Leg,froglok leg,1,0,froglok leg,0
+hammackj,73e33459a2421df8,Sea Spirit,sea spirit,1,0,sea spirit,0
+hammackj,73ecae8b04d9bdf2,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,73ecae8b04d9bdf2,Agrimony,agrimony,1,0,agrimony,0
+hammackj,73ecae8b04d9bdf2,Birthwort,birthwort,1,0,birthwort,0
+hammackj,73ecae8b04d9bdf2,Clover,clover,1,0,clover,0
+hammackj,73ecae8b04d9bdf2,Dhea,dhea,1,0,dhea,0
+hammackj,78d10f59be5f7e52,Heliotrope,heliotrope,3,0,heliotrope,0
+hammackj,79c6c3713379f33c,Large Brick of High Quality Ore,large brick of high quality ore,1,0,large brick of high quality ore,0
+hammackj,79c6c3713379f33c,Smithing Chisel,smithing chisel,1,0,smithing chisel,0
+hammackj,79cc4fba84bc55f3,Comfrey,comfrey,1,0,comfrey,0
+hammackj,79cc4fba84bc55f3,Dhea,dhea,1,0,dhea,0
+hammackj,7a13ce5fe4925b12,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,7a13ce5fe4925b12,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,7a13ce5fe4925b12,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,7a13ce5fe4925b12,Small Vial,small vial,5,0,small vial,0
+hammackj,7b97549d7dcf8c5b,Wood Elf Parts,wood elf parts,1,0,wood elf parts,0
+hammackj,7b97549d7dcf8c5b,Wormwood,wormwood,1,0,wormwood,0
+hammackj,7bc370383ee00104,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,7bc370383ee00104,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,7bc370383ee00104,Birthwort,birthwort,1,0,birthwort,0
+hammackj,7cc97c133a90fce3,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,7cc97c133a90fce3,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,7cc97c133a90fce3,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,7ec7aa9558deb9e9,Night Shade,night shade,1,0,night shade,0
+hammackj,7ec7aa9558deb9e9,Aloe,aloe,1,0,aloe,0
+hammackj,7ec7aa9558deb9e9,Elderberry,elderberry,1,0,elderberry,0
+hammackj,7f84bbe0322f10a0,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,7f84bbe0322f10a0,Small Vial,small vial,5,0,small vial,0
+hammackj,7f84bbe0322f10a0,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,7f84bbe0322f10a0,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,7fb29f77132d3c14,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,7fb29f77132d3c14,Benzoin,benzoin,1,0,benzoin,0
+hammackj,7fb29f77132d3c14,Figwort,figwort,1,0,figwort,0
+hammackj,8178dd8016508259,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,8178dd8016508259,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,818ce189afc601c6,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,818ce189afc601c6,Small Vial,small vial,5,0,small vial,0
+hammackj,818ce189afc601c6,Arnworth,arnworth,1,0,arnworth,0
+hammackj,818ce189afc601c6,Comfrey,comfrey,1,0,comfrey,0
+hammackj,8205606bb1589743,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,8205606bb1589743,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,8205606bb1589743,Benzoin,benzoin,1,0,benzoin,0
+hammackj,8337ba48a8b4f87a,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,8337ba48a8b4f87a,Figwort,figwort,1,0,figwort,0
+hammackj,8337ba48a8b4f87a,Lucerne,lucerne,1,0,lucerne,0
+hammackj,84714e0db29f858d,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,84714e0db29f858d,Birthwort,birthwort,1,0,birthwort,0
+hammackj,84714e0db29f858d,Lucerne,lucerne,1,0,lucerne,0
+hammackj,86e4e5300e85178b,Green Froglok Skin,green froglok skin,1,0,green froglok skin,0
+hammackj,86e4e5300e85178b,Wormwood,wormwood,1,0,wormwood,0
+hammackj,883303a6c73b29c1,Fine Steel Rapier,fine steel rapier,1,0,fine steel rapier,0
+hammackj,883303a6c73b29c1,Water Flask,water flask,1,0,water flask,0
+hammackj,899b111128319e83,Hydrangea,hydrangea,1,0,hydrangea,0
+hammackj,899b111128319e83,Sumbul,sumbul,1,0,sumbul,0
+hammackj,8b370bf4f468c147,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,8b370bf4f468c147,Agrimony,agrimony,1,0,agrimony,0
+hammackj,8b370bf4f468c147,Clover,clover,1,0,clover,0
+hammackj,8b370bf4f468c147,Dhea,dhea,1,0,dhea,0
+hammackj,8b370bf4f468c147,Lucerne,lucerne,1,0,lucerne,0
+hammackj,901d3c2695fe0a56,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,901d3c2695fe0a56,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,901d3c2695fe0a56,Birthwort,birthwort,1,0,birthwort,0
+hammackj,9307d4cff4e04dcb,Small Vial,small vial,5,0,small vial,0
+hammackj,9307d4cff4e04dcb,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,9307d4cff4e04dcb,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,9307d4cff4e04dcb,Clivers,clivers,1,0,clivers,0
+hammackj,940405163ac79c1c,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+hammackj,940405163ac79c1c,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,940405163ac79c1c,Small Vial,small vial,5,0,small vial,0
+hammackj,940405163ac79c1c,Comfrey,comfrey,1,0,comfrey,0
+hammackj,96224ad88f3b2aea,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,96224ad88f3b2aea,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,96224ad88f3b2aea,Figwort,figwort,1,0,figwort,0
+hammackj,97a13d64d94d2e9f,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,97a13d64d94d2e9f,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,97a13d64d94d2e9f,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,980f9bf968275337,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,980f9bf968275337,Birthwort,birthwort,1,0,birthwort,0
+hammackj,980f9bf968275337,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,9d479ba531c20a2c,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,9d479ba531c20a2c,Aloe,aloe,1,0,aloe,0
+hammackj,9d479ba531c20a2c,Elderberry,elderberry,1,0,elderberry,0
+hammackj,9e9075806a7282ce,Eucalyptus Leaf,eucalyptus leaf,1,0,eucalyptus leaf,0
+hammackj,9e9075806a7282ce,Fennel,fennel,1,0,fennel,0
+hammackj,9f3af84786e55440,Clubmoss,clubmoss,1,0,clubmoss,0
+hammackj,9f3af84786e55440,Sumbul,sumbul,1,0,sumbul,0
+hammackj,a0876c0b43046fd3,Mystic Ash,mystic ash,2,0,mystic ash,0
+hammackj,a0876c0b43046fd3,Mercury,mercury,1,0,mercury,0
+hammackj,a0d458f73c75a37e,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,a0d458f73c75a37e,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,a0d458f73c75a37e,Figwort,figwort,1,0,figwort,0
+hammackj,a3ddc7f96f347ec3,Gnome Meat,gnome meat,1,0,gnome meat,0
+hammackj,a3ddc7f96f347ec3,Wormwood,wormwood,1,0,wormwood,0
+hammackj,a3e327737f902dd3,Small Vial,small vial,5,0,small vial,0
+hammackj,a3e327737f902dd3,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+hammackj,a3e327737f902dd3,White Hellebore,white hellebore,1,0,white hellebore,0
+hammackj,a3e327737f902dd3,Methysticum,methysticum,1,0,methysticum,0
+hammackj,a8d311d677b92648,Elderberry,elderberry,1,0,elderberry,0
+hammackj,a8d311d677b92648,Fennel,fennel,1,0,fennel,0
+hammackj,b641f5d36a422e44,Celandine Herb,celandine herb,1,0,celandine herb,0
+hammackj,b641f5d36a422e44,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,b641f5d36a422e44,Feverfew,feverfew,1,0,feverfew,0
+hammackj,b641f5d36a422e44,Sumbul,sumbul,1,0,sumbul,0
+hammackj,b757ecd5802fa8a1,Wolf Blood,wolf blood,1,0,wolf blood,0
+hammackj,b757ecd5802fa8a1,Birthwort,birthwort,1,0,birthwort,0
+hammackj,b757ecd5802fa8a1,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,b75d57e7aac1cf66,Katuka Bark,katuka bark,1,0,katuka bark,0
+hammackj,b75d57e7aac1cf66,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,b75d57e7aac1cf66,Small Vial,small vial,5,0,small vial,0
+hammackj,b75d57e7aac1cf66,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,b9e8e1c99b07cf15,Human Parts,human parts,1,0,human parts,0
+hammackj,b9e8e1c99b07cf15,Wormwood,wormwood,1,0,wormwood,0
+hammackj,ba22d1177fa4fc62,Birthwort,birthwort,1,0,birthwort,0
+hammackj,ba22d1177fa4fc62,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,bc3f10ec8fee7376,Duskglow Vine,duskglow vine,1,0,duskglow vine,0
+hammackj,bc3f10ec8fee7376,Violet Tri-Tube Sap,violet tri-tube sap,1,0,violet tri-tube sap,0
+hammackj,c3adeca64cd3edfe,Jug of Sauces,jug of sauces,1,0,jug of sauces,0
+hammackj,c3adeca64cd3edfe,Wolf Meat,wolf meat,1,0,wolf meat,0
+hammackj,c3adeca64cd3edfe,Spices,spices,1,0,spices,0
+hammackj,c3ede1413402cba1,Night Shade,night shade,1,0,night shade,0
+hammackj,c3ede1413402cba1,Lucerne,lucerne,1,0,lucerne,0
+hammackj,c60f426843bbc533,Dark Elf Parts,dark elf parts,1,0,dark elf parts,0
+hammackj,c60f426843bbc533,Wormwood,wormwood,1,0,wormwood,0
+hammackj,c6d7434d63528ead,Lady's Mantle,lady's mantle,1,0,lady's mantle,0
+hammackj,c6d7434d63528ead,Echinacea,echinacea,1,0,echinacea,0
+hammackj,c6dea007dfa90495,Small Brick of Ore,small brick of ore,2,0,small brick of ore,0
+hammackj,c6dea007dfa90495,Water Flask,water flask,1,0,water flask,0
+hammackj,c77d9656d7d089c6,Mammoth Meat,mammoth meat,1,0,mammoth meat,0
+hammackj,c77d9656d7d089c6,Woundwart,woundwart,1,0,woundwart,0
+hammackj,c91490c27665a640,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,c91490c27665a640,Aloe,aloe,1,0,aloe,0
+hammackj,c91490c27665a640,Elderberry,elderberry,1,0,elderberry,0
+hammackj,c9c2fa8027601c66,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,c9c2fa8027601c66,Small Vial,small vial,5,0,small vial,0
+hammackj,c9c2fa8027601c66,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,c9c2fa8027601c66,Methysticum,methysticum,1,0,methysticum,0
+hammackj,ca5902a01d5472cc,Clubmoss,clubmoss,1,0,clubmoss,0
+hammackj,ca5902a01d5472cc,Jatamasi,jatamasi,1,0,jatamasi,0
+hammackj,ce3833418960dfd8,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,ce3833418960dfd8,Birthwort,birthwort,1,0,birthwort,0
+hammackj,cf5494eef65a55bc,Bear Meat,bear meat,1,0,bear meat,0
+hammackj,cf5494eef65a55bc,Jug of Sauces,jug of sauces,1,0,jug of sauces,0
+hammackj,cf5494eef65a55bc,Spices,spices,1,0,spices,0
+hammackj,cfb7e23ac6758f07,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,cfb7e23ac6758f07,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,cfb7e23ac6758f07,Lucerne,lucerne,1,0,lucerne,0
+hammackj,d174eaf0120b5727,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,d174eaf0120b5727,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,d174eaf0120b5727,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,d174eaf0120b5727,Small Vial,small vial,5,0,small vial,0
+hammackj,d3dc093c6fa62b5f,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,d3dc093c6fa62b5f,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,d3dc093c6fa62b5f,Agrimony,agrimony,1,0,agrimony,0
+hammackj,d3dc093c6fa62b5f,Clover,clover,1,0,clover,0
+hammackj,d3dc093c6fa62b5f,Dhea,dhea,1,0,dhea,0
+hammackj,d5730880b6bdeda7,Fine Steel Long Sword,fine steel long sword,1,0,fine steel long sword,0
+hammackj,d5730880b6bdeda7,Water Flask,water flask,1,0,water flask,0
+hammackj,d5e0269536eb63b4,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,d5e0269536eb63b4,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,d5e0269536eb63b4,Lucerne,lucerne,1,0,lucerne,0
+hammackj,d7bdc6d90929eee9,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+hammackj,d7bdc6d90929eee9,Red Hellebore,red hellebore,1,0,red hellebore,0
+hammackj,d7bdc6d90929eee9,Small Vial,small vial,5,0,small vial,0
+hammackj,d7bdc6d90929eee9,Methysticum,methysticum,1,0,methysticum,0
+hammackj,d844348ca88da98e,Aloe,aloe,1,0,aloe,0
+hammackj,d844348ca88da98e,Lucerne,lucerne,1,0,lucerne,0
+hammackj,d844348ca88da98e,Sumbul,sumbul,1,0,sumbul,0
+hammackj,d900ab740483ac50,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,d900ab740483ac50,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,d900ab740483ac50,Small Vial,small vial,5,0,small vial,0
+hammackj,d900ab740483ac50,Mugwart,mugwart,1,0,mugwart,0
+hammackj,da92088bcdc1e53a,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,da92088bcdc1e53a,Night Shade,night shade,1,0,night shade,0
+hammackj,da92088bcdc1e53a,Lucerne,lucerne,1,0,lucerne,0
+hammackj,db85c24b7339dde8,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,db85c24b7339dde8,Small Vial,small vial,5,0,small vial,0
+hammackj,db85c24b7339dde8,Clivers,clivers,1,0,clivers,0
+hammackj,db85c24b7339dde8,Mugwart,mugwart,1,0,mugwart,0
+hammackj,dc9f5c21e439dada,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,dc9f5c21e439dada,Fenugreek,fenugreek,1,0,fenugreek,0
+hammackj,dc9f5c21e439dada,Lucerne,lucerne,1,0,lucerne,0
+hammackj,de7d11efcf35e0a7,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,de7d11efcf35e0a7,Agrimony,agrimony,1,0,agrimony,0
+hammackj,de7d11efcf35e0a7,Lucerne,lucerne,1,0,lucerne,0
+hammackj,df01820c8919692c,Aloe,aloe,1,0,aloe,0
+hammackj,df01820c8919692c,Birthwort,birthwort,1,0,birthwort,0
+hammackj,df01820c8919692c,Sumbul,sumbul,1,0,sumbul,0
+hammackj,e04949af938aaf46,Undead Froglok Tongue,undead froglok tongue,1,0,undead froglok tongue,0
+hammackj,e04949af938aaf46,Mugwart,mugwart,1,0,mugwart,0
+hammackj,e2c9a3bfe76556be,Aloe,aloe,1,0,aloe,0
+hammackj,e2c9a3bfe76556be,Benzoin,benzoin,1,0,benzoin,0
+hammackj,e2c9a3bfe76556be,Elderberry,elderberry,1,0,elderberry,0
+hammackj,e42731b49d06e573,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,e42731b49d06e573,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,e42731b49d06e573,Benzoin,benzoin,1,0,benzoin,0
+hammackj,e486d48223a1f944,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,e486d48223a1f944,Lucerne,lucerne,1,0,lucerne,0
+hammackj,e5238a2dffa13667,Pixie Dust,pixie dust,1,0,pixie dust,0
+hammackj,e5238a2dffa13667,Small Vial,small vial,5,0,small vial,0
+hammackj,e5238a2dffa13667,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+hammackj,e5238a2dffa13667,Clivers,clivers,1,0,clivers,0
+hammackj,e6074cbab54ce875,Small Vial,small vial,5,0,small vial,0
+hammackj,e6074cbab54ce875,Methysticum,methysticum,1,0,methysticum,0
+hammackj,ec50dc67d1e3f308,Half Elf Meat,half elf meat,1,0,half elf meat,0
+hammackj,ec50dc67d1e3f308,Wormwood,wormwood,1,0,wormwood,0
+hammackj,eeb30c9b72b68c0e,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+hammackj,eeb30c9b72b68c0e,Small Vial,small vial,5,0,small vial,0
+hammackj,efbdb2fbe4e1cfc2,Black Henbane,black henbane,1,0,black henbane,0
+hammackj,efbdb2fbe4e1cfc2,Small Vial,small vial,5,0,small vial,0
+hammackj,efbdb2fbe4e1cfc2,Methysticum,methysticum,1,0,methysticum,0
+hammackj,efbdb2fbe4e1cfc2,Mugwart,mugwart,1,0,mugwart,0
+hammackj,f20220b8ac60d57f,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,f20220b8ac60d57f,Lucerne,lucerne,1,0,lucerne,0
+hammackj,f20220b8ac60d57f,Yarrow,yarrow,1,0,yarrow,0
+hammackj,f5a3e1e947d6e07b,Troll Parts,troll parts,1,0,troll parts,0
+hammackj,f5a3e1e947d6e07b,Wormwood,wormwood,1,0,wormwood,0
+hammackj,f64b117dff9dd81a,Sage Leaf,sage leaf,1,0,sage leaf,0
+hammackj,f64b117dff9dd81a,Figwort,figwort,1,0,figwort,0
+hammackj,f64b117dff9dd81a,Lucerne,lucerne,1,0,lucerne,0
+hammackj,f7220310bdcb67c5,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+hammackj,f7220310bdcb67c5,Birthwort,birthwort,1,0,birthwort,0
+hammackj,f7220310bdcb67c5,Lucerne,lucerne,1,0,lucerne,0
+hammackj,fdaedb89c41e0a24,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+hammackj,fdaedb89c41e0a24,Valerian Root,valerian root,1,0,valerian root,0
+hammackj,fdaedb89c41e0a24,Mullein,mullein,1,0,mullein,0
+hammackj,fe70c05ac6a830ae,Briar Thistle,briar thistle,1,0,briar thistle,0
+hammackj,fe70c05ac6a830ae,Mandrake Root,mandrake root,1,0,mandrake root,0
+hammackj,fe70c05ac6a830ae,Agrimony,agrimony,1,0,agrimony,0
+hammackj,fe70c05ac6a830ae,Clover,clover,1,0,clover,0
+hammackj,fe70c05ac6a830ae,Dhea,dhea,1,0,dhea,0
+site,036d9502be5cff8c,Comfrey,comfrey,1,0,comfrey,0
+site,036d9502be5cff8c,Mercury,mercury,1,0,mercury,0
+site,07ad9748ae1c152a,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,07ad9748ae1c152a,Birthwort,birthwort,1,0,birthwort,0
+site,07ad9748ae1c152a,Figwort,figwort,1,0,figwort,0
+site,086365200ed83e75,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,086365200ed83e75,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,086365200ed83e75,Small Vial,small vial,5,0,small vial,0
+site,086365200ed83e75,Comfrey,comfrey,1,0,comfrey,0
+site,08eabd9b7b1b18c2,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,08eabd9b7b1b18c2,Agrimony,agrimony,1,0,agrimony,0
+site,08eabd9b7b1b18c2,Benzoin,benzoin,1,0,benzoin,0
+site,08eabd9b7b1b18c2,Clover,clover,1,0,clover,0
+site,08eabd9b7b1b18c2,Dhea,dhea,1,0,dhea,0
+site,09363f35ea89b045,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,09363f35ea89b045,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+site,09363f35ea89b045,Mullein,mullein,1,0,mullein,0
+site,0b96e3b9acac6247,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,0b96e3b9acac6247,Small Vial,small vial,5,0,small vial,0
+site,0b96e3b9acac6247,Comfrey,comfrey,1,0,comfrey,0
+site,0b96e3b9acac6247,Methysticum,methysticum,1,0,methysticum,0
+site,0c558908ab409745,Elf Leaf,elf leaf,1,0,elf leaf,0
+site,0c558908ab409745,Giant Wasp Venom Sac,giant wasp venom sac,1,0,giant wasp venom sac,0
+site,0f4eb86d3377169f,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,0f4eb86d3377169f,Small Vial,small vial,5,0,small vial,0
+site,0f4eb86d3377169f,Comfrey,comfrey,1,0,comfrey,0
+site,0f4eb86d3377169f,Tregrum,tregrum,1,0,tregrum,0
+site,0fde613d5f6d589f,Betherium Bark,betherium bark,1,0,betherium bark,0
+site,0fde613d5f6d589f,Blade Leaf,blade leaf,1,0,blade leaf,0
+site,10ebe21e7d89ce1d,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,10ebe21e7d89ce1d,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,10ebe21e7d89ce1d,Small Vial,small vial,5,0,small vial,0
+site,10ebe21e7d89ce1d,Arnworth,arnworth,1,0,arnworth,0
+site,11078086235d14b1,Evil Eye Eyestalk,evil eye eyestalk,1,0,evil eye eyestalk,0
+site,11078086235d14b1,Larkspur,larkspur,1,0,larkspur,0
+site,127a74c059367a11,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,127a74c059367a11,Allspice,allspice,1,0,allspice,0
+site,127a74c059367a11,Birthwort,birthwort,1,0,birthwort,0
+site,139c2b423a5c41b3,Black Henbane,black henbane,1,0,black henbane,0
+site,139c2b423a5c41b3,Small Vial,small vial,5,0,small vial,0
+site,139c2b423a5c41b3,Arnworth,arnworth,1,0,arnworth,0
+site,139c2b423a5c41b3,Mugwart,mugwart,1,0,mugwart,0
+site,13ec8261dda9d56d,Mystic Ash,mystic ash,1,0,mystic ash,0
+site,13ec8261dda9d56d,Mercury,mercury,1,0,mercury,0
+site,17409389fd3f668c,High Quality Wolf Skin,high quality wolf skin,1,0,high quality wolf skin,0
+site,17409389fd3f668c,Sticklewort,sticklewort,1,0,sticklewort,0
+site,1798fedc6bf49221,Fenugreek,fenugreek,1,0,fenugreek,0
+site,1798fedc6bf49221,Lucerne,lucerne,1,0,lucerne,0
+site,17dea449ad367b55,Halfling Parts,halfling parts,1,0,halfling parts,0
+site,17dea449ad367b55,Wormwood,wormwood,1,0,wormwood,0
+site,18fb3374a3a5db7a,Sickle Leaf,sickle leaf,1,0,sickle leaf,0
+site,18fb3374a3a5db7a,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+site,191581df20f6c2aa,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,191581df20f6c2aa,Small Vial,small vial,5,0,small vial,0
+site,191581df20f6c2aa,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,191581df20f6c2aa,Arnworth,arnworth,1,0,arnworth,0
+site,19d7f4d732d94080,Evil Eye Eyestalk,evil eye eyestalk,1,0,evil eye eyestalk,0
+site,19d7f4d732d94080,Horehound,horehound,1,0,horehound,0
+site,19f6658d4a80959b,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,19f6658d4a80959b,Small Vial,small vial,5,0,small vial,0
+site,19f6658d4a80959b,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,19f6658d4a80959b,White Hellebore,white hellebore,1,0,white hellebore,0
+site,1a201c76d4fb8780,Vampire Dust,vampire dust,1,0,vampire dust,0
+site,1a201c76d4fb8780,Horehound,horehound,1,0,horehound,0
+site,1a2e4974426bfdb8,Duskglow Vine,duskglow vine,1,0,duskglow vine,0
+site,1a2e4974426bfdb8,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+site,1c9d63b551b9232b,Bladderwrack,bladderwrack,1,0,bladderwrack,0
+site,1c9d63b551b9232b,Heliotrope,heliotrope,1,0,heliotrope,0
+site,1d0dced337abad66,Erudite Meat,erudite meat,1,0,erudite meat,0
+site,1d0dced337abad66,Wormwood,wormwood,1,0,wormwood,0
+site,1e4e027ba26f6771,Small Vial,small vial,5,0,small vial,0
+site,1e4e027ba26f6771,Tregrum,tregrum,1,0,tregrum,0
+site,1facea6115f84066,Ground Figwort,ground figwort,1,0,ground figwort,0
+site,1facea6115f84066,Lightstone,lightstone,1,0,lightstone,0
+site,205dc671277d2454,Birthwort,birthwort,1,0,birthwort,0
+site,205dc671277d2454,Lucerne,lucerne,1,0,lucerne,0
+site,211544ae00ecd12c,Sickle Leaf,sickle leaf,2,0,sickle leaf,0
+site,215fb46cabc83f01,Valerian Root,valerian root,1,0,valerian root,0
+site,215fb46cabc83f01,Birthwort,birthwort,1,0,birthwort,0
+site,215fb46cabc83f01,Fenugreek,fenugreek,1,0,fenugreek,0
+site,21d1abd9dc12fecd,Giant Wasp Venom Sac,giant wasp venom sac,1,0,giant wasp venom sac,0
+site,21d1abd9dc12fecd,Boneset,boneset,1,0,boneset,0
+site,240c26d67ecf362b,Allspice,allspice,1,0,allspice,0
+site,240c26d67ecf362b,Birthwort,birthwort,1,0,birthwort,0
+site,248574f689e84bba,Celandine Herb,celandine herb,1,0,celandine herb,0
+site,248574f689e84bba,Sumbul,sumbul,1,0,sumbul,0
+site,248a7d705c2f8075,Small Vial,small vial,5,0,small vial,0
+site,248a7d705c2f8075,Arnworth,arnworth,1,0,arnworth,0
+site,27d31e47144e8910,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,27d31e47144e8910,Aloe,aloe,1,0,aloe,0
+site,27d31e47144e8910,Sumbul,sumbul,1,0,sumbul,0
+site,27f717ec1c2067e1,Night Shade,night shade,1,0,night shade,0
+site,27f717ec1c2067e1,Valerian Root,valerian root,1,0,valerian root,0
+site,27f717ec1c2067e1,Lucerne,lucerne,1,0,lucerne,0
+site,285f0e8c744abce5,Violet Tri-Tube Sap,violet tri-tube sap,1,0,violet tri-tube sap,0
+site,285f0e8c744abce5,Yerbhimba,yerbhimba,1,0,yerbhimba,0
+site,29c94f0324cb706c,Polar Bear Skin,polar bear skin,1,0,polar bear skin,0
+site,29c94f0324cb706c,Bistort,bistort,1,0,bistort,0
+site,2b3bb232eb40c50e,Barbarian Meat,barbarian meat,1,0,barbarian meat,0
+site,2b3bb232eb40c50e,Wormwood,wormwood,1,0,wormwood,0
+site,2be08b11300b414e,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,2be08b11300b414e,Small Vial,small vial,5,0,small vial,0
+site,2be08b11300b414e,Clivers,clivers,1,0,clivers,0
+site,2be08b11300b414e,Comfrey,comfrey,1,0,comfrey,0
+site,2df0b4deddc927a3,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,2df0b4deddc927a3,Benzoin,benzoin,1,0,benzoin,0
+site,2e0d488805e9f6ad,Maliak Leaf,maliak leaf,1,0,maliak leaf,0
+site,2e0d488805e9f6ad,Tri-Fern Leaf,tri-fern leaf,1,0,tri-fern leaf,0
+site,2f35a4cee04b3321,Lady's Mantle,lady's mantle,1,0,lady's mantle,0
+site,2f35a4cee04b3321,Hyssop,hyssop,1,0,hyssop,0
+site,2fb50fa367fd7b97,High Elf Parts,high elf parts,1,0,high elf parts,0
+site,2fb50fa367fd7b97,Wormwood,wormwood,1,0,wormwood,0
+site,3003189e4dbf9cc1,Dwarf Meat,dwarf meat,1,0,dwarf meat,0
+site,3003189e4dbf9cc1,Wormwood,wormwood,1,0,wormwood,0
+site,33900ab5557cee1c,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,33900ab5557cee1c,Small Vial,small vial,5,0,small vial,0
+site,35128450867d68d0,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,35128450867d68d0,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,35128450867d68d0,Small Vial,small vial,5,0,small vial,0
+site,35128450867d68d0,Clivers,clivers,1,0,clivers,0
+site,356beb1e3931340a,Clover,clover,1,0,clover,0
+site,356beb1e3931340a,Clubmoss,clubmoss,1,0,clubmoss,0
+site,356beb1e3931340a,Jatamasi,jatamasi,1,0,jatamasi,0
+site,3577a9bdd9e1f38a,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,3577a9bdd9e1f38a,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,3577a9bdd9e1f38a,Small Vial,small vial,5,0,small vial,0
+site,3577a9bdd9e1f38a,Tregrum,tregrum,1,0,tregrum,0
+site,35b869b985e34d85,Ogre Meat,ogre meat,1,0,ogre meat,0
+site,35b869b985e34d85,Wormwood,wormwood,1,0,wormwood,0
+site,364686ad37d686e2,Aloe,aloe,1,0,aloe,0
+site,364686ad37d686e2,Elderberry,elderberry,1,0,elderberry,0
+site,364686ad37d686e2,Lucerne,lucerne,1,0,lucerne,0
+site,373c4e2fbf665304,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,373c4e2fbf665304,Valerian Root,valerian root,1,0,valerian root,0
+site,373c4e2fbf665304,Fenugreek,fenugreek,1,0,fenugreek,0
+site,3866e99e63a6a603,Small Vial,small vial,5,0,small vial,0
+site,3866e99e63a6a603,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,3866e99e63a6a603,White Hellebore,white hellebore,1,0,white hellebore,0
+site,3866e99e63a6a603,Tregrum,tregrum,1,0,tregrum,0
+site,3cfd7fde309f8e2e,Fire Drake Scale,fire drake scale,1,0,fire drake scale,0
+site,3cfd7fde309f8e2e,Vox's Dust,vox's dust,1,0,vox's dust,0
+site,400cfd4244e397f5,Aloe,aloe,1,0,aloe,0
+site,400cfd4244e397f5,Benzoin,benzoin,1,0,benzoin,0
+site,400cfd4244e397f5,Sumbul,sumbul,1,0,sumbul,0
+site,4053c28dcf1c3c84,Heliotrope,heliotrope,1,0,heliotrope,0
+site,4053c28dcf1c3c84,Oakmoss,oakmoss,1,0,oakmoss,0
+site,43472965dd437aa3,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,43472965dd437aa3,Night Shade,night shade,1,0,night shade,0
+site,43472965dd437aa3,Agrimony,agrimony,1,0,agrimony,0
+site,43472965dd437aa3,Clover,clover,1,0,clover,0
+site,43472965dd437aa3,Dhea,dhea,1,0,dhea,0
+site,473ebec674fdafc0,Bat Fur,bat fur,1,0,bat fur,0
+site,473ebec674fdafc0,Eyebright,eyebright,1,0,eyebright,0
+site,487e8ec028bb8193,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,487e8ec028bb8193,Valerian Root,valerian root,1,0,valerian root,0
+site,487e8ec028bb8193,Lucerne,lucerne,1,0,lucerne,0
+site,49e835a4b5a14413,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+site,49e835a4b5a14413,Mullein,mullein,1,0,mullein,0
+site,4d8355c2ebad282c,Froglok Blood,froglok blood,1,0,froglok blood,0
+site,4d8355c2ebad282c,Wormwood,wormwood,1,0,wormwood,0
+site,50304c842efb5b9e,Star Reach Clover,star reach clover,1,0,star reach clover,0
+site,50304c842efb5b9e,Tri-Fern Leaf,tri-fern leaf,1,0,tri-fern leaf,0
+site,50e778eb788ec5e2,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,50e778eb788ec5e2,Aloe,aloe,1,0,aloe,0
+site,50e778eb788ec5e2,Sumbul,sumbul,1,0,sumbul,0
+site,54dc6a1026910824,Burdock Root,burdock root,1,0,burdock root,0
+site,54dc6a1026910824,White Wolf Skin,white wolf skin,1,0,white wolf skin,0
+site,5663e6e1cb673383,Night Shade,night shade,1,0,night shade,0
+site,5663e6e1cb673383,Aloe,aloe,1,0,aloe,0
+site,5663e6e1cb673383,Sumbul,sumbul,1,0,sumbul,0
+site,5cfedf3023d73cf5,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,5cfedf3023d73cf5,Fenugreek,fenugreek,1,0,fenugreek,0
+site,5d5049c7292c2adb,Clover,clover,1,0,clover,0
+site,5d5049c7292c2adb,Clubmoss,clubmoss,1,0,clubmoss,0
+site,5d5049c7292c2adb,Sumbul,sumbul,1,0,sumbul,0
+site,5ea2d804b6350edd,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,5ea2d804b6350edd,Night Shade,night shade,1,0,night shade,0
+site,5ea2d804b6350edd,Figwort,figwort,1,0,figwort,0
+site,60efac86e1b87fba,Small Vial,small vial,5,0,small vial,0
+site,60efac86e1b87fba,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,60efac86e1b87fba,White Hellebore,white hellebore,1,0,white hellebore,0
+site,60efac86e1b87fba,Arnworth,arnworth,1,0,arnworth,0
+site,6360eda36094f096,Small Vial,small vial,5,0,small vial,0
+site,6360eda36094f096,Clivers,clivers,1,0,clivers,0
+site,65c1070c30a191a0,Black Henbane,black henbane,1,0,black henbane,0
+site,65c1070c30a191a0,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,65c1070c30a191a0,Small Vial,small vial,5,0,small vial,0
+site,65c1070c30a191a0,Mugwart,mugwart,1,0,mugwart,0
+site,666de473c105bf89,Aloe,aloe,1,0,aloe,0
+site,666de473c105bf89,Birthwort,birthwort,1,0,birthwort,0
+site,666de473c105bf89,Elderberry,elderberry,1,0,elderberry,0
+site,670218de14113304,Hydrangea,hydrangea,1,0,hydrangea,0
+site,670218de14113304,Jatamasi,jatamasi,1,0,jatamasi,0
+site,67b3a31e6659faff,Valerian Root,valerian root,1,0,valerian root,0
+site,67b3a31e6659faff,Allspice,allspice,1,0,allspice,0
+site,67b3a31e6659faff,Birthwort,birthwort,1,0,birthwort,0
+site,67fb9869c7210ed3,Short Beer,short beer,1,0,short beer,0
+site,67fb9869c7210ed3,Wolf Meat,wolf meat,1,0,wolf meat,0
+site,67fb9869c7210ed3,Spices,spices,1,0,spices,0
+site,692546a2c2755ca3,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,692546a2c2755ca3,Valerian Root,valerian root,1,0,valerian root,0
+site,692546a2c2755ca3,Fenugreek,fenugreek,1,0,fenugreek,0
+site,6b02ea7403125c25,Gorget Mold,gorget mold,1,0,gorget mold,0
+site,6b02ea7403125c25,Sheet Metal,sheet metal,1,0,sheet metal,0
+site,6b02ea7403125c25,Water Flask,water flask,1,0,water flask,0
+site,6e16720d73892855,Black Henbane,black henbane,1,0,black henbane,0
+site,6e16720d73892855,Small Vial,small vial,5,0,small vial,0
+site,6e16720d73892855,Mugwart,mugwart,1,0,mugwart,0
+site,6e16720d73892855,Tregrum,tregrum,1,0,tregrum,0
+site,6e36b5348c2240f6,Bear Meat,bear meat,1,0,bear meat,0
+site,6e36b5348c2240f6,Tall Beer,tall beer,1,0,tall beer,0
+site,6e36b5348c2240f6,Spices,spices,1,0,spices,0
+site,6f751944639e3b4b,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,6f751944639e3b4b,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,6f751944639e3b4b,Small Vial,small vial,5,0,small vial,0
+site,6f751944639e3b4b,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,6f84ec71afa85627,Griffon Feathers,griffon feathers,1,0,griffon feathers,0
+site,6f84ec71afa85627,Feverfew,feverfew,1,0,feverfew,0
+site,739d1918c9bb306b,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,739d1918c9bb306b,Small Vial,small vial,5,0,small vial,0
+site,739d1918c9bb306b,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,739d1918c9bb306b,Tregrum,tregrum,1,0,tregrum,0
+site,73e33459a2421df8,Froglok Leg,froglok leg,1,0,froglok leg,0
+site,73e33459a2421df8,Sea Spirit,sea spirit,1,0,sea spirit,0
+site,73ecae8b04d9bdf2,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,73ecae8b04d9bdf2,Agrimony,agrimony,1,0,agrimony,0
+site,73ecae8b04d9bdf2,Birthwort,birthwort,1,0,birthwort,0
+site,73ecae8b04d9bdf2,Clover,clover,1,0,clover,0
+site,73ecae8b04d9bdf2,Dhea,dhea,1,0,dhea,0
+site,78d10f59be5f7e52,Heliotrope,heliotrope,3,0,heliotrope,0
+site,79c6c3713379f33c,Large Brick of High Quality Ore,large brick of high quality ore,1,0,large brick of high quality ore,0
+site,79c6c3713379f33c,Smithing Chisel,smithing chisel,1,0,smithing chisel,0
+site,79cc4fba84bc55f3,Comfrey,comfrey,1,0,comfrey,0
+site,79cc4fba84bc55f3,Dhea,dhea,1,0,dhea,0
+site,7a13ce5fe4925b12,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,7a13ce5fe4925b12,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,7a13ce5fe4925b12,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,7a13ce5fe4925b12,Small Vial,small vial,5,0,small vial,0
+site,7b97549d7dcf8c5b,Wood Elf Parts,wood elf parts,1,0,wood elf parts,0
+site,7b97549d7dcf8c5b,Wormwood,wormwood,1,0,wormwood,0
+site,7bc370383ee00104,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,7bc370383ee00104,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,7bc370383ee00104,Birthwort,birthwort,1,0,birthwort,0
+site,7cc97c133a90fce3,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,7cc97c133a90fce3,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,7cc97c133a90fce3,Fenugreek,fenugreek,1,0,fenugreek,0
+site,7ec7aa9558deb9e9,Night Shade,night shade,1,0,night shade,0
+site,7ec7aa9558deb9e9,Aloe,aloe,1,0,aloe,0
+site,7ec7aa9558deb9e9,Elderberry,elderberry,1,0,elderberry,0
+site,7f84bbe0322f10a0,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,7f84bbe0322f10a0,Small Vial,small vial,5,0,small vial,0
+site,7f84bbe0322f10a0,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,7f84bbe0322f10a0,White Hellebore,white hellebore,1,0,white hellebore,0
+site,7fb29f77132d3c14,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,7fb29f77132d3c14,Benzoin,benzoin,1,0,benzoin,0
+site,7fb29f77132d3c14,Figwort,figwort,1,0,figwort,0
+site,8178dd8016508259,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,8178dd8016508259,Fenugreek,fenugreek,1,0,fenugreek,0
+site,818ce189afc601c6,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,818ce189afc601c6,Small Vial,small vial,5,0,small vial,0
+site,818ce189afc601c6,Arnworth,arnworth,1,0,arnworth,0
+site,818ce189afc601c6,Comfrey,comfrey,1,0,comfrey,0
+site,8205606bb1589743,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,8205606bb1589743,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,8205606bb1589743,Benzoin,benzoin,1,0,benzoin,0
+site,8337ba48a8b4f87a,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,8337ba48a8b4f87a,Figwort,figwort,1,0,figwort,0
+site,8337ba48a8b4f87a,Lucerne,lucerne,1,0,lucerne,0
+site,84714e0db29f858d,Valerian Root,valerian root,1,0,valerian root,0
+site,84714e0db29f858d,Birthwort,birthwort,1,0,birthwort,0
+site,84714e0db29f858d,Lucerne,lucerne,1,0,lucerne,0
+site,86e4e5300e85178b,Green Froglok Skin,green froglok skin,1,0,green froglok skin,0
+site,86e4e5300e85178b,Wormwood,wormwood,1,0,wormwood,0
+site,883303a6c73b29c1,Fine Steel Rapier,fine steel rapier,1,0,fine steel rapier,0
+site,883303a6c73b29c1,Water Flask,water flask,1,0,water flask,0
+site,899b111128319e83,Hydrangea,hydrangea,1,0,hydrangea,0
+site,899b111128319e83,Sumbul,sumbul,1,0,sumbul,0
+site,8b370bf4f468c147,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,8b370bf4f468c147,Agrimony,agrimony,1,0,agrimony,0
+site,8b370bf4f468c147,Clover,clover,1,0,clover,0
+site,8b370bf4f468c147,Dhea,dhea,1,0,dhea,0
+site,8b370bf4f468c147,Lucerne,lucerne,1,0,lucerne,0
+site,901d3c2695fe0a56,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,901d3c2695fe0a56,Valerian Root,valerian root,1,0,valerian root,0
+site,901d3c2695fe0a56,Birthwort,birthwort,1,0,birthwort,0
+site,9307d4cff4e04dcb,Small Vial,small vial,5,0,small vial,0
+site,9307d4cff4e04dcb,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,9307d4cff4e04dcb,White Hellebore,white hellebore,1,0,white hellebore,0
+site,9307d4cff4e04dcb,Clivers,clivers,1,0,clivers,0
+site,940405163ac79c1c,Deepwater Ink,deepwater ink,1,0,deepwater ink,0
+site,940405163ac79c1c,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,940405163ac79c1c,Small Vial,small vial,5,0,small vial,0
+site,940405163ac79c1c,Comfrey,comfrey,1,0,comfrey,0
+site,96224ad88f3b2aea,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,96224ad88f3b2aea,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,96224ad88f3b2aea,Figwort,figwort,1,0,figwort,0
+site,97a13d64d94d2e9f,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,97a13d64d94d2e9f,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,97a13d64d94d2e9f,Fenugreek,fenugreek,1,0,fenugreek,0
+site,980f9bf968275337,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,980f9bf968275337,Birthwort,birthwort,1,0,birthwort,0
+site,980f9bf968275337,Fenugreek,fenugreek,1,0,fenugreek,0
+site,9d479ba531c20a2c,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,9d479ba531c20a2c,Aloe,aloe,1,0,aloe,0
+site,9d479ba531c20a2c,Elderberry,elderberry,1,0,elderberry,0
+site,9e9075806a7282ce,Eucalyptus Leaf,eucalyptus leaf,1,0,eucalyptus leaf,0
+site,9e9075806a7282ce,Fennel,fennel,1,0,fennel,0
+site,9f3af84786e55440,Clubmoss,clubmoss,1,0,clubmoss,0
+site,9f3af84786e55440,Sumbul,sumbul,1,0,sumbul,0
+site,a0876c0b43046fd3,Mystic Ash,mystic ash,2,0,mystic ash,0
+site,a0876c0b43046fd3,Mercury,mercury,1,0,mercury,0
+site,a0d458f73c75a37e,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,a0d458f73c75a37e,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,a0d458f73c75a37e,Figwort,figwort,1,0,figwort,0
+site,a3ddc7f96f347ec3,Gnome Meat,gnome meat,1,0,gnome meat,0
+site,a3ddc7f96f347ec3,Wormwood,wormwood,1,0,wormwood,0
+site,a3e327737f902dd3,Small Vial,small vial,5,0,small vial,0
+site,a3e327737f902dd3,Snakes Head Iris,snakes head iris,1,0,snakes head iris,0
+site,a3e327737f902dd3,White Hellebore,white hellebore,1,0,white hellebore,0
+site,a3e327737f902dd3,Methysticum,methysticum,1,0,methysticum,0
+site,a8d311d677b92648,Elderberry,elderberry,1,0,elderberry,0
+site,a8d311d677b92648,Fennel,fennel,1,0,fennel,0
+site,b641f5d36a422e44,Celandine Herb,celandine herb,1,0,celandine herb,0
+site,b641f5d36a422e44,Valerian Root,valerian root,1,0,valerian root,0
+site,b641f5d36a422e44,Feverfew,feverfew,1,0,feverfew,0
+site,b641f5d36a422e44,Sumbul,sumbul,1,0,sumbul,0
+site,b757ecd5802fa8a1,Wolf Blood,wolf blood,1,0,wolf blood,0
+site,b757ecd5802fa8a1,Birthwort,birthwort,1,0,birthwort,0
+site,b757ecd5802fa8a1,Fenugreek,fenugreek,1,0,fenugreek,0
+site,b75d57e7aac1cf66,Katuka Bark,katuka bark,1,0,katuka bark,0
+site,b75d57e7aac1cf66,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,b75d57e7aac1cf66,Small Vial,small vial,5,0,small vial,0
+site,b75d57e7aac1cf66,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,b9e8e1c99b07cf15,Human Parts,human parts,1,0,human parts,0
+site,b9e8e1c99b07cf15,Wormwood,wormwood,1,0,wormwood,0
+site,ba22d1177fa4fc62,Birthwort,birthwort,1,0,birthwort,0
+site,ba22d1177fa4fc62,Fenugreek,fenugreek,1,0,fenugreek,0
+site,bc3f10ec8fee7376,Duskglow Vine,duskglow vine,1,0,duskglow vine,0
+site,bc3f10ec8fee7376,Violet Tri-Tube Sap,violet tri-tube sap,1,0,violet tri-tube sap,0
+site,c3adeca64cd3edfe,Jug of Sauces,jug of sauces,1,0,jug of sauces,0
+site,c3adeca64cd3edfe,Wolf Meat,wolf meat,1,0,wolf meat,0
+site,c3adeca64cd3edfe,Spices,spices,1,0,spices,0
+site,c3ede1413402cba1,Night Shade,night shade,1,0,night shade,0
+site,c3ede1413402cba1,Lucerne,lucerne,1,0,lucerne,0
+site,c60f426843bbc533,Dark Elf Parts,dark elf parts,1,0,dark elf parts,0
+site,c60f426843bbc533,Wormwood,wormwood,1,0,wormwood,0
+site,c6d7434d63528ead,Lady's Mantle,lady's mantle,1,0,lady's mantle,0
+site,c6d7434d63528ead,Echinacea,echinacea,1,0,echinacea,0
+site,c6dea007dfa90495,Small Brick of Ore,small brick of ore,2,0,small brick of ore,0
+site,c6dea007dfa90495,Water Flask,water flask,1,0,water flask,0
+site,c77d9656d7d089c6,Mammoth Meat,mammoth meat,1,0,mammoth meat,0
+site,c77d9656d7d089c6,Woundwart,woundwart,1,0,woundwart,0
+site,c91490c27665a640,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,c91490c27665a640,Aloe,aloe,1,0,aloe,0
+site,c91490c27665a640,Elderberry,elderberry,1,0,elderberry,0
+site,c9c2fa8027601c66,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,c9c2fa8027601c66,Small Vial,small vial,5,0,small vial,0
+site,c9c2fa8027601c66,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,c9c2fa8027601c66,Methysticum,methysticum,1,0,methysticum,0
+site,ca5902a01d5472cc,Clubmoss,clubmoss,1,0,clubmoss,0
+site,ca5902a01d5472cc,Jatamasi,jatamasi,1,0,jatamasi,0
+site,ce3833418960dfd8,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,ce3833418960dfd8,Birthwort,birthwort,1,0,birthwort,0
+site,cf5494eef65a55bc,Bear Meat,bear meat,1,0,bear meat,0
+site,cf5494eef65a55bc,Jug of Sauces,jug of sauces,1,0,jug of sauces,0
+site,cf5494eef65a55bc,Spices,spices,1,0,spices,0
+site,cfb7e23ac6758f07,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,cfb7e23ac6758f07,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,cfb7e23ac6758f07,Lucerne,lucerne,1,0,lucerne,0
+site,d174eaf0120b5727,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,d174eaf0120b5727,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,d174eaf0120b5727,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,d174eaf0120b5727,Small Vial,small vial,5,0,small vial,0
+site,d3dc093c6fa62b5f,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,d3dc093c6fa62b5f,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,d3dc093c6fa62b5f,Agrimony,agrimony,1,0,agrimony,0
+site,d3dc093c6fa62b5f,Clover,clover,1,0,clover,0
+site,d3dc093c6fa62b5f,Dhea,dhea,1,0,dhea,0
+site,d5730880b6bdeda7,Fine Steel Long Sword,fine steel long sword,1,0,fine steel long sword,0
+site,d5730880b6bdeda7,Water Flask,water flask,1,0,water flask,0
+site,d5e0269536eb63b4,Valerian Root,valerian root,1,0,valerian root,0
+site,d5e0269536eb63b4,Fenugreek,fenugreek,1,0,fenugreek,0
+site,d5e0269536eb63b4,Lucerne,lucerne,1,0,lucerne,0
+site,d7bdc6d90929eee9,Amanita Phalloide,amanita phalloide,1,0,amanita phalloide,0
+site,d7bdc6d90929eee9,Red Hellebore,red hellebore,1,0,red hellebore,0
+site,d7bdc6d90929eee9,Small Vial,small vial,5,0,small vial,0
+site,d7bdc6d90929eee9,Methysticum,methysticum,1,0,methysticum,0
+site,d844348ca88da98e,Aloe,aloe,1,0,aloe,0
+site,d844348ca88da98e,Lucerne,lucerne,1,0,lucerne,0
+site,d844348ca88da98e,Sumbul,sumbul,1,0,sumbul,0
+site,d900ab740483ac50,Black Henbane,black henbane,1,0,black henbane,0
+site,d900ab740483ac50,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,d900ab740483ac50,Small Vial,small vial,5,0,small vial,0
+site,d900ab740483ac50,Mugwart,mugwart,1,0,mugwart,0
+site,da92088bcdc1e53a,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,da92088bcdc1e53a,Night Shade,night shade,1,0,night shade,0
+site,da92088bcdc1e53a,Lucerne,lucerne,1,0,lucerne,0
+site,db85c24b7339dde8,Black Henbane,black henbane,1,0,black henbane,0
+site,db85c24b7339dde8,Small Vial,small vial,5,0,small vial,0
+site,db85c24b7339dde8,Clivers,clivers,1,0,clivers,0
+site,db85c24b7339dde8,Mugwart,mugwart,1,0,mugwart,0
+site,dc9f5c21e439dada,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,dc9f5c21e439dada,Fenugreek,fenugreek,1,0,fenugreek,0
+site,dc9f5c21e439dada,Lucerne,lucerne,1,0,lucerne,0
+site,de7d11efcf35e0a7,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,de7d11efcf35e0a7,Agrimony,agrimony,1,0,agrimony,0
+site,de7d11efcf35e0a7,Lucerne,lucerne,1,0,lucerne,0
+site,df01820c8919692c,Aloe,aloe,1,0,aloe,0
+site,df01820c8919692c,Birthwort,birthwort,1,0,birthwort,0
+site,df01820c8919692c,Sumbul,sumbul,1,0,sumbul,0
+site,e04949af938aaf46,Undead Froglok Tongue,undead froglok tongue,1,0,undead froglok tongue,0
+site,e04949af938aaf46,Mugwart,mugwart,1,0,mugwart,0
+site,e2c9a3bfe76556be,Aloe,aloe,1,0,aloe,0
+site,e2c9a3bfe76556be,Benzoin,benzoin,1,0,benzoin,0
+site,e2c9a3bfe76556be,Elderberry,elderberry,1,0,elderberry,0
+site,e42731b49d06e573,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,e42731b49d06e573,Valerian Root,valerian root,1,0,valerian root,0
+site,e42731b49d06e573,Benzoin,benzoin,1,0,benzoin,0
+site,e486d48223a1f944,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,e486d48223a1f944,Lucerne,lucerne,1,0,lucerne,0
+site,e5238a2dffa13667,Pixie Dust,pixie dust,1,0,pixie dust,0
+site,e5238a2dffa13667,Small Vial,small vial,5,0,small vial,0
+site,e5238a2dffa13667,Thorny Ergot,thorny ergot,1,0,thorny ergot,0
+site,e5238a2dffa13667,Clivers,clivers,1,0,clivers,0
+site,e6074cbab54ce875,Small Vial,small vial,5,0,small vial,0
+site,e6074cbab54ce875,Methysticum,methysticum,1,0,methysticum,0
+site,ec50dc67d1e3f308,Half Elf Meat,half elf meat,1,0,half elf meat,0
+site,ec50dc67d1e3f308,Wormwood,wormwood,1,0,wormwood,0
+site,eeb30c9b72b68c0e,Gerti Blossom,gerti blossom,1,0,gerti blossom,0
+site,eeb30c9b72b68c0e,Small Vial,small vial,5,0,small vial,0
+site,efbdb2fbe4e1cfc2,Black Henbane,black henbane,1,0,black henbane,0
+site,efbdb2fbe4e1cfc2,Small Vial,small vial,5,0,small vial,0
+site,efbdb2fbe4e1cfc2,Methysticum,methysticum,1,0,methysticum,0
+site,efbdb2fbe4e1cfc2,Mugwart,mugwart,1,0,mugwart,0
+site,f20220b8ac60d57f,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,f20220b8ac60d57f,Lucerne,lucerne,1,0,lucerne,0
+site,f20220b8ac60d57f,Yarrow,yarrow,1,0,yarrow,0
+site,f5a3e1e947d6e07b,Troll Parts,troll parts,1,0,troll parts,0
+site,f5a3e1e947d6e07b,Wormwood,wormwood,1,0,wormwood,0
+site,f64b117dff9dd81a,Sage Leaf,sage leaf,1,0,sage leaf,0
+site,f64b117dff9dd81a,Figwort,figwort,1,0,figwort,0
+site,f64b117dff9dd81a,Lucerne,lucerne,1,0,lucerne,0
+site,f7220310bdcb67c5,Blue Vervain Bulb,blue vervain bulb,1,0,blue vervain bulb,0
+site,f7220310bdcb67c5,Birthwort,birthwort,1,0,birthwort,0
+site,f7220310bdcb67c5,Lucerne,lucerne,1,0,lucerne,0
+site,fdaedb89c41e0a24,Maidenhair Fern,maidenhair fern,1,0,maidenhair fern,0
+site,fdaedb89c41e0a24,Valerian Root,valerian root,1,0,valerian root,0
+site,fdaedb89c41e0a24,Mullein,mullein,1,0,mullein,0
+site,fe70c05ac6a830ae,Briar Thistle,briar thistle,1,0,briar thistle,0
+site,fe70c05ac6a830ae,Mandrake Root,mandrake root,1,0,mandrake root,0
+site,fe70c05ac6a830ae,Agrimony,agrimony,1,0,agrimony,0
+site,fe70c05ac6a830ae,Clover,clover,1,0,clover,0
+site,fe70c05ac6a830ae,Dhea,dhea,1,0,dhea,0

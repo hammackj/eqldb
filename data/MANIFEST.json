@@ -1,0 +1,409 @@
+{
+ "tables": {
+  "game.aa": {
+   "file": "game/aa.csv",
+   "rows": 191,
+   "sha256": "19e3aed28dc65dc44b8c83b3bae31199a0073d4a59b1349a3781bfc63d1f82b7"
+  },
+  "game.aa_observed": {
+   "file": "game/aa_observed.csv",
+   "rows": 1241,
+   "sha256": "09bbda6473ebd3232ba11903acdaebb4b5f04ae1cb92d798e7bca7d4b5581a4a"
+  },
+  "game.abilities": {
+   "file": "game/abilities.csv",
+   "rows": 92,
+   "sha256": "c090841653acf440968ddfb2bf69e68c4929e33397f9ae465637ef70b04f52f9"
+  },
+  "game.achievement_catalogue": {
+   "file": "game/achievement_catalogue.csv",
+   "rows": 928,
+   "sha256": "1b0ec284533214fce15983f458c9bcf37fb1157c81be11865bcadc0b4cf7ed32"
+  },
+  "game.achievement_requirements": {
+   "file": "game/achievement_requirements.csv",
+   "rows": 1753,
+   "sha256": "fc21588f3c0728a414a959cd305788bcfc096d7051003c1805c1b7715b69a5ef"
+  },
+  "game.achievement_steps": {
+   "file": "game/achievement_steps.csv",
+   "rows": 3339,
+   "sha256": "3c92a1e9e865070ffc8b883fdf568d18ea0fe7053f2df71109f90b98cb80b517"
+  },
+  "game.achievements": {
+   "file": "game/achievements.csv",
+   "rows": 1475,
+   "sha256": "167b50d9130da6239fa0be60e8172294d2b80d8af75a8cdb0cc83433792bdfa4"
+  },
+  "game.book_pages": {
+   "file": "game/book_pages.csv",
+   "rows": 172,
+   "sha256": "db358fff9d82cdb4d023fff2ce5b0fc7d1190533ad49f62444dc511de104da0a"
+  },
+  "game.book_recipes": {
+   "file": "game/book_recipes.csv",
+   "rows": 0,
+   "sha256": "cf21dc92e0035219c66986f67d40f9df3a64b21a1f7efd40a9011b1d932f702b"
+  },
+  "game.book_tags": {
+   "file": "game/book_tags.csv",
+   "rows": 0,
+   "sha256": "13c33c928ad6e412a04a25ecfb4757e1506d5be3be119691dd90fc2da29be5bc"
+  },
+  "game.books": {
+   "file": "game/books.csv",
+   "rows": 23,
+   "sha256": "713fe2ba9929886a62521c001bcf35af4d9b5f9f35d973413a6b50b1b17fdf72"
+  },
+  "game.bundles": {
+   "file": "game/bundles.csv",
+   "rows": 329,
+   "sha256": "9769101bca246fd80473dac05d15d94c1c97c83903d140cc6fb39b3286b5f89e"
+  },
+  "game.character_gear": {
+   "file": "game/character_gear.csv",
+   "rows": 0,
+   "sha256": "9051e1ea48304ae4fcf6b563277f57bc3713a8789ecb79d4a22851c072447c54"
+  },
+  "game.character_snapshots": {
+   "file": "game/character_snapshots.csv",
+   "rows": 0,
+   "sha256": "22edf7777155b33d99f7f494c9fd3bf85e276bdc0d322208e2908bcd09cad866"
+  },
+  "game.class_armor": {
+   "file": "game/class_armor.csv",
+   "rows": 33,
+   "sha256": "3d0ee3a8a9e92f02a8fbae141ab8bd045cac34bade71024590cc3b08c9b7c535"
+  },
+  "game.class_armor_slots": {
+   "file": "game/class_armor_slots.csv",
+   "rows": 7,
+   "sha256": "3764b841e4dc189101798853218a9ce33402828594b6cbf5e411cb2c3ec9f9bc"
+  },
+  "game.consider_levels": {
+   "file": "game/consider_levels.csv",
+   "rows": 3538,
+   "sha256": "09b31557bcb6ed9f24901c6b86b6608266e2ff79c9d74fbad127e72951266bd8"
+  },
+  "game.considers": {
+   "file": "game/considers.csv",
+   "rows": 3094,
+   "sha256": "8b815a4511b558375d177db6c14222ce52eb0572e1a77daed69a2a965aa26cda"
+  },
+  "game.creature_casts": {
+   "file": "game/creature_casts.csv",
+   "rows": 13099,
+   "sha256": "1dad6c2982ce565a27ef979a3bb3c599d55b2c2d9c342661c4b99ac71cce0696"
+  },
+  "game.creature_melee": {
+   "file": "game/creature_melee.csv",
+   "rows": 27547,
+   "sha256": "2b88191aaef2630f582076cec1ba376737bcdc687948eab0f607056defda0ed7"
+  },
+  "game.creature_spots": {
+   "file": "game/creature_spots.csv",
+   "rows": 12,
+   "sha256": "2a367a0ac81fbb68033ac06c94c6e4459e55be0880ab9784d3e505ad2aa808d5"
+  },
+  "game.creatures": {
+   "file": "game/creatures.csv",
+   "rows": 8132,
+   "sha256": "dc9969b8dfed8bd8cd55603bcf7c50f3cd48e4b07b3f23b631aca5833aeb61d8"
+  },
+  "game.drop_places": {
+   "file": "game/drop_places.csv",
+   "rows": 34761,
+   "sha256": "7866da3ec34c45be568b0160407c7e0d812095e3ebcd20c307aa1b552938bdea"
+  },
+  "game.drops": {
+   "file": "game/drops.csv",
+   "rows": 26650,
+   "sha256": "902b67310507b17e9b861bcb018734937188420c1fa5d447861b0f80f0b7af2b"
+  },
+  "game.expansion_zones": {
+   "file": "game/expansion_zones.csv",
+   "rows": 0,
+   "sha256": "b93c4ffefd3d08c08219e2ff556cb445892c6535bb2c75ec62eb278f701dfe5a"
+  },
+  "game.expansions": {
+   "file": "game/expansions.csv",
+   "rows": 0,
+   "sha256": "5bfc64e3f53dbd96bf7cd17888977b628130f5f577c668e621dfa0999a02017a"
+  },
+  "game.faction_base": {
+   "file": "game/faction_base.csv",
+   "rows": 4458,
+   "sha256": "cafbff30c62e87135f4d3ea8154df744a260798eccbd217dbda37cbb338c2261"
+  },
+  "game.faction_hits": {
+   "file": "game/faction_hits.csv",
+   "rows": 6407,
+   "sha256": "c9d03ade019b34eae1b827e730197c39a8cf36b0d8f3d1d7a4f9f75e67f6d0eb"
+  },
+  "game.factions": {
+   "file": "game/factions.csv",
+   "rows": 225,
+   "sha256": "6730435c60d2539b3b4475ba668a3cb0c4e6ef6d6e4c6a83174d20e34747ee28"
+  },
+  "game.forage": {
+   "file": "game/forage.csv",
+   "rows": 751,
+   "sha256": "44c2e0cba933dcedd54490ca5d35a7125944c6175a19547e59d1d4c1d9f6b499"
+  },
+  "game.item_augments": {
+   "file": "game/item_augments.csv",
+   "rows": 97,
+   "sha256": "89e4f2466116851c4a1b914bed6f29c831d849245d042c5b30b0762965f09e2e"
+  },
+  "game.item_catalogue": {
+   "file": "game/item_catalogue.csv",
+   "rows": 0,
+   "sha256": "efdf241d052027be6e59bf8692a92c39588bbe09f01cf6574254f92dc3182753"
+  },
+  "game.item_catalogue_effects": {
+   "file": "game/item_catalogue_effects.csv",
+   "rows": 0,
+   "sha256": "c5c5510356ab1eca021887bbced1943cc761fa2f628b6a5b94726b5f2de89fde"
+  },
+  "game.item_effects": {
+   "file": "game/item_effects.csv",
+   "rows": 1142,
+   "sha256": "8a53fc397b29c9a18a15fae6aa2d26aa1a9230f12b9dde841b89e0c61900ee8f"
+  },
+  "game.item_expansion": {
+   "file": "game/item_expansion.csv",
+   "rows": 8182,
+   "sha256": "f5b5f1dc952f6690dd26c16ae87fcce4ed2887e848a0e40c9e7b51a95e4d0de2"
+  },
+  "game.item_facts": {
+   "file": "game/item_facts.csv",
+   "rows": 4601,
+   "sha256": "250d78df9a506aa45c0e9378ef9aec06e58316b408574a86d864a2711ed8f177"
+  },
+  "game.item_facts_stats": {
+   "file": "game/item_facts_stats.csv",
+   "rows": 5663,
+   "sha256": "adc1bdbe408208c4a236c3a2ab6f64de0e5f03ba18d275e8fe65c287bfbdfe9b"
+  },
+  "game.item_flags": {
+   "file": "game/item_flags.csv",
+   "rows": 0,
+   "sha256": "9bb2c71e595892794bbd234bb13207f46559d7fa6fde5978ba24a6520226d49d"
+  },
+  "game.item_icons": {
+   "file": "game/item_icons.csv",
+   "rows": 2449,
+   "sha256": "a0efdfd3b92ff18c79d95b76d4f8c10f182baf29c7a077c68d540d370a209f88"
+  },
+  "game.item_ids": {
+   "file": "game/item_ids.csv",
+   "rows": 5573,
+   "sha256": "1ea1ead6dfa61e41260008e35328418cf705091418595f1e97741c4b089ffb07"
+  },
+  "game.kills": {
+   "file": "game/kills.csv",
+   "rows": 4258,
+   "sha256": "d6b4e202133b9e70bbe5e7daa17225c9d73d723d97ddb7abe7af605f5ebc1085"
+  },
+  "game.log_progress": {
+   "file": "game/log_progress.csv",
+   "rows": 0,
+   "sha256": "f2d972d331f32a1841b08433a495f1f2ce31b3dc1316ad029fa2346300695f69"
+  },
+  "game.logs": {
+   "file": "game/logs.csv",
+   "rows": 18,
+   "sha256": "6c14e53e82ba0ce75668da14ebb4604ada43de7a2e38abd110221f8a46ab1938"
+  },
+  "game.markers": {
+   "file": "game/markers.csv",
+   "rows": 211,
+   "sha256": "52a65ce49d46d238e59b658392f9b1cbd975d8bb5924bde2612b0724a2a01ca1"
+  },
+  "game.npc_notes": {
+   "file": "game/npc_notes.csv",
+   "rows": 0,
+   "sha256": "eb7a1c23df15abc2bd2a3f5f48511a7ff1c938e379b8185eca9997d019146903"
+  },
+  "game.observed": {
+   "file": "game/observed.csv",
+   "rows": 1,
+   "sha256": "961134e00808a40af52d82644bec7eb15d01e05cba5ef64e0fa3a06347d3321b"
+  },
+  "game.observed_components": {
+   "file": "game/observed_components.csv",
+   "rows": 65,
+   "sha256": "bb7988bc0e247bf9fb073eb8ecf105cecdb66428b65b853728751b3ea69976b5"
+  },
+  "game.observed_recipes": {
+   "file": "game/observed_recipes.csv",
+   "rows": 165,
+   "sha256": "882dcec5ce1cbb13c8fc7940c3b55e21bf89ad220f940544e5fd4dde28c74d18"
+  },
+  "game.patch_achievements": {
+   "file": "game/patch_achievements.csv",
+   "rows": 259,
+   "sha256": "0aa5f21b7b9ef4d1de18356e93b70accc2f4326e1aa76367a1ec32c3775da326"
+  },
+  "game.patch_dbstrings": {
+   "file": "game/patch_dbstrings.csv",
+   "rows": 430,
+   "sha256": "f6741c7b5dfd016fdbf5cfaabbf7cd6d0bd362a820ea0e52c2135cd81a6292c0"
+  },
+  "game.patch_files": {
+   "file": "game/patch_files.csv",
+   "rows": 710,
+   "sha256": "ef4a6ad27f2a0b28f0f9750a58958e4462c7189978a98487daf07e02335138e1"
+  },
+  "game.patch_spells": {
+   "file": "game/patch_spells.csv",
+   "rows": 623,
+   "sha256": "86f433e33f1e0aca6e5195ee42f760856dcccff4771b86f1327eea6fc0d0d9aa"
+  },
+  "game.patch_strings": {
+   "file": "game/patch_strings.csv",
+   "rows": 195,
+   "sha256": "2b1dfc7125976e4b01f1b7093b1b3b93175e2d6724f4f081fd942705e1074b0e"
+  },
+  "game.patches": {
+   "file": "game/patches.csv",
+   "rows": 28,
+   "sha256": "9396f8e03cff7408e301c92859f33cc0efaee81382ec8c4fedd967d4a782571a"
+  },
+  "game.published": {
+   "file": "game/published.csv",
+   "rows": 437,
+   "sha256": "1490d6b8984584c2726ad4ff6fcedc272df2bf39e4a95d859cbcfe23cd369513"
+  },
+  "game.quest_items": {
+   "file": "game/quest_items.csv",
+   "rows": 1816,
+   "sha256": "df712229f94c34e322d009ade8f1e686caed5bde1a63d133e09f41be868e73e4"
+  },
+  "game.quests": {
+   "file": "game/quests.csv",
+   "rows": 847,
+   "sha256": "5286a3dd80e86b7c7d206a5cd6016de4a06a13203d8b2f0c22ca03a30a9a3300"
+  },
+  "game.raid_encounters": {
+   "file": "game/raid_encounters.csv",
+   "rows": 22,
+   "sha256": "f23c721715d39c5ead14147ba3993c8707e10769ab9c8219b17d735afae04676"
+  },
+  "game.raid_kills": {
+   "file": "game/raid_kills.csv",
+   "rows": 151,
+   "sha256": "67854907bfc0b1f2778698835bb5cd2f1b9e41ff87a4204509dfce2569167e11"
+  },
+  "game.raids": {
+   "file": "game/raids.csv",
+   "rows": 12,
+   "sha256": "1091e2c5180d6a5f7cedad44c580dda6da67419cff1c15d9cab84d8cdbb18c9d"
+  },
+  "game.recipe_components": {
+   "file": "game/recipe_components.csv",
+   "rows": 906,
+   "sha256": "84a0f43494b3ec73c048a37b75f4db1ce61b7c63e109be92af42a4aaa6f13917"
+  },
+  "game.recipe_tools": {
+   "file": "game/recipe_tools.csv",
+   "rows": 8,
+   "sha256": "d3eb00e40a5c621a4d5ff6e73980b8a7ee0510cf672bec7bca52380e58c75a7a"
+  },
+  "game.recipes": {
+   "file": "game/recipes.csv",
+   "rows": 334,
+   "sha256": "660e53ee85e665c9e51be6cadec6978b4c67dfda2574b832a6c27dc339cb49cd"
+  },
+  "game.rulesets": {
+   "file": "game/rulesets.csv",
+   "rows": 7,
+   "sha256": "cdfe6903eedb377bf4cb15c1cd35a50498db08d10a443eb3f19b3a690f4b07b2"
+  },
+  "game.schema_migrations": {
+   "file": "game/schema_migrations.csv",
+   "rows": 9,
+   "sha256": "a40d6f4861ab9ceed7948258370a21bc428cd4bf7f544e2f5692dec5e856b7ad"
+  },
+  "game.servers": {
+   "file": "game/servers.csv",
+   "rows": 8,
+   "sha256": "f43ccb81c76e710ee3d7f92bc30b007f5c982f1c5a91e8cd935f203e4ca341a4"
+  },
+  "game.skills_seen": {
+   "file": "game/skills_seen.csv",
+   "rows": 392,
+   "sha256": "dc3a661558e2c467763a481653b030b89a19e4aac2a2d543cf41b47768e8fcca"
+  },
+  "game.spawn_defaults": {
+   "file": "game/spawn_defaults.csv",
+   "rows": 1,
+   "sha256": "a6de7319d0c32bd0f78124a4fd576b8e1df4fb923d18ec60a322415da72dada1"
+  },
+  "game.spawn_rules": {
+   "file": "game/spawn_rules.csv",
+   "rows": 13,
+   "sha256": "b866237aa6375da7afa9e66b2c30200dfe5c2fd61daf3e922d9428f4d772ac62"
+  },
+  "game.spell_classes": {
+   "file": "game/spell_classes.csv",
+   "rows": 50411,
+   "sha256": "5b72d9374275dbfdfb48c3034e5b2be26af63e48a08f9aa102d8b9c7eedcf0f2"
+  },
+  "game.spell_grants": {
+   "file": "game/spell_grants.csv",
+   "rows": 326,
+   "sha256": "bdc25d60666b49aa2e9db4877e76e6e6b932f5269018745c87059e3bf6a1809b"
+  },
+  "game.spells": {
+   "file": "game/spells.csv",
+   "rows": 74033,
+   "sha256": "be49e7e75960cb091b88a0a8a6beb8b8918311bc3656a38d6565e3109b487469"
+  },
+  "game.turnins": {
+   "file": "game/turnins.csv",
+   "rows": 681,
+   "sha256": "90241d46f4fc9c68fc39500b7eec27cc31e7fe82415a1228319df2833a256c86"
+  },
+  "game.vendors": {
+   "file": "game/vendors.csv",
+   "rows": 5470,
+   "sha256": "91cac04d018a7248c646b6381cbf56ace82ae4cac26af34fb26f50652122eaa0"
+  },
+  "game.zone_roster": {
+   "file": "game/zone_roster.csv",
+   "rows": 127,
+   "sha256": "98cccac78cfd9200fbc8feccce3e75c66a18f32c800b2e2a2bbbbae2780c9c82"
+  },
+  "game.zone_shortnames": {
+   "file": "game/zone_shortnames.csv",
+   "rows": 26,
+   "sha256": "0fc519507fca2265b2e58ee277ca0ad45ce4a9007d12d7229026c15a5900f0c6"
+  },
+  "site.content": {
+   "file": "site/content.csv",
+   "rows": 905,
+   "sha256": "7a9357652e3291c17d2b3e44595897a79099866442c8823b306e725a262dc582"
+  },
+  "site.flags": {
+   "file": "site/flags.csv",
+   "rows": 0,
+   "sha256": "97c3202685c211592150c8a2e74a3ac369368ccf7c9f7ed21966eec19d281c1a"
+  },
+  "site.icon_picks": {
+   "file": "site/icon_picks.csv",
+   "rows": 262,
+   "sha256": "a5a57c194f5e15f680e1e51aaf492647915d49deb913361f62f5e99cd58a349d"
+  },
+  "site.icon_suggestions": {
+   "file": "site/icon_suggestions.csv",
+   "rows": 575,
+   "sha256": "1a3acd0440f8939fbc18b3c8b9d9ad248aa5fe725538f76bdae5ed22fe49d596"
+  },
+  "site.marks": {
+   "file": "site/marks.csv",
+   "rows": 437,
+   "sha256": "e75dfe5bf4a17307104cc70aa8054d8dfbc0ebe1237c4e7392c66b072e24bba4"
+  }
+ }
+}

@@ -1,0 +1,89 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/eqldb-core",
+    "crates/eqldb-export",
+    "crates/eqldb-ingest",
+    "crates/eqldb-logscan",
+    "crates/eqldb-web",
+    "crates/eqldb-worker",
+]
+
+[workspace.package]
+version = "0.18.0"
+edition = "2021"
+license = "MIT"
+authors = ["Jacob Hammack"]
+
+[workspace.dependencies]
+# The domain model is not redeclared here: a recipe, a creature profile and a
+# game tag are the same Rust types the parser emits, so the two sides cannot
+# drift into disagreeing about what a fact is.
+#
+# From the public repository, pinned to a commit (EQLDB-264), so a fresh clone
+# builds with `--locked` and every build -- the deploy's included -- uses the
+# parser at that commit rather than whatever a sibling checkout has on disk.
+# To build against a local checkout while changing both, override it without
+# committing the override (it changes Cargo.lock):
+#
+#     # .cargo/config.toml
+#     [patch."https://github.com/hammackj/norrlog-engine"]
+#     norrlog-core = { path = "../norrlog-engine/crates/norrlog-core" }
+#
+# To move to a newer parser, change `rev` and run `cargo update -p norrlog-core`.
+#
+# The crate is `norrlog-core`, aliased to its old name so every
+# `eqlparser_core::` path in this workspace stays as it was.
+eqlparser-core = { package = "norrlog-core", git = "https://github.com/hammackj/norrlog-engine", rev = "61e608b" }
+
+serde = { version = "1", features = ["derive"] }
+# `preserve_order`, so a file read and written back keeps its key order.
+# Without it `Value` is a BTreeMap and every object comes back alphabetical:
+# the recipe builder's first write moved `note` below `recipes` and reordered
+# every field of all six recipes, turning a one-recipe change into a
+# whole-file diff. An asset a person maintains has an order, and a tool that
+# edits it has no business rewriting the rest.
+serde_json = { version = "1", features = ["preserve_order"] }
+anyhow = "1"
+time = { version = "0.3", features = ["formatting", "macros", "serde"] }
+# Two databases, deliberately, and they are not a transition.
+#
+# `rusqlite` serves `history.db` -- a local build artifact that logscan
+# writes, export reads and refresh.sh deletes and rebuilds every run. It
+# lives on the workstation because the logs and the game files do, so every
+# argument for moving the *site* database off SQLite applies to it not at
+# all: no concurrent writers, no remote access, nothing to back up.
+#
+# `postgres` serves the site database. Sync rather than tokio-postgres,
+# because `Store` is sync and reached through `App::with` -- 139 callers that
+# do not have to change, and did not when the mutex became a pool.
+rusqlite = { version = "0.42", features = ["bundled"] }
+postgres = "0.19"
+sha2 = "0.11"
+# gzip for stored uploads. `rust_backend` rather than the zlib C library:
+# the deploy links against musl and a C dependency is the thing most likely
+# to make a binary that builds here fail to start there.
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+# Reading a zip of screenshots. `flate2` handles a gzip *stream*; a zip is a
+# container with its own directory, and hand-rolling that for files strangers
+# send is exactly the attack surface `api_upload_shot` declines to take on
+# when it refuses to decode images. Default features off: no encryption, no
+# time crate, no legacy formats -- deflate and store are what a screenshot
+# archive uses.
+zip = { version = "9", default-features = false, features = ["deflate"] }
+# Cutting one 40x40 icon out of a 256x256 sheet, for the picture a link
+# preview carries. The `png` crate rather than `image`: decode and encode is
+# the whole job -- the crop and the scale are two loops over a byte buffer --
+# and `image` brings a dozen formats nothing here reads. Pure Rust, so the
+# musl deploy is unaffected.
+png = "0.18"
+# Password hashing. Argon2id, the RustCrypto crate, for the PHC strings the
+# `credentials` table stores. Default features off: the `rand` feature exists
+# only to generate salts, which `uploads::admin::getrandom` already does from
+# /dev/urandom -- one random source in the codebase rather than two.
+argon2 = { version = "0.6", default-features = false, features = ["alloc", "password-hash"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

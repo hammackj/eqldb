@@ -1,0 +1,624 @@
+label,spell_id,name,kind,field,said
+2026-08-18-post-patch,341,Lifetap,changed,effects,slot 1: max 6 → 8
+2026-08-18-post-patch,502,Lifespike,changed,classes,Shadowknight 8 → 5
+2026-08-18-post-patch,502,Lifespike,changed,effects,slot 1: max 12 → 16
+2026-08-18-post-patch,74089,Summon Bristly Boar,added,,
+2026-08-18-post-patch,74090,Lifebite,added,,
+2026-08-18-post-patch,74091,Improved Vampirism I,added,,
+2026-08-18-post-patch,74092,Improved Vampirism II,added,,
+2026-08-18-post-patch,74093,Improved Vampirism III,added,,
+2026-08-18-post-patch,74094,Heritage of Mistmoore,added,,
+2026-08-18-post-patch,74095,Pet Illusion: Dark Elf,added,,
+2026-08-18-post-patch,74096,Pet Illusion: Skeleton,added,,
+2026-08-25-post-patch,74097,State of Unrest,added,,
+2026-08-25-post-patch,74098,Pet Illusion: Murderbee,added,,
+2026-08-25-post-patch,74099,Summon Familiar: Murderbee,added,,
+2026-08-25-post-patch,74100,Strike As One,added,,
+2026-09-15-post-patch,1259,Aura of Antibody,changed,description,"Grants your body strengthened immunities, increasing disease resistance for up to %z. → Grants your body strengthened immunities, increasing disease resistance, and increases your Charisma for up to %z."
+2026-10-22-post-patch,21509,Familiar: Undead Froglok,changed,description,Summons a froglok that has seen its days pass. → Summons an Undead Froglok
+2026-10-22-post-patch,21509,Familiar: Undead Froglok,changed,name,Familiar: Froglok Too Old → Familiar: Undead Froglok
+2026-10-22-post-patch,21957,Familiar: Zombie,changed,description,Summons a festering corpse to your side. → Summons a Zombie
+2026-10-22-post-patch,21957,Familiar: Zombie,changed,messages,"{'landed_self': 'You summon forth a stinking corpse.', 'landed_other': 'summons a stinking corpse.', 'gone': 'The corpse rots.'} → {'landed_self': 'You summon forth a small corpse.', 'landed_other': 'summons a small corpse.', 'gone': 'The corpse rots.'}"
+2026-10-22-post-patch,47431,Familiar: Skeleton,changed,description,Summons a Vengeful Soloist familiar. → Summons a Skeleton
+2026-10-22-post-patch,47431,Familiar: Skeleton,changed,messages,"{'landed_self': 'Your familiar joins you.', 'landed_other': 'is joined by a familiar.', 'gone': 'Your familiar crumbles away.'} → {'landed_self': 'You summon forth a small skeleton.', 'landed_other': 'summons a small skeleton', 'gone': 'Your small skeleton departs'}"
+2026-10-22-post-patch,47431,Familiar: Skeleton,changed,name,Familiar: Vengeful Soloist → Familiar: Skeleton
+2026-10-22-post-patch,48394,Familiar: Gelatinous Cube,changed,description,Summons a Gelatinous Cube familiar. → Summons a Gelatinous Cube
+2026-10-22-post-patch,49572,Familiar: Scarecrow,changed,messages,"{'landed_self': 'You summon forth a small scarecrow.', 'landed_other': 'summons forth a small scarecrow.', 'gone': 'Your small scarecrow departs.'} → {'landed_self': 'Your summon forth a small scarecrow.', 'landed_other': 'summons forth a small scarecrow.', 'gone': 'Your small scarecrow departs.'}"
+2026-10-22-post-patch,49572,Familiar: Scarecrow,changed,name,Summon Familiar: Scarecrow → Familiar: Scarecrow
+2026-10-22-post-patch,74067,Slugs Healing,changed,messages,"{'landed_self': 'You being to feel healed by the slug.', 'landed_other': 'is healed by the spirit of the slug.', 'gone': 'You feel the slug spirit depart.'} → {'landed_self': 'You begin to feel healed by the slug.', 'landed_other': 'is healed by the spirit of the slug.', 'gone': 'You feel the slug spirit depart.'}"
+2026-10-22-post-patch,74099,Familiar: Murderbee,changed,name,Summon Familiar: Murderbee → Familiar: Murderbee
+2026-10-22-post-patch,74101,Familiar: Vampire Bat,added,,
+2026-10-22-post-patch,74102,Pet Illusion: Vampire Bat,added,,
+2026-10-22-post-patch,74103,Familiar: Spectre,added,,
+2026-10-22-post-patch,74104,Pet Illusion: Zombie,added,,
+2026-10-22-post-patch,74105,Familiar: Mummy,added,,
+2026-10-22-post-patch,74106,Pet Illusion: Mummy,added,,
+2026-10-22-post-patch,74107,Familiar: Darkbone Skeleton,added,,
+2026-10-22-post-patch,74108,Pet Illusion: Darkbone Skeleton,added,,
+2026-10-22-post-patch,74109,Familiar: Icebone Skeleton,added,,
+2026-10-22-post-patch,74110,Pet Illusion: Icebone Skeleton,added,,
+2026-10-22-post-patch,74111,Pet Illusion: Gelatinous Cube,added,,
+2026-10-22-post-patch,74112,Pet Illusion: Spectre,added,,
+2026-10-22-post-patch,74113,Pet Illusion: Undead Froglok,added,,
+2026-10-22-post-patch,74114,Pet Illusion: Skeleton,added,,
+2026-10-22-post-patch,74115,Familiar: Werewolf,added,,
+2026-10-22-post-patch,74116,Pet Illusion: Werewolf,added,,
+2026-10-22-post-patch,74117,Test Pet Spell 1,added,,
+2026-10-22-post-patch,74118,Test Pet Spell 2,added,,
+2026-10-22-post-patch,74119,Test Pet Spell 3,added,,
+2026-10-22-post-patch,74120,Test Pet Spell 4,added,,
+2026-10-22-post-patch,74121,Test Pet Spell 5,added,,
+2026-10-22-post-patch,74122,Test Pet Spell 6,added,,
+2026-10-22-post-patch,74123,Test Pet Spell 7,added,,
+2026-10-22-post-patch,74124,Throw Pool Ball,added,,
+2026-10-22-post-patch,74125,Table Flip,added,,
+2026-10-22-post-patch,74126,Smite of Ulkorruuk,added,,
+2026-10-22-post-patch,74127,Gruesome Injury,added,,
+2026-10-22-post-patch,74128,Thrash,added,,
+2026-10-22-post-patch,74129,Divine Wrath,added,,
+2026-10-22-post-patch,74130,Reincarnation Placeholder:Paladin,added,,
+2026-10-22-post-patch,74131,Reincarnation Placeholder:Ranger,added,,
+2026-10-22-post-patch,74132,Drain Touch,added,,
+2026-10-22-post-patch,74133,Nature's Revenge,added,,
+2026-10-22-post-patch,74134,Perfect Self,added,,
+2026-10-22-post-patch,74135,Reincarnation Placeholder:Bard,added,,
+2026-10-22-post-patch,74136,Preparation,added,,
+2026-10-22-post-patch,74137,Reincarnation Placeholder:Shaman,added,,
+2026-10-22-post-patch,74138,Reincarnation Placeholder:Necromancer,added,,
+2026-10-22-post-patch,74139,Reincarnation Placeholder:Wizard,added,,
+2026-10-22-post-patch,74140,Reincarnation Placeholder:Magician,added,,
+2026-10-22-post-patch,74141,Reincarnation Placeholder:Enchanter,added,,
+2026-10-22-post-patch,74142,Reincarnation Placeholder:Beastlord,added,,
+2026-10-22-post-patch,74143,Reincarnation Placeholder:Berserker,added,,
+2026-10-22-post-patch,74144,Feed,added,,
+2026-10-22-post-patch,74145,Illusion: Half Dark Elf,added,,
+2026-10-27-post-patch,3141,Spirit of Arcane Rage,changed,effects,slot 2: base2 10 → 0
+2026-10-27-post-patch,3143,Spirit of Celestial Rage,changed,effects,slot 2: base2 10 → 0
+2026-10-27-post-patch,36149,Chaotic Confounding Gift,changed,effects,slot 7: base2 10 → 0
+2026-10-27-post-patch,54529,Separation Anxiety,changed,effects,slot 25: base2 1 → 0
+2026-10-27-post-patch,74130,Healing Touch,changed,classes,Wizard may now cast it at 254
+2026-10-27-post-patch,74130,Healing Touch,changed,description," → Instantly heals a friendly target, or an unfriendly target's target, for #1% of their total health, up to @1 hit points."
+2026-10-27-post-patch,74130,Healing Touch,changed,description_id,0 → 74130
+2026-10-27-post-patch,74130,Healing Touch,changed,duration_formula,3 → 0
+2026-10-27-post-patch,74130,Healing Touch,changed,duration_ticks,1950 → 0
+2026-10-27-post-patch,74130,Healing Touch,changed,effects,slot 1 added
+2026-10-27-post-patch,74130,Healing Touch,changed,gem_icon,0 → 208
+2026-10-27-post-patch,74130,Healing Touch,changed,icon,0 → 99
+2026-10-27-post-patch,74130,Healing Touch,changed,messages,"{} → {'landed_self': 'A healing touch mends your wounds.', 'landed_other': 'is mended by a healing touch.'}"
+2026-10-27-post-patch,74130,Healing Touch,changed,name,Reincarnation Placeholder:Paladin → Healing Touch
+2026-10-27-post-patch,74130,Healing Touch,changed,range,300 → 100
+2026-10-27-post-patch,74130,Healing Touch,changed,recourse,0 → 74146
+2026-10-27-post-patch,74130,Healing Touch,changed,skill,98 → 5
+2026-10-27-post-patch,74130,Healing Touch,changed,target,6 → 52
+2026-10-27-post-patch,74137,Judgement,changed,classes,Wizard may now cast it at 254
+2026-10-27-post-patch,74137,Judgement,changed,description," → Totals the damage remaining on your damage over time effects on the target. If #1% of it would kill the target, that damage is dealt at once and those effects end."
+2026-10-27-post-patch,74137,Judgement,changed,description_id,0 → 74137
+2026-10-27-post-patch,74137,Judgement,changed,duration_formula,3 → 0
+2026-10-27-post-patch,74137,Judgement,changed,duration_ticks,1950 → 0
+2026-10-27-post-patch,74137,Judgement,changed,effects,slot 1 added
+2026-10-27-post-patch,74137,Judgement,changed,gem_icon,0 → 192
+2026-10-27-post-patch,74137,Judgement,changed,icon,0 → 42
+2026-10-27-post-patch,74137,Judgement,changed,messages,"{} → {'landed_self': 'You are judged by the ancestral spirits.', 'landed_other': 'is judged by the ancestral spirits.'}"
+2026-10-27-post-patch,74137,Judgement,changed,name,Reincarnation Placeholder:Shaman → Judgement
+2026-10-27-post-patch,74137,Judgement,changed,range,300 → 200
+2026-10-27-post-patch,74137,Judgement,changed,resist,0 → 4
+2026-10-27-post-patch,74137,Judgement,changed,skill,98 → 14
+2026-10-27-post-patch,74137,Judgement,changed,target,6 → 5
+2026-10-27-post-patch,74139,Rune of Twinning,changed,classes,Wizard may now cast it at 254
+2026-10-27-post-patch,74139,Rune of Twinning,changed,description, → Allows you to twincast your next %L direct damage spells.
+2026-10-27-post-patch,74139,Rune of Twinning,changed,description_id,0 → 74139
+2026-10-27-post-patch,74139,Rune of Twinning,changed,duration_ticks,1950 → 20
+2026-10-27-post-patch,74139,Rune of Twinning,changed,effects,slot 8 added
+2026-10-27-post-patch,74139,Rune of Twinning,changed,gem_icon,0 → 313
+2026-10-27-post-patch,74139,Rune of Twinning,changed,hit_number,0 → 2
+2026-10-27-post-patch,74139,Rune of Twinning,changed,icon,0 → 153
+2026-10-27-post-patch,74139,Rune of Twinning,changed,messages,"{} → {'landed_self': 'Your detrimental magic splits with Rune of Twinning.', 'landed_other': ""'s detrimental magic splits with Rune of Twinning."", 'gone': 'Your Rune of Twinning fades.'}"
+2026-10-27-post-patch,74139,Rune of Twinning,changed,name,Reincarnation Placeholder:Wizard → Rune of Twinning
+2026-10-27-post-patch,74139,Rune of Twinning,changed,range,300 → 0
+2026-10-27-post-patch,74139,Rune of Twinning,changed,skill,98 → 4
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,classes,Wizard may now cast it at 254
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,description, → Your next %L spells with a cast time are cast instantly.
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,description_id,0 → 74141
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,duration_ticks,1950 → 20
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,effects,slot 2 added
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,gem_icon,0 → 86
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,hit_number,0 → 2
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,icon,0 → 10
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,messages,"{} → {'landed_self': 'A rune of acceleration quickens your casting.', 'landed_other': 'is surrounded by a rune of acceleration.', 'gone': 'The rune of acceleration fades.'}"
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,name,Reincarnation Placeholder:Enchanter → Rune of Acceleration
+2026-10-27-post-patch,74141,Rune of Acceleration,changed,range,300 → 100
+2026-10-27-post-patch,74146,Healing Touch Recourse,added,,
+2026-11-04-post-patch,74128,Thrash,changed,description,Strikes every target within 40 feet of you with two primary hand combat rounds. → Strikes every target within 40 feet of you with four primary hand combat rounds.
+2026-11-04-post-patch,74128,Thrash,changed,effects,slot 4 added
+2026-11-04-post-patch,74129,Divine Wrath,changed,description,Increases the damage of your direct damage spells by #1% and reduces their cast time by #6% for %z. → Increases the damage of your cleric and paladin direct damage spells by #1% and reduces their cast time by #6% for %z.
+2026-11-04-post-patch,74129,Divine Wrath,changed,effects,slot 9: base 4 → 12
+2026-11-04-post-patch,74131,Perfect Technique,changed,classes,Wizard may now cast it at 254
+2026-11-04-post-patch,74131,Perfect Technique,changed,description, → Increases your chance to hit by #1% and gives you a #2% chance to strike through your opponent's defenses for %z.
+2026-11-04-post-patch,74131,Perfect Technique,changed,description_id,0 → 74131
+2026-11-04-post-patch,74131,Perfect Technique,changed,duration_formula,3 → 4
+2026-11-04-post-patch,74131,Perfect Technique,changed,duration_ticks,1950 → 4
+2026-11-04-post-patch,74131,Perfect Technique,changed,effects,slot 2 added
+2026-11-04-post-patch,74131,Perfect Technique,changed,gem_icon,0 → 86
+2026-11-04-post-patch,74131,Perfect Technique,changed,icon,0 → 1837
+2026-11-04-post-patch,74131,Perfect Technique,changed,messages,"{} → {'landed_self': 'Your technique becomes flawless.', 'landed_other': ""'s technique becomes flawless."", 'gone': 'Your perfect technique fades.'}"
+2026-11-04-post-patch,74131,Perfect Technique,changed,name,Reincarnation Placeholder:Ranger → Perfect Technique
+2026-11-04-post-patch,74131,Perfect Technique,changed,range,300 → 100
+2026-11-04-post-patch,74135,Fading Memories,changed,classes,Wizard may now cast it at 254
+2026-11-04-post-patch,74135,Fading Memories,changed,description," → Allows you to escape combat from NPCs that are @1 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers *$3%n."
+2026-11-04-post-patch,74135,Fading Memories,changed,description_id,0 → 74135
+2026-11-04-post-patch,74135,Fading Memories,changed,duration_formula,3 → 0
+2026-11-04-post-patch,74135,Fading Memories,changed,duration_ticks,1950 → 0
+2026-11-04-post-patch,74135,Fading Memories,changed,effects,slot 3 added
+2026-11-04-post-patch,74135,Fading Memories,changed,hate,0 → -1000000
+2026-11-04-post-patch,74135,Fading Memories,changed,icon,0 → 39
+2026-11-04-post-patch,74135,Fading Memories,changed,messages,{} → {'cast_self': 'You attempt to fade from memory.'}
+2026-11-04-post-patch,74135,Fading Memories,changed,name,Reincarnation Placeholder:Bard → Fading Memories
+2026-11-04-post-patch,74135,Fading Memories,changed,range,300 → 0
+2026-11-04-post-patch,74140,Summoner's Rune,changed,aoe_range,0 → 300
+2026-11-04-post-patch,74140,Summoner's Rune,changed,classes,Wizard may now cast it at 254
+2026-11-04-post-patch,74140,Summoner's Rune,changed,description," → Restores up to #1 hit points, #2 mana, and #3 endurance to each of your pets near you and cures them of up to #4 detrimental effects."
+2026-11-04-post-patch,74140,Summoner's Rune,changed,description_id,0 → 74140
+2026-11-04-post-patch,74140,Summoner's Rune,changed,duration_formula,3 → 0
+2026-11-04-post-patch,74140,Summoner's Rune,changed,duration_ticks,1950 → 0
+2026-11-04-post-patch,74140,Summoner's Rune,changed,effects,slot 5 added
+2026-11-04-post-patch,74140,Summoner's Rune,changed,gem_icon,0 → 73
+2026-11-04-post-patch,74140,Summoner's Rune,changed,icon,0 → 99
+2026-11-04-post-patch,74140,Summoner's Rune,changed,messages,"{} → {'cast_self': 'Your hands shimmer with light.', 'cast_other': ""'s hands shimmer with light."", 'landed_other': 'is restored.'}"
+2026-11-04-post-patch,74140,Summoner's Rune,changed,name,Reincarnation Placeholder:Magician → Summoner's Rune
+2026-11-04-post-patch,74140,Summoner's Rune,changed,range,300 → 0
+2026-11-04-post-patch,74140,Summoner's Rune,changed,target,6 → 54
+2026-11-04-post-patch,74143,Blood Scar,changed,classes,Wizard may now cast it at 254
+2026-11-04-post-patch,74143,Blood Scar,changed,description," → Grants you a Blood Rune equal to #1% of your missing hit points, replacing any Blood Rune you have. This can exceed your Blood Rune cap."
+2026-11-04-post-patch,74143,Blood Scar,changed,description_id,0 → 74143
+2026-11-04-post-patch,74143,Blood Scar,changed,duration_formula,3 → 0
+2026-11-04-post-patch,74143,Blood Scar,changed,duration_ticks,1950 → 0
+2026-11-04-post-patch,74143,Blood Scar,changed,effects,slot 1 added
+2026-11-04-post-patch,74143,Blood Scar,changed,gem_icon,0 → 243
+2026-11-04-post-patch,74143,Blood Scar,changed,icon,0 → 115
+2026-11-04-post-patch,74143,Blood Scar,changed,messages,"{} → {'landed_self': 'Your wounds harden into a rune of blood.', 'landed_other': ""'s wounds harden into a rune of blood.""}"
+2026-11-04-post-patch,74143,Blood Scar,changed,name,Reincarnation Placeholder:Berserker → Blood Scar
+2026-11-04-post-patch,74143,Blood Scar,changed,range,300 → 0
+2026-11-10-post-patch,74138,Defiled Rune,changed,classes,Wizard may now cast it at 254
+2026-11-10-post-patch,74138,Defiled Rune,changed,description, → Causes you to consume #1% of your spells' mana cost from your health rather than your mana for %z.
+2026-11-10-post-patch,74138,Defiled Rune,changed,description_id,0 → 74138
+2026-11-10-post-patch,74138,Defiled Rune,changed,duration_formula,3 → 4
+2026-11-10-post-patch,74138,Defiled Rune,changed,duration_ticks,1950 → 5
+2026-11-10-post-patch,74138,Defiled Rune,changed,effects,slot 1 added
+2026-11-10-post-patch,74138,Defiled Rune,changed,gem_icon,0 → 111
+2026-11-10-post-patch,74138,Defiled Rune,changed,icon,0 → 115
+2026-11-10-post-patch,74138,Defiled Rune,changed,messages,"{} → {'landed_self': 'A defiled rune binds your magic to your blood.', 'landed_other': ""'s magic is bound to their blood."", 'gone': 'The defiled rune fades.'}"
+2026-11-10-post-patch,74138,Defiled Rune,changed,name,Reincarnation Placeholder:Necromancer → Defiled Rune
+2026-11-10-post-patch,74138,Defiled Rune,changed,range,300 → 0
+2026-11-10-post-patch,74139,Rune of Twincast,changed,messages,"{'landed_self': 'Your detrimental magic splits with Rune of Twinning.', 'landed_other': ""'s detrimental magic splits with Rune of Twinning."", 'gone': 'Your Rune of Twinning fades.'} → {'landed_self': 'Your detrimental magic splits with Rune of Twincast.', 'landed_other': ""'s detrimental magic splits with Rune of Twincast."", 'gone': 'Your Rune of Twincast fades.'}"
+2026-11-10-post-patch,74139,Rune of Twincast,changed,name,Rune of Twinning → Rune of Twincast
+2026-11-10-post-patch,74142,Bestial Fury,changed,aoe_range,0 → 300
+2026-11-10-post-patch,74142,Bestial Fury,changed,classes,Wizard may now cast it at 254
+2026-11-10-post-patch,74142,Bestial Fury,changed,description, → Increases the chance for each of your pets near you to trigger its proc effects by #1% for %z.
+2026-11-10-post-patch,74142,Bestial Fury,changed,description_id,0 → 74142
+2026-11-10-post-patch,74142,Bestial Fury,changed,duration_ticks,1950 → 5
+2026-11-10-post-patch,74142,Bestial Fury,changed,effects,slot 1 added
+2026-11-10-post-patch,74142,Bestial Fury,changed,icon,0 → 915
+2026-11-10-post-patch,74142,Bestial Fury,changed,messages,"{} → {'landed_self': 'You are filled with bestial fury.', 'landed_other': 'is filled with bestial fury.', 'gone': 'Your bestial fury subsides.'}"
+2026-11-10-post-patch,74142,Bestial Fury,changed,name,Reincarnation Placeholder:Beastlord → Bestial Fury
+2026-11-10-post-patch,74142,Bestial Fury,changed,range,300 → 0
+2026-11-10-post-patch,74142,Bestial Fury,changed,target,6 → 54
+2026-11-10-post-patch,74147,Improved Ranger Gate,added,,
+2026-11-10-post-patch,74148,Denon's Desperate Echo,added,,
+2026-11-10-post-patch,742,Denon's Desperate Dirge,changed,effects,slot 2 added
+2026-11-17-post-patch,38,Lightning Bolt,changed,target,5 → 1
+2026-11-17-post-patch,477,Fire Bolt,changed,target,5 → 1
+2026-11-17-post-patch,54,Frost Bolt,changed,target,5 → 1
+2026-11-17-post-patch,74149,Thunderbolt (Area Bolt),added,,
+2026-12-01-post-patch,1285,Summon Companion,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1287,Cassindra's Chant of Clarity,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1296,Cinder Jolt,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1325,Combine Gate,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1326,Ring of the Combines,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1339,Translocate: Combine,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1359,Enchant Clay,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1376,Shroud of Undeath,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1391,Dead Men Floating,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1393,Gangrenous Touch of Zum`uul,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1397,Strength of Nature,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1504,Renew Elements,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1505,Renew Summoning,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1508,Asystole,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1509,Leech,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1510,Shadow Compact,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1511,Scent of Dusk,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1512,Scent of Shadow,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1513,Scent of Darkness,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1514,Rapacious Subvention,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1515,Covetous Subversion,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1516,Combine Portal,changed,expansion,Scars of Velious → Rulers of Kunark
+2026-12-01-post-patch,1517,Circle of the Combines,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1526,Annul Magic,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1527,Trepidation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1528,Exile Undead,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1529,Exile Summoned,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1530,Banishment of Shadows,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1532,Dread of Night,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1533,Heroism,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1534,Yaulp IV,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1535,Symbol of Marzin,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1537,Bulwark of Faith,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1538,Heroic Bond,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1541,Wake of Tranquility,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1542,Upheaval,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1550,Repulse Animal,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1551,Circle of Winter,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1552,Circle of Summer,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1554,Spirit of Scale,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1558,Bladecoat,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1559,Natureskin,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1568,Regrowth,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1570,Talisman of Jasinth,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1571,Talisman of Shadoo,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1572,Cannibalize III,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1573,Insidious Decay,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1574,Spirit of the Howler,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1575,Acumen,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1576,Torpor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1577,Malosini,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1578,Malo,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1579,Talisman of the Cat,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1580,Talisman of the Brute,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1581,Talisman of the Rhino,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1582,Talisman of the Serpent,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1583,Talisman of the Raptor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1584,Shroud of the Spirits,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1585,Talisman of Kragg,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1586,Ice Strike,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1587,Torrent of Poison,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1588,Turgur's Insects,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1589,Tigir's Insects,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1590,Bane of Nife,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1591,Pox of Bertoxxulous,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1592,Cripple,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1593,Maniacal Strength,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1594,Deliriously Nimble,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1595,Riotous Health,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1596,Mortal Deftness,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1597,Unfailing Reverence,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1598,Avatar,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1599,Voice of the Berserker,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1602,Blizzard,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1606,Fist of Karana,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1610,Shield of the Magi,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1611,Demi Lich,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1612,Quivering Veil of Xarn,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1613,Deflux,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1614,Chill Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1615,Cessation of Cor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1616,Vexing Mordinia,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1617,Pyrocruor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1618,Touch of Night,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1619,Devouring Darkness,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1620,Splurt,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1621,Minion of Shadows,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1622,Servant of Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1623,Emissary of Thule,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1624,Thrall of Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1625,Skin of the Shadow,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1626,Levant,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1629,Enslave Death,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1630,Defoliation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1631,Atol's Spectral Shackles,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1634,Tishan's Discord,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1636,Invert Gravity,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1637,Draught of Fire,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1644,Pillar of Flame,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1645,Pillar of Lightning,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1646,Pillar of Frost,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1647,Tears of Prexus,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1648,Tears of Solusek,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1649,Tears of Druzzil,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1650,Inferno of Al`Kabor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1651,Retribution of Al`Kabor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1652,Vengeance of Al`Kabor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1656,Thunderbolt,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1659,Scintillation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1661,Scars of Sigil,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1662,Sirocco,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1665,Manastorm,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1666,Phantom Armor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1667,Cadeau of Flame,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1671,Vocarate: Earth,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1672,Vocarate: Water,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1673,Vocarate: Fire,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1674,Vocarate: Air,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1675,Greater Vocaration: Earth,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1676,Greater Vocaration: Water,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1677,Greater Vocaration: Fire,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1678,Greater Vocaration: Air,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1679,Dyzil's Deafening Decoy,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1680,Gift of Xev,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1685,Muzzle of Mardu,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1686,Theft of Thought,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1687,Collaboration,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1688,Enlightenment,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1689,Rune V,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1693,Clarity II,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1694,Boon of the Clear Mind,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1695,Gift of Pure Thought,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1701,Overwhelming Splendor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1702,Tashanian,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1708,Aanya's Quickening,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1709,Wondrous Rapidity,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1710,Visions of Grandeur,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1711,Umbra,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1716,Scent of Terris,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1717,Shadowbond,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1718,Sedulous Subversion,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1720,Eye of Tallon,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1721,Unswerving Hammer of Faith,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1722,Flaming Sword of Xuzl,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1723,Zumaik's Animation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1726,Sunskin,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1727,Legacy of Spike,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1729,Augment,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1733,Convergence,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1734,Infusion,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1735,Trucidation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1736,Wind of the North,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1737,Wind of the South,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1738,Tishan's Relocation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1739,Markar's Relocation,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1740,Dustdevil,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1741,Jolt,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1742,Bobbing Corpse,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1743,Divine Favor,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1744,Harvest,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1750,Selo's Song of Travel,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1751,Largo's Assonant Binding,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1768,Sacrifice,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1770,Rage of Zomm,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1773,Conjure Corpse,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1884,Imbue Ivory,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1885,Imbue Amber,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1886,Imbue Sapphire,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1891,Imbue Jade,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1895,Imbue Diamond,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,1936,Manifest Elements,changed,cast_ms,0 → 8000
+2026-12-01-post-patch,1936,Manifest Elements,changed,classes,Magician 59 → 50
+2026-12-01-post-patch,2014,Incinerate Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2184,Lesser Evacuate,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2287,Portal to Tomar's Terrorfields,changed,name,Portal to Firiona Vie → Portal to Tomar's Terrorfields
+2026-12-01-post-patch,243,Illusion: Iksar,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,24771,Zephyr: Lavastorm,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,25694,Zephyr: Combines,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2640,Spirit of Wind,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2641,Spirit of the Storm,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2888,Spirit of Flame,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,2890,Spirit of Snow,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,353,Mend Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,3584,Refresh Summoning,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,424,Scale of Wolf,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,444,Renew Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4498,Aggressive Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4499,Defensive Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4500,Holyforge Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4501,Precision Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4502,Voiddance Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4503,Evasive Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4504,Leechcurse Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4505,Deadeye Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4506,Trueshot Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4507,Silentfist Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4508,Ashenhand Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4509,Whirlwind Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4510,Stonestance Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4511,Thunderkick Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4512,Innerflame Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4513,Hundred Fists Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4514,Mighty Strike Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4515,Nimble Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4516,Deftdance Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4517,Kinesthetics Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4518,Sanctification Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4519,Weapon Shield Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4520,Unholy Aura Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,453,Cascading Darkness,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,454,Vampiric Curse,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,455,Surge of Enfeeblement,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,456,Bond of Death,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,457,Dead Man Floating,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4590,Deflection Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4670,Fortitude Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4671,Protective Spirit Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4672,Charge Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4673,Counterattack Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4674,Furious Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4675,Fellstrike Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4676,Duelist Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4677,Blinding Speed Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4678,Bestial Fury Discipline,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4681,Bellow,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4682,Berate,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,46843,Journey: Tomar's Terrorfields,changed,description,Mystically transports you near the Plane of Knowledge book in Firiona Vie. → Mystically transports you near the Plane of Knowledge book in Tomar's Terrorfields.
+2026-12-01-post-patch,46843,Journey: Tomar's Terrorfields,changed,name,Journey: Firiona Vie → Journey: Tomar's Terrorfields
+2026-12-01-post-patch,4685,Thief's Vengeance,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,4725,Rage of Keras,changed,description,"Fills your body with the rage of Keras, increasing your attack speed, armor class, and attack rating. → Fills your body with the rage of Keras, increasing your attack speed.  This increase is cumulative with most other effects that increase attack speed."
+2026-12-01-post-patch,4725,Rage of Keras,changed,effects,slot 2: spa 1 → 98
+2026-12-01-post-patch,47401,Teleport: Tower of Death,changed,description,Opens a mystical portal that teleports you to the Tower of Death in West Cabilis. → Opens a mystical portal that teleports you to the Tower of Death in Cabilis.
+2026-12-01-post-patch,47401,Teleport: Tower of Death,changed,effects,slot 3: base 68 → 59
+2026-12-01-post-patch,47402,Teleport: Tink N Babble,changed,description,Opens a mystical portal that teleports you to the Tink N Babble in East Cabilis. → Opens a mystical portal that teleports you to the Tink N Babble in Cabilis.
+2026-12-01-post-patch,4963,Natimbi Gate,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,4964,Translocate: Natimbi,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,4965,Natimbi Portal,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,4966,Circle of Natimbi,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,4967,Ring of Natimbi,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,5731,Circle of Barindu,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,5732,Barindu Portal,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,5733,Ring of Barindu,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,5734,Barindu Gate,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,5735,Translocate: Barindu,changed,expansion,EverQuest → Gates of Discord
+2026-12-01-post-patch,58472,Teleport: Tomar's Terrorfields,changed,description,Opens a mystical portal that teleports you to an encampment in a Firiona Vie ruin. → Opens a mystical portal that teleports you to an encampment in a Tomar's Terrorfields ruin.
+2026-12-01-post-patch,58472,Teleport: Tomar's Terrorfields,changed,name,Teleport: Firiona Vie → Teleport: Tomar's Terrorfields
+2026-12-01-post-patch,6176,Slaughter Gate,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6177,Translocate: Slaughter,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6178,Slaughter Portal,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6179,Circle of Slaughter,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6180,Ring of Slaughter,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6181,Bloodfields Gate,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6182,Translocate: Bloodfields,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6183,Bloodfields Portal,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6184,Circle of Bloodfields,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,6185,Ring of Bloodfields,changed,expansion,EverQuest → Omens of War
+2026-12-01-post-patch,643,Call of Bones,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,644,Lich,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,693,Divine Might,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,694,Pact of Shadow,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,697,Breeze,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,698,Track Corpse,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,73878,Spirit of the Traveler,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74013,Cessation of Life,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74043,Oathbreaker's Curse,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74068,Sloths Healing,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74127,Gruesome Injury,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74132,Drain Touch,changed,description,"Consumes #1% of the caster's current health and deals $1% of that health as direct damage. → Consumes #1% of the caster's current health and deals $1% of that health as direct damage, then heals the caster for the damage dealt."
+2026-12-01-post-patch,74132,Drain Touch,changed,target,5 → 13
+2026-12-01-post-patch,74149,Thunderbolt (Area Bolt),changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,74150,Bloodbound,added,,
+2026-12-01-post-patch,74151,Health Convert,added,,
+2026-12-01-post-patch,74152,Mana Convert,added,,
+2026-12-01-post-patch,74153,Vigor Convert,added,,
+2026-12-01-post-patch,752,Concussion,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,753,Beguile Plants,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,754,Cannibalize II,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,755,Rend,changed,expansion,Ruins of Kunark → Rulers of Kunark
+2026-12-01-post-patch,8049,Turn Undead II,changed,effects,slot 2: base 5 → 10
+2026-12-01-post-patch,8235,Circle of Undershore,changed,expansion,EverQuest → Depths of Darkhollow
+2026-12-01-post-patch,8237,Ring of Undershore,changed,expansion,EverQuest → Depths of Darkhollow
+2026-12-01-post-patch,8239,Translocate: Undershore,changed,expansion,EverQuest → Depths of Darkhollow
+2026-12-01-post-patch,8965,Circle of Arcstone,changed,expansion,EverQuest → Prophecy of Ro
+2026-12-01-post-patch,8967,Ring of Arcstone,changed,expansion,EverQuest → Prophecy of Ro
+2026-12-01-post-patch,8969,Translocate: Arcstone,changed,expansion,EverQuest → Prophecy of Ro
+2026-12-08-post-patch,1227,Voice of Death,changed,target,5 → 51
+2026-12-08-post-patch,1228,Voice of Terris,changed,target,5 → 51
+2026-12-08-post-patch,1288,Divine Glory,changed,target,5 → 51
+2026-12-08-post-patch,1290,Chloroblast,changed,target,5 → 51
+2026-12-08-post-patch,1291,Nature's Touch,changed,target,5 → 51
+2026-12-08-post-patch,13541,Harm Touch XI,changed,effects,slot 3: calc 2030 → 2009
+2026-12-08-post-patch,13542,Harm Touch XII,changed,effects,slot 3: calc 2040 → 2009
+2026-12-08-post-patch,13556,Lay on Hands XI,changed,effects,slot 10: calc 2088 → 2009
+2026-12-08-post-patch,13557,Lay on Hands XII,changed,effects,slot 10: calc 2100 → 2010
+2026-12-08-post-patch,1376,Shroud of Undeath,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1377,Primal Avatar,changed,target,5 → 51
+2026-12-08-post-patch,1397,Strength of Nature,changed,target,5 → 51
+2026-12-08-post-patch,1409,Gift of Insight,changed,target,5 → 51
+2026-12-08-post-patch,1410,Gift of Brilliance,changed,target,5 → 51
+2026-12-08-post-patch,1416,Arch Lich,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1432,Focus of Spirit,changed,target,5 → 51
+2026-12-08-post-patch,1447,Aegolism,changed,target,5 → 51
+2026-12-08-post-patch,1456,Divine Strength,changed,target,5 → 51
+2026-12-08-post-patch,1459,Shroud of Death,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1463,Call of Fire,changed,duration_formula,10 → 50
+2026-12-08-post-patch,1518,Remedy,changed,target,5 → 51
+2026-12-08-post-patch,1519,Divine Light,changed,target,5 → 51
+2026-12-08-post-patch,1522,Celestial Elixir,changed,target,5 → 51
+2026-12-08-post-patch,1525,Antidote,changed,target,5 → 51
+2026-12-08-post-patch,1533,Heroism,changed,target,5 → 51
+2026-12-08-post-patch,1534,Yaulp IV,changed,duration_formula,8 → 50
+2026-12-08-post-patch,1535,Symbol of Marzin,changed,target,5 → 51
+2026-12-08-post-patch,1537,Bulwark of Faith,changed,target,5 → 51
+2026-12-08-post-patch,1539,Fortitude,changed,target,5 → 51
+2026-12-08-post-patch,1540,Aegis,changed,target,5 → 51
+2026-12-08-post-patch,1546,Divine Intervention,changed,target,5 → 51
+2026-12-08-post-patch,1547,Death Pact,changed,target,5 → 51
+2026-12-08-post-patch,1557,Girdle of Karana,changed,target,5 → 51
+2026-12-08-post-patch,1558,Bladecoat,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1559,Natureskin,changed,target,5 → 51
+2026-12-08-post-patch,1560,Shield of Blades,changed,target,5 → 51
+2026-12-08-post-patch,1565,Mask of the Hunter,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1566,Egress I,changed,expansion,Planes of Power → EverQuest
+2026-12-08-post-patch,1568,Regrowth,changed,effects,slot 2 added
+2026-12-08-post-patch,1568,Regrowth,changed,target,5 → 51
+2026-12-08-post-patch,1575,Acumen,changed,target,5 → 51
+2026-12-08-post-patch,1584,Shroud of the Spirits,changed,target,5 → 51
+2026-12-08-post-patch,1585,Talisman of Kragg,changed,target,5 → 51
+2026-12-08-post-patch,1593,Maniacal Strength,changed,target,5 → 51
+2026-12-08-post-patch,1594,Deliriously Nimble,changed,target,5 → 51
+2026-12-08-post-patch,1595,Riotous Health,changed,target,5 → 51
+2026-12-08-post-patch,1596,Mortal Deftness,changed,target,5 → 51
+2026-12-08-post-patch,1597,Unfailing Reverence,changed,target,5 → 51
+2026-12-08-post-patch,1598,Avatar,changed,target,5 → 51
+2026-12-08-post-patch,1599,Voice of the Berserker,changed,duration_formula,10 → 50
+2026-12-08-post-patch,1610,Shield of the Magi,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1611,Demi Lich,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1632,Plainsight,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1666,Phantom Armor,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1667,Cadeau of Flame,changed,target,5 → 51
+2026-12-08-post-patch,1688,Enlightenment,changed,target,5 → 51
+2026-12-08-post-patch,1689,Rune V,changed,target,5 → 51
+2026-12-08-post-patch,1693,Clarity II,changed,target,5 → 51
+2026-12-08-post-patch,1701,Overwhelming Splendor,changed,target,5 → 51
+2026-12-08-post-patch,1708,Aanya's Quickening,changed,target,5 → 51
+2026-12-08-post-patch,1709,Wondrous Rapidity,changed,target,5 → 51
+2026-12-08-post-patch,1710,Visions of Grandeur,changed,target,5 → 51
+2026-12-08-post-patch,1711,Umbra,changed,target,5 → 51
+2026-12-08-post-patch,1713,Bedlam,changed,target,5 → 51
+2026-12-08-post-patch,1729,Augment,changed,target,5 → 51
+2026-12-08-post-patch,1742,Bobbing Corpse,changed,duration_formula,3 → 50
+2026-12-08-post-patch,1743,Divine Favor,changed,target,5 → 51
+2026-12-08-post-patch,1759,Cantata of Replenishment,changed,effects,slot 3 added
+2026-12-08-post-patch,1819,Primal Essence,changed,target,5 → 51
+2026-12-08-post-patch,1926,Wrath of Nature,changed,effects,slot 3 added
+2026-12-08-post-patch,1939,Speed of the Shissar,changed,aoe_range,0 → 100
+2026-12-08-post-patch,1939,Speed of the Shissar,changed,effects,slot 1: max 166 → 175
+2026-12-08-post-patch,1939,Speed of the Shissar,changed,target,5 → 41
+2026-12-08-post-patch,2109,Ancient: High Priest's Bulwark,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2112,Ancient: Feral Avatar,changed,target,5 → 51
+2026-12-08-post-patch,2114,Ancient: Master of Death,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2179,Tunare's Renewal,changed,target,5 → 51
+2026-12-08-post-patch,2182,Ethereal Light,changed,target,5 → 51
+2026-12-08-post-patch,2188,Protection of the Cabbage,changed,target,5 → 51
+2026-12-08-post-patch,2326,Yaulp V,changed,duration_formula,8 → 50
+2026-12-08-post-patch,2435,Kragg's Mending,changed,target,5 → 51
+2026-12-08-post-patch,2462,Ethereal Remedy,changed,target,5 → 51
+2026-12-08-post-patch,2509,Blessed Armor of the Risen,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2517,Spirit of Eagle,changed,target,5 → 51
+2026-12-08-post-patch,2520,Nature's Recovery,changed,target,5 → 51
+2026-12-08-post-patch,2526,Disinfecting Aura,changed,target,5 → 51
+2026-12-08-post-patch,2539,Transon's Phantasmal Protection,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2559,Spellshield,changed,target,5 → 51
+2026-12-08-post-patch,2568,Horrifying Visage,changed,target,5 → 51
+2026-12-08-post-patch,2569,Glamorous Visage,changed,target,5 → 51
+2026-12-08-post-patch,2576,Mental Corruption,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2580,Cloak of the Akheva,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2588,Breath of Tunare,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2596,Falcon Eye,changed,duration_formula,11 → 50
+2026-12-08-post-patch,2597,Jolting Blades,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2599,Eagle Eye,changed,duration_formula,11 → 50
+2026-12-08-post-patch,2600,Warder's Protection,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2623,Spirit of Omakin,changed,expansion,Shadows of Luclin → EverQuest
+2026-12-08-post-patch,2626,Spirit of Zehkes,changed,expansion,Shadows of Luclin → EverQuest
+2026-12-08-post-patch,2627,Spirit of Khurenz,changed,expansion,Shadows of Luclin → EverQuest
+2026-12-08-post-patch,2630,Spiritual Strength,changed,target,5 → 51
+2026-12-08-post-patch,2631,Spirit of Khati Sha,changed,expansion,Shadows of Luclin → EverQuest
+2026-12-08-post-patch,2826,Illusion: Kerran,changed,name,Illusion: Vah Shir → Illusion: Kerran
+2026-12-08-post-patch,2879,Phantasmal Armor,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2880,Remove Greater Curse,changed,target,5 → 51
+2026-12-08-post-patch,2887,Mask of the Stalker,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2888,Spirit of Flame,changed,expansion,Rulers of Kunark → EverQuest
+2026-12-08-post-patch,2892,Deathly Temptation,changed,duration_formula,3 → 50
+2026-12-08-post-patch,2941,Savagery,changed,target,5 → 51
+2026-12-08-post-patch,3188,Rod of Mystical Transvergence,changed,target,5 → 51
+2026-12-08-post-patch,3582,Elemental Cloak,changed,duration_formula,3 → 50
+2026-12-08-post-patch,3693,Pure Blood,changed,target,5 → 51
+2026-12-08-post-patch,4059,Call of Ice,changed,duration_formula,10 → 50
+2026-12-08-post-patch,4063,Call of Darkness,changed,duration_formula,11 → 50
+2026-12-08-post-patch,4064,Austerity,changed,target,5 → 51
+2026-12-08-post-patch,4068,Guard of Calrena,changed,target,5 → 51
+2026-12-08-post-patch,4075,Protection of Alendar,changed,target,5 → 51
+2026-12-08-post-patch,4090,Protection of Vie,changed,target,5 → 51
+2026-12-08-post-patch,6586,Mass Illusion: Kerran,changed,name,Mass Illusion: Vah Shir → Mass Illusion: Kerran
+2026-12-08-post-patch,74154,Drolvarg Disguise,added,,
+2026-12-08-post-patch,74155,Golem Plating,added,,
+2026-12-08-post-patch,74156,Corruption of Life,added,,
+2026-12-08-post-patch,74157,Nem Ankh's Mark,added,,
+2026-12-08-post-patch,74158,Shadowed Soul,added,,
+2026-12-09-pre-patch,1523,Word of Redemption,changed,effects,slot 1: max 7500 → 2500
+2026-12-10-post-patch,1700,Torment of Argli,changed,effects,slot 3: calc 108 → 1002
+2026-12-10-post-patch,74154,Drolvarg Disguise,changed,description,Cloaks you in a shimmering illusion that makes you appear to be an Iksar.  This spell also increases your regeneration rate slightly. → Shrouds you in a crude disguise that makes you appear to be an Drolvarg.  This effect may not fool the smarter servents of Venril Sathir.
+2026-12-10-post-patch,74154,Drolvarg Disguise,changed,description_id,243 → 74154

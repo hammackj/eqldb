@@ -1,0 +1,152 @@
+character,server,at,boss,boss_key,difficulty,solo,mode,zone,build,duration,parser_seconds,your_damage,your_dps,enc_start,enc_end,enc_title,total_damage,enc_kills,deaths
+Voxl,freeport,1785425021,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/DRU/BRD,325,325,24924,76.68923076923078,1785424696,1785425021,Master Yael,33122,1,0
+Voxl,freeport,1785446811,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/DRU/BRD,321,321,32167,100.20872274143302,1785446490,1785446811,Lord Nagafen,32167,1,0
+Voxl,freeport,1785448776,Lady Vox,lady vox,0,1,solo,The Permafrost Caverns - Solo,WAR/DRU/BRD,235,235,27429,116.7191489361702,1785448541,1785448776,Lady Vox,39417,0,0
+Voxl,freeport,1785498632,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/DRU/BRD,191,191,29015,151.9109947643979,1785498441,1785498632,Master Yael (+1 more),35486,1,0
+Voxl,freeport,1785499023,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/DRU/BRD,237,237,31844,134.36286919831224,1785498786,1785499023,Master Yael (+1 more),39368,2,0
+Voxl,freeport,1785499604,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/DRU/BRD,444,444,61660,138.87387387387386,1785499160,1785499604,Master Yael (+2 more),63829,3,0
+Voxl,freeport,1785510370,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/DRU/BRD,194,194,22421,115.5721649484536,1785510176,1785510370,Lord Nagafen,33310,1,0
+Voxl,freeport,1785511435,Lord Nagafen,lord nagafen,1,1,solo,Nagafen's Lair - Solo 1 (Awakened),WAR/DRU/BRD,231,231,28023,121.31168831168831,1785511204,1785511435,Lord Nagafen (+1 more),36263,1,0
+Voxl,freeport,1785512974,Lord Nagafen,lord nagafen,2,1,solo,Nagafen's Lair - Solo 2 (Adaptive),WAR/DRU/BRD,296,296,43935,148.42905405405406,1785512678,1785512974,Lord Nagafen (+1 more),55793,1,0
+Voxl,freeport,1785514750,Lord Nagafen,lord nagafen,3,1,solo,Nagafen's Lair - Solo 3 (Fused),WAR/DRU/BRD,436,436,67003,153.67660550458714,1785514314,1785514750,Lord Nagafen (+1 more),73254,2,0
+Voxl,freeport,1785533248,Lord Nagafen,lord nagafen,4,1,solo,Nagafen's Lair - Solo 4 (Refined),WAR/DRU/BRD,502,502,74750,148.90438247011951,1785532746,1785533248,Lord Nagafen,74750,1,0
+Voxl,freeport,1785535323,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/DRU/BRD,257,257,33407,129.98832684824902,1785535066,1785535323,Cazic-Thule,33407,1,0
+Voxl,freeport,1785537403,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/DRU/BRD,142,142,18483,130.16197183098592,1785537261,1785537403,"Innoruuk, the Prince of Hate",34490,0,0
+Voxl,freeport,1785539408,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/DRU/BRD,222,222,30011,135.1846846846847,1785539258,1785539480,"Innoruuk, the Prince of Hate (+1 more)",47024,1,0
+Voxl,freeport,1785541161,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/DRU/BRD,292,292,38257,131.01712328767124,1785540963,1785541255,"Innoruuk, the Prince of Hate (+1 more)",62531,2,0
+Voxl,freeport,1785612518,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/DRU/BRD,160,160,27518,171.9875,1785612358,1785612518,Master Yael (+1 more),33529,1,0
+Voxl,freeport,1785612858,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/DRU/BRD,224,224,35935,160.42410714285714,1785612634,1785612858,Master Yael (+1 more),38835,2,0
+Voxl,freeport,1785613347,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/DRU/BRD,287,287,46784,163.01045296167248,1785613071,1785613358,Master Yael (+1 more),52389,2,0
+Voxl,freeport,1785614182,Master Yael,master yael,3,1,solo,The Ruins of Old Paineel - Solo 3 (Fused),WAR/DRU/BRD,587,587,69829,118.95911413969336,1785613595,1785614182,Master Yael (+2 more),74838,2,0
+Voxl,freeport,1785616377,Master Yael,master yael,4,1,solo,The Ruins of Old Paineel - Solo 4 (Refined),WAR/DRU/BRD,562,562,80548,143.3238434163701,1785615815,1785616377,Master Yael (+2 more),92326,3,0
+Voxl,freeport,1785617412,Lady Vox,lady vox,0,0,open,Permafrost Keep,WAR/DRU/BRD,288,288,41444,143.90277777777777,1785617124,1785617412,Lady Vox (+2 more),52446,3,0
+Voxl,freeport,1785617882,Lady Vox,lady vox,1,1,solo,The Permafrost Caverns - Solo 1 (Awakened),WAR/DRU/BRD,153,153,34342,224.45751633986927,1785617729,1785617882,Lady Vox,41684,1,0
+Voxl,freeport,1785618577,Lady Vox,lady vox,2,1,solo,The Permafrost Caverns - Solo 2 (Adaptive),WAR/DRU/BRD,293,293,50435,172.1331058020478,1785618284,1785618577,Lady Vox,63220,1,0
+Voxl,freeport,1785619410,Lady Vox,lady vox,3,1,solo,The Permafrost Caverns - Solo 3 (Fused),WAR/DRU/BRD,374,374,52083,139.25935828877004,1785619036,1785619410,Lady Vox (+1 more),71257,1,0
+Voxl,freeport,1785620683,Lady Vox,lady vox,4,1,solo,The Permafrost Caverns - Solo 4 (Refined),WAR/DRU/BRD,468,468,66268,141.5982905982906,1785620278,1785620746,Lady Vox (+1 more),84151,1,0
+Voxl,freeport,1785670662,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/DRU/BRD,130,130,21329,164.06923076923076,1785670532,1785670662,"Innoruuk, the Prince of Hate",32106,1,0
+Voxl,freeport,1785806964,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/DRU/BRD,323,323,57043,176.60371517027863,1785806641,1785806964,"Innoruuk, the Prince of Hate",88774,0,0
+Voxl,freeport,1785808881,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/DRU/BRD,333,333,56259,168.94594594594594,1785808548,1785808881,"Innoruuk, the Prince of Hate",94464,0,0
+Voxl,freeport,1785841752,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/DRU/BRD,147,147,26534,180.50340136054425,1785841605,1785841752,"Innoruuk, the Prince of Hate (+1 more)",30538,1,0
+Voxl,freeport,1785842328,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/DRU/BRD,191,191,29946,156.78534031413614,1785842137,1785842328,"Innoruuk, the Prince of Hate (+1 more)",44391,1,0
+Voxl,freeport,1785843242,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/DRU/BRD,215,215,43980,204.5581395348837,1785843027,1785843242,"Innoruuk, the Prince of Hate",61053,1,0
+Voxl,freeport,1785853427,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/DRU/BRD,274,274,56207,205.13503649635035,1785853153,1785853427,"Innoruuk, the Prince of Hate",86179,0,0
+Voxl,freeport,1785854896,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/DRU/BRD,391,391,70235,179.6291560102302,1785854579,1785854970,"Innoruuk, the Prince of Hate (+1 more)",105130,2,0
+Voxl,freeport,1786107314,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/DRU/BRD,206,206,33105,160.70388349514562,1786107108,1786107314,Cazic-Thule,33105,1,0
+Voxl,freeport,1786108479,Cazic-Thule,cazic-thule,1,1,solo,The Plane of Fear - Solo 1 (Awakened),WAR/DRU/BRD,199,199,35762,179.70854271356785,1786108280,1786108479,Cazic-Thule,35762,1,0
+Voxl,freeport,1786110047,Cazic-Thule,cazic-thule,2,1,solo,The Plane of Fear - Solo 2 (Adaptive),WAR/DRU/BRD,335,335,62104,185.38507462686567,1786109712,1786110047,Cazic-Thule,62104,1,0
+Voxl,freeport,1786112891,Cazic-Thule,cazic-thule,3,1,solo,The Plane of Fear - Solo 3 (Fused),WAR/DRU/BRD,300,300,58115,193.71666666666667,1786112591,1786112891,Cazic-Thule,71464,1,0
+Voxl,freeport,1786142241,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/DRU/BRD,115,115,33199,288.68695652173915,1786142144,1786142259,Master Yael (+2 more),37048,2,0
+Voxl,freeport,1786142495,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/DRU/BRD,109,8,3597,449.625,1786142389,1786142498,Master Yael (+2 more),41271,2,0
+Voxl,freeport,1786142782,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/DRU/BRD,178,178,55228,310.2696629213483,1786142612,1786142790,Master Yael (+2 more),60723,3,0
+Voxl,freeport,1786144035,Master Yael,master yael,3,1,solo,The Ruins of Old Paineel - Solo 3 (Fused),WAR/DRU/BRD,333,333,74546,223.86186186186185,1786143703,1786144036,Master Yael (+2 more),79753,3,0
+Voxl,freeport,1786144557,Master Yael,master yael,4,1,solo,The Ruins of Old Paineel - Solo 4 (Refined),WAR/DRU/BRD,382,382,82131,215.0026178010471,1786144175,1786144557,Master Yael (+1 more),91748,2,0
+Voxl,freeport,1786145383,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/BRD/SHM,89,146,33490,229.3835616438356,1786145294,1786145383,Lord Nagafen,33110,1,0
+Voxl,freeport,1786448877,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/BRD/SHM,205,205,28301,138.05365853658537,1786448765,1786448970,"Innoruuk, the Prince of Hate (+1 more)",45220,1,0
+Voxl,freeport,1786449514,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/BRD/SHM,152,152,19904,130.94736842105263,1786449367,1786449519,"Innoruuk, the Prince of Hate",36422,1,0
+Voxl,freeport,1786450281,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/BRD/SHM,230,230,33477,145.55217391304348,1786450051,1786450281,"Innoruuk, the Prince of Hate",53853,0,0
+Voxl,freeport,1786451398,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/BRD/SHM,300,300,45995,153.31666666666666,1786451098,1786451398,"Innoruuk, the Prince of Hate",83374,1,0
+Voxl,freeport,1786524421,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/DRU/BRD,125,125,34193,273.544,1786524296,1786524421,Master Yael (+1 more),34193,2,0
+Voxl,freeport,1786524614,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/DRU/BRD,90,6,3567,594.5,1786524524,1786524614,Master Yael,34013,1,0
+Voxl,freeport,1786524850,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/DRU/BRD,141,141,53878,382.11347517730496,1786524714,1786524855,Master Yael (+2 more),56916,3,0
+Voxl,freeport,1786525210,Master Yael,master yael,3,1,solo,The Ruins of Old Paineel - Solo 3 (Fused),WAR/DRU/BRD,248,248,80734,325.5403225806452,1786524962,1786525210,Master Yael (+2 more),85221,3,0
+Voxl,freeport,1786526233,Master Yael,master yael,4,1,solo,The Ruins of Old Paineel - Solo 4 (Refined),WAR/DRU/BRD,295,295,71400,242.03389830508473,1786525938,1786526233,Master Yael,80047,1,0
+Voxl,freeport,1786527545,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/DRU/BRD,79,79,27402,346.8607594936709,1786527466,1786527545,Lord Nagafen,32097,1,0
+Voxl,freeport,1786528236,Lord Nagafen,lord nagafen,1,1,solo,Nagafen's Lair - Solo 1 (Awakened),WAR/DRU/BRD,114,18,441,24.5,1786528146,1786528260,Lord Nagafen,41358,1,0
+Voxl,freeport,1786529271,Lord Nagafen,lord nagafen,2,1,solo,Nagafen's Lair - Solo 2 (Adaptive),WAR/DRU/BRD,201,201,43245,215.1492537313433,1786529070,1786529271,Lord Nagafen (+1 more),50039,2,0
+Voxl,freeport,1786530527,Lord Nagafen,lord nagafen,3,1,solo,Nagafen's Lair - Solo 3 (Fused),WAR/DRU/BRD,269,269,62625,232.80669144981417,1786530258,1786530527,Lord Nagafen (+1 more),65599,1,0
+Voxl,freeport,1786534001,Lord Nagafen,lord nagafen,4,1,solo,Nagafen's Lair - Solo 4 (Refined),WAR/DRU/BRD,311,311,63339,203.66237942122183,1786533690,1786534001,Lord Nagafen (+1 more),78122,1,0
+Voxl,freeport,1786536097,Lady Vox,lady vox,0,1,solo,The Permafrost Caverns - Solo,WAR/DRU/BRD,220,220,37267,169.39545454545456,1786535968,1786536188,Lady Vox (+1 more),45856,2,0
+Voxl,freeport,1786536622,Lady Vox,lady vox,1,1,solo,The Permafrost Caverns - Solo 1 (Awakened),WAR/DRU/BRD,114,114,31854,279.42105263157896,1786536508,1786536622,Lady Vox,38784,1,0
+Voxl,freeport,1786537271,Lady Vox,lady vox,2,1,solo,The Permafrost Caverns - Solo 2 (Adaptive),WAR/DRU/BRD,196,196,45294,231.09183673469389,1786537075,1786537271,Lady Vox,57092,1,0
+Voxl,freeport,1786540171,Lady Vox,lady vox,3,1,solo,The Permafrost Caverns - Solo 3 (Fused),WAR/DRU/BRD,231,231,59389,257.0952380952381,1786539940,1786540171,Lady Vox,72449,1,0
+Voxl,freeport,1786541080,Lady Vox,lady vox,4,1,solo,The Permafrost Caverns - Solo 4 (Refined),WAR/DRU/BRD,281,281,63040,224.34163701067615,1786540799,1786541080,Lady Vox,78029,1,0
+Voxl,freeport,1786543026,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/DRU/BRD,289,289,58258,201.5847750865052,1786542737,1786543026,"Innoruuk, the Prince of Hate",94350,1,0
+Voxl,freeport,1786694563,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/DRU/BRD,219,219,32532,148.54794520547946,1786694344,1786694563,Cazic-Thule,32532,1,0
+Voxl,freeport,1786695434,Cazic-Thule,cazic-thule,1,1,solo,The Plane of Fear - Solo 1 (Awakened),WAR/DRU/BRD,172,172,35785,208.05232558139537,1786695262,1786695434,Cazic-Thule,35785,1,0
+Voxl,freeport,1786697143,Cazic-Thule,cazic-thule,2,1,solo,The Plane of Fear - Solo 2 (Adaptive),WAR/DRU/BRD,337,337,65825,195.32640949554897,1786696806,1786697143,Cazic-Thule,65825,1,0
+Voxl,freeport,1786835637,Cazic-Thule,cazic-thule,3,1,solo,The Plane of Fear - Solo 3 (Fused),WAR/BRD/SHM,286,286,64474,225.43356643356643,1786835351,1786835637,Cazic-Thule,70377,1,0
+Voxl,freeport,1786877773,Cazic-Thule,cazic-thule,4,1,solo,The Plane of Fear - Solo 4 (Refined),WAR/BRD/SHM,391,391,67279,172.0690537084399,1786877382,1786877773,Cazic-Thule,75381,1,0
+Voxl,freeport,1787048342,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/BRD/SHM,110,110,20806,189.14545454545456,1787048232,1787048342,"Innoruuk, the Prince of Hate",31713,0,0
+Voxl,freeport,1787048945,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/BRD/SHM,184,184,25349,137.7663043478261,1787048761,1787048945,"Innoruuk, the Prince of Hate (+1 more)",37116,0,0
+Voxl,freeport,1787049925,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/BRD/SHM,164,164,30479,185.84756097560975,1787049761,1787049925,"Innoruuk, the Prince of Hate",52200,0,0
+Voxl,freeport,1787051114,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/BRD/SHM,252,252,51552,204.57142857142856,1787050862,1787051114,"Innoruuk, the Prince of Hate",85627,1,0
+Voxl,freeport,1787055844,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/BRD/SHM,279,279,61191,219.32258064516128,1787055565,1787055844,"Innoruuk, the Prince of Hate",93785,1,0
+Voxl,freeport,1787127780,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/BRD/SHM,95,14,2727,194.78571428571428,1787127685,1787127780,Master Yael (+2 more),31243,1,0
+Voxl,freeport,1787128029,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/BRD/SHM,113,18,1988,110.44444444444444,1787127916,1787128029,Master Yael (+1 more),31925,1,0
+Voxl,freeport,1787128259,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/BRD/SHM,114,13,3064,235.69230769230768,1787128149,1787128263,Master Yael (+1 more),45831,1,0
+Voxl,freeport,1787128621,Master Yael,master yael,3,1,solo,The Ruins of Old Paineel - Solo 3 (Fused),WAR/BRD/SHM,186,186,75921,408.1774193548387,1787128435,1787128621,Master Yael (+2 more),73997,2,0
+Voxl,freeport,1787130579,Master Yael,master yael,4,1,solo,The Ruins of Old Paineel - Solo 4 (Refined),WAR/BRD/SHM,234,234,77646,331.8205128205128,1787130345,1787130579,Master Yael (+1 more),75722,2,0
+Voxl,freeport,1787132139,Phinigel Autropos,phinigel autropos,0,1,solo,Kedge Keep - Solo,WAR/BRD/SHM,51,6,1878,313,1787132088,1787132139,Phinigel Autropos,16164,1,0
+Voxl,freeport,1787132616,Phinigel Autropos,phinigel autropos,1,1,solo,Kedge Keep - Solo 1 (Awakened),WAR/BRD/SHM,86,29,4568,157.51724137931035,1787132530,1787132616,Phinigel Autropos,18005,1,0
+Voxl,freeport,1787133187,Phinigel Autropos,phinigel autropos,2,1,solo,Kedge Keep - Solo 2 (Adaptive),WAR/BRD/SHM,101,50,11155,223.1,1787133086,1787133187,Phinigel Autropos,25949,1,0
+Voxl,freeport,1787133671,Phinigel Autropos,phinigel autropos,3,1,solo,Kedge Keep - Solo 3 (Fused),WAR/BRD/SHM,134,134,48079,358.7985074626866,1787133537,1787133671,Phinigel Autropos (+2 more),51093,2,0
+Voxl,freeport,1787134395,Phinigel Autropos,phinigel autropos,4,1,solo,Kedge Keep - Solo 4 (Refined),WAR/BRD/SHM,116,116,38873,335.11206896551727,1787134279,1787134395,Phinigel Autropos (+1 more),38873,2,0
+Voxl,freeport,1787137017,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/BRD/SHM,57,55,29194,530.8,1787136960,1787137017,Lord Nagafen,32136,1,0
+Voxl,freeport,1787137718,Lord Nagafen,lord nagafen,1,1,solo,Nagafen's Lair - Solo 1 (Awakened),WAR/BRD/SHM,109,109,32123,294.70642201834863,1787137609,1787137718,Lord Nagafen,35894,1,0
+Voxl,freeport,1787138531,Lord Nagafen,lord nagafen,2,1,solo,Nagafen's Lair - Solo 2 (Adaptive),WAR/BRD/SHM,107,107,46557,435.1121495327103,1787138424,1787138531,Lord Nagafen,54035,1,0
+Voxl,freeport,1787139675,Lord Nagafen,lord nagafen,3,1,solo,Nagafen's Lair - Solo 3 (Fused),WAR/BRD/SHM,132,132,62023,469.8712121212121,1787139543,1787139675,Lord Nagafen,62023,1,0
+Voxl,freeport,1787141199,Lord Nagafen,lord nagafen,4,1,solo,Nagafen's Lair - Solo 4 (Refined),WAR/BRD/SHM,139,139,66836,480.8345323741007,1787141060,1787141199,Lord Nagafen,64912,1,0
+Voxl,freeport,1787432868,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/BRD/SHM,103,103,20949,203.38834951456312,1787432769,1787432872,"Innoruuk, the Prince of Hate",34124,0,0
+Voxl,freeport,1787433756,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/BRD/SHM,75,1,0,0,1787433681,1787433756,Cazic-Thule,26038,1,0
+Voxl,freeport,1787434461,Cazic-Thule,cazic-thule,1,1,solo,The Plane of Fear - Solo 1 (Awakened),WAR/BRD/SHM,1,1,0,0,1787434461,1787434461,Unknown encounter,0,0,0
+Voxl,freeport,1787435528,Cazic-Thule,cazic-thule,2,1,solo,The Plane of Fear - Solo 2 (Adaptive),WAR/BRD/SHM,138,138,55787,404.2536231884058,1787435390,1787435528,Cazic-Thule,63600,1,0
+Voxl,freeport,1787437193,Cazic-Thule,cazic-thule,3,1,solo,The Plane of Fear - Solo 3 (Fused),WAR/BRD/SHM,185,185,60706,328.14054054054054,1787437008,1787437193,Cazic-Thule,70068,1,0
+Voxl,freeport,1787440020,Cazic-Thule,cazic-thule,4,1,solo,The Plane of Fear - Solo 4 (Refined),WAR/BRD/SHM,194,194,62244,320.8453608247423,1787439826,1787440020,Cazic-Thule,75258,1,0
+Voxl,freeport,1787614311,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/CLR/ENC,101,101,13923,137.85148514851485,1787614210,1787614311,"Innoruuk, the Prince of Hate",18887,1,0
+Voxl,freeport,1787663583,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/CLR/ENC,90,229,39102,170.75109170305677,1787663493,1787663583,"Innoruuk, the Prince of Hate",32165,0,0
+Voxl,freeport,1787664187,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/CLR/ENC,87,87,19057,219.04597701149424,1787664100,1787664187,"Innoruuk, the Prince of Hate",19057,1,0
+Voxl,freeport,1787664676,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/CLR/ENC,142,142,28234,198.83098591549296,1787664534,1787664676,"Innoruuk, the Prince of Hate",28234,0,0
+Voxl,freeport,1787665772,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/CLR/ENC,303,303,41675,137.54125412541254,1787665469,1787665772,"Innoruuk, the Prince of Hate",80559,1,0
+Voxl,freeport,1787686683,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/CLR/ENC,336,336,34374,102.30357142857144,1787686347,1787686683,"Innoruuk, the Prince of Hate",34374,1,0
+Voxl,freeport,1787746717,Lady Vox,lady vox,0,1,solo,The Permafrost Caverns - Solo,WAR/BRD/SHM,81,35,18050,515.7142857142857,1787746636,1787746717,Lady Vox,37551,1,0
+Voxl,freeport,1787747081,Lady Vox,lady vox,1,1,solo,The Permafrost Caverns - Solo 1 (Awakened),WAR/BRD/SHM,93,25,9930,397.2,1787746988,1787747081,Lady Vox,41053,1,0
+Voxl,freeport,1787747473,Lady Vox,lady vox,2,1,solo,The Permafrost Caverns - Solo 2 (Adaptive),WAR/BRD/SHM,140,140,52004,371.45714285714286,1787747333,1787747473,Lady Vox,60657,1,0
+Voxl,freeport,1787748159,Lady Vox,lady vox,3,1,solo,The Permafrost Caverns - Solo 3 (Fused),WAR/BRD/SHM,164,164,68127,415.4085365853659,1787747995,1787748159,Lady Vox,76375,1,0
+Voxl,freeport,1787749302,Lady Vox,lady vox,4,1,solo,The Permafrost Caverns - Solo 4 (Refined),WAR/BRD/SHM,188,188,84457,449.23936170212767,1787749155,1787749343,Lady Vox (+1 more),95074,2,0
+Voxl,freeport,1788082249,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/BRD/SHM,80,1,0,0,1788082169,1788082249,Cazic-Thule,32710,1,0
+Voxl,freeport,1788083103,Cazic-Thule,cazic-thule,1,1,solo,The Plane of Fear - Solo 1 (Awakened),WAR/BRD/SHM,73,73,29938,410.1095890410959,1788083030,1788083103,Cazic-Thule,36269,1,0
+Voxl,freeport,1788084006,Cazic-Thule,cazic-thule,2,1,solo,The Plane of Fear - Solo 2 (Adaptive),WAR/BRD/SHM,105,1,0,0,1788083901,1788084006,Cazic-Thule,51395,0,0
+Voxl,freeport,1788085633,Cazic-Thule,cazic-thule,3,1,solo,The Plane of Fear - Solo 3 (Fused),WAR/BRD/SHM,186,186,58408,314.02150537634407,1788085447,1788085633,Cazic-Thule,58408,1,0
+Voxl,freeport,1788088988,Cazic-Thule,cazic-thule,4,1,solo,The Plane of Fear - Solo 4 (Refined),WAR/BRD/SHM,205,205,58822,286.93658536585366,1788088783,1788088988,Cazic-Thule,75272,1,0
+Voxl,freeport,1788350540,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/BRD/SHM,53,20,7937,396.85,1788350487,1788350540,"Innoruuk, the Prince of Hate",32942,1,0
+Voxl,freeport,1788351225,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),WAR/BRD/SHM,67,27,8801,325.962962962963,1788351158,1788351225,"Innoruuk, the Prince of Hate",33599,1,0
+Voxl,freeport,1788351661,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),WAR/BRD/SHM,156,156,33737,216.26282051282053,1788351505,1788351661,"Innoruuk, the Prince of Hate",41519,1,0
+Voxl,freeport,1788357191,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/BRD/SHM,163,163,54650,335.2760736196319,1788357028,1788357191,"Innoruuk, the Prince of Hate",80889,0,0
+Voxl,freeport,1788357986,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,1,solo,The Plane of Hate - Solo 4 (Refined),WAR/BRD/SHM,180,180,53063,294.7944444444444,1788357806,1788357986,"Innoruuk, the Prince of Hate",90884,1,0
+Voxl,freeport,1788358757,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,WAR/BRD/SHM,87,123,41965,341.1788617886179,1788358670,1788358757,Lord Nagafen,32456,1,0
+Voxl,freeport,1788359456,Lord Nagafen,lord nagafen,1,1,solo,Nagafen's Lair - Solo 1 (Awakened),WAR/BRD/SHM,73,99,28365,286.5151515151515,1788359383,1788359456,Lord Nagafen,35790,1,0
+Voxl,freeport,1788360315,Lord Nagafen,lord nagafen,2,1,solo,Nagafen's Lair - Solo 2 (Adaptive),WAR/BRD/SHM,153,153,48120,314.5098039215686,1788360162,1788360315,Lord Nagafen,51471,1,0
+Voxl,freeport,1788362384,Lord Nagafen,lord nagafen,3,1,solo,Nagafen's Lair - Solo 3 (Fused),WAR/BRD/SHM,217,217,62435,287.71889400921657,1788362167,1788362384,Lord Nagafen (+1 more),70503,1,0
+Voxl,freeport,1788363755,Lord Nagafen,lord nagafen,4,1,solo,Nagafen's Lair - Solo 4 (Refined),WAR/BRD/SHM,212,212,62000,292.45283018867923,1788363543,1788363755,Lord Nagafen,74980,0,0
+Voxl,freeport,1788365325,Lady Vox,lady vox,0,1,solo,The Permafrost Caverns - Solo,WAR/BRD/SHM,93,93,28353,304.8709677419355,1788365232,1788365325,Lady Vox,34539,0,0
+Voxl,freeport,1788366619,Lady Vox,lady vox,1,1,solo,The Permafrost Caverns - Solo 1 (Awakened),WAR/BRD/SHM,94,22,10290,467.72727272727275,1788366525,1788366619,Lady Vox,40899,1,0
+Voxl,freeport,1788367024,Lady Vox,lady vox,2,1,solo,The Permafrost Caverns - Solo 2 (Adaptive),WAR/BRD/SHM,118,118,49793,421.9745762711864,1788366906,1788367024,Lady Vox (+1 more),57154,4,0
+Voxl,freeport,1788420823,Lady Vox,lady vox,4,1,solo,The Permafrost Caverns - Solo 4 (Refined),WAR/BRD/SHM,169,169,65828,389.5147928994083,1788420654,1788420823,Lady Vox,77582,1,0
+Voxl,freeport,1788421721,Lady Vox,lady vox,3,1,solo,The Permafrost Caverns - Solo 3 (Fused),WAR/BRD/SHM,223,223,66704,299.1210762331838,1788421513,1788421736,Lady Vox (+1 more),78762,2,0
+Voxl,freeport,1788726706,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,WAR/BRD/SHM,111,111,31757,286.0990990990991,1788726595,1788726706,"Innoruuk, the Prince of Hate (+1 more)",39111,2,0
+Voxl,freeport,1788727380,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),WAR/BRD/SHM,188,188,59699,317.54787234042556,1788727192,1788727380,"Innoruuk, the Prince of Hate",82573,1,0
+Voxl,freeport,1788727717,Master Yael,master yael,0,1,solo,The Ruins of Old Paineel - Solo,WAR/BRD/SHM,72,8,3244,405.5,1788727645,1788727717,Master Yael,31658,1,0
+Voxl,freeport,1788727930,Master Yael,master yael,1,1,solo,The Ruins of Old Paineel - Solo 1 (Awakened),WAR/BRD/SHM,75,7,3523,503.2857142857143,1788727855,1788727930,Master Yael (+1 more),38579,2,0
+Voxl,freeport,1788728161,Master Yael,master yael,2,1,solo,The Ruins of Old Paineel - Solo 2 (Adaptive),WAR/BRD/SHM,114,114,51792,454.3157894736842,1788728047,1788728161,Master Yael (+1 more),54393,2,0
+Voxl,freeport,1788728530,Master Yael,master yael,3,1,solo,The Ruins of Old Paineel - Solo 3 (Fused),WAR/BRD/SHM,191,191,76320,399.5811518324607,1788728339,1788728530,Master Yael (+1 more),81624,2,0
+Voxl,freeport,1788728963,Master Yael,master yael,4,1,solo,The Ruins of Old Paineel - Solo 4 (Refined),WAR/BRD/SHM,206,206,75893,368.4126213592233,1788728757,1788728963,Master Yael,79391,1,0
+Voxl,freeport,1788733791,Cazic-Thule,cazic-thule,0,1,solo,The Plane of Fear - Solo,WAR/BRD/SHM,80,1,0,0,1788733711,1788733791,Cazic-Thule,33069,1,0
+Voxl,freeport,1788734580,Cazic-Thule,cazic-thule,1,1,solo,The Plane of Fear - Solo 1 (Awakened),WAR/BRD/SHM,123,123,36137,293.7967479674797,1788734457,1788734580,Cazic-Thule,36137,1,0
+Voxl,freeport,1788735915,Cazic-Thule,cazic-thule,2,1,solo,The Plane of Fear - Solo 2 (Adaptive),WAR/BRD/SHM,193,193,65970,341.8134715025907,1788735722,1788735915,Cazic-Thule,65970,1,0
+Voxl,freeport,1788737445,Cazic-Thule,cazic-thule,3,1,solo,The Plane of Fear - Solo 3 (Fused),WAR/BRD/SHM,178,178,70121,393.938202247191,1788737267,1788737445,Cazic-Thule,70121,1,0
+Voxl,freeport,1788983498,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",0,1,solo,The Plane of Hate - Solo,SHD/MNK/SHM,81,81,30226,373.1604938271605,1788983417,1788983498,"Innoruuk, the Prince of Hate",31925,1,0
+Voxl,freeport,1788983950,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",1,1,solo,The Plane of Hate - Solo 1 (Awakened),SHD/MNK/SHM,92,92,31799,345.64130434782606,1788983858,1788983950,"Innoruuk, the Prince of Hate",35190,1,0
+Voxl,freeport,1788984830,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",2,1,solo,The Plane of Hate - Solo 2 (Adaptive),SHD/MNK/SHM,102,102,46200,452.94117647058823,1788984728,1788984830,"Innoruuk, the Prince of Hate",51054,1,0
+Voxl,freeport,1788985483,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",3,1,solo,The Plane of Hate - Solo 3 (Fused),SHD/MNK/SHM,129,129,65479,507.5891472868217,1788985354,1788985483,"Innoruuk, the Prince of Hate",74000,1,0
+Voxl,freeport,1788986565,"Innoruuk, the Prince of Hate","innoruuk, the prince of hate",4,0,instance,The Plane of Hate 4 (Refined),SHD/MNK/SHM,137,137,69905,510.2554744525547,1788986428,1788986565,"Innoruuk, the Prince of Hate",79288,1,0
+Voxl,freeport,1789112625,Lady Vox,lady vox,0,1,solo,The Permafrost Caverns - Solo,SHD/MNK/SHM,70,8,5490,686.25,1789112557,1789112627,Lady Vox (+1 more),48180,1,0
+Voxl,freeport,1789112967,Lady Vox,lady vox,1,1,solo,The Permafrost Caverns - Solo 1 (Awakened),SHD/MNK/SHM,86,5,3826,765.2,1789112881,1789112967,Lady Vox (+2 more),52782,7,0
+Voxl,freeport,1789113349,Lady Vox,lady vox,2,1,solo,The Permafrost Caverns - Solo 2 (Adaptive),SHD/MNK/SHM,105,105,69434,661.2761904761904,1789113244,1789113349,Lady Vox (+2 more),73401,7,0
+Voxl,freeport,1789113744,Lady Vox,lady vox,3,1,solo,The Permafrost Caverns - Solo 3 (Fused),SHD/MNK/SHM,128,128,86030,672.109375,1789113616,1789113744,Lady Vox (+1 more),94486,2,0
+Voxl,freeport,1789116555,Lady Vox,lady vox,4,1,solo,The Permafrost Caverns - Solo 4 (Refined),SHD/MNK/SHM,199,199,95303,478.90954773869345,1789116356,1789116555,Lady Vox (+1 more),101301,2,0
+Voxl,freeport,1789129565,Lord Nagafen,lord nagafen,0,1,solo,Nagafen's Lair - Solo,SHD/MNK/SHM,62,62,27525,443.9516129032258,1789129503,1789129565,Lord Nagafen,31732,1,0
+Voxl,freeport,1789130391,Lord Nagafen,lord nagafen,1,1,solo,Nagafen's Lair - Solo 1 (Awakened),SHD/MNK/SHM,60,60,31284,521.4,1789130331,1789130391,Lord Nagafen,34842,1,0
+Voxl,freeport,1789131470,Lord Nagafen,lord nagafen,2,1,solo,Nagafen's Lair - Solo 2 (Adaptive),SHD/MNK/SHM,90,90,44176,490.8444444444444,1789131380,1789131470,Lord Nagafen,50822,1,0
+Voxl,freeport,1789132472,Lord Nagafen,lord nagafen,3,1,solo,Nagafen's Lair - Solo 3 (Fused),SHD/MNK/SHM,87,87,59675,685.919540229885,1789132385,1789132472,Lord Nagafen,68712,0,0
+Voxl,freeport,1789134071,Lord Nagafen,lord nagafen,4,1,solo,Nagafen's Lair - Solo 4 (Refined),SHD/MNK/SHM,109,109,63372,581.394495412844,1789133962,1789134071,Lord Nagafen,74432,1,0

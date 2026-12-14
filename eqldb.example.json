@@ -1,0 +1,53 @@
+{
+ "contributor": "your-name",
+ "game": "eql",
+ "note": "live server only; beta excluded",
+ "exclude_servers": [
+  "test"
+ ],
+ "work_dir": "build",
+ "build_env": "deploy/deploy.dev.env",
+ "out": "build/bundle.json",
+ "recipes": "~/.config/norrlog/recipes.json",
+ "aa": "assets/aa.json",
+ "quests": "assets/quests.json",
+ "books": "assets/books.json",
+ "spawn_rules": "assets/spawn-rules.json",
+ "item_icons": "assets/item-icons.json",
+ "zone_roster": "assets/zone-roster.json",
+ "item_facts": "assets/item-facts.json",
+ "faction": "build/faction.json",
+ "consider": "build/consider.json",
+ "forage": "build/forage.json",
+ "item_ids": "~/.config/eqlparser/item-ids.json",
+ "tradeskills": "build/tradeskills.json",
+ "sky": "build/sky.json",
+ "tasks": "build/tasks.json",
+ "game_dir": "/path/to/EverQuest Legends",
+ "spells": "build/spells.json",
+ "aa_dump": "build/aa-dump.json",
+ "achievements": "build/achievements.json",
+ "achievement_dump": "/path/to/EverQuest Legends/Yourname_yourserver-Achievements.txt",
+ "labels": "build/labels.json",
+ "label_store": "../eqmaps/labels",
+ "site_maps": "../eqmaps/site-maps",
+ "players": "build/players.json",
+ "servers": "assets/servers.json",
+ "logs": [
+  {
+   "path": "/path/to/EverQuest Legends/Logs/eqlog_Yourname_yourserver.txt",
+   "game": "eql"
+  },
+  {
+   "path": "/path/to/EverQuest/Logs/eqlog_Yourname_firiona.txt",
+   "game": "everquest"
+  }
+ ],
+ "expansions": "assets/expansions.json",
+ "intake": {
+  "item_facts": "~/Pictures/eql-items/item-facts.json",
+  "icon_picks": "~/Pictures/eql-items/icon-picks.json",
+  "abilities": "~/Pictures/eql-items/abilities_to_import.json",
+  "aa_window": "~/Pictures/eql-items/aa_to_import.json"
+ }
+}

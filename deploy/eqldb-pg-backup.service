@@ -1,0 +1,23 @@
+[Unit]
+# Backs up the PostgreSQL database the site serves. See deploy/pg-backup.sh.
+Description=eqldb PostgreSQL backup
+# The other timer covers what only the workstation has. This covers what only
+# the server has -- and `site`, which is the schema holding what exists
+# nowhere else, is one no other role can read.
+Documentation=file:%h/Projects/eqldb/deploy/pg-backup.sh
+# Needs the network, unlike the other one, which is why it is a second unit
+# and not a second ExecStart on the first.
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+# %h/Projects/eqldb is where the checkout is assumed to be; change the three
+# paths here if yours is elsewhere. Installing: see deploy/DEPLOY.md, "The timers".
+Type=oneshot
+WorkingDirectory=%h/Projects/eqldb
+ExecStart=%h/Projects/eqldb/deploy/pg-backup.sh
+# The script refuses rather than half-succeeding -- an unreadable schema, a
+# short dump and a digest that does not match are all non-zero -- so a failure
+# here is a real one and worth having in the journal as one.
+StandardOutput=journal
+StandardError=journal

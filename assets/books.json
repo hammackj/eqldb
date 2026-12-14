@@ -1,0 +1,1003 @@
+{
+  "note": "Books, transcribed from photographs of their own windows. A page number of 0 is a page nobody could read the number of, which is not page zero: the site sorts those last and says so.",
+  "books": [
+    {
+      "name": "Armor and Weapons Guide",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "THE BLACKSMITHS GUIDE TO\nARMS AND ARMOR\nA detailed guide to the\nconstruction of arms and\narmor for the experienced\nblacksmith.\nReference manual needed: The\nGuide to Blacksmithing",
+          "evidence": "live_EQ004744_a4528eaa_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Required\nA forge\nEarth\nFire\nWater\nSkill",
+          "evidence": "live_EQ004744_a4528eaa_1.png"
+        },
+        {
+          "page": 3,
+          "text": "ON SIZING AND ARMOR\nSome types of armor must be\nsized to your client. There\nare three sizes of armor:\nSmall, medium and large.\nSome races can wear more\nthan one size of armor.\nBarbarians, ogres and trolls\nwear large armor.",
+          "evidence": "live_EQ004745_fe597d6d_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Barbarians, elves, Erudites,\nhalf-elves and humans wear\nmedium armor.\nDwarves, elves, gnomes and\nhalflings wear small armor.",
+          "evidence": "live_EQ004745_fe597d6d_1.png"
+        },
+        {
+          "page": 5,
+          "text": "BANDED ARMOR\n(SMALL, MEDIUM 8 LARGE)\nEach piece of banded armor\ncan be sized to a small,\nmedium or large client.\nThe size of the armor is\ndetermined by the mold used.",
+          "evidence": "live_EQ004746_e56f1dfc_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Each section of banded armor\nrequires a sheet of metal\nand a mold appropriate to\nthat section of the body.\nEach also requires a flask\nof water to cool if.\nBelts, cloaks, helms, masks,\nmantles, and sleeves require\nZ sheets of metal.",
+          "evidence": "live_EQ004746_e56f1dfc_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Leggings, and mail require\n?l sheets of metal.",
+          "evidence": "live_EQ004747_f4325444_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Basic Blacksmithing",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Guide to Blacksmithing\nBlacksmithing is the art of\ncreating tools from the\nprimal elements of the\nearth - Ore, Water and\nFire.\nTalented blacksmiths can\ncreate weapons, armor and\nother useful items.",
+          "evidence": "live_EQ004735_bc8982c7_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Before you undertake your\nwork as a smith, you will\nneed a forge. Forges can\nbe found in most cities.\nPlace your raw materials\nupon the forge. Begin\nyour\nwork.",
+          "evidence": "live_EQ004735_bc8982c7_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Conversion rates:\nTwo pieces of Small Ore\n? Metal Bits\nThree Small Bricks of Ore\n? Large Brick of Ore\nThree Large Bricks of Ore\n? Block of Ore\nyou will need a flask of\nwater to cool the ore.",
+          "evidence": "live_EQ004736_54f18843_0.png"
+        },
+        {
+          "page": 4,
+          "text": "BASIC BLACKSMITHING\nMETAL BITS\nSmall Chunk of Ore\nFlask of Water\nSKEWERS\nMetal Bits\nSkewer Mold\nFlask of Water",
+          "evidence": "live_EQ004736_54f18843_1.png"
+        },
+        {
+          "page": 5,
+          "text": "FILE\nMetal Bits\nFile Mold\nFlask of Water\nSTEEL BONING\nSmall Brick of Ore\nFile\nFlask of Water",
+          "evidence": "live_EQ004737_9a3764d1_0.png"
+        },
+        {
+          "page": 6,
+          "text": "STUDS\n3 Metal Bits\nFile\nFlask of Water\nSCALER\nMetal Bits\nScaler Mold\nFlask of Water",
+          "evidence": "live_EQ004737_9a3764d1_1.png"
+        },
+        {
+          "page": 7,
+          "text": "SHEET OF METAL\n2 Small Bricks of Ore\nFlask of Water\nFOLDED SHEET OF METAL\nBlock of Ore\nFlask of Water\nSmithy Hammer",
+          "evidence": "live_EQ004738_99cf49e4_0.png"
+        },
+        {
+          "page": 8,
+          "text": "LANTERN\nMetal Bits\nLantern Casing Mold\nBottle\nFlask of Water\nLOCKPICKS\nMetal Bits\nLockpick Mold\nFlask of Water",
+          "evidence": "live_EQ004738_99cf49e4_1.png"
+        },
+        {
+          "page": 9,
+          "text": "SHAPED COOKIE CUTTERS\nAppropriately Shaped Mold\nMetal Bits\nFlask of Water\nMUFFIN TIN\nMetal Bits\nMuffin Tin Mold\nCeramic Lining\nFlask of Water",
+          "evidence": "live_EQ004739_55d626ab_0.png"
+        },
+        {
+          "page": 10,
+          "text": "PIE TIN\nMetal Bits\nPie Tin Mold\nCeramic Lining\nFlask of Water\nCAKE ROUND\nMetal Bits\nCake Round Mold\nCeramic Lining\nFlask of Water",
+          "evidence": "live_EQ004739_55d626ab_1.png"
+        },
+        {
+          "page": 11,
+          "text": "SMOKER\nMetal Bits\nSkewers\nSmoker Base Mold\nSmoker Support Mold\nFlask of Water\n?,?,?\nMetal Bits\nPot Mold\nStanding Legs Mold",
+          "evidence": "live_EQ004740_2eaa35df_0.png"
+        },
+        {
+          "page": 12,
+          "text": "Flask of Water\nMETAL CONTAINER\nMetal Bits\nHinge Mold\nAppropriate Container\nBase Mold\nAppropriate Container\nLid Mold\nFlask of Water",
+          "evidence": "live_EQ004740_2eaa35df_1.png"
+        },
+        {
+          "page": 13,
+          "text": "TOOL BOX\nMetal Bits\nSmall Brick of Ore\nToolbox Mold\nFlask of Water\nSEWING KIT\nMetal Bits\nNeedle Mold\nThimble Mold\nFlask of Water",
+          "evidence": "live_EQ004741_81ee1ac5_0.png"
+        },
+        {
+          "page": 14,
+          "text": "1 ?l\nON SHARPENING WEAPONS\nRusty weapons can be\nsharpened, refurbishing\nthem\nfor use in combat.\nTo refurbish a weapon, you\nwill need a sharpening",
+          "evidence": "live_EQ004741_81ee1ac5_1.png"
+        },
+        {
+          "page": 15,
+          "text": "stone.",
+          "evidence": "live_EQ004742_05664eb5_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Binelen's Quick Treats",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Rat Kabobs\nMore fun than roasting\nmarshmallows, Rat Kabobs\nare the tasty way to rid\nYourself of unwanted\npests.\nIngredients:\nRat meat, Spices, and\nJug of Sauces, Skewers",
+          "evidence": "live_EQ004600_6d1871fd_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nFire a spit for high heat.\nGently impale whole rat\nonto skewer. Place over\nheat and cook until hair\nsears off. Dip in sauces\nand spices and cook until\neyes glaze over and serve.\nTastes great with:\nWasp Wing Crunchies and\nAle",
+          "evidence": "live_EQ004600_6d1871fd_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Beer Braised Rat\nPreferably served with\nthe head and tail still\nattached, Beer Braised\nRat is lots of fun\nbecause it 'watches'' you\neat if.\nIngredients:\nRat Meat, Spices, Short\nBeer",
+          "evidence": "live_EQ004601_a5b35310_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking instructions:\nPrepare the spit or oven\nto high heat. Carefully\npull the skin off of the\nrat leaving head and tail\nintact. Drench rat meat\nin stale beer and roll in\nspices. Grill until dark-\nened and falls apart.\nTastes great with:\nMuffins and Short Beer",
+          "evidence": "live_EQ004601_a5b35310_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Woolie Spider Crunchies\nLike cotton candy with a\ncrunchy center. The\ndelightfully fluffy\ntexture of these sweets\nleaves your mouth feeling\nscratchy and dry. A food\nwith no drawbacks!\nIngredients:\nWoolie Spider Legs and\nFrosting",
+          "evidence": "live_EQ004602_f42392a9_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nFire oven for low heat.\nSmother woolie spider\nlegs in frosting and\nplace in oven. Remove\nwhen hardened and frost-\ning crystallizes.\nTastes great with:\nCookies and Short Beer",
+          "evidence": "live_EQ004602_f42392a9_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Beetle Eye Pie\nBeing both crunchy and\nsquishy, Beetle Eye Pie\nis the best of both worlds.\nIngredients:\nClump of Dough, Flame\nBeetle Eye, Spices,\n1 Pie Tin",
+          "evidence": "live_EQ004603_306f495b_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Delicately com-\nbine eyeballs and spices\nand pour onto the crust.\nTop with extra dough.\nBake until golden.\nTastes great with:\nBeer Braised Bear and\nTall Beer",
+          "evidence": "live_EQ004603_306f495b_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Binelen's Succulence",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Wolf Steaks\nGamy yet tasty, this dish\nis a hunter's favorite.\nCommonly served with hair\nstill attached to the\nmeat for heightened taste.\nUsually referred to as\nFo' Dwarf Chops.\nIngredients:\nWolf Meat, Spices, Jug of\nSauces",
+          "evidence": "live_EQ004749_b37fa11a_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking instructions:\nFull the fat off the wolf\nmeat being cautious to not\nremove the hair or skin.\nGenerously spice the meat.\nGrill and add sauce as de-\nsired. When the meat\nlooks charred and tough-\nened remove and eat.\nTastes great with:\nBatwing Crunchies and Ale",
+          "evidence": "live_EQ004749_b37fa11a_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Bear Steaks\nBetter known as Trapper's\nDelight, Bear Steaks are\na robust and highly text-\nured meat. Usually hand\nshredded and eaten\nrapidly.\nIngredients:\nBear Meat, Spices, Jug of\nSauces",
+          "evidence": "live_EQ004750_4d3ad2c6_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking instructions:\nFire a spit or oven for\nmaximum heat. Firmly pat\nthe spices into the meat\nto absorb excess blood.\nGrill and add sauce as\ndesired. When the meat\npuckers and crackles,\nremove and eat.\nTastes great with:\nFruit Pie and Brandy",
+          "evidence": "live_EQ004750_4d3ad2c6_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Beer Braised Wolf\nOriginally created by a\nhunter who spilled lager\nonto his fresh kill. This\ndish is traditionally\nserved over a bowl to\ncatch excess beer.\nIngredients:\nWolf Meat, Spices, Short\nBeer",
+          "evidence": "live_EQ004751_bbaa82bb_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking instructions:\nFire an oven for maximum\nheat. Drizzle beer on top\nof the meat and sprinkle\nwith spices, grilling\nslightly. Remove from\ngrill and dunk in more\nbeer. Serve rare.\nTastes great with:\nBatwing Pie, Short Beer",
+          "evidence": "live_EQ004751_bbaa82bb_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Beer Braised Bear\nAfter the discovery of\nBeer Braised Wolf, who\ncould resist braising\nother meats in beer'?\nOverflowing with beer,\nyou can barely discern\nthe taste of bear meat.\nIngredients:\nBear Meat, Spices, Tall\nBeer",
+          "evidence": "live_EQ004752_1feddc98_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking instructions:\nPrepare the spit or oven.\nDrain excess blood from\nthe meat as you poke deep\nholes into the meat. Fill\nholes with beer. Sprinkle\nwith spices and grill\nuntil golden brown.\nTastes great with:\nBeetle Eye Pie and Tall\nBeer",
+          "evidence": "live_EQ004752_1feddc98_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Fireprides Guide to Shield Craft",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Smithing Shields\nby\nTon Firepride\nAll shields require a FORGE,\nWATER, SMITHY HAMMER, and\na\nMOLD of the size and type you\nwish to craft. The type of\nshield also determines the\namount of metal required. The\nmost commonly smithed shields\nare Buckler, Round, Targ,",
+          "evidence": "live_EQ004615_8f3082b3_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Kite, and Tower Shields.\nBuckler Shields require ONE\nSHEET of METAL.\nRound Shields require TWO\nSHEETS of METAL\nTarg Shields require ONE\nFOLDED SHEET of METAL\nKite Shields require TWO",
+          "evidence": "live_EQ004615_8f3082b3_1.png"
+        },
+        {
+          "page": 3,
+          "text": "MEDIUM QUALITY SHEETS of\nMETAL\nTower Shields require ONE\nMEDIUM QUALITY FOLDED\nSHEET\nof METAL.\nI have seen shields carried\nby visitors of my shop from\nother lands. Some of the\nforeign shields were of\nsuperb craftsmanship and a",
+          "evidence": "live_EQ004616_704a7160_0.png"
+        },
+        {
+          "page": 4,
+          "text": "few had been bestowed with\nspecial magical properties.\nPerhaps one day I will have\nthe opportunity to travel to\nother lands and ask their\nmaster blacksmiths to teach\nme their special techniques.",
+          "evidence": "live_EQ004616_704a7160_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Ghumim's Classical Dishes",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Gnome Kabobs\nNeed: gnome meat spices\njug of sauces skewers\nStart fire. Grab gnome.\nDip in sauces. Grab\nskewer. Push pointy\nend through gnome.\nHold over fire and spin.\nAdd spices, spin more.\nBite. If crunchy, eat.",
+          "evidence": "live_EQ004619_ef6ed1ed_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Nose is good place to grab.\nLots of sauces in mouth so\nTaste better inside and\nCooking not so loud.\nSpin slow or spices fall off",
+          "evidence": "live_EQ004619_ef6ed1ed_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Smoked Wood Elf\nNeed: wood elf parts, spices,\nsmoker\nFind good wood elf tree.\nStart fire at bottom.\nWait for elf to fall out\nGrab smoky elf and pull\nPut spices and parts\nin smoker Wait till smells\ngood. Eat or put in pack",
+          "evidence": "live_EQ004620_2ba9b8f9_0.png"
+        },
+        {
+          "page": 4,
+          "text": "If wood elf not smoky,\nThrow back in tree\nIf pull too hard elf parts\nToo tiny and mooshy for\nsmoker",
+          "evidence": "live_EQ004620_2ba9b8f9_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Hot'n Spicy Toelings\nNeed: Halfling, Spices,\nGarnish\nGet halfling feet, Debone\nDice, Fill holes with\nspices\nPut on spit\nHeat until skin falls off\nEat",
+          "evidence": "live_EQ004621_fbddaed2_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Ghumim must chop off foot\nbefore putting on spit\nGoo between toes tastes bad",
+          "evidence": "live_EQ004621_fbddaed2_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Ghumim's Delights",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Dwarf Chops\nNeed: Dwarf meat Spices\nGarnish\nSlice off Dwarf shoulder\nHang excess dwarf over pot\ncollect blood\nSmear blood, spices on meat\nPut on spit\nWait until meat is greenish\nEat",
+          "evidence": "live_EQ004644_39256e39_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Dwarf in left cage not right\nDark green taste gooder",
+          "evidence": "live_EQ004644_39256e39_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Blackened TeirDal\nNeed: Dark Elf Spices\nGarnish\nCatch Dark Elf Bruise\nmeat Gut Elf Add spices\nFill innards with coal\nIgnite\nWhen stop moving garnish\nEat",
+          "evidence": "live_EQ004645_ae0bd0c1_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Dark Elf hard to catch\nScream too much\nGarnish early no screaming\nTo hard for Ghumim\nNeed help",
+          "evidence": "live_EQ004645_ae0bd0c1_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Elven Veal\nNeed: High Elf meat Spices\nGarnish\nTenderly pull off Elf head\narms legs Debone remaining\nmeat press spices in meat\nPut on spit\nWait for meat to sizzle\nGarnish\nEat",
+          "evidence": "live_EQ004646_89cd8590_0.png"
+        },
+        {
+          "page": 6,
+          "text": "High Elf in right cage\nnot left\nPoint Elf away from Ghumim\nwhen removing limbs\nNo eat garnish by self\nuse Garnish on Meat",
+          "evidence": "live_EQ004646_89cd8590_1.png"
+        }
+      ]
+    },
+    {
+      "name": "How to Dye and Stain",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Making Dyes:\nDyes are made from the\nextracts of plants and other\norganic material.\nYou must go out and collect\nitems from the environment to\nmake the colors you desire.\nSome include: permafrost\ncrystals, evergreen leafs,",
+          "evidence": "live_EQ004759_7e4195ff_0.png"
+        },
+        {
+          "page": 2,
+          "text": "sarcoscypha fungus, russet\noxide, jack-o-lantern fungus,\niron oxide, and charcoal.\nOnce you have collected an\nitem, one who is skilled in\nthe art of alchemy or\npoison making can extract the\ncolors. This is done by\ncombining it with a flask of\nwater and an empty vial.\nThis will create the extract.",
+          "evidence": "live_EQ004759_7e4195ff_1.png"
+        },
+        {
+          "page": 3,
+          "text": "From here you must purchase\nresin, a medium clay jar and\ncombine it with the extract.\nOne, two, or three resins\ncombined will provide a\ndifferent shade of the color.\nNote: Only one resin is needed\nfor russet and iron oxide.\nStaining your Armor:\nTo apply your product to a",
+          "evidence": "live_EQ004760_99d00f4f_0.png"
+        },
+        {
+          "page": 4,
+          "text": "piece of fine steel plate, you\nmust forge the armor with\nlacquer, the dye, and a jar of\nacid.\nOnce this process is finished\nyou will not be able to\nremove the stain from your\narmor.",
+          "evidence": "live_EQ004760_99d00f4f_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Ikthars Fine Steel Skin",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Forging Fine Plate\nby\nIkthar Fireheart\nIn order to craft fine\nquality plate armor one must\nfirst acquire a SMITHY HAMMER\nLEATHER BACKING, a FLASK OF\nWATER, and a MOLD appropriate\nto the size and area of the\nbody to be protected. The\namount of steel needed to",
+          "evidence": "live_EQ004632_670b6bfc_0.png"
+        },
+        {
+          "page": 2,
+          "text": "provide proper protection\ndepends on the desired piece.\nONE MEDIUM QUALITY FOLDED\nSHEET OF METAL is required to\nsmith VISORS, COLLARS, and\nBRACERS.\nTWO MEDIUM QUALITY FOLDED\nSHEETS OF METAL are required\nto smith HELMS, PAULDRONS,\nGIRDLES, VAMBRACES,\nGAUNTLETS",
+          "evidence": "live_EQ004632_670b6bfc_1.png"
+        },
+        {
+          "page": 3,
+          "text": "and BOOTS.\nTHREE MEDIUM QUALITY\nFOLDED\nSHEETS OF METAL are required\nto smith BREASTPLATES,\nCLOAKS\nand GREAVES.",
+          "evidence": "live_EQ004633_498d783a_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Legacy of Jewel Craft",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Molded Jewelry\nThis technique is the leg-\nacy of jewelcraft master\nSrettib, who was able to\ndraw upon the force of\nmineral essence. His\npassion for working with\nthe rarest and most beau-\ntiful stones quickly led\nhim to concoct a firm\nsetting to ensure the",
+          "evidence": "live_EQ004637_7b53e804_0.png"
+        },
+        {
+          "page": 2,
+          "text": "precious stones would not\nbe lost (as was often the\ncase with previous wire\ntechniques). His artistic\ngenius not only led him\nto create molded settings,\nbut enabled him to convoke\nthe latent magical powers\nwithin stones and externalize\nthem. He coupled stones with\nvarious metals to control\nthe outcome of the powers",
+          "evidence": "live_EQ004637_7b53e804_1.png"
+        },
+        {
+          "page": 3,
+          "text": "he unleashed.\nEvery jewelcrafter learns\nSrettib's techniques, and\nin homage to his memory,\nall other forms of\njewelcraft have been\nabandoned.\nJewelcraft Master\nSrettib's Instructions:",
+          "evidence": "live_EQ004638_0d09f950_0.png"
+        },
+        {
+          "page": 4,
+          "text": "All jewelry carries a unique\ncharm. Exquisite stones\nplaced in the finest\ncrafted settings, are more\nlikely to release the force\nof mineral essence.\nTry various combinations.\nCombine any stone with any\nmetal to create unique\njewelry. Precious stones",
+          "evidence": "live_EQ004638_0d09f950_1.png"
+        },
+        {
+          "page": 5,
+          "text": "are generally cut so that\nthey will reflect the most\nlight. Other stones may be\ntumbled for a smooth surface\nor left untumbled if they\nhave an interesting shape.\nPearls and crystals are\ngenerally left natural.\nUse the molds in your jewelry\nkit and pour melted metal\ninto the mold, allow it to",
+          "evidence": "live_EQ004639_817320c4_0.png"
+        },
+        {
+          "page": 6,
+          "text": "cool and remove the metal\nfrom the mold.\nTo add cut stones, carve\na pronged cup mold so that\nthe prongs are down and the\nbase of the cup is at the\ntop.\nWeld the base of the cup\nto the top of the ring,\nbracelet, etc. Insert the",
+          "evidence": "live_EQ004639_817320c4_1.png"
+        },
+        {
+          "page": 7,
+          "text": "stone into the cup and\ncarefully bend down the\nprongs to trap the stone.\nTo add odd-shaped untumbled\nstones, custom carve a mold\nto fit the stone with the\nbottom\nof the cup at the bottom\nof the mold. Pour a small\namount of melted metal into\nthe mold and immediately",
+          "evidence": "live_EQ004640_a9a0f1fe_0.png"
+        },
+        {
+          "page": 8,
+          "text": "insert the stone. Allow to\ncool and remove from the\nmold.",
+          "evidence": "live_EQ004640_a9a0f1fe_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Mixxy's Delicacies Vol 1",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Edible Goo\nNext to pot noodle, Edible\nGoo is quite possibly\none of the worst tasting\ndishes a creature would\never be forced to endure.\nNicknamed 'don't you dare\nfeed me that crap'.\nIngredients:\nRat Ears and Flame Beetle\nEye",
+          "evidence": "live_EQ004754_232a6b00_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nChoose a random temperature\nand set the spit or oven to\nit. Mash the Flame Beetle\neyes with stones until\npureed. Add rat ears.\nLeave on heat until you\ngain the strength to consume\nthe mixture.\nTaste Great with:\nNo comment",
+          "evidence": "live_EQ004754_232a6b00_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Candied Spider\nSoft and sticky Candied\nSpiders are known for\ntheir sweet outsides and\ntangy innards. Once a\ncreature has eaten one it's\nhard for them to not eat\nthe whole batch.\nIngredients:\nSpider Legs, Frosting,\nSpices",
+          "evidence": "live_EQ004755_629352a0_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nSpice and add frosting to\nthe spider legs. Place\nthem for a short time\ninto an oven to liquefy the\nfrosting. Let them sit\noutside until the Frosting\nhas hardened.\nBest Served After:\nFish Rolls and a Flask\nof Water",
+          "evidence": "live_EQ004755_629352a0_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Rat Sandwich\nUsually eaten unintention-\nally when the little\ncritters find their way\ninto your bread supply.\nAlso known as 'I-Should-\nHave-Bought-Myself-a-\nLantern Sandwich'.\nIngredients:\nRat Meat and Bread",
+          "evidence": "live_EQ004756_6ad7bd6e_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nGrab whole rat and shove\nit firmly into a loaf of\nbread. Serve.\nTastes great with:\nPickled Snake and Ale",
+          "evidence": "live_EQ004756_6ad7bd6e_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Lion Steaks\nLion steaks are by far\nthe most succulent and\njuicy: even the toothless\ncan easily gobble up this\ndelicate meat. But the\nblandness of this meat re-\nquires massive flavoring.\nIngredients:\nLion Meat, Spices, Jug of\nSauces",
+          "evidence": "live_EQ004757_bf5ec7bb_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking instructions:\nMarinate well in sauces\nand spices to enhance\nflavor. Fire a spit or\noven for low heat. Care-\nfully place the meat in\nthe center of the heat\nwithout bruising the meat.\nServe when golden.\nTastes great with:\nShark Rolls, and Ale",
+          "evidence": "live_EQ004757_bf5ec7bb_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Mixxy's Delicacies Vol. 2",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Beer Braised Lion\nDon't be put off by the\nfact that this meat is\ntender and juicy. The\nflavor can be greatly en-\nhanced if you allow lion\nmeat to rot awhile before\ncooking.\nIngredients:\nLion Meat, Spices, Short\nBeer",
+          "evidence": "live_EQ004668_77ab4f61_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking instructions:\nFire a spit or oven.\nDelicately brush beer\nacross the surface of the\nmeat following the grain.\nDredge in spices and\ngrill. Continue adding\nbeer until meat is golden\nin color. Serve medium-rare.\nTastes great with:\nBerry Pie and Short Beer",
+          "evidence": "live_EQ004668_77ab4f61_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Mammoth Steaks\nHuge steaks with huge\nflavor. These juicy\nsteaks are a treat for\nthe hunter who can bring\ndown the beast.\nIngredients:\nMammoth Meat, Spices,\nJug of Sauces",
+          "evidence": "live_EQ004669_1660c572_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking instructions:\nFire a spit or oven for\nmaximum heat. Remove fat\nto minimize spitting, and\nseason generously. Add\nsauces and grill. Stand\nback when meat crackles\nand sputters. Eat when\nthe meat falls from bone.\nTastes great with:\nCandied Spider and Ale",
+          "evidence": "live_EQ004669_1660c572_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Pickled Gator\nTaste this tongue-twister!\nSour and bubbly meets hot\nand rubbery. It confuses\nthe taste buds just long\nenough for you to grab\nsome Bog Juice and put\nout the fire.\nIngredients:\nAlligator Meat, Vinegar",
+          "evidence": "live_EQ004670_f1b185c9_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nDump gator chunklets into\na jar, allowing space for\nbubbling. Quickly pour in\nenough vinegar to cover\nchunks, but quickly cover\nto reduce the chance of\nexplosion. Eat when\nbubbles have stabilized.\nTastes great with:\nRat Ear Pie and Bog Juice",
+          "evidence": "live_EQ004670_f1b185c9_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Rabbit Stew\nIf you catch one of these\nrascals while picking\nproduce, just toss him\ninto a pot for an easy\nentree.\nIngredients:\nRabbit, Flask of Water,\n1 Pot",
+          "evidence": "live_EQ004671_85ebeaab_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nDrop rabbit bits into a\npot of boiling water.\nWhen meat is tender, re-\nmove from heat and serve.\nTastes great with:\nSnake on a Stick and Ale",
+          "evidence": "live_EQ004671_85ebeaab_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Repairing and Salvaging Armor",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Repairing and Salvaging\nArmor\nA Guide to Specifics, by\nFarthing Werther\nI'm a merchant by trade, so\nI've seen all sorts of\nitems up for sale. I've\ndealt with all kinds of\nmerchants, tradesmen and\nadventurers. I've also\nseen how often they sell",
+          "evidence": "live_EQ004676_6215ee21_0.png"
+        },
+        {
+          "page": 2,
+          "text": "potentially useful items at\nany price just to get rid\nof them. Some call me\ncheap, I say I'm thrifty.\nI figure to share my\nKnowledge with others, even\nif it might cost me some\nbargains.\nYou've probably seen the\ntwisted bits of metal that\ncome from corpses after an",
+          "evidence": "live_EQ004676_6215ee21_1.png"
+        },
+        {
+          "page": 3,
+          "text": "adventurer has chopped the\nowner to bits. I'll admit\nthat most of the time they\naren't worth carrying home,\nbut lately my opinion on\nthat has changed. I've\nseen some bent and twisted\narmor from this Discord\nplace and it isn't trash.\nThis armor can be repaired\nwith some work. For some",
+          "evidence": "live_EQ004677_70819ba8_0.png"
+        },
+        {
+          "page": 4,
+          "text": "all you really need is some\nspecial bolts and a sheet\nof copper. I've repaired a\nbelt myself and the result\nis very good. For some of\nthe pieces you'll need more\nthan one copper sheet to\nline it, but they are\ncheap. The trick is making\nthe bolts.\nI've noticed that this",
+          "evidence": "live_EQ004677_70819ba8_1.png"
+        },
+        {
+          "page": 5,
+          "text": "armor will pull iron\nfilings across a table.\nThere's a strong magnetic\nforce in them.\nUnfortunately, that means\nthat regular bolts don't\nwork all that well. You\nneed to melt down one piece\nof armor into a brick.\nJust slap it into the forge\nand use yer hammer on it\nuntil you have something",
+          "evidence": "live_EQ004678_dd4d10ba_0.png"
+        },
+        {
+          "page": 6,
+          "text": "that looks like a brick.\nYou can use that brick to\nmake a few useful things,\nincluding the bolts, all\nyou need is a good mold and\nyer hammer. If you really\nneed to, you can melt down\na repaired piece to make a\nbrick.\nYou're going to need more\nthan just the copper to",
+          "evidence": "live_EQ004678_dd4d10ba_1.png"
+        },
+        {
+          "page": 7,
+          "text": "repair these things.\nYou'll have to reinforce\nthem with one or more patch\nplates that you can make\nfrom the magnetized bricks.\nAny smith should be able\nto toss the brick into a\nforge and hammer out a\npatch plate with just their\nhammer.\nI've even had some odd",
+          "evidence": "live_EQ004679_604bc8b1_0.png"
+        },
+        {
+          "page": 8,
+          "text": "requests from Gnomes using\nthis magnetic metal, though\nI don't usually bother.\nI'm much more interested in\narmor than making kids\ntoys.\nAnyway, you'll probably\nwant to practice to get the\nright number of copper\nsheets and patch plates.\nYou'll figure it out.",
+          "evidence": "live_EQ004679_604bc8b1_1.png"
+        },
+        {
+          "page": 9,
+          "text": "What I really want to tell\nyou is that I've discovered\nhow to make these pieces\nmuch more powerful. I\nacquired an item that I was\ntold was plucked from the\ncenter of some magical\nwalking armor full of\nlightning. If you hammer\nthis core of lightning into\nthe repaired armor pieces",
+          "evidence": "live_EQ004680_9155de1e_0.png"
+        },
+        {
+          "page": 10,
+          "text": "You can charge them. Now,\nI don't wear this armor,\nbut the one's I've sold it\nto tell me that it's pretty\ngood.\nThere's just one catch. It\nappears that once any of\nthese pieces is worn the\nowner can't sell it. They\ncan take it off, don't\nmisunderstand me. They",
+          "evidence": "live_EQ004680_9155de1e_1.png"
+        },
+        {
+          "page": 11,
+          "text": "just can't sell if. It's\nsomehow attuned to them and\nwon't work for anyone else.",
+          "evidence": "live_EQ004681_a0b63359_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Rings, Chains, and Arrowheads",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Rings, Chains, and Arrowheads\nby\nGord Smith\nWhen times are hard it is\nwise for a blacksmith to\nforge small items that are\nused by other craftsmen.\nSome of the more profitable\nforged supplies are metal\nrings, chain jointing, arrow-",
+          "evidence": "live_EQ004687_5d54ddcf_0.png"
+        },
+        {
+          "page": 2,
+          "text": "heads, steel shafts, and\nskinning knives.\nWATER FLASKS and a FORGE\nare\nof course required to forge\nany of these items.\nMETAL RINGS must be carefully\nshaped out of a LARGE BRICK\nOF ORE with a FILE.\nThe METAL RINGS can then be",
+          "evidence": "live_EQ004687_5d54ddcf_1.png"
+        },
+        {
+          "page": 3,
+          "text": "joined together into CHAIN\nJOINTING with a FILE and\nSMITHY HAMMER.\nChain jointing is used by\nskilled blacksmithing in the\ncrafting of Field Plate and\nFull Plate armors.\nFIELD ARROWHEADS can be\neasily shaped from METAL\nBITS with a FILE.",
+          "evidence": "live_EQ004688_05ce4214_0.png"
+        },
+        {
+          "page": 4,
+          "text": "HOOKED ARROWHEADS must\nbe\ncrafted with a FILE and\nTHREE SMALL BRICKS of ORE.\nSILVER TIPPED ARROWHEADS\nare\nvery desirable by fletchers\nbut require a SILVER BAR in\naddition to a FILE and a\nBLOCK of MEDIUM QUALITY\nORE.\nAnother smithed item in",
+          "evidence": "live_EQ004688_05ce4214_1.png"
+        },
+        {
+          "page": 5,
+          "text": "demand by fletchers are STEEL\nARROWSHAFTS which can be\nsmithed using a FILE and TWO\nLARGE BRICKS of MEDIUM\nQUALITY ORE.\nSKINNING KNIVES are a\nfavorite tool for tailors who\nspecialize in hides and\nleathers. A skinning knife\ncan be crafted with a DAGGER\nBLADE MOLD, a SMALL BRICK\nOF",
+          "evidence": "live_EQ004689_c3013aa0_0.png"
+        },
+        {
+          "page": 6,
+          "text": "ORE, and a HILT MOLD.\nHappy smithing and may your\ncoin purse never go hungry!",
+          "evidence": "live_EQ004689_c3013aa0_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Rohand's Edibles",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Gator Rolls\nAlso known as 'Double\nZinger Rolls' because of\nthe bold blend of spice\nand sting. The unwary\noften freak out upon tast-\ning, but everyone agrees\nit eventually grows on you.\nIngredients:\nAlligator Meat and\nWasp Wings",
+          "evidence": "live_EQ004691_33368dce_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nSlice raw alligator meat\ninto thin strips. Place\nwasp wings on gator strips\nand roll tightly into a\nlong tube. Cut tube into\nsegments and serve\nlukewarm.\nTastes great with:\nShark Fillet and Ale",
+          "evidence": "live_EQ004691_33368dce_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Shark Rolls\nNot to be confused with\nGator Rolls, Shark Rolls\nare a surprisingly mild\ndelicacy.\nIngredients:\nShark Meat and Bat Wings",
+          "evidence": "live_EQ004692_9476d3b8_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nSlice raw shark meat into\nthin strips. Place bat\nwings on shark strips and\nroll tightly into a long\ntube. Cut tube into\nsegments and serve cold.\nTastes great with:\nLion Steaks and Ale",
+          "evidence": "live_EQ004692_9476d3b8_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Fish Head Soup\nThis gooey gumbo uses only\nthe choicest part of the\nfish. Nicknamed 'Heads-up\nSoup'' because of the old\nfishermen's game of watch-\ning to see which head\nsurfaces first!\nIngredients:\nFish, Jug of Sauces,\nFlask of Water, 1 Pot",
+          "evidence": "live_EQ004693_1c7d22f0_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nRemove heads from fish\nand drop into a pot of\nwater. Add sauces and\nboil without stirring. Re-\nmove from heat as soon as\nfish heads float to the\ntop. Serve piping hot.\nTastes great with:\nBeer Braised Gator and\nBog Juice",
+          "evidence": "live_EQ004693_1c7d22f0_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Rohand's Sea Treats",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Fish Fillets\nThis maritime menu is a\nRohand classic. Nab the\nlittle nibblers anywhere\nyou find some water, and\ncook them up to a slimy\nperfection.\nIngredients:\nFish and Jug of Sauces",
+          "evidence": "live_EQ004695_3a24f17b_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nSet spit or oven for low\nheat. Barely allow fish\nto come in contact with\nthe heat, so as not to\nalter its perfect slimy\ntexture. Remove and top\nwith sauces. Serve cold.\nTastes great with:\nDeadly Medley and Ale",
+          "evidence": "live_EQ004695_3a24f17b_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Shark Fillet\nWrap your jaws around\nthis one! If you are\nlucky enough to get your\nhands on some shark meat,\nthis dish is a simple yet\nelegant way to savor the\nflavor.\nIngredients:\nShark Meat, Spices, Jug\nof Sauces",
+          "evidence": "live_EQ004696_26389b17_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nFire a spit for low heat.\nWhenever possible, remove\nthe shark's lower jaw and\nbound the teeth into the\nfillet to tenderize the\nmeat. Delicately roll in\nsauces and spices. Grill\nuntil white and flaky.\nTastes great with:\nGator Rolls and Bog Juice",
+          "evidence": "live_EQ004696_26389b17_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Smoked Shark\nThe ultimate maritime\nmasterpiece. Smoked\nShark has a perfect blend\nof sea salt, spices, and\nsoot.\nIngredients:\nShark Meat, Spices,",
+          "evidence": "live_EQ004697_f43d5ae2_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Smoker\nCooking Instructions:\nSet oven to maximum.\nDredge shark meat in\nspices and allow\nspices to penetrate well.\nSmoke until a thick layer\nof soot accumulates on\nthe meat. Serve lukewarm.\nTastes great with:",
+          "evidence": "live_EQ004697_f43d5ae2_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Snake Rolls and Ale\nFish Rolls\nSquishy and squirmy fun.\nWhen properly prepared,\nFish Rolls just slide\ndown your throat before\nyou get a chance to chew\nthem.\nIngredients:",
+          "evidence": "live_EQ004698_c0615962_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Fish and Batwings\nCooking Instructions:\nSlice raw fish into thin\nstrips. Place bat wings\non fish strips and roll\ntightly into a long tube.\nCut tube into segments\nand serve cold.\nTastes great with:",
+          "evidence": "live_EQ004698_c0615962_1.png"
+        },
+        {
+          "page": 9,
+          "text": "Smoked Wood Elf and Ale",
+          "evidence": "live_EQ004699_01bb2b89_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Sorin's Tasty Kills",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Hot Cross Buns\nJust like Grandma used to\nmake. Hot Cross Buns are\na good, old-fashioned,\ngritty delight. Char up\nsome of these anytime.\nIngredients:\nClump of Dough, Fruit,\nFrosting",
+          "evidence": "live_EQ004701_39068e3c_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nMix a clump of dough with\nfruit and divide into 12\nequal parts. Roll each\npart into a ball and bake\nat high heat until black-\nened and crispy: cool.\nMake an X mark with frost-\ning on each bun.\nTastes great with:\nElven Veal and Ale",
+          "evidence": "live_EQ004701_39068e3c_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Batwing Pie\nCreated by a magus who\nwas trying to make a cloud\nof invisibility. Also\nKnown as 'Midnight Pie''\nbecause of the murky fog\nthat wells up while baking.\nIngredients:\nClump of Dough, Batwings,\nSpices, 1 Pie Tin",
+          "evidence": "live_EQ004702_0a8c5ddc_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Roll batwings\nin spices and heap onto\nthe crust until overflow-\ning. Bake until a black\nfog rises from the pie.\nTastes great with:\nBeer Braised Wolf and\nShort Beer",
+          "evidence": "live_EQ004702_0a8c5ddc_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Deadly Medley\nIf you don't wince at the\nthought of eating edible\ngoo, here is a recipe for\nyou! Usually only eaten\non a bet, this dish was\ncreated by trolls to\nfatten up prisoners.\nIngredients:\nSnake Meat, Wasp Wings,\nFire Beetle Eye",
+          "evidence": "live_EQ004703_0f85d058_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nBoil all ingredients over\nmedium heat stirring\nconstantly. Remove from\nheat when sticky and gray.\nChill thoroughly.\nTastes great with:\nFish Fillets and Ale",
+          "evidence": "live_EQ004703_0f85d058_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Bug Bites\nThe pungent aroma of these\nbite-sized snacks might\nmake your eyes water, but\nthe flavor keeps you\ncoming back for more!\nIngredients:\nWasp Wings, Bixie Parts,\nWooly Spider Legs,\nFire Beetle Eye",
+          "evidence": "live_EQ004704_2f67509e_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nBoil all ingredients until\nthey make a lumpy paste.\nPour onto a flat surface\nas soon as bubbles begin\nto emit foul smelling,\ngaseous fumes. Cut into\nbite-sized squares and eat.\nTastes great with:\nBear Sandwiches and\nBrandy",
+          "evidence": "live_EQ004704_2f67509e_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Sorin's Treats on the Go",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Wolf Sandwich\nEveryone likes a sandwich,\nespecially when it's cover-\ned with hair! Not only\ndoes the bread stick to\nthe roof of your mouth,\nbut the fine hairs get\nstuck between your teeth\nfor added appeal!\nIngredients:\nWolf Meat and Bread",
+          "evidence": "live_EQ004706_6de3fd79_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nTenderly dump chunks of\nhairy wolf meat onto a\nslice of bread. Top with\nsecond slice of bread,\nand serve.\nTastes great with:\nVegetable Soup and Ale",
+          "evidence": "live_EQ004706_6de3fd79_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Bear Sandwich\nThis stringy, straggly\nsandwich has a highly\nrobust flavor that con-\nfuses your mouth so you\nare never really sure if\nyou have finished\neating it.\nIngredients:\nBear Meat and Bread",
+          "evidence": "live_EQ004707_9f2285dc_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nFile long strings of bear\nmeat onto a slice of\nbread, trying to keep\nmost of it from hanging\nover the sides. Top with\nsecond slice of bread,\nand serve.\nTastes great with:\nBug Bites and Ale",
+          "evidence": "live_EQ004707_9f2285dc_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Mammoth Sandwich\nOnly a fool, or maybe an\nogre, would ever think of\neating an entire Mammoth\nSandwich by himself, but\nlegends of mighty men who\nswallowed the beast still\nbut forth the challenge\nto this day.\nIngredients:\nMammoth Meat and Bread",
+          "evidence": "live_EQ004708_c37c443a_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nSpread of several slices\nof bread in a long line.\nHoist mammoth meat onto\nbread. Top with several\nmore slices of bread, and\nserve.\nTastes great with:\nCookies and Ale",
+          "evidence": "live_EQ004708_c37c443a_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Muffins\nEntertainment while you\neat! Muffins are a fun\nand frivolous accompani-\nment to any dish. Just\ntoss them across the table\nand watch them bounce onto\nyour plate.\nIngredients:\nClump of Dough, Fruit,\n1 Muffin Tin",
+          "evidence": "live_EQ004709_509cbdd5_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nPour a clump of dough and\nsome fruit into muffin\ntins. Bake at extremely\nlow heat to allow batter\nto gloss and become\nrubbery. Throw onto\nplates and serve warm.\nTastes great with:\nBeer Braised Rat and\nShort Beer",
+          "evidence": "live_EQ004709_509cbdd5_1.png"
+        }
+      ]
+    },
+    {
+      "name": "The Firepride Secret of Heroes",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "The Firepride Secrets\nI share this with you, as I\nam only one man with a\ndevoted wife. Many of you\nhero's make your own armor,\nor make equipment for other\nheroes. These simple\nrecipes will allow you to\nmake hero's forge ornaments\nyourself. I am only\nsharing the secrets for\nmaking a purple shade of",
+          "evidence": "live_EQ004730_3d4af45e_0.png"
+        },
+        {
+          "page": 2,
+          "text": "armor, as I still need to\nmake a profit myself.\nYou will need to prepare\nthe ore for plate and\nchain, and the pelts for\nleather and silk for cloth.\nFor ore, take any of the\nwidely available ores\ncurrently used to make\ntemplates used in cultural\narmor. Simply smelt it in\na forge with crude coal.",
+          "evidence": "live_EQ004730_3d4af45e_1.png"
+        },
+        {
+          "page": 3,
+          "text": "This will make\nundifferentiated ore. This\nworks all the way up to\nPalladium Ore, but you will\nnotice that it is just on\nthe edge of becoming\nbrittle, so I cannot\nguarantee that better ore\nfound in the future will be\nable to be used for this.\nSimilar to the ore, pelts\nand silk can be processed",
+          "evidence": "live_EQ004731_3675ce11_0.png"
+        },
+        {
+          "page": 4,
+          "text": "at a loom with Tanning\nChemicals or Silk Curing\nChemicals as appropriate\nfor the material you are\nworking with. This will\nmake Stripped Pelts and\nCured Raw Silk. You will\nalso find that Exotic\nAnimal Pelts and Exotic\nSilk seem to also be at the\nedge of usability.\nYou will also need a simple",
+          "evidence": "live_EQ004731_3675ce11_1.png"
+        },
+        {
+          "page": 5,
+          "text": "socket mount in order to\nattach your creation to\narmor. Simply shape a\nplatinum bar in your\njewelry kit to the shape\nyou can find at the end of\nthis book.\nOnce you have prepared all\nof your supplies, do not\nforget the blue and red\ndye, you can make the\nornamentation.",
+          "evidence": "live_EQ004732_682c56b8_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Use the appropriate pattern\nor mold, in the appropriate\ndevice. Use the ore, silk\nor pelts, and shape it onto\nthe mount and then dye it\nwith red and blue dye to\nget your purple color.\nThis will take some skill,\nbut ultimately is a simple\nprocess.\nA special type of cloth hat",
+          "evidence": "live_EQ004732_682c56b8_1.png"
+        },
+        {
+          "page": 7,
+          "text": "can also be made by\nfollowing the instructions\noutlined above, but using\nthree pieces of silk\ninstead of one.\n?...................?\nThe Facing page has the\nimage of a pattern for a\nsocket mount.\n?...................?",
+          "evidence": "live_EQ004733_ea4707d0_0.png"
+        }
+      ]
+    },
+    {
+      "name": "Vaashar's Sweet Revenge",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Meat Pie\nOnly the most skillful\nchefs can make a proper\nMeat Pie, but with a\nlittle practice, this\nrecipe can even be made\nby a Troll (or out of\nTroll if you prefer).\nIngredients:\nClump of Dough, Chunk of\nMeat, Spices, 1 Pie Tin",
+          "evidence": "live_EQ004711_791c1f3a_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Mix a chunk of\nmeat with spices and plop\nonto the crust. Decorate\ntop with extra dough.\nBake at high heat until\njuices ooze out the sides.\nTastes great with:\nRat Ear Crunchies and Ale",
+          "evidence": "live_EQ004711_791c1f3a_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Berry Pie\nThis perfectly picked\npurple pie pleases peoples'\npallets and plumps puny\npeople properly.\nIngredients:\nClump of Dough, Berries,\nSpices, 1 Pie Tin",
+          "evidence": "live_EQ004712_aa74499f_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Combine berries\nand spices and pour onto\nthe crust. Weave strips\nof dough across the top.\nBake until golden.\nTastes great with:\nBeer Braised Lion and\nShort Beer",
+          "evidence": "live_EQ004712_aa74499f_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Cupcakes\nLumpy, bumpy and\ndelicious. Cupcakes were\noriginally created by a\nclumsy traveler who\ndropped his last clump of\ndough into some frosting.\nIngredients:\nClump of Dough, Spices,\nFrosting, 1 Muffin Tin",
+          "evidence": "live_EQ004713_711f1099_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nCombine a clump of dough\nand some spices. Pour\ninto a muffin tin. Bake\nat medium heat until gray\nand lumps begin to rise.\nAllow to cool, then dunk\ntops in frosting and eat.\nTastes great with:\nBlackened TeirDal and\nAle",
+          "evidence": "live_EQ004713_711f1099_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Vegetable Pie\nAlso known as 'Picker's\nFie'. A forager's favor-\nite because it can be made\nfrom just about anything\nyou can dig up. Just\nscrounge, chop, and bake.\nIngredients:\nClump of Dough,\nVegetables, Spices,\n1 Pie Tin",
+          "evidence": "live_EQ004714_7304c070_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Combine chop-\nped vegetables and spices\nand dump onto the crust.\nTop with extra dough.\nBake at high heat until\njuices ooze out the sides.\nTastes great with:\nPickled Troll and Ale.",
+          "evidence": "live_EQ004714_7304c070_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Vaashar's Sweet Treats",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Lizard on a Stick\nIt is almost as fun watch-\ning the skin shrivel on\nthese stringy little\ncritters while they cook\nas it is catching them!\nIngredients:\nLizard meat, Spices, and\nJug of Sauces, Skewers",
+          "evidence": "live_EQ004716_fd0bdb75_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nFire a spit for high heat.\nGently impale whole\nlizard onto skewer and\nseason with spices and\nsauces. Carefully char\nand blacken without break-\ning the legs off.\nTastes great with:\nMeat Pie and Ale",
+          "evidence": "live_EQ004716_fd0bdb75_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Pickled Froglok\nMany are afraid to eat\nfroglok but once tried\nall say it ''tastes just\nlike gator'. Pickling\nhelps enhance the natural\nlatent flavors in the\nmeat.\nIngredients:\nFroglok, Vinegar, 1 Jar",
+          "evidence": "live_EQ004717_ac0afa51_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nDump froglok chunklets\ninto a jar. Add enough\nvinegar to cover froglok.\nAllow to ripen in the sun\nuntil vinegar turns a\nseafoam green color.\nTastes great with:\nGator Steaks and Bog\nJuice",
+          "evidence": "live_EQ004717_ac0afa51_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Beer Braised Gator\nDon't let the slime green\ncolor fool you - Gator is\nas hot as vindaloo. This\nrubbery meat globs up\nwhen cooked, extending\nthe chewing time enough\nto burn your taste buds.\nIngredients:\nGator Meat, Spices, Short\nBeer",
+          "evidence": "live_EQ004718_d9faa41b_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking instructions:\nFire a spit or oven, and\nplace a pan underneath to\ncatch falling globs.\nSeason and marinate in\nbeer until foamy, then\ngrill. Larger clumps are\nsaved for honored guests.\nTastes great with:\nFish Head Soup and Short\nBeer",
+          "evidence": "live_EQ004718_d9faa41b_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Batwing Crunchies\nGnawing on these tasty\ntreats helps blacken the\nteeth and build jaws of\nmonstrous proportions.\nWhen you've finished chew-\ning the webbing, use the\nbones to pick your teeth.\nThe perfect snack!\nIngredients:\nBatwings and Frosting",
+          "evidence": "live_EQ004719_2447338a_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nFire oven for low heat.\nSmother batwings in frost-\ning and place in oven.\nRemove when hardened and\nfrosting crystallizes.\nTastes great with:\nWolf Steaks and Ale",
+          "evidence": "live_EQ004719_2447338a_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Xectia's Favored Flavors",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Gator Steaks\nThis pungent and rubbery\nmeat is as fun to eat as\nit is to catch. Each bite\ncan be chewed until gummy,\nthen used to blow glowing\ngreen bubbles.\nIngredients:\nAlligator Meat, Spices,\nJug of Sauces",
+          "evidence": "live_EQ004655_c23feb41_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking instructions:\nFire a spit or oven for\nminimum heat. Beat steak\nferociously with a stick\nuntil flattened. Lightly\nseason the meat. Add\nsauce and grill until it\nbegins to glow.\nTastes great with:\nPickled Froglok and Bog\nJuice",
+          "evidence": "live_EQ004655_c23feb41_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Beer Braised Mammoth\nAfter taking down a\nbehemoth of this nature\nthere is nothing more\nfashionable than making\nBeer Braised Mammoth.\nIngredients:\nMammoth Meat, Spices,\n? Tall Beers",
+          "evidence": "live_EQ004656_8cccecc6_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking instructions:\nFire spit or oven for\nmaximum heat. Cut the\nmammoth meat down to a\nsize that fits into the\noven. Drizzle beer on top\nof the meat. Add spices\nand grill until golden.\nTastes great with:\nPickled Lizard and Tall\nBeer",
+          "evidence": "live_EQ004656_8cccecc6_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Pickled Lizard\nIt is rumored that ogres\nonce used this stringy\nmeat as shoestrings,\nuntil it was pointed out\nto them that the natural\nacidity ate through their\nfeet.\nIngredients:\nLizard Meat, Vinegar,\n1 Jar",
+          "evidence": "live_EQ004657_ebef99cd_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nTear lizard belly into\nlong strings and wind\nthem around the inside of\na jar. Pour in enough\nvinegar to cover. Ripen\nin the sun until it turns\na mustard yellow color.\nTastes great with:\nBeer Braised Mammoth and\nTall Beer",
+          "evidence": "live_EQ004657_ebef99cd_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Vegetable Soup\nAlso known as 'Motley\nStew'. This veggie medley\nis a jumble of garden\ngoodness.\nIngredients:\nVegetables, Jug of Sauces,\nFlask of Water, 1 Pot",
+          "evidence": "live_EQ004658_a55afc82_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nThrow some of every veggie\nyou can find into a pot\nover medium heat. Add\nsauces and enough water\nto make a thin soup (the\nsoup will thicken as it\ncooks). Remove from heat\nwhen veggies are tender.\nTastes great with:\nWolf Sandwich and Ale",
+          "evidence": "live_EQ004658_a55afc82_1.png"
+        }
+      ]
+    },
+    {
+      "name": "Xectia's Hot Pie",
+      "game": "eql",
+      "pages": [
+        {
+          "page": 1,
+          "text": "Bixie Crunchies\nThese tiny nuggets fizzle\nand pop upon contact.\nPeople who are constantly\nfound eating this deli-\ncacy are nicknamed 'Drool-\ning Fools' because of the\nexcessive foam dripping\nfrom their mouths.\nIngredients:\nBixie Parts and Frosting",
+          "evidence": "live_EQ004721_2d58777e_0.png"
+        },
+        {
+          "page": 2,
+          "text": "Cooking Instructions:\nFire oven for low heat.\nSmother bixie parts in\nfrosting and place in\noven. Remove when\nhardened and frosting\ncrystallizes.\nTastes great with:\nHot-n-Spicy Toelings and\nAle",
+          "evidence": "live_EQ004721_2d58777e_1.png"
+        },
+        {
+          "page": 3,
+          "text": "Rat Ear Turnovers\nAlso known as 'Rat Splat\nFie'', this crunchy and\nnutty flavored pie is well\nKnown among chefs for its\ndistinctive texture. Each\nbite is packed with\ncrispy, crackling goodness.\nIngredients:\nClump of Dough, Rat Ears,\n1 Pie Tin",
+          "evidence": "live_EQ004722_2f137a55_0.png"
+        },
+        {
+          "page": 4,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Combine rat\nears and spices and pour\nonto the crust. Crumble\nextra dough on top. Bake\nat low heat until golden.\nTastes great with:\nPickled Gator and\nBog Juice",
+          "evidence": "live_EQ004722_2f137a55_1.png"
+        },
+        {
+          "page": 5,
+          "text": "Fruit Pie\nNaturally sweet and\ndelicious, fruit pie is\nfresh-picked goodness.\nFor a smoother texture,\ntry removing thorns.\nIngredients:\nClump of Dough, Fruit,\nSpices, 1 Pie Tin",
+          "evidence": "live_EQ004723_0c0b5135_0.png"
+        },
+        {
+          "page": 6,
+          "text": "Cooking Instructions:\nFor crust, line the bottom\nof a pie tin with a clump\nof dough. Combine fruit\nand spices and pour onto\nthe crust. Bake at medium\nheat until bubbly, and\nfruit juices splatter\neverywhere.\nTastes great with:\nBear Steaks and Brandy",
+          "evidence": "live_EQ004723_0c0b5135_1.png"
+        },
+        {
+          "page": 7,
+          "text": "Cookies\nSweet and hot is the only\nway a cookie should be\nserved. If a baker deems\nappropriate they can cut the\ncookies into amusing shapes.\nIngredients:\nClump of Dough, Spices,\nFrosting, (cookie cutter)",
+          "evidence": "live_EQ004724_a69edee9_0.png"
+        },
+        {
+          "page": 8,
+          "text": "Cooking Instructions:\nTake and beat down the\nclump of dough to a thin\nwater. Pull off cookie\nsized segments or use the\ncookie cutter. Frost and\nspice the cookies. Set in\nthe oven at high heat.\nBest Served With:\nEverything and a Flask\nof Water",
+          "evidence": "live_EQ004724_a69edee9_1.png"
+        }
+      ]
+    }
+  ]
+}

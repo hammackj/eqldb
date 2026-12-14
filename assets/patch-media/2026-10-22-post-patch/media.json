@@ -1,0 +1,210 @@
+{
+ "groups": [
+  {
+   "title": "Zones",
+   "wide": true,
+   "items": [
+    {
+     "file": "nektropos.png",
+     "title": "Nektropos",
+     "note": "new"
+    },
+    {
+     "file": "nektrunder.png",
+     "title": "Nektrunder",
+     "note": "new"
+    },
+    {
+     "file": "lakenerius.png",
+     "title": "Lake Nerius",
+     "note": "rebuilt"
+    },
+    {
+     "file": "nektulos.png",
+     "title": "Nektulos",
+     "note": "21 regions resized"
+    }
+   ]
+  },
+  {
+   "title": "Creatures",
+   "wide": false,
+   "items": [
+    {
+     "file": "hdm.png",
+     "title": "Half Dark Elf",
+     "note": "male"
+    },
+    {
+     "file": "hdf.png",
+     "title": "Half Dark Elf",
+     "note": "female"
+    },
+    {
+     "file": "gde.png",
+     "title": "Dark Elf Ghost",
+     "note": "male"
+    },
+    {
+     "file": "deg.png",
+     "title": "Dark Elf Ghost",
+     "note": "female"
+    },
+    {
+     "file": "cmm.png",
+     "title": "Crate Mimic",
+     "note": "new"
+    },
+    {
+     "file": "gol07.png",
+     "title": "Golem",
+     "note": "texture set 7"
+    },
+    {
+     "file": "ngm02.png",
+     "title": "Dark Elf (NGM)",
+     "note": "texture set 2"
+    }
+   ]
+  },
+  {
+   "title": "Robe 11",
+   "wide": false,
+   "items": [
+    {
+     "file": "robe11-hum.png",
+     "title": "Human",
+     "note": "robe 11"
+    },
+    {
+     "file": "robe11-elf.png",
+     "title": "Wood Elf",
+     "note": "robe 11"
+    },
+    {
+     "file": "robe11-ikm.png",
+     "title": "Iksar",
+     "note": "robe 11"
+    },
+    {
+     "file": "robe11-frm.png",
+     "title": "Froglok",
+     "note": "robe 11"
+    },
+    {
+     "file": "robe11-kef.png",
+     "title": "Kerran",
+     "note": "robe 11"
+    }
+   ]
+  },
+  {
+   "title": "Weapons",
+   "wide": false,
+   "items": [
+    {
+     "file": "it30925.png",
+     "title": "IT30925",
+     "note": "weapon model"
+    },
+    {
+     "file": "it30926.png",
+     "title": "IT30926",
+     "note": "weapon model"
+    },
+    {
+     "file": "it30927.png",
+     "title": "IT30927",
+     "note": "weapon model"
+    },
+    {
+     "file": "it30928.png",
+     "title": "IT30928",
+     "note": "weapon model"
+    },
+    {
+     "file": "it30929.png",
+     "title": "IT30929",
+     "note": "weapon model"
+    },
+    {
+     "file": "it30928-anim.gif",
+     "title": "IT30928",
+     "note": "animated"
+    },
+    {
+     "file": "it30929-anim.gif",
+     "title": "IT30929",
+     "note": "animated"
+    },
+    {
+     "file": "it30928-orbit.gif",
+     "title": "IT30928",
+     "note": "turning"
+    },
+    {
+     "file": "it30929-orbit.gif",
+     "title": "IT30929",
+     "note": "turning"
+    }
+   ]
+  },
+  {
+   "title": "Weapons from every side",
+   "wide": false,
+   "items": [
+    {
+     "file": "it30925-angles.png",
+     "title": "IT30925",
+     "note": "eight views"
+    },
+    {
+     "file": "it30926-angles.png",
+     "title": "IT30926",
+     "note": "eight views"
+    },
+    {
+     "file": "it30927-angles.png",
+     "title": "IT30927",
+     "note": "eight views"
+    },
+    {
+     "file": "it30928-angles.png",
+     "title": "IT30928",
+     "note": "eight views"
+    },
+    {
+     "file": "it30929-angles.png",
+     "title": "IT30929",
+     "note": "eight views"
+    }
+   ]
+  },
+  {
+   "title": "House items",
+   "wide": false,
+   "items": [
+    {
+     "file": "it374829.png",
+     "title": "it374829",
+     "note": "new"
+    },
+    {
+     "file": "it374830.png",
+     "title": "it374830",
+     "note": "new"
+    },
+    {
+     "file": "it374831.png",
+     "title": "it374831",
+     "note": "new"
+    },
+    {
+     "file": "it374832.png",
+     "title": "it374832",
+     "note": "new"
+    }
+   ]
+  }
+ ]
+}

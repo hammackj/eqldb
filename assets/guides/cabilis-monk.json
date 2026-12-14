@@ -1,0 +1,1143 @@
+{
+ "name": "Whistling Fists",
+ "published": true,
+ "series": "Cabilis Monk",
+ "classes": [
+  "MNK"
+ ],
+ "reward": [
+  "Whistling Fists"
+ ],
+ "giver": "Grand Master Glox",
+ "zone": "Cabilis",
+ "level": "1+ to start; Shackle of Tynnonium about 50, Whistling Fists about 55",
+ "story": "The Swifttail monks of the Court of Pain mark each rung of training with a shackle worn on the wrist, from dust and clay up through stone, rock, copper, bronze and steel. Along the way you recover the severed hands of the legendary Talon Southpaw, build a rock garden for the exiled Master Rinmark and free his student Veltar from the goblins. Veltar then sets the three trials of the Shackle of Tynnonium, and the final rung takes you to Cazic-Thule himself, who grants the Whistling Fists that once belonged to Grandmaster Tynn.",
+ "parts": [
+  {
+   "title": "The Penance",
+   "story": "Only needed if you have no Guild Summons, which non-Iksar never start with. The rite earns you the Shackle of Dust instead.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Hail Master Niska and tell her you do not have your [shackle of dust].",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "say": [
+      "I do not have my shackle of dust"
+     ],
+     "get": [
+      "Ragged Book"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the Ragged Book to the Toilmaster.",
+     "npc": "the Toilmaster",
+     "give": [
+      "Ragged Book"
+     ],
+     "get": [
+      "Rites of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the hammer.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the Hammer of Exoneration"
+     ],
+     "get": [
+      "Hammer of Exoneration"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the Toilmaster for the bag.",
+     "npc": "the Toilmaster",
+     "say": [
+      "I need the bag"
+     ],
+     "get": [
+      "Penance Bag"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the skeletal mortician near the necromancer guild for a mortar and pestle.",
+     "npc": "a mortician",
+     "say": [
+      "I desire a mortar and pestle"
+     ],
+     "get": [
+      "Grotesque Mortar and Pestle"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Fight with the Hammer of Exoneration equipped until its Bone Shatter effect has fired 56 times, collecting a Bone Fragment each time.",
+     "zone": "Lake of Ill Omen",
+     "get": [
+      "Bone Fragment x56"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine 8 Bone Fragments at a time in the mortar and pestle, seven times.",
+     "give": [
+      "Bone Fragment x56"
+     ],
+     "get": [
+      "Powdered Bone x7"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Obtain a Flask of Bloodwater.",
+     "get": [
+      "Flask of Bloodwater"
+     ],
+     "note": "Sources do not say where the flask comes from."
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the seven Powdered Bone and the Flask of Bloodwater in the Penance Bag.",
+     "give": [
+      "Powdered Bone x7",
+      "Flask of Bloodwater"
+     ],
+     "get": [
+      "Filled Penance Bag"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hand the filled bag and the book to Master Niska.",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "give": [
+      "Filled Penance Bag",
+      "Rites of Exoneration"
+     ],
+     "get": [
+      "Shackle of Dust"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Dust (#0)",
+   "story": "An Iksar monk reports to Grand Master Glox in the Court of Pain with the summons every new monk carries.",
+   "steps": [
+    {
+     "kind": "give",
+     "do": "Give your Guild Summons to Grand Master Glox.",
+     "zone": "Cabilis",
+     "npc": "Grand Master Glox",
+     "give": [
+      "Guild Summons"
+     ],
+     "get": [
+      "Shackle of Dust"
+     ],
+     "note": "Skip this if you did The Penance."
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Clay (#1)",
+   "story": "The first rite: four trophies from the lands around Cabilis.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Raska what a whiff is, then say you want to earn the second shackle.",
+     "npc": "Master Raska",
+     "say": [
+      "What is a whiff?",
+      "I want to earn the second shackle"
+     ],
+     "get": [
+      "First Rite Pack"
+     ],
+     "note": "Needs amiable faction; it cannot be done under sneak."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin scouts for their beads.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a goblin scout"
+     ],
+     "get": [
+      "Goblin Scout Beads"
+     ],
+     "note": "Also in Warsliks Woods and Lavastorm."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill large scorpions for a pincer.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "a large scorpion"
+     ],
+     "get": [
+      "Large Scorpion Pincer"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Get a Skipping Stone in the swamp.",
+     "zone": "The Swamp of No Hope",
+     "get": [
+      "Skipping Stone"
+     ],
+     "note": "Player merchants on the second floor of the ruins sometimes have them."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill sabertooth cubs for a canine.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a sabertooth cub"
+     ],
+     "get": [
+      "Sabertooth Cub Canine"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four items in the First Rite Pack.",
+     "give": [
+      "Goblin Scout Beads",
+      "Large Scorpion Pincer",
+      "Skipping Stone",
+      "Sabertooth Cub Canine"
+     ],
+     "get": [
+      "Full First Rite Pack"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the full pack to Master Raska.",
+     "zone": "Cabilis",
+     "npc": "Master Raska",
+     "give": [
+      "Full First Rite Pack"
+     ],
+     "get": [
+      "Shackle of Clay"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Stone (#2)",
+   "story": "Cleanse the outlands of the masked Iksar bandits.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Raska about the shackle of stone and say you are ready for the task of cleansing.",
+     "npc": "Master Raska",
+     "say": [
+      "Tell me about the shackle of stone",
+      "I am ready to perform the task of cleansing"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Iksar bandits in and around the central pit for two masks.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "an iksar bandit"
+     ],
+     "get": [
+      "Iksar Bandit Mask x2"
+     ],
+     "note": "They also gather near the Kaesora entrance."
+    },
+    {
+     "kind": "give",
+     "do": "Give both masks and your shackles of dust and clay to Master Raska.",
+     "zone": "Cabilis",
+     "npc": "Master Raska",
+     "give": [
+      "Iksar Bandit Mask x2",
+      "Shackle of Dust",
+      "Shackle of Clay"
+     ],
+     "get": [
+      "Shackle of Stone"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Rock (#3)",
+   "story": "Recover the hands of Talon Southpaw, the fastest fist of the Court of Pain, whose remains were scattered after his death.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Tell Master Niska you want the Shackle of Rock and ask about the Fists of Talon.",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "say": [
+      "I want the Shackle of Rock",
+      "What are the Fists of Talon?"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Optional: buy and read the book Talon Southpaw from the Court Chronicler for the backstory.",
+     "get": [
+      "Talon Southpaw"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Master Bain where Master Rinmark is.",
+     "npc": "Master Bain",
+     "say": [
+      "Where is Master Rinmark?"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Find the Iksar master by the chessboard (about -5055, 2790), confirm he is Rinmark and promise to return the hand to Cabilis.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "say": [
+      "Are you Master Rinmark?",
+      "Who was Talon Southpaw?",
+      "Who is Gomoz?",
+      "I will return the hand to Cabilis"
+     ],
+     "get": [
+      "Tattered Sack from Rinmark"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill burynai for excavator claws.",
+     "zone": "Kurn's Tower",
+     "kill": [
+      "a burynai"
+     ],
+     "get": [
+      "Excavator Claws"
+     ],
+     "note": "Also in the Field of Bone."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill skulking brutlings for choppers.",
+     "zone": "The Warsliks Woods",
+     "kill": [
+      "a skulking brutling"
+     ],
+     "get": [
+      "Intact Brutling Choppers"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin pit fighters for sparring gloves.",
+     "kill": [
+      "a goblin pit fighter"
+     ],
+     "get": [
+      "Goblin Sparring Gloves"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill young ronin for a torn sash.",
+     "zone": "The Oasis of Marr",
+     "kill": [
+      "a young ronin"
+     ],
+     "get": [
+      "Torn Sash"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four items in the Tattered Sack from Rinmark.",
+     "give": [
+      "Excavator Claws",
+      "Intact Brutling Choppers",
+      "Goblin Sparring Gloves",
+      "Torn Sash"
+     ],
+     "get": [
+      "Full Sack for Master"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the full sack to Rinmark.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "give": [
+      "Full Sack for Master"
+     ],
+     "get": [
+      "Iksar Right Hand"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Ask The Great Oowomp (about 5725, 3120) to see the dancing skeleton.",
+     "npc": "The Great Oowomp",
+     "say": [
+      "I want to see the dancing skeleton"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Pay The Great Oowomp 5 gold to bring out the skeleton.",
+     "npc": "The Great Oowomp"
+    },
+    {
+     "kind": "talk",
+     "do": "Ask the dancing skeleton if it is Gomoz and promise to return the hand to Cabilis.",
+     "npc": "a dancing skeleton",
+     "say": [
+      "Are you Gomoz?",
+      "Who was Talon Southpaw?",
+      "I will return the hand to Cabilis"
+     ],
+     "get": [
+      "Hand With Only a Thumb"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill fingered skeletons until you have all four fingers.",
+     "zone": "Kurn's Tower",
+     "kill": [
+      "a fingered skeleton"
+     ],
+     "get": [
+      "Withered 2.5 Inch Finger",
+      "Withered 3 Inch Finger",
+      "Withered 3.1 Inch Finger",
+      "Withered 4 Inch Finger"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the four fingers in the Hand With Only a Thumb.",
+     "give": [
+      "Withered 2.5 Inch Finger",
+      "Withered 3 Inch Finger",
+      "Withered 3.1 Inch Finger",
+      "Withered 4 Inch Finger"
+     ],
+     "get": [
+      "Iksar Left Hand"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill a sarnak courier for a second left hand.",
+     "zone": "Lake of Ill Omen",
+     "kill": [
+      "a Sarnak courier"
+     ],
+     "get": [
+      "Iksar Left Hand"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give all three hands to Master Niska, not to Rinmark.",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "give": [
+      "Iksar Right Hand",
+      "Iksar Left Hand x2"
+     ],
+     "get": [
+      "Shackle of Rock"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Copper (#4)",
+   "story": "An outlander has been troubling the empire; bring Niska his head.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Master Niska about the troubles with an outlander.",
+     "npc": "Master Niska",
+     "say": [
+      "troubles with an outlander"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Optional: ask Klok Ephmir on the merchants' island about the outlander.",
+     "npc": "Klok Ephmir",
+     "say": [
+      "What outlander?"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the rare Kwinn the Outlander before the frogloks get him.",
+     "zone": "Firiona Vie",
+     "kill": [
+      "Kwinn the Outlander"
+     ],
+     "get": [
+      "An Outlander's Head"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the head and your shackles of stone and rock to Master Niska.",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "give": [
+      "An Outlander's Head",
+      "Shackle of Stone",
+      "Shackle of Rock"
+     ],
+     "get": [
+      "Shackle of Copper"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Bronze (#5)",
+   "story": "Carry a box to Rinmark and fill it with stones from all over the world for his rock garden.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Offer to be Master Niska's personal courier.",
+     "zone": "Cabilis",
+     "npc": "Master Niska",
+     "say": [
+      "I will be your personal courier"
+     ],
+     "get": [
+      "Tin Box"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the tin box to Rinmark, then offer to help with his rock garden.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "give": [
+      "Tin Box"
+     ],
+     "say": [
+      "I will assist old Rinmark in completing his rock garden"
+     ],
+     "get": [
+      "Empty Tin Box"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Rile's Sand Coin.",
+     "get": [
+      "Rile's Sand Coin"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Radiant Meteorite.",
+     "zone": "The Burning Wood",
+     "get": [
+      "Radiant Meteorite"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage the Gold Nugget that identifies as Frontier Fool's Gold.",
+     "zone": "Frontier Mountains",
+     "get": [
+      "Gold Nugget"
+     ],
+     "note": "The right one stacks and will not sell; the Genuine Gold Nugget is wrong."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill burynai miners for jade magma.",
+     "kill": [
+      "a burynai miner"
+     ],
+     "get": [
+      "Jade Magma"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Petrified Redwood.",
+     "zone": "The Warsliks Woods",
+     "get": [
+      "Petrified Redwood"
+     ],
+     "note": "Also dropped by succulents in The Overthere."
+    },
+    {
+     "kind": "buy",
+     "do": "Buy two Carnelians from a gem merchant.",
+     "get": [
+      "Carnelian x2"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the two Carnelians to Tektite, the gargoyle guard inside the outpost, as new eyes.",
+     "zone": "The Overthere",
+     "npc": "Tektite",
+     "give": [
+      "Carnelian x2"
+     ],
+     "get": [
+      "Tektite Fragment"
+     ],
+     "note": "If he is hostile to you, slip through the main tunnel invisible."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill drolvarg scavengers for a sulfur stone.",
+     "zone": "Firiona Vie",
+     "kill": [
+      "a drolvarg scavenger"
+     ],
+     "get": [
+      "A Scarlet Stone"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill icebone skeletons for a heart of ice.",
+     "zone": "The Swamp of No Hope",
+     "kill": [
+      "an icebone skeleton"
+     ],
+     "get": [
+      "Heart of Ice"
+     ],
+     "note": "Also in Lake of Ill Omen."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin priests for an unholy coldstone.",
+     "zone": "Permafrost Keep",
+     "kill": [
+      "a goblin priest"
+     ],
+     "get": [
+      "Unholy Coldstone"
+     ]
+    },
+    {
+     "kind": "forage",
+     "do": "Forage a Plains Pebble on the Karana plains.",
+     "get": [
+      "Plains Pebble"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine all ten stones in the Empty Tin Box.",
+     "give": [
+      "Rile's Sand Coin",
+      "Radiant Meteorite",
+      "Gold Nugget",
+      "Jade Magma",
+      "Petrified Redwood",
+      "Tektite Fragment",
+      "A Scarlet Stone",
+      "Heart of Ice",
+      "Unholy Coldstone",
+      "Plains Pebble"
+     ],
+     "get": [
+      "Pebble Filled Box"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the filled box to Rinmark.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "give": [
+      "Pebble Filled Box"
+     ],
+     "get": [
+      "Shackle of Bronze"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Steel (#6)",
+   "story": "Rinmark's student Veltar is a slave of the goblins. Assemble the key that frees him.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Ask Rinmark where his student is.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "say": [
+      "Where is your student?",
+      "What legendary whistling fists?"
+     ],
+     "get": [
+      "Part of a Large Key"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill coerced penkeepers on the third level for the nickel key.",
+     "zone": "The Crypt of Dalnir",
+     "kill": [
+      "a coerced penkeeper"
+     ],
+     "get": [
+      "Nickel Key"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Kill goblin interrogators in the jail area for the copper key.",
+     "zone": "The Temple of Droga",
+     "kill": [
+      "a goblin interrogator"
+     ],
+     "get": [
+      "Copper Key"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the two keys in the Part of a Large Key.",
+     "give": [
+      "Nickel Key",
+      "Copper Key"
+     ],
+     "get": [
+      "Coppernickel Key"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Find the Iksar slave in the goblin caves (about -2196, 1664), ask if he is Veltar and say Rinmark sent you.",
+     "zone": "Frontier Mountains",
+     "npc": "an iksar slave",
+     "say": [
+      "Are you Veltar?",
+      "Master Rinmark sent me",
+      "Where is the coppernickel key?"
+     ],
+     "note": "Only a slave that answers is Veltar. The crazed slave is hostile, and other unresponsive slaves eat items; spawns turn over at 6am and 8pm game time. Optional: a Bronze Key from a goblin penkeeper opens the cell."
+    },
+    {
+     "kind": "give",
+     "do": "Give Veltar the key and your copper and bronze shackles.",
+     "npc": "an iksar slave",
+     "give": [
+      "Coppernickel Key",
+      "Shackle of Copper",
+      "Shackle of Bronze"
+     ],
+     "get": [
+      "Shackle of Steel"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Shackle of Tynnonium (#7)",
+   "story": "Veltar, now free, sets three trials of virtue: agility against Glox, patience against Rinmark, and peace of mind in the library of Kaesora.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Find Veltar on the ruins in the desert near the Firiona Vie zone line and ask about the tynnonium shackle and each trial.",
+     "zone": "The Dreadlands",
+     "npc": "Veltar",
+     "say": [
+      "tynnonium shackle",
+      "What is the trial of agility?",
+      "What is the trial of patience?",
+      "What is the trial of peace of mind?"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Grand Master Glox you are ready for the Trial of Agility; you are moved into a locked room.",
+     "zone": "Cabilis",
+     "npc": "Grand Master Glox",
+     "say": [
+      "I am ready for the Trial of Agility"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Hail Glox in the locked room, then defeat him.",
+     "kill": [
+      "Grand Master Glox"
+     ],
+     "get": [
+      "Mark of Agility",
+      "Potion of Escape"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Rinmark you are ready for the Trial of Patience.",
+     "zone": "Timorous Deep",
+     "npc": "an Iksar master",
+     "say": [
+      "I am ready for the Trial of Patience"
+     ]
+    },
+    {
+     "kind": "kill",
+     "do": "Wait while he shifts from Grandmaster to Master to plain Rinmark, and only then attack and defeat him.",
+     "kill": [
+      "Rinmark"
+     ],
+     "get": [
+      "Mark of Patience"
+     ],
+     "note": "Tougher than Glox."
+    },
+    {
+     "kind": "spawn",
+     "do": "Kill Iksar spectres in the library until the tome keeper appears.",
+     "zone": "Kaesora",
+     "kill": [
+      "an Iksar spectre"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Tell the tome keeper you are ready for the Test of Peace of Mind and give him your Shackle of Steel.",
+     "npc": "a tome keeper",
+     "say": [
+      "I am ready for the Test of Peace of Mind"
+     ],
+     "give": [
+      "Shackle of Steel"
+     ],
+     "note": "He keeps the shackle and gives a random tome naming an item and who wants it."
+    },
+    {
+     "kind": "give",
+     "do": "Fetch the item your tome names and give it with the tome to the person it names.",
+     "get": [
+      "Mark of Clarity"
+     ],
+     "note": "Classic pairs: Vine Woven Basket (City of Mist) or Earthenware Bowl (Swamp of No Hope frog town) to Master Bain; Mechanical Iksar Tail (Kwinn the Outlander) or Sealed Journal (Mines of Nurga) to Master Raska; Frozen Soulstone (Dreadlands yeti caves) or Skyfire Pumice (Skyfire lava lake) to Prime Hierophant Vek; Sarnak Hide (Dalnir) or Chokidai Scale (Chardok) to War Baron Eator; Ring of the Construct (Karnor's Castle) or Kromdul Bracelet (Frontier Mountains mines) to Master Niska."
+    },
+    {
+     "kind": "give",
+     "do": "Give the three marks to Veltar.",
+     "zone": "The Dreadlands",
+     "npc": "Veltar",
+     "give": [
+      "Mark of Agility",
+      "Mark of Patience",
+      "Mark of Clarity"
+     ],
+     "get": [
+      "Shackle of Tynnonium"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Whistling Fists (#8)",
+   "story": "The last rung belongs to Cazic-Thule. A satchel of flayed skin must be filled with four relics of the brotherhood, including Tynn's own bones.",
+   "steps": [
+    {
+     "kind": "talk",
+     "do": "Enter the tunnels by the arena and tell Marthor (about -352, -119) you have the Shackle of Tynnonium.",
+     "zone": "Cabilis",
+     "npc": "Marthor",
+     "say": [
+      "Shackle of Tynnonium"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show Marthor the shackle twice; he returns it each time and sends you to Gandan Tailfist.",
+     "npc": "Marthor",
+     "give": [
+      "Shackle of Tynnonium"
+     ],
+     "get": [
+      "Shackle of Tynnonium"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Drop to the bottom near the entrance and hail Gandan Tailfist, feigning death at about 278, -15.",
+     "zone": "The Howling Stones",
+     "npc": "Gandan Tailfist",
+     "get": [
+      "Flayed Skin Tome"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Show Gandan the shackle.",
+     "npc": "Gandan Tailfist",
+     "give": [
+      "Shackle of Tynnonium"
+     ],
+     "get": [
+      "Shackle of Tynnonium",
+      "Satchel of Flayed Skin"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Tell Cazic-Thule that Gandan has failed in his task.",
+     "zone": "The Plane of Fear",
+     "npc": "Cazic-Thule",
+     "say": [
+      "Gandan has failed"
+     ],
+     "get": [
+      "Flayed Skin Tome"
+     ],
+     "note": "The Shade of Cazic-Thule also works for this step."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Iksar bandits for both halves of a torn note.",
+     "zone": "The Field of Bone",
+     "kill": [
+      "an iksar bandit"
+     ],
+     "get": [
+      "First Half of Torn Note",
+      "Second Half of Torn Note"
+     ],
+     "note": "The drop source is one player's report."
+    },
+    {
+     "kind": "give",
+     "do": "Give the joined note to Master Raska behind Glox.",
+     "zone": "Cabilis",
+     "npc": "Master Raska",
+     "give": [
+      "First Half of Torn Note",
+      "Second Half of Torn Note"
+     ],
+     "get": [
+      "Ancient Thin Flute"
+     ],
+     "note": "Classic sources say to combine the halves first; the joined note's name is not recorded."
+    },
+    {
+     "kind": "give",
+     "do": "Give the flute to Brother Balatin on the pyramid in the wizard spires.",
+     "zone": "The Dreadlands",
+     "npc": "Brother Balatin",
+     "give": [
+      "Ancient Thin Flute"
+     ],
+     "note": "He respawns as a stronger, slowable foe."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill Brother Balatin.",
+     "kill": [
+      "Brother Balatin"
+     ],
+     "get": [
+      "Ancient Thin Flute"
+     ]
+    },
+    {
+     "kind": "talk",
+     "do": "Hail Annaelia Wylassi near the Plane of Fear portal and say you are interested.",
+     "zone": "The Feerrott",
+     "npc": "Annaelia Wylassi",
+     "say": [
+      "interested"
+     ]
+    },
+    {
+     "kind": "loot",
+     "do": "Gather the four items Annaelia wants.",
+     "get": [
+      "Vial of Human Blood",
+      "Jade Inlaid Coffin",
+      "Vial of Clear Mana",
+      "Essence Emerald"
+     ],
+     "note": "Sources do not say where these come from."
+    },
+    {
+     "kind": "give",
+     "do": "Give the four items to Annaelia Wylassi.",
+     "npc": "Annaelia Wylassi",
+     "give": [
+      "Vial of Human Blood",
+      "Jade Inlaid Coffin",
+      "Vial of Clear Mana",
+      "Essence Emerald"
+     ],
+     "get": [
+      "Resonant Bone Chips"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Hail the fallen monk in the crypt area and give him your Shackle of Tynnonium.",
+     "zone": "The Ruins of Sebilis",
+     "npc": "a fallen monk",
+     "give": [
+      "Shackle of Tynnonium"
+     ],
+     "note": "He keeps it for good, so do Marthor and Gandan first."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the fallen Iksar master he becomes.",
+     "kill": [
+      "a fallen iksar master"
+     ],
+     "get": [
+      "Faintly Glowing Fist"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Make a Stupendous Tome as in the shadow knights' Crusader's Test of the Lord: six Illegible Scrolls (Kaesora, City of Mist, Castle of Mistmoore) and a Coarse Iron Needle from the enslaved Iksar in Droga, combined in Tinmizer's Stupendous Contraption.",
+     "zone": "The Temple of Droga",
+     "give": [
+      "Coarse Iron Needle",
+      "Illegible Scroll x6"
+     ],
+     "get": [
+      "Stupendous Tome"
+     ]
+    },
+    {
+     "kind": "buy",
+     "do": "Buy a Crusader's Coffin from the mortician.",
+     "zone": "Cabilis",
+     "npc": "a mortician",
+     "get": [
+      "Crusader's Coffin"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the tome and the coffin to Crusader Vragor (about -2800, 2785).",
+     "zone": "Trakanon's Teeth",
+     "npc": "Crusader Vragor",
+     "give": [
+      "Stupendous Tome",
+      "Crusader's Coffin"
+     ],
+     "note": "Some classic servers report Vragor missing; he may need the shadow knight Test of the Lord done."
+    },
+    {
+     "kind": "kill",
+     "do": "Kill the giant dinosaur Zhaoku east of there near Old Sebilis.",
+     "kill": [
+      "Zhaoku"
+     ],
+     "get": [
+      "Thule Touched Bones"
+     ]
+    },
+    {
+     "kind": "craft",
+     "do": "Combine the flute, the fist, the bone chips and the bones in the Satchel of Flayed Skin.",
+     "give": [
+      "Ancient Thin Flute",
+      "Faintly Glowing Fist",
+      "Resonant Bone Chips",
+      "Thule Touched Bones"
+     ],
+     "get": [
+      "Satchel of Cazic-Thule"
+     ]
+    },
+    {
+     "kind": "give",
+     "do": "Give the satchel and both tomes to Cazic-Thule.",
+     "zone": "The Plane of Fear",
+     "npc": "Cazic-Thule",
+     "give": [
+      "Satchel of Cazic-Thule",
+      "Flayed Skin Tome x2"
+     ],
+     "get": [
+      "Whistling Fists"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "EQL ties the line to the Monk class, not the Iksar race; non-Iksar need extra Cabilis faction (Swift Tails and Legion of Cabilis) first. Shackle of Clay needs amiable even in classic.",
+  "Several rungs take earlier shackles as payment, so keep every shackle until it is asked for.",
+  "The Robe of the Whistling Fists is a different, non-Cabilis quest (The Lost Circle, from Brother Balatin in the Dreadlands); this line ends with the Whistling Fists.",
+  "In classic EverQuest the Shackle of Tynnonium and the Whistling Fists were Shadows of Luclin additions; EQL says the whole line is in at Rulers of Kunark launch."
+ ],
+ "sources": [
+  {
+   "title": "EverQuest Legends Wiki: Monk Shackle Quests",
+   "url": "https://eqlwiki.com/Monk_Shackle_Quests",
+   "revision": 175519,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: The Penance",
+   "url": "https://eqlwiki.com/The_Penance",
+   "revision": 31217,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends Wiki: Shackle of Tynnonium",
+   "url": "https://eqlwiki.com/Shackle_of_Tynnonium",
+   "revision": 196936,
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Shackle of Tynnonium",
+   "url": "https://everquest.allakhazam.com/db/quest/2146",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "Allakhazam: Whistling Fists",
+   "url": "https://everquest.allakhazam.com/db/quest/1608",
+   "fetched": "2026-12-09"
+  },
+  {
+   "title": "EverQuest Legends: The Trials of Cabilis",
+   "url": "https://www.everquestlegends.com/news/eql-kunark-cabilis-class-quests",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "eql_specific": false,
+ "unverified": [
+  "Whether EQL's penance quest is The Penance described here, and where the Flask of Bloodwater comes from.",
+  "NPC locations in rebuilt Cabilis: the Court of Pain masters, the Court Chronicler, Klok Ephmir, the Toilmaster, the mortician and Marthor's tunnel entrance by the arena (West Cabilis in classic).",
+  "Faction needed by non-Iksar monks, and how much.",
+  "Shackle of Tynnonium and Whistling Fists are not walked through on the EQL wiki and come from classic Luclin-era sources; EQL may have changed them.",
+  "The third mark's name: one source says Mark of Clarity, the other Mark of Mind.",
+  "Whether the tome keeper's random tasks and their item/NPC pairs are the same in EQL.",
+  "Source of the torn note halves, Annaelia's four items and the Flask of Bloodwater.",
+  "Whether Crusader Vragor spawns for monks who have not done the shadow knight Test of the Lord.",
+  "Whether EQL's announced 'Whistling Fists' reward is this Whistling Fists item.",
+  "Kunark zones were revamped for EQL; coordinates for Rinmark, Oowomp, Veltar, Gandan and Vragor may be stale."
+ ]
+}

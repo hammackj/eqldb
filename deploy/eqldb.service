@@ -1,0 +1,88 @@
+[Unit]
+Description=eqldb
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/bin/eqldb-web --schema @SCHEMA@ --listen 127.0.0.1:@PORT@
+# Where the site reads from, and the one line here that is a secret.
+#
+# It is not `--db` on the ExecStart line and not `Environment=` here, for two
+# different reasons. systemd copies ExecStart into the process's argv, and
+# `/proc/<pid>/cmdline` is mode 0444 -- world-readable, for the life of the
+# service, by every local account on the box. That is how the production
+# password was readable by four accounts from the first PostgreSQL deploy
+# until 3 September, with the unit itself sitting at 0600 the whole time.
+# `Environment=` would fix that and put the value in `systemctl show` output
+# instead. `EnvironmentFile=` keeps it in a file deploy.sh writes 0600, and
+# the kernel makes `/proc/<pid>/environ` 0400.
+#
+# Not prefixed with `-`: without this file the site has no database and
+# refuses to start, which says so in the journal once rather than starting
+# on something else.
+EnvironmentFile=@DIR@/eqldb.db.env
+Environment=EQLDB_ASSETS=@DIR@/assets
+# Where the site answers, for the absolute URLs a link preview needs. A
+# pasted link shows nothing but its own text without this: the og:image is
+# an absolute URL or it is not fetched.
+Environment="EQLDB_BASE_URL=@BASEURL@"
+Environment="EQLDB_SECTIONS=@SECTIONS@"
+# The expansions the game runs, named as the client's expansion column spells
+# them, and its level cap. Rulers of Kunark launched 8 Dec 2026; the publisher
+# announced it for levels 1 to 55 (everquestlegends.com/rulers-of-kunark).
+Environment="EQLDB_EXPANSIONS=EverQuest,Rulers of Kunark"
+Environment="EQLDB_LEVEL_CAP=55"
+# Whose upload tokens may send, comma separated. Empty refuses every token.
+Environment="EQLDB_UPLOADERS=@UPLOADERS@"
+# Whether this deployment has accounts, in the PostgreSQL `site` schema.
+#
+# Declared rather than discovered, and the reason is the failure it prevents.
+# Without it, a server whose grants had not been applied would start, serve
+# every public page, and answer 404 on /login -- which reads as "not deployed
+# yet" rather than as the misconfiguration it is. With it, the same server
+# refuses to start and says so in the journal, once.
+#
+# So it stays 0 until `sudo postgres-setup.sh` has granted eqldb_web USAGE and
+# CREATE on `site`. Turning it on is a deploy.
+Environment="EQLDB_ACCOUNTS=@ACCOUNTS@"
+# Where uploaded screenshots and bundles land. Both lines are deleted rather than emptied when
+# uploads are off, which deploy.sh does by matching the marker — an empty
+# `ReadWritePaths=` does not add nothing to the list, it *resets* it, so the
+# blanked version of this would have taken data/ away with it.
+#
+# Unset, the upload paths answer 404 like any path the site does not serve.
+Environment="EQLDB_UPLOADS=@UPLOADS@"
+# Not prefixed with `-`. If this directory is missing the unit refuses to
+# start and says which path it wanted, which is a better ten seconds than a
+# service that starts, cannot write, and restarts forever.
+ReadWritePaths=@UPLOADS@
+Restart=on-failure
+RestartSec=5
+
+# The process reads a database and some png files and answers HTTP on
+# localhost. It has no business doing anything else, so it is not allowed to.
+# The other services on this box do not do this; that is not a reason to skip
+# it, and none of it costs anything at runtime.
+#
+# ProtectKernelModules is deliberately absent. This runs as a systemd --user
+# unit, and that one is enforced by dropping a capability the user manager
+# does not hold, so the service dies at 218/CAPABILITIES before it runs a
+# line. Every other directive here was tested against this box rather than
+# assumed: only that one fails, alone or in company.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=@DIR@/data
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+
+[Install]
+WantedBy=default.target

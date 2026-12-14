@@ -1,0 +1,682 @@
+contributor,npc,npc_key,item,base_key,faction,faction_key,adjustments,offered,handins
+Aldren,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,Deepwater Knights,deepwater knights,"[{""amount"":200,""times"":1}]",0,0
+Aldren,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,High Council of Erudin,high council of erudin,"[{""amount"":30,""times"":1}]",0,0
+Aldren,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,Kerra Isle,kerra isle,"[{""amount"":-20,""times"":1}]",0,0
+Aldren,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,Heretics,heretics,"[{""amount"":-30,""times"":1}]",0,0
+Aldren,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Priests of Marr,priests of marr,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Brother Hayle,brother hayle,Note,note,Knights of Thunder,knights of thunder,"[{""amount"":30,""times"":1}]",0,0
+Aldren,Brother Hayle,brother hayle,Note,note,Priests of Life,priests of life,"[{""amount"":100,""times"":1}]",0,0
+Aldren,Brother Hayle,brother hayle,Note,note,Bloodsabers,bloodsabers,"[{""amount"":-25,""times"":1}]",0,0
+Aldren,Captain Rohand,captain rohand,Brandy,brandy,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Captain Rohand,captain rohand,Brandy,brandy,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-5,""times"":400}]",0,0
+Aldren,Captain Rohand,captain rohand,Brandy,brandy,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Captain Rohand,captain rohand,Brandy,brandy,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Captain Rohand,captain rohand,Brandy,brandy,Merchants of Qeynos,merchants of qeynos,"[{""amount"":25,""times"":80}]",0,0
+Aldren,Crusader Iktra,crusader iktra,Metal Bits,metal bits,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":5,""times"":97}]",0,0
+Aldren,Errrak Thickshank,errrak thickshank,Snake Fang,snake fang,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Aldren,Feskr Drinkmaker,feskr drinkmaker,Kerran Fish Oil,kerran fish oil,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Aldren,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":10,""times"":200}]",0,0
+Aldren,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":1,""times"":1}]",0,0
+Aldren,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1},{""amount"":10,""times"":199}]",0,0
+Aldren,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Merchants of Qeynos,merchants of qeynos,"[{""amount"":3,""times"":1},{""amount"":7,""times"":1}]",0,0
+Aldren,Guard Shilster,guard shilster,Gold,gold,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Guard Shilster,guard shilster,Gold,gold,Guards of Qeynos,guards of qeynos,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Guard Shilster,guard shilster,Gold,gold,Kane Bayle,kane bayle,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Guard Shilster,guard shilster,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Crimson Hands,crimson hands,"[{""amount"":-100,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Deepwater Knights,deepwater knights,"[{""amount"":-100,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Gate Callers,gate callers,"[{""amount"":-100,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Kerra Isle,kerra isle,"[{""amount"":-10,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Craftkeepers,craftkeepers,"[{""amount"":-100,""times"":1}]",0,0
+Aldren,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Heretics,heretics,"[{""amount"":100,""times"":1}]",0,0
+Aldren,Lady Shae,lady shae,White Wine,white wine,Emerald Warriors,emerald warriors,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Lady Shae,lady shae,White Wine,white wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":400}]",0,0
+Aldren,Lady Shae,lady shae,White Wine,white wine,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Lady Shae,lady shae,White Wine,white wine,Merchants of Felwithe,merchants of felwithe,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Lashun Novashine,lashun novashine,Gold,gold,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":6}]",0,0
+Aldren,Lashun Novashine,lashun novashine,Gold,gold,Priests of Life,priests of life,"[{""amount"":5,""times"":6}]",0,0
+Aldren,Lashun Novashine,lashun novashine,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":6}]",0,0
+Aldren,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":98}]",0,0
+Aldren,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":6,""times"":1},{""amount"":25,""times"":61}]",0,0
+Aldren,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Guards of Qeynos,guards of qeynos,"[{""amount"":-3,""times"":98}]",0,0
+Aldren,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Kane Bayle,kane bayle,"[{""amount"":5,""times"":98}]",0,0
+Aldren,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":98}]",0,0
+Aldren,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dark Bargainers,dark bargainers,"[{""amount"":10,""times"":200}]",0,0
+Aldren,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Inner,dreadguard inner,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Outer,dreadguard outer,"[{""amount"":5,""times"":400}]",0,0
+Aldren,Lord Grimrot,lord grimrot,Dark Reaver,dark reaver,Guards of Qeynos,guards of qeynos,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Lord Grimrot,lord grimrot,Dark Reaver,dark reaver,Opal Darkbriar,opal darkbriar,"[{""amount"":10,""times"":1}]",0,0
+Aldren,Lord Grimrot,lord grimrot,Dark Reaver,dark reaver,Priests of Life,priests of life,"[{""amount"":-25,""times"":1}]",0,0
+Aldren,Lord Grimrot,lord grimrot,Dark Reaver,dark reaver,Bloodsabers,bloodsabers,"[{""amount"":100,""times"":1}]",0,0
+Aldren,Luxio Nulsis,luxio nulsis,Burning Soul of the Pestilent,burning soul of the pestilent,Dismal Rage,dismal rage,"[{""amount"":100,""times"":1}]",0,0
+Aldren,Luxio Nulsis,luxio nulsis,Burning Soul of the Pestilent,burning soul of the pestilent,Knights of Truth,knights of truth,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Luxio Nulsis,luxio nulsis,Burning Soul of the Pestilent,burning soul of the pestilent,Opal Darkbriar,opal darkbriar,"[{""amount"":20,""times"":1}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":2}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Priests of Marr,priests of marr,"[{""amount"":5,""times"":2}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Steel Warriors,steel warriors,"[{""amount"":5,""times"":2}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":2}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Priests of Marr,priests of marr,"[{""amount"":20,""times"":1}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":1}]",0,0
+Aldren,Merko Quetalis,merko quetalis,Token of Truth,token of truth,The Freeport Militia,the freeport militia,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":25}]",0,0
+Aldren,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Knights of Truth,knights of truth,"[{""amount"":2,""times"":1},{""amount"":5,""times"":13}]",0,0
+Aldren,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Priests of Marr,priests of marr,"[{""amount"":5,""times"":25}]",0,0
+Aldren,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Steel Warriors,steel warriors,"[{""amount"":5,""times"":25}]",0,0
+Aldren,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":25}]",0,0
+Aldren,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Antonius Bayle,antonius bayle,"[{""amount"":4,""times"":1},{""amount"":5,""times"":2}]",0,0
+Aldren,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-1,""times"":127}]",0,0
+Aldren,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":40}]",0,0
+Aldren,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Merchants of Qeynos,merchants of qeynos,"[{""amount"":3,""times"":1},{""amount"":5,""times"":1}]",0,0
+Aldren,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of K`Arnon,oracle of k'arnon,"[{""amount"":10,""times"":1}]",0,0
+Aldren,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of Marud,oracle of marud,"[{""amount"":-10,""times"":1}]",0,0
+Aldren,Pandos Flintside,pandos flintside,Muffin,muffin,Clerics of Tunare,clerics of tunare,"[{""amount"":5,""times"":396}]",0,0
+Aldren,Pandos Flintside,pandos flintside,Muffin,muffin,Crushbone Orcs,crushbone orcs,"[{""amount"":-1,""times"":495}]",0,0
+Aldren,Pandos Flintside,pandos flintside,Muffin,muffin,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":396}]",0,0
+Aldren,Pandos Flintside,pandos flintside,Muffin,muffin,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":396}]",0,0
+Aldren,Pandos Flintside,pandos flintside,Muffin,muffin,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":396}]",0,0
+Aldren,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Raltur Caliskon,raltur caliskon,Note,note,Dismal Rage,dismal rage,"[{""amount"":20,""times"":18}]",0,0
+Aldren,Raltur Caliskon,raltur caliskon,Note,note,Knights of Truth,knights of truth,"[{""amount"":-3,""times"":18}]",0,0
+Aldren,Raltur Caliskon,raltur caliskon,Note,note,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":18}]",0,0
+Aldren,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Clan Grikbar,clan grikbar,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Gem Choppers,gem choppers,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Aldren,The Gobbler,gobbler,Preserved Leg,preserved leg,Neriak Ogre,neriak ogre,"[{""amount"":5,""times"":327}]",0,0
+Aldren,The Kerran Sha`rr,kerran sha'rr,Desecrated Kejaar Totem,desecrated kejaar totem,Kerra Isle,kerra isle,"[{""amount"":20,""times"":9}]",0,0
+Aldren,The Kerran Sha`rr,kerran sha'rr,Heretic Insurrection Orders,heretic insurrection orders,Kerra Isle,kerra isle,"[{""amount"":100,""times"":8}]",0,0
+Aldren,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Deepwater Knights,deepwater knights,"[{""amount"":7,""times"":62}]",0,0
+Aldren,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":62}]",0,0
+Aldren,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":62}]",0,0
+Aldren,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Heretics,heretics,"[{""amount"":-1,""times"":62}]",0,0
+Aldren,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Priests of Marr,priests of marr,"[{""amount"":20,""times"":1}]",0,0
+Aldren,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":1}]",0,0
+Aldren,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,The Freeport Militia,the freeport militia,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Dismal Rage,dismal rage,"[{""amount"":5,""times"":127}]",0,0
+Aldren,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Knights of Truth,knights of truth,"[{""amount"":-1,""times"":127}]",0,0
+Aldren,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":127}]",0,0
+Aldren,Lynuga,lynuga,Ruby,ruby,Broken Skull Clan,broken skull clan,"[{""amount"":5,""times"":1}]",0,0
+Aldren,Lynuga,lynuga,Ruby,ruby,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Lynuga,lynuga,Ruby,ruby,DaBashers,dabashers,"[{""amount"":-1,""times"":1}]",0,0
+Aldren,Soonog,soonog,Tattered Note,tattered note,Green Blood Knights,green blood knights,"[{""amount"":100,""times"":1}]",0,0
+Aldren,Soonog,soonog,Tattered Note,tattered note,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Soonog,soonog,Tattered Note,tattered note,Storm Guard,storm guard,"[{""amount"":-15,""times"":1}]",0,0
+Aldren,Soonog,soonog,Tattered Note,tattered note,Clurg,clurg,"[{""amount"":50,""times"":1}]",0,0
+Ashby,Gaz Commander Faltip,gaz commander faltip,Teir`Dal Arcane Insignia,teir'dal arcane insignia,Protectors of Gukta,protectors of gukta,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Gaz Commander Faltip,gaz commander faltip,Teir`Dal Priest Insignia,teir'dal priest insignia,Protectors of Gukta,protectors of gukta,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Jyle Windshot,jyle windshot,Small Lantern,small lantern,Clerics of Tunare,clerics of tunare,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Jyle Windshot,jyle windshot,Small Lantern,small lantern,Crushbone Orcs,crushbone orcs,"[{""amount"":-1,""times"":1}]",0,0
+Ashby,Jyle Windshot,jyle windshot,Small Lantern,small lantern,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Jyle Windshot,jyle windshot,Small Lantern,small lantern,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Jyle Windshot,jyle windshot,Small Lantern,small lantern,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Ping Fuzzlecutter,ping fuzzlecutter,Tattered Toupee,tattered toupee,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Ping Fuzzlecutter,ping fuzzlecutter,Tattered Toupee,tattered toupee,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Ping Fuzzlecutter,ping fuzzlecutter,Tattered Toupee,tattered toupee,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Ping Fuzzlecutter,ping fuzzlecutter,Tattered Toupee,tattered toupee,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Clan Grikbar,clan grikbar,"[{""amount"":-1,""times"":1}]",0,0
+Ashby,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":1}]",0,0
+Ashby,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Gem Choppers,gem choppers,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Ashby,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,*Inte Akera,*inte akera,Miragul's Robe,miragul's robe,High Council of Erudin,high council of erudin,"[{""amount"":30,""times"":1}]",0,0
+Brannoc,*Inte Akera,*inte akera,Miragul's Robe,miragul's robe,Kerra Isle,kerra isle,"[{""amount"":-20,""times"":1}]",0,0
+Brannoc,*Inte Akera,*inte akera,Miragul's Robe,miragul's robe,Heretics,heretics,"[{""amount"":-30,""times"":1}]",0,0
+Brannoc,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":1}]",0,0
+Brannoc,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Priests of Marr,priests of marr,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Brannoc,Brother Hayle,brother hayle,Brilliant Sword of Faith,brilliant sword of faith,Guards of Qeynos,guards of qeynos,"[{""amount"":50,""times"":1}]",0,0
+Brannoc,Brother Hayle,brother hayle,Brilliant Sword of Faith,brilliant sword of faith,Knights of Thunder,knights of thunder,"[{""amount"":30,""times"":2}]",0,0
+Brannoc,Brother Hayle,brother hayle,Brilliant Sword of Faith,brilliant sword of faith,Priests of Life,priests of life,"[{""amount"":100,""times"":2}]",0,0
+Brannoc,Brother Hayle,brother hayle,Brilliant Sword of Faith,brilliant sword of faith,Bloodsabers,bloodsabers,"[{""amount"":-25,""times"":2}]",0,0
+Brannoc,Captain Rohand,captain rohand,Brandy,brandy,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Captain Rohand,captain rohand,Brandy,brandy,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-5,""times"":400}]",0,0
+Brannoc,Captain Rohand,captain rohand,Brandy,brandy,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Captain Rohand,captain rohand,Brandy,brandy,Guards of Qeynos,guards of qeynos,"[{""amount"":3,""times"":1},{""amount"":5,""times"":340}]",0,0
+Brannoc,Captain Rohand,captain rohand,Brandy,brandy,Merchants of Qeynos,merchants of qeynos,"[{""amount"":10,""times"":1},{""amount"":25,""times"":68}]",0,0
+Brannoc,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":271}]",0,0
+Brannoc,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Eldritch Collective,eldritch collective,"[{""amount"":5,""times"":266}]",0,0
+Brannoc,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":2,""times"":1},{""amount"":10,""times"":247}]",0,0
+Brannoc,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":1},{""amount"":10,""times"":1}]",0,0
+Brannoc,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Knights of Truth,knights of truth,"[{""amount"":10,""times"":137}]",0,0
+Brannoc,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":1},{""amount"":7,""times"":45}]",0,0
+Brannoc,Guard Shilster,guard shilster,Gold,gold,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":9}]",0,0
+Brannoc,Guard Shilster,guard shilster,Gold,gold,Guards of Qeynos,guards of qeynos,"[{""amount"":-1,""times"":10}]",0,0
+Brannoc,Guard Shilster,guard shilster,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":9}]",0,0
+Brannoc,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":-1,""times"":500}]",0,0
+Brannoc,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Mayor Gubbin,mayor gubbin,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Merchants of Rivervale,merchants of rivervale,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Deeppockets,deeppockets,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Lady Shae,lady shae,White Wine,white wine,Emerald Warriors,emerald warriors,"[{""amount"":4,""times"":1},{""amount"":5,""times"":72}]",0,0
+Brannoc,Lady Shae,lady shae,White Wine,white wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":500}]",0,0
+Brannoc,Lady Shae,lady shae,White Wine,white wine,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Lady Shae,lady shae,White Wine,white wine,Merchants of Felwithe,merchants of felwithe,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Larkon Theardor,larkon theardor,Minotaur Horn +1,minotaur horn,Dark Reflection,dark reflection,"[{""amount"":-3,""times"":3}]",0,0
+Brannoc,Larkon Theardor,larkon theardor,Minotaur Horn +1,minotaur horn,Eldritch Collective,eldritch collective,"[{""amount"":20,""times"":3}]",0,0
+Brannoc,Larkon Theardor,larkon theardor,Minotaur Horn +1,minotaur horn,Gem Choppers,gem choppers,"[{""amount"":3,""times"":1},{""amount"":5,""times"":2}]",0,0
+Brannoc,Larkon Theardor,larkon theardor,Minotaur Horn +1,minotaur horn,The Dead,the dead,"[{""amount"":-1,""times"":3}]",0,0
+Brannoc,Larkon Theardor,larkon theardor,Minotaur Horn,minotaur horn,King Ak`Anon,king ak'anon,"[{""amount"":2,""times"":1}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Antonius Bayle,antonius bayle,"[{""amount"":1,""times"":1}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":65}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":90}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Priests of Life,priests of life,"[{""amount"":5,""times"":90}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":90}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Gold,gold,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":4}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Gold,gold,Priests of Life,priests of life,"[{""amount"":5,""times"":4}]",0,0
+Brannoc,Lashun Novashine,lashun novashine,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":4}]",0,0
+Brannoc,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dark Bargainers,dark bargainers,"[{""amount"":10,""times"":200}]",0,0
+Brannoc,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Inner,dreadguard inner,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Outer,dreadguard outer,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":2}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Knights of Truth,knights of truth,"[{""amount"":10,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Priests of Marr,priests of marr,"[{""amount"":5,""times"":2}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Steel Warriors,steel warriors,"[{""amount"":5,""times"":2}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Knights of Truth,knights of truth,"[{""amount"":100,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Priests of Marr,priests of marr,"[{""amount"":20,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":1}]",0,0
+Brannoc,Merko Quetalis,merko quetalis,Token of Truth,token of truth,The Freeport Militia,the freeport militia,"[{""amount"":-15,""times"":1}]",0,0
+Brannoc,Niola Impholder,niola impholder,Bat Wing,bat wing,Keepers of the Art,keepers of the art,"[{""amount"":5,""times"":150}]",0,0
+Brannoc,Niola Impholder,niola impholder,Bat Wing,bat wing,The Dead,the dead,"[{""amount"":-1,""times"":150}]",0,0
+Brannoc,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of K`Arnon,oracle of k'arnon,"[{""amount"":10,""times"":1}]",0,0
+Brannoc,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of Marud,oracle of marud,"[{""amount"":-10,""times"":1}]",0,0
+Brannoc,Pandos Flintside,pandos flintside,Muffin,muffin,Clerics of Tunare,clerics of tunare,"[{""amount"":5,""times"":399}]",0,0
+Brannoc,Pandos Flintside,pandos flintside,Muffin,muffin,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":87}]",0,0
+Brannoc,Pandos Flintside,pandos flintside,Muffin,muffin,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":342}]",0,0
+Brannoc,Pandos Flintside,pandos flintside,Muffin,muffin,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":399}]",0,0
+Brannoc,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,Knights of Truth,knights of truth,"[{""amount"":45,""times"":1}]",0,0
+Brannoc,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,Priests of Marr,priests of marr,"[{""amount"":300,""times"":1}]",0,0
+Brannoc,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,The Freeport Militia,the freeport militia,"[{""amount"":-30,""times"":1}]",0,0
+Brannoc,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Merchants of Halas,merchants of halas,"[{""amount"":10,""times"":154}]",0,0
+Brannoc,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":195}]",0,0
+Brannoc,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Shamen of Justice,shamen of justice,"[{""amount"":7,""times"":195}]",0,0
+Brannoc,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Wolves of the North,wolves of the north,"[{""amount"":7,""times"":195}]",0,0
+Brannoc,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Deepwater Knights,deepwater knights,"[{""amount"":7,""times"":43}]",0,0
+Brannoc,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":43}]",0,0
+Brannoc,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":43}]",0,0
+Brannoc,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Heretics,heretics,"[{""amount"":-1,""times"":43}]",0,0
+Brannoc,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Craknek Warriors,craknek warriors,"[{""amount"":-1,""times"":436}]",0,0
+Brannoc,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Kazon Stormhammer,kazon stormhammer,"[{""amount"":5,""times"":396}]",0,0
+Brannoc,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Merchants of Kaladim,merchants of kaladim,"[{""amount"":5,""times"":396}]",0,0
+Brannoc,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Miners Guild 249,miners guild 249,"[{""amount"":5,""times"":396}]",0,0
+Brannoc,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Storm Guard,storm guard,"[{""amount"":5,""times"":20}]",0,0
+Brannoc,Trumpy Irontoe,trumpy irontoe,Honey Mead,honey mead,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":397}]",0,0
+Brannoc,Trumpy Irontoe,trumpy irontoe,Honey Mead,honey mead,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":5,""times"":396}]",0,0
+Brannoc,Trumpy Irontoe,trumpy irontoe,Honey Mead,honey mead,Guards of Qeynos,guards of qeynos,"[{""amount"":-1,""times"":397}]",0,0
+Brannoc,Trumpy Irontoe,trumpy irontoe,Honey Mead,honey mead,Kane Bayle,kane bayle,"[{""amount"":5,""times"":397}]",0,0
+Brannoc,Trumpy Irontoe,trumpy irontoe,Honey Mead,honey mead,Merchants of Qeynos,merchants of qeynos,"[{""amount"":-1,""times"":397}]",0,0
+Brannoc,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":2}]",0,0
+Brannoc,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Knights of Truth,knights of truth,"[{""amount"":100,""times"":1}]",0,0
+Brannoc,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Priests of Marr,priests of marr,"[{""amount"":20,""times"":2}]",0,0
+Brannoc,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":2}]",0,0
+Brannoc,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Guktan Elders,guktan elders,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Guktan Suppliers,guktan suppliers,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,High Council of Gukta,high council of gukta,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Lorekeepers of Gukta,lorekeepers of gukta,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Protectors of Gukta,protectors of gukta,"[{""amount"":5,""times"":400}]",0,0
+Brannoc,a prisoner,prisoner,Bunker Cell #1,bunker cell #1,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,a prisoner,prisoner,Bunker Cell #1,bunker cell #1,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":1,""times"":1}]",0,0
+Brannoc,a prisoner,prisoner,Bunker Cell #1,bunker cell #1,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,a prisoner,prisoner,Bunker Cell #1,bunker cell #1,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,a prisoner,prisoner,Edible Goo,edible goo,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":1}]",0,0
+Brannoc,a prisoner,prisoner,Edible Goo,edible goo,Knights of Truth,knights of truth,"[{""amount"":1,""times"":1}]",0,0
+Brannoc,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Dark Ones,dark ones,"[{""amount"":5,""times"":73}]",0,0
+Brannoc,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Frogloks of Guk,frogloks of guk,"[{""amount"":-1,""times"":73}]",0,0
+Brannoc,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":5,""times"":73}]",0,0
+Brannoc,Iceberg,iceberg,Lion Delight,lion delight,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":148}]",0,0
+Brannoc,Iceberg,iceberg,Lion Delight,lion delight,Shamen of Justice,shamen of justice,"[{""amount"":1,""times"":1},{""amount"":5,""times"":47}]",0,0
+Brannoc,Iceberg,iceberg,Lion Delight,lion delight,Steel Warriors,steel warriors,"[{""amount"":5,""times"":252}]",0,0
+Brannoc,Iceberg,iceberg,Lion Delight,lion delight,Wolves of the North,wolves of the north,"[{""amount"":1,""times"":1},{""amount"":5,""times"":47}]",0,0
+Brannoc,Lynuga,lynuga,Ruby,ruby,Broken Skull Clan,broken skull clan,"[{""amount"":5,""times"":3}]",0,0
+Brannoc,Lynuga,lynuga,Ruby,ruby,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":-1,""times"":3}]",0,0
+Brannoc,Lynuga,lynuga,Ruby,ruby,DaBashers,dabashers,"[{""amount"":-1,""times"":3}]",0,0
+Fennick,Behroe Dlexon,behroe dlexon,Jusean's Report Request,jusean's report request,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":13}]",0,0
+Fennick,Behroe Dlexon,behroe dlexon,Jusean's Report Request,jusean's report request,Knights of Truth,knights of truth,"[{""amount"":5,""times"":13}]",0,0
+Fennick,Behroe Dlexon,behroe dlexon,Jusean's Report Request,jusean's report request,League of Antonican Bards,league of antonican bards,"[{""amount"":10,""times"":13}]",0,0
+Fennick,Behroe Dlexon,behroe dlexon,Jusean's Report Request,jusean's report request,Mayong Mistmoore,mayong mistmoore,"[{""amount"":-1,""times"":13}]",0,0
+Fennick,Behroe Dlexon,behroe dlexon,Jusean's Report Request,jusean's report request,Ring of Scale,ring of scale,"[{""amount"":-1,""times"":13}]",0,0
+Fennick,Captain Rohand,captain rohand,Brandy,brandy,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":32}]",0,0
+Fennick,Captain Rohand,captain rohand,Brandy,brandy,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-5,""times"":32}]",0,0
+Fennick,Captain Rohand,captain rohand,Brandy,brandy,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":32}]",0,0
+Fennick,Captain Rohand,captain rohand,Brandy,brandy,Guards of Qeynos,guards of qeynos,"[{""amount"":4,""times"":1},{""amount"":5,""times"":4}]",0,0
+Fennick,Captain Rohand,captain rohand,Brandy,brandy,Merchants of Qeynos,merchants of qeynos,"[{""amount"":25,""times"":32}]",0,0
+Fennick,Captain Tillin,captain tillin,Gnoll Fang,gnoll fang,Antonius Bayle,antonius bayle,"[{""amount"":3,""times"":1},{""amount"":5,""times"":52}]",0,0
+Fennick,Captain Tillin,captain tillin,Gnoll Fang,gnoll fang,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-1,""times"":133}]",0,0
+Fennick,Captain Tillin,captain tillin,Gnoll Fang,gnoll fang,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":-1,""times"":133}]",0,0
+Fennick,Captain Tillin,captain tillin,Tattered Note,tattered note,Antonius Bayle,antonius bayle,"[{""amount"":6,""times"":1}]",0,0
+Fennick,Captain Tillin,captain tillin,Tattered Note,tattered note,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-10,""times"":1}]",0,0
+Fennick,Captain Tillin,captain tillin,Tattered Note,tattered note,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":-6,""times"":1}]",0,0
+Fennick,Drigaz Grumblegrowl,drigaz grumblegrowl,Odd Cold Iron Necklace +4,odd cold iron necklace,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Drigaz Grumblegrowl,drigaz grumblegrowl,Odd Cold Iron Necklace +4,odd cold iron necklace,Gem Choppers,gem choppers,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Drigaz Grumblegrowl,drigaz grumblegrowl,Odd Cold Iron Necklace +4,odd cold iron necklace,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Drigaz Grumblegrowl,drigaz grumblegrowl,Odd Cold Iron Necklace +4,odd cold iron necklace,Deepmuses,deepmuses,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Enic Ruklin,enic ruklin,Koalindl Fish,koalindl fish,Antonius Bayle,antonius bayle,"[{""amount"":15,""times"":1}]",0,0
+Fennick,Enic Ruklin,enic ruklin,Koalindl Fish,koalindl fish,Knights of Thunder,knights of thunder,"[{""amount"":30,""times"":1}]",0,0
+Fennick,Enic Ruklin,enic ruklin,Koalindl Fish,koalindl fish,Priests of Life,priests of life,"[{""amount"":100,""times"":1}]",0,0
+Fennick,Enic Ruklin,enic ruklin,Koalindl Fish,koalindl fish,Bloodsabers,bloodsabers,"[{""amount"":-25,""times"":1}]",0,0
+Fennick,Errrak Thickshank,errrak thickshank,Snake Fang,snake fang,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Feskr Drinkmaker,feskr drinkmaker,Fire Beetle Leg,fire beetle leg,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Ged Twigborn,ged twigborn,Gold,gold,Kithicor Residents,kithicor residents,"[{""amount"":5,""times"":8}]",0,0
+Fennick,Ged Twigborn,ged twigborn,Gold,gold,Protectors of Pine,protectors of pine,"[{""amount"":5,""times"":8}]",0,0
+Fennick,Ged Twigborn,ged twigborn,Gold,gold,Unkempt Druids,unkempt druids,"[{""amount"":-1,""times"":8}]",0,0
+Fennick,Glyssa Sonshaw,glyssa sonshaw,Odd Cold Iron Necklace +4,odd cold iron necklace,Arcane Scientists,arcane scientists,"[{""amount"":10,""times"":1}]",0,0
+Fennick,Glyssa Sonshaw,glyssa sonshaw,Odd Cold Iron Necklace +4,odd cold iron necklace,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Glyssa Sonshaw,glyssa sonshaw,Odd Cold Iron Necklace +4,odd cold iron necklace,Opal Darkbriar,opal darkbriar,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Glyssa Sonshaw,glyssa sonshaw,Odd Cold Iron Necklace +4,odd cold iron necklace,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Gnasher Furgutt,gnasher furgutt,Tattered Note,tattered note,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Gnasher Furgutt,gnasher furgutt,Tattered Note,tattered note,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Gnasher Furgutt,gnasher furgutt,Tattered Note,tattered note,Guards of Qeynos,guards of qeynos,"[{""amount"":-1,""times"":2}]",0,0
+Fennick,Gnasher Furgutt,gnasher furgutt,Tattered Note,tattered note,Kane Bayle,kane bayle,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Gnasher Furgutt,gnasher furgutt,Tattered Note,tattered note,Merchants of Qeynos,merchants of qeynos,"[{""amount"":-1,""times"":2}]",0,0
+Fennick,Gregor Nasin,gregor nasin,Kiola Nut,kiola nut,Carson McCabe,carson mccabe,"[{""amount"":5,""times"":9}]",0,0
+Fennick,Gregor Nasin,gregor nasin,Kiola Nut,kiola nut,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":9}]",0,0
+Fennick,Gregor Nasin,gregor nasin,Kiola Nut,kiola nut,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":9}]",0,0
+Fennick,Gregor Nasin,gregor nasin,Kiola Nut,kiola nut,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":5,""times"":9}]",0,0
+Fennick,Gregor Nasin,gregor nasin,Kiola Nut,kiola nut,The Freeport Militia,the freeport militia,"[{""amount"":5,""times"":9}]",0,0
+Fennick,Guard Shilster,guard shilster,Gold,gold,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":15}]",0,0
+Fennick,Guard Shilster,guard shilster,Gold,gold,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Guard Shilster,guard shilster,Gold,gold,Guards of Qeynos,guards of qeynos,"[{""amount"":-1,""times"":15}]",0,0
+Fennick,Guard Shilster,guard shilster,Gold,gold,Kane Bayle,kane bayle,"[{""amount"":5,""times"":15}]",0,0
+Fennick,Guard Shilster,guard shilster,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":15}]",0,0
+Fennick,Guard Weleth,guard weleth,Slip of Parchment,slip of parchment,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":46}]",0,0
+Fennick,Guard Weleth,guard weleth,Slip of Parchment,slip of parchment,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-6,""times"":46}]",0,0
+Fennick,Guard Weleth,guard weleth,Slip of Parchment,slip of parchment,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":-3,""times"":46}]",0,0
+Fennick,Guard Weleth,guard weleth,Slip of Parchment,slip of parchment,Guards of Qeynos,guards of qeynos,"[{""amount"":12,""times"":1},{""amount"":25,""times"":45}]",0,0
+Fennick,Guard Weleth,guard weleth,Slip of Parchment,slip of parchment,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":46}]",0,0
+Fennick,Gunlok Jure,gunlok jure,Bone Chips,bone chips,Clerics of Underfoot,clerics of underfoot,"[{""amount"":10,""times"":1}]",0,0
+Fennick,Gunlok Jure,gunlok jure,Bone Chips,bone chips,Kazon Stormhammer,kazon stormhammer,"[{""amount"":10,""times"":1}]",0,0
+Fennick,Gunlok Jure,gunlok jure,Bone Chips,bone chips,Miners Guild 249,miners guild 249,"[{""amount"":7,""times"":1}]",0,0
+Fennick,Jusean Evanesque,jusean evanesque,Behroe's Report,behroe's report,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":17}]",0,0
+Fennick,Jusean Evanesque,jusean evanesque,Behroe's Report,behroe's report,Knights of Truth,knights of truth,"[{""amount"":5,""times"":17}]",0,0
+Fennick,Jusean Evanesque,jusean evanesque,Behroe's Report,behroe's report,League of Antonican Bards,league of antonican bards,"[{""amount"":25,""times"":17}]",0,0
+Fennick,Jusean Evanesque,jusean evanesque,Behroe's Report,behroe's report,Mayong Mistmoore,mayong mistmoore,"[{""amount"":-1,""times"":17}]",0,0
+Fennick,Jusean Evanesque,jusean evanesque,Behroe's Report,behroe's report,Ring of Scale,ring of scale,"[{""amount"":-1,""times"":17}]",0,0
+Fennick,Kizzie Mintopp,kizzie mintopp,Gold,gold,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":-1,""times"":2}]",0,0
+Fennick,Kizzie Mintopp,kizzie mintopp,Gold,gold,Guardians of the Vale,guardians of the vale,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Kizzie Mintopp,kizzie mintopp,Gold,gold,Mayor Gubbin,mayor gubbin,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Kizzie Mintopp,kizzie mintopp,Gold,gold,Merchants of Rivervale,merchants of rivervale,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Kizzie Mintopp,kizzie mintopp,Gold,gold,Deeppockets,deeppockets,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Lady Shae,lady shae,White Wine,white wine,Emerald Warriors,emerald warriors,"[{""amount"":5,""times"":11}]",0,0
+Fennick,Lady Shae,lady shae,White Wine,white wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":421}]",0,0
+Fennick,Lady Shae,lady shae,White Wine,white wine,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":418}]",0,0
+Fennick,Lady Shae,lady shae,White Wine,white wine,Merchants of Felwithe,merchants of felwithe,"[{""amount"":5,""times"":421}]",0,0
+Fennick,Larsk Juton,larsk juton,Blackburrow Cask,blackburrow cask,Protectors of Pine,protectors of pine,"[{""amount"":20,""times"":5}]",0,0
+Fennick,Larsk Juton,larsk juton,Gnoll Head,gnoll head,Protectors of Pine,protectors of pine,"[{""amount"":25,""times"":1}]",0,0
+Fennick,Larsk Juton,larsk juton,Tattered Note,tattered note,Protectors of Pine,protectors of pine,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Lashun Novashine,lashun novashine,Gold,gold,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Lashun Novashine,lashun novashine,Gold,gold,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Lashun Novashine,lashun novashine,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Embroidered Bag of Bone Necklaces,embroidered bag of bone necklaces,Heretics,heretics,"[{""amount"":-6,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Initiate Symbol of Quellious,initiate symbol of quellious,Heretics,heretics,"[{""amount"":-7,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Odd Kobold Paw,odd kobold paw,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Odd Kobold Paw,odd kobold paw,Peace Keepers,peace keepers,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Odd Kobold Paw,odd kobold paw,Heretics,heretics,"[{""amount"":-5,""times"":1}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":250}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,Peace Keepers,peace keepers,"[{""amount"":5,""times"":313}]",0,0
+Fennick,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,Heretics,heretics,"[{""amount"":-1,""times"":343}]",0,0
+Fennick,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":5,""times"":125}]",0,0
+Fennick,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":1,""times"":1},{""amount"":11,""times"":1},{""amount"":12,""times"":1},{""amount"":22,""times"":1},{""amount"":25,""times"":66}]",0,0
+Fennick,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Guards of Qeynos,guards of qeynos,"[{""amount"":-3,""times"":125}]",0,0
+Fennick,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Kane Bayle,kane bayle,"[{""amount"":5,""times"":125}]",0,0
+Fennick,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":125}]",0,0
+Fennick,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dark Bargainers,dark bargainers,"[{""amount"":10,""times"":200}]",0,0
+Fennick,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Inner,dreadguard inner,"[{""amount"":5,""times"":400}]",0,0
+Fennick,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Outer,dreadguard outer,"[{""amount"":5,""times"":400}]",0,0
+Fennick,Lysbith McNaff,lysbith mcnaff,Gnoll Fang,gnoll fang,Merchants of Halas,merchants of halas,"[{""amount"":5,""times"":321}]",0,0
+Fennick,Lysbith McNaff,lysbith mcnaff,Gnoll Fang,gnoll fang,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":321}]",0,0
+Fennick,Lysbith McNaff,lysbith mcnaff,Gnoll Fang,gnoll fang,Shamen of Justice,shamen of justice,"[{""amount"":5,""times"":334}]",0,0
+Fennick,Lysbith McNaff,lysbith mcnaff,Gnoll Fang,gnoll fang,Steel Warriors,steel warriors,"[{""amount"":5,""times"":246}]",0,0
+Fennick,Lysbith McNaff,lysbith mcnaff,Gnoll Fang,gnoll fang,Wolves of the North,wolves of the north,"[{""amount"":5,""times"":1},{""amount"":15,""times"":111}]",0,0
+Fennick,Markus Jaevins,markus jaevins,Bones,bones,Gate Callers,gate callers,"[{""amount"":50,""times"":2}]",0,0
+Fennick,Markus Jaevins,markus jaevins,Bones,bones,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Markus Jaevins,markus jaevins,Bones,bones,High Guard of Erudin,high guard of erudin,"[{""amount"":7,""times"":2}]",0,0
+Fennick,Markus Jaevins,markus jaevins,Bones,bones,Kerra Isle,kerra isle,"[{""amount"":-5,""times"":1}]",0,0
+Fennick,Markus Jaevins,markus jaevins,Bones,bones,Heretics,heretics,"[{""amount"":-7,""times"":2}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Case of Blackburrow Stout,case of blackburrow stout,Karana Residents,karana residents,"[{""amount"":30,""times"":2}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Case of Blackburrow Stout,case of blackburrow stout,Knights of Thunder,knights of thunder,"[{""amount"":9,""times"":2}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Case of Blackburrow Stout,case of blackburrow stout,Priests of Life,priests of life,"[{""amount"":5,""times"":2}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Moonstone,moonstone,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":3}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Moonstone,moonstone,Karana Residents,karana residents,"[{""amount"":5,""times"":273}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Moonstone,moonstone,Knights of Thunder,knights of thunder,"[{""amount"":1,""times"":1},{""amount"":5,""times"":232}]",0,0
+Fennick,McNeal Jocub,mcneal jocub,Moonstone,moonstone,Priests of Life,priests of life,"[{""amount"":5,""times"":53}]",0,0
+Fennick,Menkes Tabolet,menkes tabolet,Gold,gold,Qeynos Citizens,qeynos citizens,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":159}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-1,""times"":159}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":159}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":126}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":135}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Slip of Parchment,slip of parchment,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":3}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Slip of Parchment,slip of parchment,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-1,""times"":3}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Slip of Parchment,slip of parchment,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":3}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Slip of Parchment,slip of parchment,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":3}]",0,0
+Fennick,Nesiff Tallaherd,nesiff tallaherd,Slip of Parchment,slip of parchment,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":3}]",0,0
+Fennick,Niclaus Ressinn,niclaus ressinn,Putrid Rib Bone,putrid rib bone,Antonius Bayle,antonius bayle,"[{""amount"":7,""times"":5}]",0,0
+Fennick,Niclaus Ressinn,niclaus ressinn,Putrid Rib Bone,putrid rib bone,Knights of Thunder,knights of thunder,"[{""amount"":15,""times"":5}]",0,0
+Fennick,Niclaus Ressinn,niclaus ressinn,Putrid Rib Bone,putrid rib bone,Priests of Life,priests of life,"[{""amount"":50,""times"":5}]",0,0
+Fennick,Niclaus Ressinn,niclaus ressinn,Putrid Rib Bone,putrid rib bone,Bloodsabers,bloodsabers,"[{""amount"":-12,""times"":5}]",0,0
+Fennick,Niola Impholder,niola impholder,Bat Wing,bat wing,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Niola Impholder,niola impholder,Bat Wing,bat wing,Keepers of the Art,keepers of the art,"[{""amount"":5,""times"":80}]",0,0
+Fennick,Niola Impholder,niola impholder,Bat Wing,bat wing,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":80}]",0,0
+Fennick,Niola Impholder,niola impholder,Bat Wing,bat wing,The Dead,the dead,"[{""amount"":-1,""times"":80}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Crimson Hands,crimson hands,"[{""amount"":-3,""times"":1}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Deepwater Knights,deepwater knights,"[{""amount"":-3,""times"":1}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Gate Callers,gate callers,"[{""amount"":-3,""times"":1}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Craftkeepers,craftkeepers,"[{""amount"":-3,""times"":1}]",0,0
+Fennick,Noclin Saah,noclin saah,Rotting Femur,rotting femur,Heretics,heretics,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Ping Fuzzlecutter,ping fuzzlecutter,Lock of Hair,lock of hair,Merchants of Qeynos,merchants of qeynos,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Priestess Caulria,priestess caulria,Putrid Bear Hide,putrid bear hide,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Priestess Caulria,priestess caulria,Putrid Bear Hide,putrid bear hide,Knights of Thunder,knights of thunder,"[{""amount"":6,""times"":1}]",0,0
+Fennick,Priestess Caulria,priestess caulria,Putrid Bear Hide,putrid bear hide,Priests of Life,priests of life,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Priestess Caulria,priestess caulria,Putrid Bear Hide,putrid bear hide,Bloodsabers,bloodsabers,"[{""amount"":-5,""times"":1}]",0,0
+Fennick,Priestess Jahnda,priestess jahnda,Pouch of Evidence,pouch of evidence,Antonius Bayle,antonius bayle,"[{""amount"":7,""times"":9}]",0,0
+Fennick,Priestess Jahnda,priestess jahnda,Pouch of Evidence,pouch of evidence,Knights of Thunder,knights of thunder,"[{""amount"":15,""times"":9}]",0,0
+Fennick,Priestess Jahnda,priestess jahnda,Pouch of Evidence,pouch of evidence,Priests of Life,priests of life,"[{""amount"":41,""times"":1},{""amount"":50,""times"":7}]",0,0
+Fennick,Priestess Jahnda,priestess jahnda,Pouch of Evidence,pouch of evidence,Bloodsabers,bloodsabers,"[{""amount"":-12,""times"":9}]",0,0
+Fennick,Renux Herkanor,renux herkanor,Kerran Doll,kerran doll,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":30,""times"":12}]",0,0
+Fennick,Renux Herkanor,renux herkanor,Kerran Doll,kerran doll,Guards of Qeynos,guards of qeynos,"[{""amount"":-4,""times"":12}]",0,0
+Fennick,Renux Herkanor,renux herkanor,Kerran Doll,kerran doll,Kane Bayle,kane bayle,"[{""amount"":5,""times"":12}]",0,0
+Fennick,Renux Herkanor,renux herkanor,Kerran Doll,kerran doll,Merchants of Qeynos,merchants of qeynos,"[{""amount"":-4,""times"":12}]",0,0
+Fennick,Roary Fishpouncer,roary fishpouncer,Raw Darkwater Piranha,raw darkwater piranha,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Rondo Dunfire,rondo dunfire,Shackle Key 16,shackle key 16,Butcherblock Bandits,butcherblock bandits,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Rondo Dunfire,rondo dunfire,Shackle Key 16,shackle key 16,Miners Guild 628,miners guild 628,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Rondo Dunfire,rondo dunfire,Shackle Key 16,shackle key 16,Storm Guard,storm guard,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Clan Grikbar,clan grikbar,"[{""amount"":-1,""times"":2}]",0,0
+Fennick,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":2}]",0,0
+Fennick,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Gem Choppers,gem choppers,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Sanfyrd Featherhead,sanfyrd featherhead,Crate of Tonic,crate of tonic,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Shazda Asad,shazda asad,Emissary Head,emissary head,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Shazda Asad,shazda asad,Sentinel Creot's Head,sentinel creot's head,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Clan Grikbar,clan grikbar,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Dark Reflection,dark reflection,"[{""amount"":-2,""times"":1}]",0,0
+Fennick,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Gem Choppers,gem choppers,"[{""amount"":10,""times"":1}]",0,0
+Fennick,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,Knights of Truth,knights of truth,"[{""amount"":45,""times"":1}]",0,0
+Fennick,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,Priests of Marr,priests of marr,"[{""amount"":300,""times"":1}]",0,0
+Fennick,Simon Aldicott,simon aldicott,Revenant Ash,revenant ash,The Freeport Militia,the freeport militia,"[{""amount"":-30,""times"":1}]",0,0
+Fennick,Sinnkin Highbrow,sinnkin highbrow,Innoruuk's Kiss of Death,innoruuk's kiss of death,Erudin Citizens,erudin citizens,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Styria Fearnon,styria fearnon,Pirate's Earring,pirate's earring,Clerics of Tunare,clerics of tunare,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Styria Fearnon,styria fearnon,Pirate's Earring,pirate's earring,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Styria Fearnon,styria fearnon,Pirate's Earring,pirate's earring,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Tabure Ahendle,tabure ahendle,Kobold Hide,kobold hide,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":-3,""times"":28}]",0,0
+Fennick,Tabure Ahendle,tabure ahendle,Kobold Hide,kobold hide,Knights of Truth,knights of truth,"[{""amount"":5,""times"":28}]",0,0
+Fennick,Tabure Ahendle,tabure ahendle,Kobold Hide,kobold hide,Steel Warriors,steel warriors,"[{""amount"":20,""times"":28}]",0,0
+Fennick,Tabure Ahendle,tabure ahendle,Kobold Hide,kobold hide,The Freeport Militia,the freeport militia,"[{""amount"":-3,""times"":28}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Cantrip,illegible cantrip,Arcane Scientists,arcane scientists,"[{""amount"":10,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Cantrip,illegible cantrip,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Cantrip,illegible cantrip,Opal Darkbriar,opal darkbriar,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Cantrip,illegible cantrip,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Scroll,illegible scroll,Arcane Scientists,arcane scientists,"[{""amount"":15,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Scroll,illegible scroll,Knights of Truth,knights of truth,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Scroll,illegible scroll,Opal Darkbriar,opal darkbriar,"[{""amount"":-2,""times"":1}]",0,0
+Fennick,Tara Neklene,tara neklene,Illegible Scroll,illegible scroll,The Freeport Militia,the freeport militia,"[{""amount"":-2,""times"":1}]",0,0
+Fennick,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Merchants of Halas,merchants of halas,"[{""amount"":5,""times"":1},{""amount"":10,""times"":21}]",0,0
+Fennick,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":14}]",0,0
+Fennick,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Shamen of Justice,shamen of justice,"[{""amount"":7,""times"":23}]",0,0
+Fennick,Thalith Mamluk,thalith mamluk,Sharp Tooth,sharp tooth,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,The Kerran Sha`rr,kerran sha'rr,Desecrated Kejaar Totem,desecrated kejaar totem,Kerra Isle,kerra isle,"[{""amount"":20,""times"":4}]",0,0
+Fennick,The Kerran Sha`rr,kerran sha'rr,Heretic Insurrection Orders,heretic insurrection orders,Kerra Isle,kerra isle,"[{""amount"":20,""times"":7},{""amount"":60,""times"":1},{""amount"":100,""times"":10}]",0,0
+Fennick,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Deepwater Knights,deepwater knights,"[{""amount"":4,""times"":1},{""amount"":7,""times"":46}]",0,0
+Fennick,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":47}]",0,0
+Fennick,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":47}]",0,0
+Fennick,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Heretics,heretics,"[{""amount"":-1,""times"":47}]",0,0
+Fennick,Urkath Greyface,urkath greyface,Skunk Scent Gland,skunk scent gland,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Dismal Rage,dismal rage,"[{""amount"":5,""times"":11}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Knights of Truth,knights of truth,"[{""amount"":-1,""times"":11}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Bone Chips,bone chips,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":11}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Cyclops Eye,cyclops eye,Dismal Rage,dismal rage,"[{""amount"":25,""times"":16}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Cyclops Eye,cyclops eye,Knights of Truth,knights of truth,"[{""amount"":-3,""times"":16}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Cyclops Eye,cyclops eye,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":16}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Fire Beetle Eye,fire beetle eye,Dismal Rage,dismal rage,"[{""amount"":10,""times"":12}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Fire Beetle Eye,fire beetle eye,Knights of Truth,knights of truth,"[{""amount"":-1,""times"":12}]",0,0
+Fennick,Xelha Nevagon,xelha nevagon,Fire Beetle Eye,fire beetle eye,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":12}]",0,0
+Fennick,Ysanna MacGibbon,ysanna macgibbon,Patched Gnoll Fur Bundle,patched gnoll fur bundle,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":17}]",0,0
+Fennick,a dwarven slave,dwarven slave,Shackle Key 16,shackle key 16,Clerics of Underfoot,clerics of underfoot,"[{""amount"":5,""times"":23}]",0,0
+Fennick,a dwarven slave,dwarven slave,Shackle Key 16,shackle key 16,Kazon Stormhammer,kazon stormhammer,"[{""amount"":5,""times"":23}]",0,0
+Fennick,a dwarven slave,dwarven slave,Shackle Key 16,shackle key 16,Miners Guild 249,miners guild 249,"[{""amount"":5,""times"":23}]",0,0
+Fennick,kerran tseq,kerran tseq,Heretics' Toy,heretics' toy,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Allix,allix,Ajrah Leaf,ajrah leaf,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Dark Ones,dark ones,"[{""amount"":5,""times"":11}]",0,0
+Fennick,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Frogloks of Guk,frogloks of guk,"[{""amount"":-1,""times"":10}]",0,0
+Fennick,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":5,""times"":11}]",0,0
+Fennick,Clurg,clurg,Barkeep Compendium,barkeep compendium,Craknek Warriors,craknek warriors,"[{""amount"":50,""times"":6}]",0,0
+Fennick,Clurg,clurg,Barkeep Compendium,barkeep compendium,Green Blood Knights,green blood knights,"[{""amount"":50,""times"":6}]",0,0
+Fennick,Clurg,clurg,Barkeep Compendium,barkeep compendium,Kazon Stormhammer,kazon stormhammer,"[{""amount"":-50,""times"":6}]",0,0
+Fennick,Clurg,clurg,Barkeep Compendium,barkeep compendium,Oggok Guards,oggok guards,"[{""amount"":50,""times"":6}]",0,0
+Fennick,Clurg,clurg,Barkeep Compendium,barkeep compendium,Clurg,clurg,"[{""amount"":50,""times"":6}]",0,0
+Fennick,Fabian,fabian,Gold,gold,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":4}]",0,0
+Fennick,Fabian,fabian,Gold,gold,Knights of Truth,knights of truth,"[{""amount"":5,""times"":7}]",0,0
+Fennick,Fabian,fabian,Gold,gold,Ring of Scale,ring of scale,"[{""amount"":-1,""times"":7}]",0,0
+Fennick,Feren,feren,Scrrrumptious Fish Meat,scrrrumptious fish meat,Kerra Isle,kerra isle,"[{""amount"":20,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Bone Chips,bone chips,Dark Ones,dark ones,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Bone Chips,bone chips,Frogloks of Guk,frogloks of guk,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Bone Chips,bone chips,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Froglok Tadpole Flesh,froglok tadpole flesh,Dark Ones,dark ones,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Froglok Tadpole Flesh,froglok tadpole flesh,Frogloks of Guk,frogloks of guk,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Kaglari,kaglari,Froglok Tadpole Flesh,froglok tadpole flesh,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Linadian,linadian,Gold,gold,Emerald Warriors,emerald warriors,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Linadian,linadian,Gold,gold,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Linadian,linadian,Gold,gold,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":2}]",0,0
+Fennick,Ssynthi,ssynthi,Flower,flower,Shadowed Men,shadowed men,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Ssynthi,ssynthi,Flower,flower,Temple of Solusek Ro,temple of solusek ro,"[{""amount"":5,""times"":1}]",0,0
+Fennick,Sultin,sultin,Pouch of Silver Dust,pouch of silver dust,Shadowed Men,shadowed men,"[{""amount"":-1,""times"":1}]",0,0
+Fennick,Sultin,sultin,Pouch of Silver Dust,pouch of silver dust,Temple of Solusek Ro,temple of solusek ro,"[{""amount"":5,""times"":1}]",0,0
+Rowan,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,High Council of Erudin,high council of erudin,"[{""amount"":30,""times"":1}]",0,0
+Rowan,*Inte Akera,*inte akera,Miragul's Robe +1,miragul's robe,Kerra Isle,kerra isle,"[{""amount"":-20,""times"":1}]",0,0
+Rowan,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Priests of Marr,priests of marr,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Altunic Jartin,altunic jartin,Cloth Shirt,cloth shirt,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Brother Hayle,brother hayle,Glowing Sword Hilt,glowing sword hilt,Bloodsabers,bloodsabers,"[{""amount"":-25,""times"":1}]",0,0
+Rowan,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Dark Reflection,dark reflection,"[{""amount"":-1,""times"":402}]",0,0
+Rowan,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Eldritch Collective,eldritch collective,"[{""amount"":4,""times"":1},{""amount"":5,""times"":401}]",0,0
+Rowan,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Gem Choppers,gem choppers,"[{""amount"":1,""times"":1},{""amount"":5,""times"":1}]",0,0
+Rowan,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":262}]",0,0
+Rowan,Clockwork XIIC,clockwork xiic,Shiny Card,shiny card,Meldrath,meldrath,"[{""amount"":-1,""times"":402}]",0,0
+Rowan,Crusader Iktra,crusader iktra,Metal Bits,metal bits,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":5,""times"":49}]",0,0
+Rowan,Crusader Iktra,crusader iktra,Small Piece of High Quality Ore,small piece of high quality ore,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":5,""times"":1},{""amount"":10,""times"":175}]",0,0
+Rowan,Draxiz N`Ryt,draxiz n'ryt,Halfling Druid Master's Head,halfling druid master's head,The Dead,the dead,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Draxiz N`Ryt,draxiz n'ryt,Halfling Druid Master's Head,halfling druid master's head,The Spurned,the spurned,"[{""amount"":10,""times"":1}]",0,0
+Rowan,Emil Parsini,emil parsini,Sealed Letter,sealed letter,High Council of Erudin,high council of erudin,"[{""amount"":3,""times"":1},{""amount"":5,""times"":38}]",0,0
+Rowan,Emil Parsini,emil parsini,Sealed Letter,sealed letter,Merchants of Erudin,merchants of erudin,"[{""amount"":5,""times"":302}]",0,0
+Rowan,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":10,""times"":199}]",0,0
+Rowan,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Coalition of Tradefolk,coalition of tradefolk,"[{""amount"":10,""times"":199}]",0,0
+Rowan,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Knights of Truth,knights of truth,"[{""amount"":10,""times"":198}]",0,0
+Rowan,Groflah Steadirt,groflah steadirt,Tumpy Tonic,tumpy tonic,Merchants of Qeynos,merchants of qeynos,"[{""amount"":2,""times"":1},{""amount"":7,""times"":163}]",0,0
+Rowan,Guard Alayle,guard alayle,Sealed Letter,sealed letter,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Guard Alayle,guard alayle,Sealed Letter,sealed letter,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Guard Alayle,guard alayle,Sealed Letter,sealed letter,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Harkin to Harkin Duskfoot,harkin to harkin duskfoot,Note,note,Carson McCabe,carson mccabe,"[{""amount"":5,""times"":46}]",0,0
+Rowan,Harkin to Harkin Duskfoot,harkin to harkin duskfoot,Note,note,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":20,""times"":46}]",0,0
+Rowan,Harkin to Harkin Duskfoot,harkin to harkin duskfoot,Note,note,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":5,""times"":46}]",0,0
+Rowan,Harkin to Harkin Duskfoot,harkin to harkin duskfoot,Note,note,The Freeport Militia,the freeport militia,"[{""amount"":5,""times"":46}]",0,0
+Rowan,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Crimson Hands,crimson hands,"[{""amount"":-100,""times"":1}]",0,0
+Rowan,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Deepwater Knights,deepwater knights,"[{""amount"":-100,""times"":1}]",0,0
+Rowan,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Gate Callers,gate callers,"[{""amount"":-100,""times"":1}]",0,0
+Rowan,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Kerra Isle,kerra isle,"[{""amount"":-10,""times"":1}]",0,0
+Rowan,Jotayi Ibupran,jotayi ibupran,Pestilence Scythe,pestilence scythe,Craftkeepers,craftkeepers,"[{""amount"":-100,""times"":1}]",0,0
+Rowan,Larkon Theardor,larkon theardor,Minotaur Horn,minotaur horn,Dark Reflection,dark reflection,"[{""amount"":-3,""times"":1}]",0,0
+Rowan,Larkon Theardor,larkon theardor,Minotaur Horn,minotaur horn,Eldritch Collective,eldritch collective,"[{""amount"":20,""times"":1}]",0,0
+Rowan,Larkon Theardor,larkon theardor,Minotaur Horn,minotaur horn,King Ak`Anon,king ak'anon,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Larkon Theardor,larkon theardor,Minotaur Horn,minotaur horn,The Dead,the dead,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Priests of Life,priests of life,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Bone Chips,bone chips,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Gold,gold,Antonius Bayle,antonius bayle,"[{""amount"":5,""times"":2}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Gold,gold,Guards of Qeynos,guards of qeynos,"[{""amount"":5,""times"":2}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Gold,gold,Knights of Thunder,knights of thunder,"[{""amount"":5,""times"":2}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Gold,gold,Priests of Life,priests of life,"[{""amount"":5,""times"":2}]",0,0
+Rowan,Lashun Novashine,lashun novashine,Gold,gold,Bloodsabers,bloodsabers,"[{""amount"":-1,""times"":3}]",0,0
+Rowan,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":135}]",0,0
+Rowan,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,Peace Keepers,peace keepers,"[{""amount"":5,""times"":135}]",0,0
+Rowan,Leraena Shelyrak,leraena shelyrak,Rolled Up Strip of Cloth,rolled up strip of cloth,Heretics,heretics,"[{""amount"":-1,""times"":135}]",0,0
+Rowan,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":4,""times"":1},{""amount"":5,""times"":326}]",0,0
+Rowan,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Guards of Qeynos,guards of qeynos,"[{""amount"":-3,""times"":392}]",0,0
+Rowan,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Kane Bayle,kane bayle,"[{""amount"":5,""times"":303}]",0,0
+Rowan,Lieutenant Dagarok,lieutenant dagarok,Slip of Parchment,slip of parchment,Bloodsabers,bloodsabers,"[{""amount"":5,""times"":392}]",0,0
+Rowan,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dark Bargainers,dark bargainers,"[{""amount"":10,""times"":200}]",0,0
+Rowan,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Inner,dreadguard inner,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Outer,dreadguard outer,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Lord Grimrot,lord grimrot,Burning Soul of the Pious,burning soul of the pious,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":1,""times"":1}]",0,0
+Rowan,Lord Grimrot,lord grimrot,Burning Soul of the Pious,burning soul of the pious,Guards of Qeynos,guards of qeynos,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Lord Grimrot,lord grimrot,Burning Soul of the Pious,burning soul of the pious,Opal Darkbriar,opal darkbriar,"[{""amount"":10,""times"":1}]",0,0
+Rowan,Lord Grimrot,lord grimrot,Burning Soul of the Pious,burning soul of the pious,Priests of Life,priests of life,"[{""amount"":-25,""times"":1}]",0,0
+Rowan,Lord Grimrot,lord grimrot,Burning Soul of the Pious,burning soul of the pious,Bloodsabers,bloodsabers,"[{""amount"":2,""times"":1}]",0,0
+Rowan,Luxio Nulsis,luxio nulsis,SoulFire,soulfire,Knights of Truth,knights of truth,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Luxio Nulsis,luxio nulsis,SoulFire,soulfire,Opal Darkbriar,opal darkbriar,"[{""amount"":20,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Priests of Marr,priests of marr,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Bravery,token of bravery,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Priests of Marr,priests of marr,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,Steel Warriors,steel warriors,"[{""amount"":5,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Generosity,token of generosity,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Priests of Marr,priests of marr,"[{""amount"":20,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Truth,token of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":1}]",0,0
+Rowan,Merko Quetalis,merko quetalis,Token of Truth,token of truth,The Freeport Militia,the freeport militia,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Dismal Rage,dismal rage,"[{""amount"":-1,""times"":168}]",0,0
+Rowan,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Knights of Truth,knights of truth,"[{""amount"":1,""times"":1},{""amount"":5,""times"":52}]",0,0
+Rowan,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Priests of Marr,priests of marr,"[{""amount"":5,""times"":4}]",0,0
+Rowan,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,Steel Warriors,steel warriors,"[{""amount"":3,""times"":1},{""amount"":5,""times"":164}]",0,0
+Rowan,Mojax Hikspin,mojax hikspin,Bottle of Milk,bottle of milk,The Freeport Militia,the freeport militia,"[{""amount"":-1,""times"":168}]",0,0
+Rowan,Narex T`Vem,narex t'vem,Leatherfoot Raider Skullcap,leatherfoot raider skullcap,Emerald Warriors,emerald warriors,"[{""amount"":-7,""times"":4}]",0,0
+Rowan,Narex T`Vem,narex t'vem,Leatherfoot Raider Skullcap,leatherfoot raider skullcap,Indigo Brotherhood,indigo brotherhood,"[{""amount"":10,""times"":1},{""amount"":50,""times"":3}]",0,0
+Rowan,Narex T`Vem,narex t'vem,Leatherfoot Raider Skullcap,leatherfoot raider skullcap,Primordial Malice,primordial malice,"[{""amount"":-100,""times"":2}]",0,0
+Rowan,Narex T`Vem,narex t'vem,Leatherfoot Raider Skullcap,leatherfoot raider skullcap,Steel Warriors,steel warriors,"[{""amount"":-2,""times"":4}]",0,0
+Rowan,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Circle of Unseen Hands,circle of unseen hands,"[{""amount"":-1,""times"":423}]",0,0
+Rowan,Nesiff Tallaherd,nesiff tallaherd,Crate of Defective Arrows,crate of defective arrows,Guards of Qeynos,guards of qeynos,"[{""amount"":2,""times"":1},{""amount"":5,""times"":238}]",0,0
+Rowan,Niola Impholder,niola impholder,Bat Wing,bat wing,Keepers of the Art,keepers of the art,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Niola Impholder,niola impholder,Bat Wing,bat wing,The Dead,the dead,"[{""amount"":-1,""times"":400}]",0,0
+Rowan,Nolusia Finharn,nolusia finharn,Erud's Tonic,erud's tonic,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":16}]",0,0
+Rowan,Nolusia Finharn,nolusia finharn,Erud's Tonic,erud's tonic,High Guard of Erudin,high guard of erudin,"[{""amount"":5,""times"":16}]",0,0
+Rowan,Nolusia Finharn,nolusia finharn,Erud's Tonic,erud's tonic,Craftkeepers,craftkeepers,"[{""amount"":20,""times"":16}]",0,0
+Rowan,Nolusia Finharn,nolusia finharn,Erud's Tonic,erud's tonic,Heretics,heretics,"[{""amount"":-3,""times"":16}]",0,0
+Rowan,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of K`Arnon,oracle of k'arnon,"[{""amount"":10,""times"":1}]",0,0
+Rowan,Oracle of K`Arnon,oracle of k'arnon,Book of Scale,book of scale,Oracle of Marud,oracle of marud,"[{""amount"":-10,""times"":1}]",0,0
+Rowan,Raltur Caliskon,raltur caliskon,Note,note,Dismal Rage,dismal rage,"[{""amount"":4,""times"":1},{""amount"":20,""times"":82}]",0,0
+Rowan,Raltur Caliskon,raltur caliskon,Note,note,Knights of Truth,knights of truth,"[{""amount"":-3,""times"":100}]",0,0
+Rowan,Raltur Caliskon,raltur caliskon,Note,note,Opal Darkbriar,opal darkbriar,"[{""amount"":5,""times"":100}]",0,0
+Rowan,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Clan Grikbar,clan grikbar,"[{""amount"":-1,""times"":554}]",0,0
+Rowan,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Dark Reflection,dark reflection,"[{""amount"":-2,""times"":554}]",0,0
+Rowan,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Gem Choppers,gem choppers,"[{""amount"":10,""times"":198}]",0,0
+Rowan,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,King Ak`Anon,king ak'anon,"[{""amount"":2,""times"":1},{""amount"":5,""times"":553}]",0,0
+Rowan,Shondo Billin,shondo billin,Vasty Deep Ale,vasty deep ale,Merchants of Ak`Anon,merchants of ak'anon,"[{""amount"":2,""times"":1},{""amount"":3,""times"":1},{""amount"":5,""times"":398}]",0,0
+Rowan,Sinnkin Highbrow,sinnkin highbrow,Innoruuk's Kiss of Death,innoruuk's kiss of death,Erudin Citizens,erudin citizens,"[{""amount"":5,""times"":22}]",0,0
+Rowan,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Merchants of Halas,merchants of halas,"[{""amount"":10,""times"":169}]",0,0
+Rowan,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":199}]",0,0
+Rowan,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Shamen of Justice,shamen of justice,"[{""amount"":7,""times"":199}]",0,0
+Rowan,Teria O`Danos,teria o'danos,Lion Meat Shipment,lion meat shipment,Wolves of the North,wolves of the north,"[{""amount"":7,""times"":199}]",0,0
+Rowan,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Deepwater Knights,deepwater knights,"[{""amount"":1,""times"":1},{""amount"":7,""times"":82}]",0,0
+Rowan,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":120}]",0,0
+Rowan,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":120}]",0,0
+Rowan,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Heretics,heretics,"[{""amount"":-1,""times"":120}]",0,0
+Rowan,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Craknek Warriors,craknek warriors,"[{""amount"":-1,""times"":415}]",0,0
+Rowan,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Kazon Stormhammer,kazon stormhammer,"[{""amount"":5,""times"":399}]",0,0
+Rowan,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Merchants of Kaladim,merchants of kaladim,"[{""amount"":5,""times"":399}]",0,0
+Rowan,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Miners Guild 249,miners guild 249,"[{""amount"":5,""times"":399}]",0,0
+Rowan,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Storm Guard,storm guard,"[{""amount"":5,""times"":396}]",0,0
+Rowan,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Dismal Rage,dismal rage,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,Steel Warriors,steel warriors,"[{""amount"":10,""times"":1}]",0,0
+Rowan,Valeron Dushire,valeron dushire,Testimony of Truth,testimony of truth,The Freeport Militia,the freeport militia,"[{""amount"":-15,""times"":1}]",0,0
+Rowan,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Guktan Elders,guktan elders,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Guktan Suppliers,guktan suppliers,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,High Council of Gukta,high council of gukta,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Lorekeepers of Gukta,lorekeepers of gukta,"[{""amount"":5,""times"":400}]",0,0
+Rowan,Zok Zribb,zok zribb,Phosphorous Powder,phosphorous powder,Protectors of Gukta,protectors of gukta,"[{""amount"":5,""times"":400}]",0,0
+Rowan,*Slansin,*slansin,Inert Potion,inert potion,Carson McCabe,carson mccabe,"[{""amount"":5,""times"":257}]",0,0
+Rowan,*Slansin,*slansin,Inert Potion,inert potion,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":4,""times"":1},{""amount"":5,""times"":248}]",0,0
+Rowan,*Slansin,*slansin,Inert Potion,inert potion,Corrupt Qeynos Guards,corrupt qeynos guards,"[{""amount"":1,""times"":1},{""amount"":5,""times"":257}]",0,0
+Rowan,*Slansin,*slansin,Inert Potion,inert potion,The Freeport Militia,the freeport militia,"[{""amount"":5,""times"":561}]",0,0
+Rowan,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Dark Ones,dark ones,"[{""amount"":5,""times"":306}]",0,0
+Rowan,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Frogloks of Guk,frogloks of guk,"[{""amount"":-1,""times"":306}]",0,0
+Rowan,Bregna,bregna,Deathfist Slashed Belt,deathfist slashed belt,Shadowknights of Night Keep,shadowknights of night keep,"[{""amount"":5,""times"":303}]",0,0
+Rowan,Iceberg,iceberg,Lion Delight,lion delight,Rogues of the White Rose,rogues of the white rose,"[{""amount"":5,""times"":162}]",0,0
+Rowan,Iceberg,iceberg,Lion Delight,lion delight,Shamen of Justice,shamen of justice,"[{""amount"":4,""times"":1},{""amount"":5,""times"":66}]",0,0
+Rowan,Iceberg,iceberg,Lion Delight,lion delight,Steel Warriors,steel warriors,"[{""amount"":5,""times"":238}]",0,0
+Rowan,Iceberg,iceberg,Lion Delight,lion delight,Wolves of the North,wolves of the north,"[{""amount"":4,""times"":1},{""amount"":5,""times"":66}]",0,0
+Rowan,Nerbilik,nerbilik,Grub Locker,grub locker,Broken Skull Clan,broken skull clan,"[{""amount"":-1,""times"":318}]",0,0
+Rowan,Nerbilik,nerbilik,Grub Locker,grub locker,Grobb Merchants,grobb merchants,"[{""amount"":5,""times"":302}]",0,0
+Rowan,Nerbilik,nerbilik,Grub Locker,grub locker,DaBashers,dabashers,"[{""amount"":10,""times"":150}]",0,0
+Sterling,Crusader Iktra,crusader iktra,Small Brick of High Quality Ore,small brick of high quality ore,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":5,""times"":1},{""amount"":15,""times"":132}]",0,0
+Sterling,Lady Shae,lady shae,Red Wine,red wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":199}]",0,0
+Sterling,Lady Shae,lady shae,White Wine,white wine,Emerald Warriors,emerald warriors,"[{""amount"":5,""times"":120}]",0,0
+Sterling,Lady Shae,lady shae,White Wine,white wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":500}]",0,0
+Sterling,Lady Shae,lady shae,White Wine,white wine,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":400}]",0,0
+Sterling,Lady Shae,lady shae,White Wine,white wine,Merchants of Felwithe,merchants of felwithe,"[{""amount"":5,""times"":400}]",0,0
+Sterling,Niola Impholder,niola impholder,Bat Wing,bat wing,Keepers of the Art,keepers of the art,"[{""amount"":5,""times"":435}]",0,0
+Sterling,Niola Impholder,niola impholder,Bat Wing,bat wing,King Tearis Thex,king tearis thex,"[{""amount"":2,""times"":1},{""amount"":5,""times"":7}]",0,0
+Sterling,Niola Impholder,niola impholder,Bat Wing,bat wing,The Dead,the dead,"[{""amount"":-1,""times"":447}]",0,0
+Sterling,Pandos Flintside,pandos flintside,Muffin,muffin,Clerics of Tunare,clerics of tunare,"[{""amount"":3,""times"":1},{""amount"":5,""times"":391}]",0,0
+Sterling,Pandos Flintside,pandos flintside,Muffin,muffin,Crushbone Orcs,crushbone orcs,"[{""amount"":-1,""times"":203}]",0,0
+Sterling,Pandos Flintside,pandos flintside,Muffin,muffin,Faydarks Champions,faydarks champions,"[{""amount"":3,""times"":1},{""amount"":5,""times"":126}]",0,0
+Sterling,Pandos Flintside,pandos flintside,Muffin,muffin,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":400}]",0,0
+Sterling,Pandos Flintside,pandos flintside,Muffin,muffin,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Crusader Iktra,crusader iktra,Metal Bits,metal bits,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":5,""times"":60}]",0,0
+hammackj,Crusader Iktra,crusader iktra,Small Piece of High Quality Ore,small piece of high quality ore,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":10,""times"":170}]",0,0
+hammackj,Dorian G`Wyn,dorian g'wyn,Fetid Lake Muck,fetid lake muck,Nerius Trade Association,nerius trade association,"[{""amount"":25,""times"":1}]",0,0
+hammackj,Dorian G`Wyn,dorian g'wyn,Ordination of Might,ordination of might,Nerius Trade Association,nerius trade association,"[{""amount"":200,""times"":1}]",0,0
+hammackj,Hierophant Oxyln,hierophant oxyln,Guild Summons,guild summons,New Sebilisian Expedition,new sebilisian expedition,"[{""amount"":100,""times"":1}]",0,0
+hammackj,Innkeep Morpa,innkeep morpa,Bag of Bread Loaves,bag of bread loaves,Merchants of Oggok,merchants of oggok,"[{""amount"":5,""times"":1}]",0,0
+hammackj,Innkeep Morpa,innkeep morpa,Bag of Bread Loaves,bag of bread loaves,Oggok Guards,oggok guards,"[{""amount"":5,""times"":1}]",0,0
+hammackj,Innkeep Morpa,innkeep morpa,Bag of Bread Loaves,bag of bread loaves,Clurg,clurg,"[{""amount"":5,""times"":1}]",0,0
+hammackj,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Coalition of Tradefolk Underground,coalition of tradefolk underground,"[{""amount"":-1,""times"":500}]",0,0
+hammackj,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Mayor Gubbin,mayor gubbin,"[{""amount"":3,""times"":1},{""amount"":5,""times"":398}]",0,0
+hammackj,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Merchants of Rivervale,merchants of rivervale,"[{""amount"":4,""times"":1},{""amount"":5,""times"":398}]",0,0
+hammackj,Joogl Honeybugger,joogl honeybugger,Bandages,bandages,Deeppockets,deeppockets,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Lady Shae,lady shae,White Wine,white wine,Emerald Warriors,emerald warriors,"[{""amount"":4,""times"":1},{""amount"":5,""times"":181}]",0,0
+hammackj,Lady Shae,lady shae,White Wine,white wine,Indigo Brotherhood,indigo brotherhood,"[{""amount"":-1,""times"":501}]",0,0
+hammackj,Lady Shae,lady shae,White Wine,white wine,Kelethin Merchants,kelethin merchants,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Lady Shae,lady shae,White Wine,white wine,Merchants of Felwithe,merchants of felwithe,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dark Bargainers,dark bargainers,"[{""amount"":10,""times"":200}]",0,0
+hammackj,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Inner,dreadguard inner,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Lokar To`Biath,lokar to'biath,Red Wine,red wine,Dreadguard Outer,dreadguard outer,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Lord Lyfyx of Burwood,lord lyfyx of burwood,Solusek Petition,solusek petition,Nerius Trade Association,nerius trade association,"[{""amount"":150,""times"":1}]",0,0
+hammackj,Megosh Thistlethorn,megosh thistlethorn,Halfling Ranger Note,halfling ranger note,Mayor Gubbin,mayor gubbin,"[{""amount"":10,""times"":1}]",0,0
+hammackj,Megosh Thistlethorn,megosh thistlethorn,Halfling Ranger Note,halfling ranger note,Merchants of Rivervale,merchants of rivervale,"[{""amount"":15,""times"":1}]",0,0
+hammackj,Megosh Thistlethorn,megosh thistlethorn,Halfling Ranger Note,halfling ranger note,Storm Reapers,storm reapers,"[{""amount"":100,""times"":1}]",0,0
+hammackj,Megosh Thistlethorn,megosh thistlethorn,Halfling Ranger Note,halfling ranger note,Unkempt Druids,unkempt druids,"[{""amount"":-15,""times"":1}]",0,0
+hammackj,Nikko Canti,nikko canti,Defiled Fish Scales,defiled fish scales,Nerius Trade Association,nerius trade association,"[{""amount"":10,""times"":1}]",0,0
+hammackj,Palatos Kynarn,palatos kynarn,Capt. Orlin's Spiced Ale,capt. orlin's spiced ale,High Council of Erudin,high council of erudin,"[{""amount"":1,""times"":1},{""amount"":5,""times"":313}]",0,0
+hammackj,Palatos Kynarn,palatos kynarn,Capt. Orlin's Spiced Ale,capt. orlin's spiced ale,Craftkeepers,craftkeepers,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Palatos Kynarn,palatos kynarn,Capt. Orlin's Spiced Ale,capt. orlin's spiced ale,Heretics,heretics,"[{""amount"":-1,""times"":400}]",0,0
+hammackj,Pandos Flintside,pandos flintside,Muffin,muffin,Clerics of Tunare,clerics of tunare,"[{""amount"":4,""times"":1},{""amount"":5,""times"":398}]",0,0
+hammackj,Pandos Flintside,pandos flintside,Muffin,muffin,Crushbone Orcs,crushbone orcs,"[{""amount"":-1,""times"":466}]",0,0
+hammackj,Pandos Flintside,pandos flintside,Muffin,muffin,Faydarks Champions,faydarks champions,"[{""amount"":5,""times"":184}]",0,0
+hammackj,Pandos Flintside,pandos flintside,Muffin,muffin,King Tearis Thex,king tearis thex,"[{""amount"":5,""times"":325}]",0,0
+hammackj,Pandos Flintside,pandos flintside,Muffin,muffin,Soldiers of Tunare,soldiers of tunare,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Sheriff Roglio,sheriff roglio,Runnyeye Warbeads,runnyeye warbeads,Dreadguard Outer,dreadguard outer,"[{""amount"":-1,""times"":3}]",0,0
+hammackj,Sheriff Roglio,sheriff roglio,Runnyeye Warbeads,runnyeye warbeads,Mayor Gubbin,mayor gubbin,"[{""amount"":5,""times"":1}]",0,0
+hammackj,Sheriff Roglio,sheriff roglio,Runnyeye Warbeads,runnyeye warbeads,Merchants of Rivervale,merchants of rivervale,"[{""amount"":5,""times"":1}]",0,0
+hammackj,Sheriff Roglio,sheriff roglio,Runnyeye Warbeads,runnyeye warbeads,Storm Reapers,storm reapers,"[{""amount"":5,""times"":3}]",0,0
+hammackj,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Deepwater Knights,deepwater knights,"[{""amount"":7,""times"":71}]",0,0
+hammackj,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,High Council of Erudin,high council of erudin,"[{""amount"":5,""times"":71}]",0,0
+hammackj,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Kerra Isle,kerra isle,"[{""amount"":-1,""times"":71}]",0,0
+hammackj,Tiam Khonsir,tiam khonsir,Kobold Molar,kobold molar,Heretics,heretics,"[{""amount"":-1,""times"":71}]",0,0
+hammackj,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Craknek Warriors,craknek warriors,"[{""amount"":-1,""times"":412}]",0,0
+hammackj,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Kazon Stormhammer,kazon stormhammer,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Merchants of Kaladim,merchants of kaladim,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Miners Guild 249,miners guild 249,"[{""amount"":5,""times"":400}]",0,0
+hammackj,Trantor Everhot,trantor everhot,Tumpy Tonic,tumpy tonic,Storm Guard,storm guard,"[{""amount"":5,""times"":204}]",0,0
+hammackj,Clurg,clurg,Lizard Tail,lizard tail,Craknek Warriors,craknek warriors,"[{""amount"":5,""times"":76}]",0,0
+hammackj,Clurg,clurg,Lizard Tail,lizard tail,Green Blood Knights,green blood knights,"[{""amount"":5,""times"":76}]",0,0
+hammackj,Clurg,clurg,Lizard Tail,lizard tail,Kazon Stormhammer,kazon stormhammer,"[{""amount"":-5,""times"":76}]",0,0
+hammackj,Clurg,clurg,Lizard Tail,lizard tail,Oggok Guards,oggok guards,"[{""amount"":5,""times"":76}]",0,0
+hammackj,Clurg,clurg,Lizard Tail,lizard tail,Clurg,clurg,"[{""amount"":5,""times"":76}]",0,0
