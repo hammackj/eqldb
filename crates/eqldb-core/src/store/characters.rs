@@ -15,7 +15,7 @@ impl Store {
         anyhow::ensure!(
             !file.character.trim().is_empty() && !file.server.trim().is_empty(),
             "a profile needs both a character and a server: two servers can \
-             hold a Voxl and they are not the same character"
+             hold a Corwin and they are not the same character"
         );
         anyhow::ensure!(
             !file.gear.is_empty(),

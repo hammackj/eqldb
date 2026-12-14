@@ -179,7 +179,7 @@ mod tests {
 ";
 
     fn census_of(text: &str) -> Census {
-        census(std::io::BufReader::new(text.as_bytes()), "Voxl", 64).unwrap()
+        census(std::io::BufReader::new(text.as_bytes()), "Corwin", 64).unwrap()
     }
 
     /// EQLDB-281: one byte that is not UTF-8, in a chat line between two
@@ -189,7 +189,7 @@ mod tests {
         let log: &[u8] = b"[Tue Jul 28 15:03:11 2026] You have slain a giant fire beetle!\n\
 [Tue Jul 28 15:03:12 2026] Blorgi says, 'caf\xe9'\n\
 [Tue Jul 28 15:03:13 2026] You have slain a giant fire beetle!\n";
-        let c = census(std::io::BufReader::new(log), "Voxl", 64).unwrap();
+        let c = census(std::io::BufReader::new(log), "Corwin", 64).unwrap();
         assert_eq!(c.lines, 3);
     }
 
@@ -250,7 +250,7 @@ mod tests {
         for _ in 0..10 {
             text.push_str("[Tue Jul 28 15:03:13 2026] Blorgi tells the guild, 'shape 0'\n");
         }
-        let c = census(std::io::BufReader::new(text.as_bytes()), "Voxl", 4).unwrap();
+        let c = census(std::io::BufReader::new(text.as_bytes()), "Corwin", 4).unwrap();
         assert!(c.unrecognised.len() <= 4, "{:?}", c.unrecognised);
         let counted: u64 = c.unrecognised.values().sum();
         assert!(counted >= 10 || c.unknown() == 0, "{:?}", c.unrecognised);

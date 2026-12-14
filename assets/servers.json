@@ -163,7 +163,7 @@
    "all_access": false,
    "random_loot": false,
    "free_trade": true,
-   "verified": "log filename eqlog_Nomeregard_firiona.txt",
+   "verified": "log filename eqlog_Merrick_firiona.txt",
    "client_ruleset": "Roleplaying Preferred"
   },
   {
@@ -202,7 +202,7 @@
    "all_access": true,
    "random_loot": true,
    "free_trade": true,
-   "verified": "log filename eqlog_Nomeregard_mischief.txt",
+   "verified": "log filename eqlog_Merrick_mischief.txt",
    "client_ruleset": "Randomized Loot"
   },
   {
@@ -241,7 +241,7 @@
    "all_access": true,
    "random_loot": true,
    "free_trade": true,
-   "verified": "log filename eqlog_Yurd_teek.txt",
+   "verified": "log filename eqlog_Halden_teek.txt",
    "client_ruleset": "Randomized Loot"
   },
   {

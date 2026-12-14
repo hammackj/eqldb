@@ -135,7 +135,7 @@ fn every_read_reaches_rows_behind_the_gate_and_in_front_of_it() {
     // PostgreSQL. Two snapshots of two characters, so the grouping has
     // something to get wrong.
     store
-        .load_profile(&dump("Voxl", 100, &[("Primary", "Rusty Dagger")]))
+        .load_profile(&dump("Corwin", 100, &[("Primary", "Rusty Dagger")]))
         .unwrap();
     store
         .load_profile(&dump("Soandso", 200, &[("Head", "Rusty Dagger")]))

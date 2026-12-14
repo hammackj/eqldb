@@ -26,7 +26,7 @@ Requirements are kept as separate lines rather than joined into a paragraph,
 because they are a checklist and each one is a separate thing to go and do.
 
 Usage:
-    tools/import-achievements.py Voxl_freeport-Achievements.txt [-o achievements.json]
+    tools/import-achievements.py Corwin_freeport-Achievements.txt [-o achievements.json]
 """
 
 import argparse

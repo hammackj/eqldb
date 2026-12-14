@@ -30,7 +30,7 @@ but a great many real monsters own pets too — a froglok gaz shaman's pet is a
 creature you fight — and guessing from the owner's name would delete them.
 
 Usage:
-    tools/import-players.py eqlog_Voxl_freeport.txt [-o players.json]
+    tools/import-players.py eqlog_Corwin_freeport.txt [-o players.json]
 """
 
 import argparse

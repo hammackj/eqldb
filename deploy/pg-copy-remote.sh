@@ -48,7 +48,7 @@ q() { psql -X -tA -q -v ON_ERROR_STOP=1 "$@" </dev/null; }
 # bundle it ingested asserted. The upload tokens and records were here too
 # until the 2026-09-23 schema step dropped them; they live in state.sqlite
 # (uploads::state), and a copy carried from another box was at best noise and
-# at worst a token digest where it did not belong -- which is how `voxl`'s
+# at worst a token digest where it did not belong -- which is how `corwin`'s
 # rode up to production until 4 Sep.
 #
 # And what never leaves a private box: the character profile tables. By rule

@@ -21,7 +21,7 @@ refresh over, which is why this prints and exits 0.
 `exclude_servers` is honoured, because a deliberately excluded character that
 warned on every run would be noise, and noise is how a real warning gets
 scrolled past. The server is the last `_`-separated token of the filename, so
-this needs no file opened: `eqlog_Nomeregard_test.txt` is on the `test`
+this needs no file opened: `eqlog_Merrick_test.txt` is on the `test`
 server and stays quiet.
 
 Usage:
@@ -49,7 +49,7 @@ def configured(cfg):
 def server_of(name):
     """The server a log filename says it is from.
 
-    `eqlog_Voxl_freeport.txt` -> `freeport`. The last token rather than the
+    `eqlog_Corwin_freeport.txt` -> `freeport`. The last token rather than the
     third, because a log rotated by hand carries the date in the same field:
     `eqlog_Fennick_rivervale-260831.txt` is one file, not a character called
     `rivervale`.
@@ -113,29 +113,29 @@ def selftest():
         logs = os.path.join(d, "Logs")
         os.makedirs(logs)
         for n in (
-            "eqlog_Voxl_freeport.txt",
-            "eqlog_Vyva_freeport.txt",
-            "eqlog_Nomeregard_test.txt",
+            "eqlog_Corwin_freeport.txt",
+            "eqlog_Delia_freeport.txt",
+            "eqlog_Merrick_test.txt",
             "notalog.txt",
             "eqlog_Fennick_rivervale-260831.txt",
         ):
             with open(os.path.join(logs, n), "w") as f:
-                f.write("x" * (100 if "Vyva" in n else 10))
+                f.write("x" * (100 if "Delia" in n else 10))
         time.sleep(0)
 
         cfg = {
-            "logs": [{"path": os.path.join(logs, "eqlog_Voxl_freeport.txt")}],
+            "logs": [{"path": os.path.join(logs, "eqlog_Corwin_freeport.txt")}],
             "exclude_servers": ["test"],
         }
         got = [os.path.basename(p) for p, _, _ in unlisted(cfg)]
 
-        check("eqlog_Vyva_freeport.txt" in got, "the unlisted log is named")
+        check("eqlog_Delia_freeport.txt" in got, "the unlisted log is named")
         check(
-            "eqlog_Voxl_freeport.txt" not in got,
+            "eqlog_Corwin_freeport.txt" not in got,
             "the configured log is not named",
         )
         check(
-            "eqlog_Nomeregard_test.txt" not in got,
+            "eqlog_Merrick_test.txt" not in got,
             "exclude_servers keeps a deliberate exclusion quiet",
         )
         check("notalog.txt" not in got, "a file that is not a log is ignored")
@@ -143,15 +143,15 @@ def selftest():
             "eqlog_Fennick_rivervale-260831.txt" in got,
             "a hand-rotated log is a log, not a server called rivervale",
         )
-        check(got[0] == "eqlog_Vyva_freeport.txt", "largest first")
+        check(got[0] == "eqlog_Delia_freeport.txt", "largest first")
 
         # The whole point: a config that names everything says nothing.
         cfg2 = dict(cfg)
         cfg2["logs"] = [
             {"path": os.path.join(logs, n)}
             for n in (
-                "eqlog_Voxl_freeport.txt",
-                "eqlog_Vyva_freeport.txt",
+                "eqlog_Corwin_freeport.txt",
+                "eqlog_Delia_freeport.txt",
                 "eqlog_Fennick_rivervale-260831.txt",
             )
         ]
@@ -159,7 +159,7 @@ def selftest():
 
         # A `~` in the config resolves, for the same reason `field()` had to.
         check(
-            server_of("eqlog_Voxl_freeport.txt") == "freeport",
+            server_of("eqlog_Corwin_freeport.txt") == "freeport",
             "the server is the last token",
         )
 

@@ -58,7 +58,7 @@
   "game.bundles": {
    "file": "game/bundles.csv",
    "rows": 329,
-   "sha256": "9769101bca246fd80473dac05d15d94c1c97c83903d140cc6fb39b3286b5f89e"
+   "sha256": "d1ecc10319e9b217f37427d907e62e07ff41388fba8650cd9a52b06b56e63732"
   },
   "game.character_gear": {
    "file": "game/character_gear.csv",
@@ -98,7 +98,7 @@
   "game.creature_melee": {
    "file": "game/creature_melee.csv",
    "rows": 27547,
-   "sha256": "2b88191aaef2630f582076cec1ba376737bcdc687948eab0f607056defda0ed7"
+   "sha256": "ea553a1bb7824d35b8ce2a7f8636f23a3a8c724515e4d7d002944455cb6452b2"
   },
   "game.creature_spots": {
    "file": "game/creature_spots.csv",
@@ -193,7 +193,7 @@
   "game.item_icons": {
    "file": "game/item_icons.csv",
    "rows": 2449,
-   "sha256": "a0efdfd3b92ff18c79d95b76d4f8c10f182baf29c7a077c68d540d370a209f88"
+   "sha256": "89d18f2c2f1453d6e94e00799d4276c68041e269d0b3e0e3e796ee44ab9028c6"
   },
   "game.item_ids": {
    "file": "game/item_ids.csv",
@@ -213,7 +213,7 @@
   "game.logs": {
    "file": "game/logs.csv",
    "rows": 18,
-   "sha256": "6c14e53e82ba0ce75668da14ebb4604ada43de7a2e38abd110221f8a46ab1938"
+   "sha256": "f8b2af8e1b74f748dd5d511f006473e2089019c22d1808914d859a766f15cfd6"
   },
   "game.markers": {
    "file": "game/markers.csv",
@@ -283,7 +283,7 @@
   "game.quests": {
    "file": "game/quests.csv",
    "rows": 847,
-   "sha256": "5286a3dd80e86b7c7d206a5cd6016de4a06a13203d8b2f0c22ca03a30a9a3300"
+   "sha256": "85da8b72abd1a29b8e480c6250f730f5169b65073752b9b1445856a80f6a82c5"
   },
   "game.raid_encounters": {
    "file": "game/raid_encounters.csv",
@@ -293,7 +293,7 @@
   "game.raid_kills": {
    "file": "game/raid_kills.csv",
    "rows": 151,
-   "sha256": "67854907bfc0b1f2778698835bb5cd2f1b9e41ff87a4204509dfce2569167e11"
+   "sha256": "52c52d6443c721e1df916e0ce8140d83da4a2f052b5c6123fc9bd08dfed73e25"
   },
   "game.raids": {
    "file": "game/raids.csv",

@@ -6,7 +6,7 @@ use super::*;
 /// Build a kill, so a test can say only what it is about.
 pub(crate) fn a_kill(at: i64, boss: &str, difficulty: i64, build: &str, zone: &str) -> RaidKillDoc {
     RaidKillDoc {
-        character: "Voxl".into(),
+        character: "Corwin".into(),
         server: "freeport".into(),
         at,
         boss: boss.into(),
@@ -451,7 +451,7 @@ fn a_time_is_measured_to_the_kill_and_not_taken_from_the_parser() {
     let mut store = Store::scratch().unwrap();
     let file = RaidKillFile {
         covers: vec![RaidKillScope {
-            character: "Voxl".into(),
+            character: "Corwin".into(),
             server: "freeport".into(),
         }],
         kills: vec![a_kill(
@@ -646,7 +646,7 @@ fn a_tier_is_ranked_only_against_itself() {
 
 /// A raid-kill file from the test server is refused whole.
 ///
-/// eqlparserd's history holds 46 test-server kills of Nomeregard's. The export
+/// eqlparserd's history holds 46 test-server kills of Merrick's. The export
 /// leaves them out now, and this is the ingest's half of the same rule, for an
 /// export made by a daemon that predates it.
 #[test]
@@ -677,7 +677,7 @@ fn a_raid_kill_file_naming_the_test_server_is_refused() {
 
     let covered = RaidKillFile {
         covers: vec![RaidKillScope {
-            character: "Nomeregard".into(),
+            character: "Merrick".into(),
             server: "test".into(),
         }],
         kills: vec![played],
@@ -734,7 +734,7 @@ fn an_export_that_declares_no_scope_replaces_nothing() {
     let saved = store
         .put_raid_kills(&RaidKillFile {
             covers: vec![RaidKillScope {
-                character: "Voxl".into(),
+                character: "Corwin".into(),
                 server: "freeport".into(),
             }],
             kills: vec![],
@@ -755,7 +755,7 @@ fn replacing_one_character_does_not_touch_another() {
         "WAR/BRD/SHM",
         "Permafrost Keep - Solo",
     );
-    theirs.character = "Nomeregard".into();
+    theirs.character = "Merrick".into();
     store
         .put_raid_kills(&RaidKillFile {
             covers: vec![],
@@ -775,7 +775,7 @@ fn replacing_one_character_does_not_touch_another() {
     store
         .put_raid_kills(&RaidKillFile {
             covers: vec![RaidKillScope {
-                character: "Voxl".into(),
+                character: "Corwin".into(),
                 server: "freeport".into(),
             }],
             kills: vec![],
@@ -784,7 +784,7 @@ fn replacing_one_character_does_not_touch_another() {
 
     let left = store.raid_kills(&[]).unwrap();
     assert_eq!(left.len(), 1);
-    assert_eq!(left[0].character, "Nomeregard");
+    assert_eq!(left[0].character, "Merrick");
 }
 
 /// The boss reaches the database under the name the bestiary files it under.
@@ -905,7 +905,7 @@ fn a_kill_that_sets_no_record_still_reports_its_time() {
     store
         .put_raid_kills(&RaidKillFile {
             covers: vec![RaidKillScope {
-                character: "Voxl".into(),
+                character: "Corwin".into(),
                 server: "freeport".into(),
             }],
             kills: vec![fast, slow],

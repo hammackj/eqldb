@@ -11,7 +11,7 @@ convention the player follows at the spot:
     Your Location is -27.08, -440.14, -11.75
     Megosh Thistlethorn glowers at you dubiously -- ... (Lvl: 70)
     Players in EverQuest Legends:
-    [50 WAR/DRU/BRD] Voxl (Ogre) ZONE: Rivervale (rivervale)
+    [50 WAR/DRU/BRD] Corwin (Ogre) ZONE: Rivervale (rivervale)
 
 One block gives everything a marker needs and nothing has to be typed twice:
 what it is, where it stands, which zone's map that is, and often its level.

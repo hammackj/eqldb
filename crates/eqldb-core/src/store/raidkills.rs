@@ -6,7 +6,7 @@
 //! build, how long it took and what you did in it. It arrives from the
 //! parser's durable history — `boss_kills` in `~/.config/eqlparser/history.db`
 //! — which is the only place the whole record survives. The log a kill was
-//! read out of is usually gone: `eqlog_Voxl_freeport.txt` on this machine
+//! read out of is usually gone: `eqlog_Corwin_freeport.txt` on this machine
 //! begins on 28 July and the kills begin on 31 May, so a third of them can
 //! never be re-derived from a file.
 //!
@@ -92,8 +92,8 @@ pub struct RaidKillFile {
     /// replace exactly that and leave another character's kills alone.
     ///
     /// Stated by the exporter rather than inferred from the rows, because
-    /// "this export found no kills for Voxl" and "this export was not about
-    /// Voxl" are different facts and only the first one should delete
+    /// "this export found no kills for Corwin" and "this export was not about
+    /// Corwin" are different facts and only the first one should delete
     /// anything. An empty list means: replace nothing, add what is here.
     #[serde(default)]
     pub covers: Vec<RaidKillScope>,
@@ -170,8 +170,8 @@ impl Store {
     /// what `put_kills` over there is written to allow — and there would be no
     /// way to tell the stale row from a good one.
     ///
-    /// It replaces only within `covers`. An export of Voxl on freeport must
-    /// not empty Nomeregard's kills, and an export that names no scope deletes
+    /// It replaces only within `covers`. An export of Corwin on freeport must
+    /// not empty Merrick's kills, and an export that names no scope deletes
     /// nothing at all: an empty declared source is a delete, and that is a
     /// mistake this codebase has made before.
     ///

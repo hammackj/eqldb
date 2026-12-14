@@ -139,7 +139,7 @@ pub(crate) const THIS_GAMES_CHARACTER: &str =
 /// possible to place on the ladder at all.
 ///
 /// So a character is excluded only where the history positively says they
-/// were playing something else. Nomeregard of mischief and Yurd of teek have
+/// were playing something else. Merrick of mischief and Halden of teek have
 /// EverQuest drops on file and go; a character with no evidence either way is
 /// kept, and named, because being taken on trust is worth printing.
 ///
@@ -380,7 +380,7 @@ pub(crate) fn is_fixture_path(path: &str) -> bool {
 ///
 /// The manifest is not inert. The ingest culls every character it names from
 /// the contributor's bestiary, and the inspector compares its ids across
-/// contributors --- so a classic EverQuest log listed here put `Yurd` and
+/// contributors --- so a classic EverQuest log listed here put `Halden` and
 /// `Hamrok` into a Legends cull, and a test-server log said it had been read
 /// (EQLDB-254).
 pub(crate) fn logs(conn: &Connection) -> Result<Vec<LogSource>> {
@@ -689,9 +689,9 @@ pub(crate) fn drop_unkilled(
     //
     // A creature page is built from `creatures UNION kills`, so a name struck
     // from the profiles keeps its page while a tally survives. That is how
-    // `Voxl` -- the contributor's own character, already excluded above by
+    // `Corwin` -- the contributor's own character, already excluded above by
     // the `mine` rule the comment there describes -- still answered at
-    // /npc/Voxl with one kill against them.
+    // /npc/Corwin with one kill against them.
     //
     // Only the two people rules apply. The kill test cannot: a tally has
     // nothing but a name and a count, so "no kills" is not a state it can be

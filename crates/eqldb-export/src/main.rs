@@ -1196,26 +1196,26 @@ mod tests {
             "CREATE TABLE aa_purchases (game TEXT, character TEXT, server TEXT,
                  ability TEXT, rank INTEGER, spent INTEGER, at INTEGER);
              INSERT INTO aa_purchases VALUES
-               -- Voxl's log began after rank 1: 2 is a total, not a price,
+               -- Corwin's log began after rank 1: 2 is a total, not a price,
                -- and only the steps after it are prices.
-               ('everquest-legends','Voxl','freeport','Combat Fury',2,2,1),
-               ('everquest-legends','Voxl','freeport','Combat Fury',3,5,2),
-               ('everquest-legends','Voxl','freeport','Combat Fury',4,9,3),
-               -- Vyva bought rank 1 in the log, so 1 is its price; rank 3
+               ('everquest-legends','Corwin','freeport','Combat Fury',2,2,1),
+               ('everquest-legends','Corwin','freeport','Combat Fury',3,5,2),
+               ('everquest-legends','Corwin','freeport','Combat Fury',4,9,3),
+               -- Delia bought rank 1 in the log, so 1 is its price; rank 3
                -- skips rank 2 and places nothing.
-               ('everquest-legends','Vyva','freeport','Combat Fury',1,1,1),
-               ('everquest-legends','Vyva','freeport','Combat Fury',3,6,2),
+               ('everquest-legends','Delia','freeport','Combat Fury',1,1,1),
+               ('everquest-legends','Delia','freeport','Combat Fury',3,6,2),
                -- Two characters disagree about rank 2.
-               ('everquest-legends','Voxl','freeport','Mental Clarity',1,2,1),
-               ('everquest-legends','Voxl','freeport','Mental Clarity',2,5,2),
-               ('everquest-legends','Vyva','freeport','Mental Clarity',1,2,1),
-               ('everquest-legends','Vyva','freeport','Mental Clarity',2,6,2),
+               ('everquest-legends','Corwin','freeport','Mental Clarity',1,2,1),
+               ('everquest-legends','Corwin','freeport','Mental Clarity',2,5,2),
+               ('everquest-legends','Delia','freeport','Mental Clarity',1,2,1),
+               ('everquest-legends','Delia','freeport','Mental Clarity',2,6,2),
                -- Numbered past its four-rank ladder: a toggle's halves.
-               ('everquest-legends','Vyva','freeport','Symphonic Aura',1,0,1),
-               ('everquest-legends','Vyva','freeport','Symphonic Aura',2,0,2),
-               ('everquest-legends','Vyva','freeport','Symphonic Aura',6,6,3),
+               ('everquest-legends','Delia','freeport','Symphonic Aura',1,0,1),
+               ('everquest-legends','Delia','freeport','Symphonic Aura',2,0,2),
+               ('everquest-legends','Delia','freeport','Symphonic Aura',6,6,3),
                -- A beta server is another game.
-               ('everquest-legends','Nomeregard','test','Combat Fury',1,99,1);",
+               ('everquest-legends','Merrick','test','Combat Fury',1,99,1);",
         )
         .unwrap();
         crate::history::note_excluded(&conn, &["test".to_string()]).unwrap();
@@ -1278,9 +1278,9 @@ mod tests {
                  deaths_to_it INTEGER, max_hit INTEGER, first_seen INTEGER, last_seen INTEGER,
                  kind TEXT NOT NULL DEFAULT '');
              INSERT INTO npc_profiles VALUES
-               ('everquest-legends','Voxl','freeport','a','Befallen','solo',0,
+               ('everquest-legends','Corwin','freeport','a','Befallen','solo',0,
                 'a skeleton',1,0,10,1,2,'undead'),
-               ('everquest-legends','Voxl','freeport','a','Befallen','sideways',0,
+               ('everquest-legends','Corwin','freeport','a','Befallen','sideways',0,
                 'a gnoll',1,0,10,1,2,'mineral');",
         )
         .unwrap();
@@ -1310,16 +1310,16 @@ mod tests {
                  damage_max INTEGER, element TEXT NOT NULL DEFAULT '', ticks INTEGER,
                  tick_damage INTEGER);
              INSERT INTO npc_profiles VALUES
-               ('everquest-legends','Voxl','freeport','a','Nagafen''s Lair','normal',0,
+               ('everquest-legends','Corwin','freeport','a','Nagafen''s Lair','normal',0,
                 'Lord Nagafen',3,1,600,10,20);
              INSERT INTO npc_casts VALUES
-               ('everquest-legends','Voxl','freeport','a','Nagafen''s Lair','normal',0,
+               ('everquest-legends','Corwin','freeport','a','Nagafen''s Lair','normal',0,
                 'Lord Nagafen','Lava Breath',0,2,1000,400,600,'fire',0,0),
                ('everquest-legends','Brannoc','freeport','b','Nagafen''s Lair','normal',0,
                 'Lord Nagafen','Lava Breath',0,1,300,300,300,'fire',0,0),
                ('everquest-legends','Brannoc','freeport','b','Nagafen''s Lair','normal',0,
                 'Lord Nagafen','Lava Breath',1,0,0,0,0,'',0,0),
-               ('everquest','Voxl','live','c','Nagafen''s Lair','normal',0,
+               ('everquest','Corwin','live','c','Nagafen''s Lair','normal',0,
                 'Lord Nagafen','Lava Breath',99,0,0,0,0,'',0,0);",
         )
         .unwrap();
@@ -2133,16 +2133,16 @@ mod log_identity_tests {
         let history = [
             // (path, facts as (table, game, character, server))
             (
-                format!("{l}/eqlog_Voxl_freeport.txt"),
-                vec![("item_drops", "everquest-legends", "Voxl", "freeport")],
+                format!("{l}/eqlog_Corwin_freeport.txt"),
+                vec![("item_drops", "everquest-legends", "Corwin", "freeport")],
             ),
             (
-                format!("{c}/eqlog_Yurd_teek.txt"),
-                vec![("npc_kills", "everquest", "Yurd", "teek")],
+                format!("{c}/eqlog_Halden_teek.txt"),
+                vec![("npc_kills", "everquest", "Halden", "teek")],
             ),
             (
-                format!("{l}/eqlog_Nomeregard_test.txt"),
-                vec![("item_drops", "everquest-legends", "Nomeregard", "test")],
+                format!("{l}/eqlog_Merrick_test.txt"),
+                vec![("item_drops", "everquest-legends", "Merrick", "test")],
             ),
             (
                 "/home/u/scratchpad/eqlog_Capped_freeport.txt".into(),
@@ -2153,10 +2153,10 @@ mod log_identity_tests {
             (format!("{l}/eqlog_Testchar_freeport.txt"), vec![]),
             // One kept fact is enough, whatever else the log holds.
             (
-                format!("{l}/eqlog_Vyva_freeport.txt"),
+                format!("{l}/eqlog_Delia_freeport.txt"),
                 vec![
-                    ("npc_kills", "unknown", "Vyva", "freeport"),
-                    ("npc_kills", "everquest-legends", "Vyva", "freeport"),
+                    ("npc_kills", "unknown", "Delia", "freeport"),
+                    ("npc_kills", "everquest-legends", "Delia", "freeport"),
                 ],
             ),
         ];
@@ -2182,9 +2182,9 @@ mod log_identity_tests {
             .map(|s| (s.character, s.id))
             .collect();
         let want: Vec<(String, String)> = [
-            ("Voxl", format!("{l}/eqlog_Voxl_freeport.txt")),
+            ("Corwin", format!("{l}/eqlog_Corwin_freeport.txt")),
             ("", format!("{l}/eqlog_Testchar_freeport.txt")),
-            ("Vyva", format!("{l}/eqlog_Vyva_freeport.txt")),
+            ("Delia", format!("{l}/eqlog_Delia_freeport.txt")),
         ]
         .into_iter()
         .map(|(ch, p)| (ch.to_string(), source_id(&p)))
@@ -2237,8 +2237,8 @@ mod log_identity_tests {
         let laptop = dir.path().join("laptop/EverQuest/Logs");
         std::fs::create_dir_all(&desktop).unwrap();
         std::fs::create_dir_all(&laptop).unwrap();
-        let on_desktop = desktop.join("eqlog_Voxl_freeport.txt");
-        let on_laptop = laptop.join("eqlog_Voxl_freeport.txt");
+        let on_desktop = desktop.join("eqlog_Corwin_freeport.txt");
+        let on_laptop = laptop.join("eqlog_Corwin_freeport.txt");
         std::fs::write(&on_desktop, &body).unwrap();
         std::fs::write(&on_laptop, &body).unwrap();
 
@@ -2259,19 +2259,19 @@ mod log_identity_tests {
 
         let log = |id: &str| eqldb_core::LogSource {
             id: id.into(),
-            character: "Voxl".into(),
+            character: "Corwin".into(),
             server: "freeport".into(),
             bytes: body.len() as u64,
             last_seen: 2,
         };
-        let mut from_desktop = eqldb_core::Bundle::new("Voxl", 1_000);
+        let mut from_desktop = eqldb_core::Bundle::new("Corwin", 1_000);
         from_desktop.logs.push(log(&a));
         let mut store = eqldb_core::store::Store::scratch().unwrap();
         store.ingest(&from_desktop, "b1", 1_000).unwrap();
 
         // The second machine sends under its own name, because that is what a
         // second token gets you today.
-        let mut from_laptop = eqldb_core::Bundle::new("Voxl-laptop", 1_001);
+        let mut from_laptop = eqldb_core::Bundle::new("Corwin-laptop", 1_001);
         from_laptop.logs.push(log(&b));
         let seen = store.preview_bundle(&from_laptop).unwrap();
 
@@ -2282,7 +2282,7 @@ mod log_identity_tests {
             seen.shared_logs
         );
         assert_eq!(seen.shared_logs[0].id, a);
-        assert_eq!(seen.shared_logs[0].held_by, vec!["Voxl".to_string()]);
+        assert_eq!(seen.shared_logs[0].held_by, vec!["Corwin".to_string()]);
     }
 
     /// Print the id a real log on disk would be given.
@@ -2331,10 +2331,10 @@ mod log_identity_tests {
         let conn = rusqlite::Connection::open_in_memory().unwrap();
         eqldb_core::history::create(&conn).unwrap();
         for (i, (zone, npc)) in order.iter().enumerate() {
-            let src = format!("/home/p/eqlog_Voxl_freeport_{i}.txt");
+            let src = format!("/home/p/eqlog_Corwin_freeport_{i}.txt");
             let hp = 100 * (i as i64 + 1);
             let common =
-                format!("'everquest-legends','Voxl','freeport','{src}','{zone}','solo',0,'{npc}'");
+                format!("'everquest-legends','Corwin','freeport','{src}','{zone}','solo',0,'{npc}'");
             conn.execute_batch(&format!(
                 "INSERT INTO npc_profiles (game,character,server,source,zone,mode,difficulty,npc,
                     kills,deaths_to_it,max_hit,first_seen,last_seen)
@@ -2389,20 +2389,20 @@ mod log_identity_tests {
         let conn = rusqlite::Connection::open_in_memory().unwrap();
         eqldb_core::history::create(&conn).unwrap();
         for src in [
-            "/home/p/eqlog_Voxl_freeport.txt",
-            "/tmp/eqlog_Voxl_freeport.txt",
+            "/home/p/eqlog_Corwin_freeport.txt",
+            "/tmp/eqlog_Corwin_freeport.txt",
         ] {
             conn.execute_batch(&format!(
-                "INSERT INTO npc_kills VALUES ('everquest-legends','Voxl','freeport','{src}','a rat',1);
+                "INSERT INTO npc_kills VALUES ('everquest-legends','Corwin','freeport','{src}','a rat',1);
                  INSERT INTO item_drops (game,character,server,source,item,npc,looted,quantity,first_seen,last_seen)
-                   VALUES ('everquest-legends','Voxl','freeport','{src}','Rat Whiskers','a rat',1,1,1,2);
+                   VALUES ('everquest-legends','Corwin','freeport','{src}','Rat Whiskers','a rat',1,1,1,2);
                  INSERT INTO sources (path, last_seen) VALUES ('{src}', 1);"
             ))
             .unwrap();
         }
         conn.execute_batch(
             "INSERT INTO npc_kills VALUES
-               ('everquest-legends','Voxl','freeport','/tmp/x/scratchpad/f.txt','a fixture ghost',1);",
+               ('everquest-legends','Corwin','freeport','/tmp/x/scratchpad/f.txt','a fixture ghost',1);",
         )
         .unwrap();
         crate::history::note_excluded(&conn, &[]).unwrap();

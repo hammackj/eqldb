@@ -45,15 +45,15 @@ fn a_log(id: &str, character: &str) -> crate::LogSource {
 #[test]
 fn a_log_two_contributors_both_hold_is_named() {
     let mut s = Store::scratch().unwrap();
-    let mut desktop = bundle_with("Voxl", 3, 40);
-    desktop.logs.push(a_log("fp-9a3c", "Voxl"));
+    let mut desktop = bundle_with("Corwin", 3, 40);
+    desktop.logs.push(a_log("fp-9a3c", "Corwin"));
     s.ingest(&desktop, "b1", 1_000).unwrap();
 
     // The same person's laptop, sending under its own name because that
     // is what a second token gets you today.
-    let mut laptop = bundle_with("Voxl-laptop", 3, 40);
-    laptop.logs.push(a_log("fp-9a3c", "Voxl"));
-    laptop.logs.push(a_log("fp-0001", "Voxl"));
+    let mut laptop = bundle_with("Corwin-laptop", 3, 40);
+    laptop.logs.push(a_log("fp-9a3c", "Corwin"));
+    laptop.logs.push(a_log("fp-0001", "Corwin"));
 
     let p = s.preview_bundle(&laptop).unwrap();
     assert_eq!(
@@ -63,8 +63,8 @@ fn a_log_two_contributors_both_hold_is_named() {
         p.shared_logs
     );
     assert_eq!(p.shared_logs[0].id, "fp-9a3c");
-    assert_eq!(p.shared_logs[0].character, "Voxl");
-    assert_eq!(p.shared_logs[0].held_by, vec!["Voxl".to_string()]);
+    assert_eq!(p.shared_logs[0].character, "Corwin");
+    assert_eq!(p.shared_logs[0].held_by, vec!["Corwin".to_string()]);
 }
 
 /// A contributor re-sending their own logs is the ordinary case.
@@ -75,12 +75,12 @@ fn a_log_two_contributors_both_hold_is_named() {
 #[test]
 fn a_contributor_holding_their_own_log_is_not_shared() {
     let mut s = Store::scratch().unwrap();
-    let mut first = bundle_with("Voxl", 3, 40);
-    first.logs.push(a_log("fp-9a3c", "Voxl"));
+    let mut first = bundle_with("Corwin", 3, 40);
+    first.logs.push(a_log("fp-9a3c", "Corwin"));
     s.ingest(&first, "b1", 1_000).unwrap();
 
-    let mut again = bundle_with("Voxl", 5, 60);
-    again.logs.push(a_log("fp-9a3c", "Voxl"));
+    let mut again = bundle_with("Corwin", 5, 60);
+    again.logs.push(a_log("fp-9a3c", "Corwin"));
     assert!(
         s.preview_bundle(&again).unwrap().shared_logs.is_empty(),
         "a contributor re-sending their own log was reported as a clash"
@@ -88,7 +88,7 @@ fn a_contributor_holding_their_own_log_is_not_shared() {
 
     // And a bundle with no logs at all asks nothing --- the OCR path
     // sends one of those on every released reading.
-    let mut none = bundle_with("Voxl", 5, 60);
+    let mut none = bundle_with("Corwin", 5, 60);
     none.logs.clear();
     assert!(s.preview_bundle(&none).unwrap().shared_logs.is_empty());
 }

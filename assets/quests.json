@@ -157,7 +157,7 @@
    "Miragul's Robe"
   ],
   "reward": "Fiery Avenger",
-  "notes": "Drafted from Nomeregard's test-server log, 2026-06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nThe swords go in and come back as blessings, which is the part that confuses people: general chat has a player asking why Inte Akera \"just keeps giving it back to me even though it says trade completed\". He is not refusing them; the blessing is the receipt, and both go back to him at the end along with the head and the robe.\n\nMiragul is in Everfrost Peaks, not in Guk. The Lich of Miragul conned there at level 45 in this log, and both quest pieces were looted from *Miragul's corpse in that zone.\n\nThe 500 platinum to Dason Goldblade is the whole of \"generosity\". There is no item and no kill behind that keyword.\n\nFaction moves on the hand-in: Deepwater Knights (already maxed here), High Council of Erudin +30, Heretics -30.\n\nSoulfire is its own quest, from Brother Hayle. Ghoulbane is not written up yet.",
+  "notes": "Drafted from Merrick's test-server log, 2026-06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nThe swords go in and come back as blessings, which is the part that confuses people: general chat has a player asking why Inte Akera \"just keeps giving it back to me even though it says trade completed\". He is not refusing them; the blessing is the receipt, and both go back to him at the end along with the head and the robe.\n\nMiragul is in Everfrost Peaks, not in Guk. The Lich of Miragul conned there at level 45 in this log, and both quest pieces were looted from *Miragul's corpse in that zone.\n\nThe 500 platinum to Dason Goldblade is the whole of \"generosity\". There is no item and no kill behind that keyword.\n\nFaction moves on the hand-in: Deepwater Knights (already maxed here), High Council of Erudin +30, Heretics -30.\n\nSoulfire is its own quest, from Brother Hayle. Ghoulbane is not written up yet.",
   "source": "manual"
  },
  {
@@ -180,7 +180,7 @@
    "Note"
   ],
   "reward": "Soulfire",
-  "notes": "Drafted from Nomeregard's test-server log, 2026-06-21 to 06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nEvery step here is a line in that log rather than a reading of the wiki: the four hand-ins are \"You offered 1 <item> to Brother Hayle\" lines, and the completion is his own \"You have proven yourself worthy to hold Soulfire\".\n\nThe Knights of Truth chain that supplies the Testimony and the Sword of Faith runs through Merko Quetalis in the Hall of Truth: hail him, say \"summoned to the Hall of Truth\", take the small task to Altunic Jartin in East Commonlands, kill the rogue Narls for a Human Head, fetch Altunic a Cloth Shirt for the Token of Generosity, tell Merko \"earned the Token of Generosity\", collect a Spider Venom Sac from the desert tarantulas of North Ro, and win the Token of Truth from the opponent in the structure he sends you to. Merko: \"hand the tokens of bravery and generosity to me\" for the ordeal that ends in the Testimony of Truth.\n\nThat sub-chain is not written up as its own quest yet; it is a Knights of Truth line rather than a Paladin-only one, and it wants its own page.\n\nBrother Hayle is in The Lair of the Splitpaw in this log, which is where the hand-in happened.",
+  "notes": "Drafted from Merrick's test-server log, 2026-06-21 to 06-28. NOT yet verified on live; hammackj is re-running it to confirm.\n\nEvery step here is a line in that log rather than a reading of the wiki: the four hand-ins are \"You offered 1 <item> to Brother Hayle\" lines, and the completion is his own \"You have proven yourself worthy to hold Soulfire\".\n\nThe Knights of Truth chain that supplies the Testimony and the Sword of Faith runs through Merko Quetalis in the Hall of Truth: hail him, say \"summoned to the Hall of Truth\", take the small task to Altunic Jartin in East Commonlands, kill the rogue Narls for a Human Head, fetch Altunic a Cloth Shirt for the Token of Generosity, tell Merko \"earned the Token of Generosity\", collect a Spider Venom Sac from the desert tarantulas of North Ro, and win the Token of Truth from the opponent in the structure he sends you to. Merko: \"hand the tokens of bravery and generosity to me\" for the ordeal that ends in the Testimony of Truth.\n\nThat sub-chain is not written up as its own quest yet; it is a Knights of Truth line rather than a Paladin-only one, and it wants its own page.\n\nBrother Hayle is in The Lair of the Splitpaw in this log, which is where the hand-in happened.",
   "source": "manual"
  },
  {
@@ -1032,7 +1032,7 @@
    {
     "at": 1796939280,
     "speaker": "Packleader Tomar",
-    "text": "I have no need for this, Voxl. You can have it back."
+    "text": "I have no need for this, Corwin. You can have it back."
    }
   ],
   "source": "manual",

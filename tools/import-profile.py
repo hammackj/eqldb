@@ -39,9 +39,9 @@ otherwise. The client writes no timestamp inside the file, and mtime is the
 honest answer rather than a guessed one.
 
 Usage:
-    tools/import-profile.py Voxl_freeport-Inventory.txt \\
+    tools/import-profile.py Corwin_freeport-Inventory.txt \\
         [--history ~/.config/eqlparser/history.db] \\
-        [--character Voxl] [--server freeport] \\
+        [--character Corwin] [--server freeport] \\
         [--taken-at 1786698375] [-o profile.json]
 """
 
@@ -81,7 +81,7 @@ def split_grade(name):
         return name.strip(), 0
     return m.group("base").strip(), grade
 
-# `Voxl_freeport-Inventory.txt`. The client names the file after the character
+# `Corwin_freeport-Inventory.txt`. The client names the file after the character
 # and the server, which is exactly the pair a profile is keyed on, so it is
 # worth reading rather than making the caller retype.
 def from_filename(path):
@@ -217,7 +217,7 @@ def main():
     server = args.server or server
     if not character or not server:
         return fail("cannot tell which character this is. The filename is "
-                    "normally Voxl_freeport-Inventory.txt; pass --character "
+                    "normally Corwin_freeport-Inventory.txt; pass --character "
                     "and --server if it is not")
 
     taken_at = (when(args.taken_at) if args.taken_at

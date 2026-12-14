@@ -1125,7 +1125,7 @@ pub(crate) async fn character_list(State(app): State<App>, sel: Sel) -> PageResu
 /// One character's profile.
 ///
 /// The server is in the path rather than the query because it is part of the
-/// character's identity: two servers can hold a Voxl and they are different
+/// character's identity: two servers can hold a Corwin and they are different
 /// people wearing different gear.
 pub(crate) async fn character(
     State(app): State<App>,

@@ -15,7 +15,7 @@
 //!     eqldb-logscan --census LOG [LOG ...] [--keep N] [--json]
 //!
 //! The player name is taken from the filename, which is how the client names
-//! logs — `eqlog_Voxl_freeport.txt` — and is what the parser needs to tell
+//! logs — `eqlog_Corwin_freeport.txt` — and is what the parser needs to tell
 //! "you" from everybody else.
 
 use anyhow::{Context, Result};
@@ -242,7 +242,7 @@ fn main() -> Result<()> {
             Some(w) => w,
             None => anyhow::bail!(
                 "cannot tell whose log {} is. The client names a log after its \
-                 character — eqlog_Voxl_freeport.txt — and the parser needs \
+                 character — eqlog_Corwin_freeport.txt — and the parser needs \
                  that to tell you from everybody else. Pass --player.",
                 path.display()
             ),

@@ -97,8 +97,8 @@ def main():
 
     with tempfile.TemporaryDirectory(prefix="eqldb-refresh-check-") as d:
         d = pathlib.Path(d)
-        a = d / "archive-a" / "eqlog_Voxl_freeport.txt"
-        b = d / "archive-b" / "eqlog_Voxl_freeport.txt"
+        a = d / "archive-a" / "eqlog_Corwin_freeport.txt"
+        b = d / "archive-b" / "eqlog_Corwin_freeport.txt"
         forage_log(a, "Roots")
         forage_log(b, "Berries")
         cfg = d / "eqldb.json"
@@ -138,8 +138,8 @@ def main():
     root = REPO / "target" / "check-refresh-reports"
     shutil.rmtree(root, ignore_errors=True)
     try:
-        eq = root / "eq" / "eqlog_Voxl_firiona.txt"
-        eql = root / "eql" / "eqlog_Voxl_freeport.txt"
+        eq = root / "eq" / "eqlog_Corwin_firiona.txt"
+        eql = root / "eql" / "eqlog_Corwin_freeport.txt"
         for path, zone, npc in ((eq, "Lake Rathetear", "a rockhopper"),
                                 (eql, "Greater Faydark", "a bixie")):
             path.parent.mkdir(parents=True)

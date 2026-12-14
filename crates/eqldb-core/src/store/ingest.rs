@@ -2256,7 +2256,7 @@ fn primary_key(tx: &db::Tx, table: &str) -> Result<Vec<String>> {
 /// The test server runs changes before they ship, and they do not all ship.
 /// eqldb-export has left it out since August (`exclude_servers` in
 /// eqldb.json). eqlparserd did not, and its 10--12 Sep bundles merged 2,728
-/// drop pairings and 522 kill tallies from `eqlog_Nomeregard_test.txt` into
+/// drop pairings and 522 kill tallies from `eqlog_Merrick_test.txt` into
 /// production.
 pub const UNPLAYED_SERVERS: &[&str] = &["test"];
 

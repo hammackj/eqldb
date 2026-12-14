@@ -42,10 +42,11 @@ one CSV per table:
 
 Accounts, password hashes, sessions and upload records are not included,
 and the dump refuses to write anything that looks like a key or a password.
-Contributors other than the author appear under pseudonyms, everywhere they
-were named, log file names included. Other players are left out: quest
-dialogue read from logs keeps the contributor's own lines and the NPCs'
-answers to them, and players' pets and mounts recorded as creatures are gone.
+Every contributor's characters, the author's included, appear under
+pseudonyms everywhere they were named, log file names included. Other
+players are left out: quest dialogue read from logs keeps the contributor's
+own lines and the NPCs' answers to them, and players' pets and mounts
+recorded as creatures are gone.
 
 In the CSVs, `\N` is NULL and an empty field is an empty string.
 

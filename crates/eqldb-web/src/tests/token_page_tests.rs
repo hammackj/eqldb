@@ -8,7 +8,7 @@ fn a_display_name_becomes_something_that_can_be_a_directory() {
         "Jacob Hammack",
         "O'Brien",
         "  spaced  out  ",
-        "Voxl!!!",
+        "Corwin!!!",
         "ünïcode",
     ] {
         let got = contributor_name(name);
@@ -22,7 +22,7 @@ fn a_display_name_becomes_something_that_can_be_a_directory() {
 #[test]
 fn the_suggestion_is_readable_rather_than_merely_legal() {
     assert_eq!(contributor_name("Jacob Hammack"), "jacob-hammack");
-    assert_eq!(contributor_name("Voxl"), "voxl");
+    assert_eq!(contributor_name("Corwin"), "corwin");
     // Runs of punctuation collapse, and no name ends on a separator.
     assert_eq!(contributor_name("a -- b"), "a-b");
     assert_eq!(contributor_name("trailing!!"), "trailing");

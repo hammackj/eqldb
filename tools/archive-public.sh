@@ -39,6 +39,46 @@ mkdir -p "$dest"
 git archive --format=tar HEAD -- . ':!snapshots' ':!.git-blame-ignore-revs' | tar -x -C "$dest"
 echo "==> $(cd "$dest" && find . -type f | wc -l) files from $(git rev-parse --short HEAD)"
 
+# The code, tests and assets still name the author's own characters (log
+# file names, fixtures, screenshot evidence). Pseudonymise them here with the
+# same map and case rules as tools/archive-dump.py, so the private tree keeps
+# working names. data/ is skipped: the dump already wrote it pseudonymised,
+# and MANIFEST.json holds its hashes. Amerzel is skipped: what remains of
+# that name is a citation of eql-info, kept by decision.
+python3 - "$dest" "$here/deploy/archive-names.json" <<'PY'
+import json, re, sys
+from pathlib import Path
+
+dest, names = Path(sys.argv[1]), json.loads(Path(sys.argv[2]).read_text())["names"]
+names = {k: v for k, v in names.items() if k.lower() != "amerzel"}
+pat = re.compile(
+    r"(?<![A-Za-z0-9])(" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")(?![A-Za-z0-9])",
+    re.I,
+)
+folded = {n.lower(): p for n, p in names.items()}
+
+
+def sub(m):
+    found, new = m.group(1), folded[m.group(1).lower()]
+    return new.lower() if found.islower() else new.upper() if found.isupper() else new
+
+
+files = hits = 0
+for p in sorted(dest.rglob("*")):
+    rel = p.relative_to(dest)
+    if not p.is_file() or rel.parts[0] == "data" or str(rel) == "tools/archive-public.sh":
+        continue
+    try:
+        text = p.read_text(encoding="utf-8")
+    except (UnicodeDecodeError, OSError):
+        continue
+    new, n = pat.subn(sub, text)
+    if n:
+        p.write_text(new, encoding="utf-8")
+        files, hits = files + 1, hits + n
+print(f"==> pseudonymised {hits:,} name(s) in {files} file(s) outside data/")
+PY
+
 python3 - "$dest" "$here/deploy/archive-names.json" <<'PY'
 import json, re, sys
 from pathlib import Path

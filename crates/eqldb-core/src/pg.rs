@@ -1546,7 +1546,7 @@ mod tests {
              CREATE TABLE {n}.fight_timeline (character TEXT, seq BIGINT);
              ALTER TABLE {n}.raid_kills ADD COLUMN fight_start BIGINT;
              INSERT INTO {n}.published (kind, key, marked) VALUES
-                 ('fight', 'freeport/Voxl/1', 1), ('quest', 'a quest', 1);"
+                 ('fight', 'freeport/Corwin/1', 1), ('quest', 'a quest', 1);"
         ))
         .unwrap();
         let m = migrate(&mut c, n, "", false).unwrap();

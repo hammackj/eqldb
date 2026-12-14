@@ -188,7 +188,7 @@ id,contributor,generator,generated_at,ingested_at,note
 9316c39c1fd6213d,Rowan,eqldb-export 0.8.0,1787364398,1787364398,
 93741ba51fb3ec5c,Brannoc,eqldb-export 0.8.0,1787361577,1787361577,
 94303ca7ab602379,Brannoc,eqldb-export 0.18.0,1790162832,1790162832,
-950f14965468b91c,hammackj-eq-inventory,inventory-reimport,1786000000,1786642606,EverQuest item ids from Nomeregard's inventory and guild bank
+950f14965468b91c,hammackj-eq-inventory,inventory-reimport,1786000000,1786642606,EverQuest item ids from Merrick's inventory and guild bank
 95113411887a5e52,hammackj,eqldb-export 0.8.0,1787349256,1787349256,live server only; the test server is excluded
 957403a321772bcd,hammackj,eqldb-export 0.11.0,1787664951,1787664951,live server only; the test server is excluded
 969dc7c8c9addd7e,hammackj,eqldb-export 0.1.0,1786926317,1786926317,live server only; the test server is excluded

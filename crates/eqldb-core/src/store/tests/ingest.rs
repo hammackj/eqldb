@@ -812,7 +812,7 @@ pub(crate) fn dump(character: &str, taken_at: i64, gear: &[(&str, &str)]) -> Pro
 fn the_augment_worn_is_the_one_in_the_dump() {
     let mut store = Store::scratch().unwrap();
     let file = dump(
-        "Voxl",
+        "Corwin",
         1_000,
         &[
             ("Head", "Crown of Fangol"),
@@ -828,7 +828,7 @@ fn the_augment_worn_is_the_one_in_the_dump() {
         (4, 1, false)
     );
 
-    let snaps = store.character_snapshots("Voxl", "freeport").unwrap();
+    let snaps = store.character_snapshots("Corwin", "freeport").unwrap();
     assert_eq!(snaps.len(), 1);
     let gear = store.character_gear(snaps[0].id).unwrap();
 
@@ -853,47 +853,47 @@ fn the_augment_worn_is_the_one_in_the_dump() {
 fn the_same_moment_twice_is_one_snapshot() {
     let mut store = Store::scratch().unwrap();
     store
-        .load_profile(&dump("Voxl", 500, &[("Chest", "Plate")]))
+        .load_profile(&dump("Corwin", 500, &[("Chest", "Plate")]))
         .unwrap();
 
     // The same moment, with a piece taken off.
     let again = store
-        .load_profile(&dump("Voxl", 500, &[("Chest", "Plate"), ("Feet", "Boots")]))
+        .load_profile(&dump("Corwin", 500, &[("Chest", "Plate"), ("Feet", "Boots")]))
         .unwrap();
     assert!(again.replaced);
 
-    let snaps = store.character_snapshots("Voxl", "freeport").unwrap();
+    let snaps = store.character_snapshots("Corwin", "freeport").unwrap();
     assert_eq!(snaps.len(), 1);
     assert_eq!(store.character_gear(snaps[0].id).unwrap().len(), 2);
 
     // A different moment is a second snapshot, not a correction.
     store
-        .load_profile(&dump("Voxl", 900, &[("Chest", "Plate")]))
+        .load_profile(&dump("Corwin", 900, &[("Chest", "Plate")]))
         .unwrap();
-    let snaps = store.character_snapshots("Voxl", "freeport").unwrap();
+    let snaps = store.character_snapshots("Corwin", "freeport").unwrap();
     assert_eq!(snaps.len(), 2);
     // Newest first.
     assert_eq!(snaps[0].taken_at, 900);
 }
 
-/// Two servers can hold a Voxl and they are different characters.
+/// Two servers can hold a Corwin and they are different characters.
 #[test]
 fn a_character_is_a_name_and_a_server() {
     let mut store = Store::scratch().unwrap();
     store
-        .load_profile(&dump("Voxl", 100, &[("Chest", "Plate")]))
+        .load_profile(&dump("Corwin", 100, &[("Chest", "Plate")]))
         .unwrap();
-    let mut elsewhere = dump("Voxl", 100, &[("Chest", "Other Plate")]);
+    let mut elsewhere = dump("Corwin", 100, &[("Chest", "Other Plate")]);
     elsewhere.server = "vaniki".into();
     store.load_profile(&elsewhere).unwrap();
 
     assert_eq!(store.characters().unwrap().len(), 2);
     assert_eq!(
-        store.character_snapshots("Voxl", "freeport").unwrap().len(),
+        store.character_snapshots("Corwin", "freeport").unwrap().len(),
         1
     );
     assert_eq!(
-        store.character_snapshots("Voxl", "vaniki").unwrap().len(),
+        store.character_snapshots("Corwin", "vaniki").unwrap().len(),
         1
     );
 }
@@ -902,7 +902,7 @@ fn a_character_is_a_name_and_a_server() {
 #[test]
 fn an_empty_dump_is_refused() {
     let mut store = Store::scratch().unwrap();
-    let mut file = dump("Voxl", 100, &[]);
+    let mut file = dump("Corwin", 100, &[]);
     file.gear.clear();
     assert!(store.load_profile(&file).is_err());
 }
@@ -1003,17 +1003,17 @@ fn the_ingest_keeps_pets_and_contributors_out_of_the_bestiary() {
     let mut s = Store::scratch().unwrap();
     // The other contributor, whose character dies in the first one's log.
     let mut other = Bundle::new("someone-else", 1_000);
-    other.logs.push(log("Nomeregard"));
+    other.logs.push(log("Merrick"));
     s.ingest(&other, "other", 1_000).unwrap();
 
     let mut b = bundle_with("hammackj", 1, 1);
-    b.logs.push(log("Voxl"));
+    b.logs.push(log("Corwin"));
     for (name, deaths) in [
         ("a fragile pet", 0),       // a pet and nothing else: goes
         ("a dracoliche pet", 2),    // killed somebody: stays
         ("a decaying skeleton", 0), // dropped the dagger: stays
-        ("Voxl", 0),                // this bundle's own character
-        ("Nomeregard", 0),          // the other contributor's
+        ("Corwin", 0),                // this bundle's own character
+        ("Merrick", 0),          // the other contributor's
         ("a trumpet", 0),           // `pet` is not the whole last word
     ] {
         b.creatures.push(profile(name, deaths));
@@ -1079,7 +1079,7 @@ fn the_ingest_keeps_pets_and_contributors_out_of_the_bestiary() {
             "trumpet"
         ],
     );
-    // Four creatures and three kill rows: the pet, Voxl, Nomeregard, and
+    // Four creatures and three kill rows: the pet, Corwin, Merrick, and
     // Grevan's profile.
     assert_eq!(stats.culled, 7);
 }
@@ -1094,7 +1094,7 @@ fn a_bundle_from_a_log_nobody_played_is_refused() {
 
     for (id, server) in [
         (
-            "/games/EverQuest Legends/Logs/eqlog_Nomeregard_test.txt",
+            "/games/EverQuest Legends/Logs/eqlog_Merrick_test.txt",
             "test",
         ),
         ("/tmp/scratch/eqlog_Capped_freeport.txt", "freeport"),
@@ -1102,7 +1102,7 @@ fn a_bundle_from_a_log_nobody_played_is_refused() {
         let mut b = bundle_with("hammackj", 9, 90);
         b.logs.push(LogSource {
             id: id.into(),
-            character: "Nomeregard".into(),
+            character: "Merrick".into(),
             server: server.into(),
             bytes: 1,
             last_seen: 2,

@@ -611,7 +611,7 @@ mod tests {
         use eqlparser_core::bestiary::{Bestiary, CastSeen};
         let conn = Connection::open_in_memory().unwrap();
         create(&conn).unwrap();
-        let mut b = Bestiary::new(eqlparser_core::game::Game::EverQuestLegends, "Voxl");
+        let mut b = Bestiary::new(eqlparser_core::game::Game::EverQuestLegends, "Corwin");
         b.on_zone("Nagafen's Lair");
         let fire = CastSeen::Landed {
             amount: 600,
@@ -628,9 +628,9 @@ mod tests {
         );
         let id = LogIdentity {
             game: "everquest-legends".into(),
-            character: "Voxl".into(),
+            character: "Corwin".into(),
             server: "freeport".into(),
-            source: "eqlog_Voxl_freeport.txt".into(),
+            source: "eqlog_Corwin_freeport.txt".into(),
             bytes: 1,
             last_seen: 3,
         };
@@ -703,7 +703,7 @@ mod tests {
             conn.execute(
                 "INSERT OR REPLACE INTO npc_kills
                  (game, character, server, source, npc, kills) VALUES (?1,?2,?3,?4,?5,?6)",
-                params!["eql", "Voxl", "freeport", src, npc, kills],
+                params!["eql", "Corwin", "freeport", src, npc, kills],
             )
             .unwrap();
         };
